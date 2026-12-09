@@ -1,0 +1,15 @@
+{
+  "format_version": 1,
+  "categorias": [
+    "Animal",
+    "Nourriture",
+    "Pays",
+    "Couleur",
+    "Métier",
+    "Sport",
+    "Ville",
+    "Vêtement",
+    "Objet de la maison",
+    "Moyen de transport"
+  ]
+}

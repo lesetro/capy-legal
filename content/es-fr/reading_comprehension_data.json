@@ -1,0 +1,3514 @@
+{
+  "passages": [
+    {
+      "id": "rcp_u1_01",
+      "unit": 1,
+      "level": 1,
+      "title": "Rencontre avec Maria",
+      "text": "Je m'appelle Maria. Je viens d'Espagne. Je suis professeure. Je travaille dans une école en ville. J'ai trente ans. J'aime la musique et le sport.",
+      "questions": [
+        {
+          "q": "Quel est son métier ?",
+          "options": [
+            "Professeure",
+            "Médecin",
+            "Étudiante",
+            "Ingénieure"
+          ],
+          "answer": "Professeure"
+        },
+        {
+          "q": "D'où vient Maria ?",
+          "options": [
+            "D'Italie",
+            "D'Espagne",
+            "De France",
+            "Du Mexique"
+          ],
+          "answer": "D'Espagne"
+        },
+        {
+          "q": "Quel âge a Maria ?",
+          "options": [
+            "25",
+            "28",
+            "30",
+            "35"
+          ],
+          "answer": "30"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u1_02",
+      "unit": 1,
+      "level": 1,
+      "title": "Le premier jour de cours",
+      "text": "Bonjour à tous ! Je m'appelle Tom. Je suis votre professeur de français. Aujourd'hui, c'est lundi. C'est le premier jour de cours. Il y a quinze élèves dans la salle. Ils sont tous très contents d'être là.",
+      "questions": [
+        {
+          "q": "Qui est Tom ?",
+          "options": [
+            "Un élève",
+            "Un professeur",
+            "Un médecin",
+            "Un ami"
+          ],
+          "answer": "Un professeur"
+        },
+        {
+          "q": "Quel jour sommes-nous ?",
+          "options": [
+            "Mardi",
+            "Lundi",
+            "Mercredi",
+            "Jeudi"
+          ],
+          "answer": "Lundi"
+        },
+        {
+          "q": "Combien d'élèves y a-t-il dans la salle ?",
+          "options": [
+            "10",
+            "12",
+            "15",
+            "20"
+          ],
+          "answer": "15"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u1_03",
+      "unit": 1,
+      "level": 1,
+      "title": "Mon école",
+      "text": "Dans mon école, il y a cinq salles de classe. Chaque salle a vingt tables. L'école ouvre à huit heures du matin. Elle ferme à seize heures. Je vais à l'école cinq jours par semaine.",
+      "questions": [
+        {
+          "q": "Combien de salles de classe y a-t-il ?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "5"
+        },
+        {
+          "q": "À quelle heure ouvre l'école ?",
+          "options": [
+            "7 h",
+            "8 h",
+            "9 h",
+            "10 h"
+          ],
+          "answer": "8 h"
+        },
+        {
+          "q": "Combien de jours par semaine l'élève va-t-il à l'école ?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": "5"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u2_01",
+      "unit": 2,
+      "level": 1,
+      "title": "Des vacances d'été",
+      "text": "L'été dernier, je suis allé à la plage. Il faisait chaud et beau. J'ai nagé dans la mer tous les jours. J'ai mangé de délicieuses glaces. J'y ai rencontré de nouveaux amis. C'étaient des vacances merveilleuses.",
+      "questions": [
+        {
+          "q": "Où la personne est-elle partie en vacances ?",
+          "options": [
+            "À la montagne",
+            "À la plage",
+            "En ville",
+            "En forêt"
+          ],
+          "answer": "À la plage"
+        },
+        {
+          "q": "Quel temps faisait-il ?",
+          "options": [
+            "Froid et pluvieux",
+            "Chaud et beau",
+            "Du vent",
+            "Nuageux"
+          ],
+          "answer": "Chaud et beau"
+        },
+        {
+          "q": "Qu'a-t-elle mangé ?",
+          "options": [
+            "Des pizzas",
+            "Des glaces",
+            "Des sandwichs",
+            "Des fruits"
+          ],
+          "answer": "Des glaces"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u2_02",
+      "unit": 2,
+      "level": 1,
+      "title": "Des vacances d'hiver",
+      "text": "En décembre, ma famille et moi partons à la montagne. Nous restons une semaine dans un petit hôtel. Il fait très froid et il y a beaucoup de neige. Mon frère adore skier. Ma sœur préfère rester à l'intérieur et boire un chocolat chaud.",
+      "questions": [
+        {
+          "q": "Quand vont-ils à la montagne ?",
+          "options": [
+            "En juillet",
+            "En août",
+            "En décembre",
+            "En mars"
+          ],
+          "answer": "En décembre"
+        },
+        {
+          "q": "Combien de temps restent-ils ?",
+          "options": [
+            "3 jours",
+            "1 semaine",
+            "2 semaines",
+            "1 mois"
+          ],
+          "answer": "1 semaine"
+        },
+        {
+          "q": "Qu'est-ce que le frère adore faire ?",
+          "options": [
+            "Nager",
+            "Skier",
+            "Lire",
+            "Dormir"
+          ],
+          "answer": "Skier"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u2_03",
+      "unit": 2,
+      "level": 1,
+      "title": "Un voyage en ville",
+      "text": "Au printemps dernier, mon amie et moi avons visité Londres. Nous sommes allées au British Museum. C'était très intéressant et l'entrée était gratuite. Nous avons aussi vu Buckingham Palace. Le dernier jour, nous avons mangé du fish and chips. C'était ma première fois en Angleterre.",
+      "questions": [
+        {
+          "q": "Quelle ville ont-elles visitée ?",
+          "options": [
+            "Paris",
+            "Londres",
+            "Rome",
+            "Madrid"
+          ],
+          "answer": "Londres"
+        },
+        {
+          "q": "Combien coûte le British Museum ?",
+          "options": [
+            "C'est gratuit",
+            "5 livres",
+            "10 livres",
+            "20 livres"
+          ],
+          "answer": "C'est gratuit"
+        },
+        {
+          "q": "Qu'ont-elles mangé le dernier jour ?",
+          "options": [
+            "Une pizza",
+            "Du fish and chips",
+            "Des burgers",
+            "Des pâtes"
+          ],
+          "answer": "Du fish and chips"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u3_01",
+      "unit": 3,
+      "level": 2,
+      "title": "Ma famille",
+      "text": "J'ai une grande famille. J'ai deux frères et une sœur. Mon père est médecin et ma mère est professeure. Ma grand-mère habite avec nous. Elle a soixante-dix ans. Nous dînons ensemble tous les soirs.",
+      "questions": [
+        {
+          "q": "Combien de frères a la personne ?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": "2"
+        },
+        {
+          "q": "Quel est le métier du père ?",
+          "options": [
+            "Professeur",
+            "Médecin",
+            "Ingénieur",
+            "Avocat"
+          ],
+          "answer": "Médecin"
+        },
+        {
+          "q": "Quel âge a la grand-mère ?",
+          "options": [
+            "60",
+            "65",
+            "70",
+            "75"
+          ],
+          "answer": "70"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u3_02",
+      "unit": 3,
+      "level": 2,
+      "title": "Un dimanche ordinaire",
+      "text": "Le dimanche, ma famille se lève tard. Ma mère prépare le petit-déjeuner pour tout le monde. Mon père lit le journal. L'après-midi, nous allons tous au parc. Mon chien adore y courir et jouer. Le soir, nous regardons un film ensemble.",
+      "questions": [
+        {
+          "q": "Que fait le père le dimanche matin ?",
+          "options": [
+            "Il prépare le petit-déjeuner",
+            "Il lit le journal",
+            "Il regarde la télé",
+            "Il se promène"
+          ],
+          "answer": "Il lit le journal"
+        },
+        {
+          "q": "Où vont-ils l'après-midi ?",
+          "options": [
+            "Au cinéma",
+            "Au parc",
+            "Au restaurant",
+            "Au centre commercial"
+          ],
+          "answer": "Au parc"
+        },
+        {
+          "q": "Que font-ils le soir ?",
+          "options": [
+            "Ils jouent",
+            "Ils regardent un film",
+            "Ils se promènent",
+            "Ils dînent dehors"
+          ],
+          "answer": "Ils regardent un film"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u3_03",
+      "unit": 3,
+      "level": 2,
+      "title": "L'anniversaire de ma sœur",
+      "text": "Ma sœur a vingt-cinq ans aujourd'hui. Nous lui préparons un dîner spécial. Elle adore les pâtes et le gâteau au chocolat. Mon frère achète des fleurs. Mes parents sont très heureux. C'est une belle journée pour notre famille.",
+      "questions": [
+        {
+          "q": "Quel âge a la sœur aujourd'hui ?",
+          "options": [
+            "20",
+            "23",
+            "25",
+            "30"
+          ],
+          "answer": "25"
+        },
+        {
+          "q": "Qu'est-ce que la sœur adore manger ?",
+          "options": [
+            "Pizza et glace",
+            "Pâtes et gâteau au chocolat",
+            "Burgers et frites",
+            "Soupe et pain"
+          ],
+          "answer": "Pâtes et gâteau au chocolat"
+        },
+        {
+          "q": "Qui achète des fleurs ?",
+          "options": [
+            "Le père",
+            "La mère",
+            "Le frère",
+            "Le narrateur"
+          ],
+          "answer": "Le frère"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u4_01",
+      "unit": 4,
+      "level": 2,
+      "title": "Le centre-ville",
+      "text": "Notre ville a un beau centre. Il y a un grand parc avec beaucoup d'arbres et de fleurs. À côté du parc, il y a une bibliothèque. La bibliothèque est ouverte de neuf heures à dix-huit heures. Derrière la bibliothèque, il y a un cinéma moderne. Nous allons au cinéma tous les vendredis soir.",
+      "questions": [
+        {
+          "q": "Qu'y a-t-il à côté du parc ?",
+          "options": [
+            "Une école",
+            "Une bibliothèque",
+            "Un hôpital",
+            "Une banque"
+          ],
+          "answer": "Une bibliothèque"
+        },
+        {
+          "q": "Quels sont les horaires de la bibliothèque ?",
+          "options": [
+            "De 8 h à 17 h",
+            "De 9 h à 18 h",
+            "De 10 h à 19 h",
+            "De 8 h à 20 h"
+          ],
+          "answer": "De 9 h à 18 h"
+        },
+        {
+          "q": "Quand vont-ils au cinéma ?",
+          "options": [
+            "Le samedi matin",
+            "Le vendredi soir",
+            "Le dimanche après-midi",
+            "Le jeudi soir"
+          ],
+          "answer": "Le vendredi soir"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u4_02",
+      "unit": 4,
+      "level": 2,
+      "title": "Acheter des vêtements",
+      "text": "Hier, je suis allée faire du shopping avec mon amie. Nous sommes allées dans un grand magasin du centre. Je cherchais une nouvelle veste. J'ai trouvé une veste bleue qui me plaisait, mais elle était trop chère. Mon amie a acheté une paire de chaussures rouges. Nous avons pris un café avant de rentrer.",
+      "questions": [
+        {
+          "q": "Que cherchait la personne ?",
+          "options": [
+            "Des chaussures",
+            "Une veste",
+            "Une robe",
+            "Un sac"
+          ],
+          "answer": "Une veste"
+        },
+        {
+          "q": "Pourquoi n'a-t-elle pas acheté la veste ?",
+          "options": [
+            "Mauvaise taille",
+            "Mauvaise couleur",
+            "Trop chère",
+            "Elle ne lui plaisait pas"
+          ],
+          "answer": "Trop chère"
+        },
+        {
+          "q": "Qu'a acheté l'amie ?",
+          "options": [
+            "Une veste",
+            "Un jean",
+            "Des chaussures rouges",
+            "Un sac"
+          ],
+          "answer": "Des chaussures rouges"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u4_03",
+      "unit": 4,
+      "level": 2,
+      "title": "À l'hôtel",
+      "text": "Nous sommes arrivés à l'hôtel le soir. L'hôtel avait vingt chambres. Notre chambre était au troisième étage. Elle avait un grand lit, une salle de bains et un balcon. Du balcon, on voyait la mer. L'hôtel avait aussi une piscine et un restaurant.",
+      "questions": [
+        {
+          "q": "À quel étage était leur chambre ?",
+          "options": [
+            "Au premier",
+            "Au deuxième",
+            "Au troisième",
+            "Au quatrième"
+          ],
+          "answer": "Au troisième"
+        },
+        {
+          "q": "Que voyaient-ils du balcon ?",
+          "options": [
+            "Les montagnes",
+            "Le parc",
+            "La mer",
+            "La ville"
+          ],
+          "answer": "La mer"
+        },
+        {
+          "q": "Qu'est-ce que l'hôtel proposait ?",
+          "options": [
+            "Une salle de sport et un cinéma",
+            "Une piscine et un restaurant",
+            "Une bibliothèque et un spa",
+            "Un théâtre et un bar"
+          ],
+          "answer": "Une piscine et un restaurant"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u5_01",
+      "unit": 5,
+      "level": 3,
+      "title": "Ma journée",
+      "text": "Je me réveille à sept heures tous les matins. D'abord, je prends une douche et je m'habille. Ensuite, je prends le petit-déjeuner avec ma famille. Je prends le bus pour aller au travail à huit heures et quart. Je travaille de neuf heures à dix-sept heures. Le soir, je prépare le dîner et je regarde les informations à la télé.",
+      "questions": [
+        {
+          "q": "À quelle heure la personne se réveille-t-elle ?",
+          "options": [
+            "6 h",
+            "7 h",
+            "8 h",
+            "9 h"
+          ],
+          "answer": "7 h"
+        },
+        {
+          "q": "Comment va-t-elle au travail ?",
+          "options": [
+            "En voiture",
+            "À pied",
+            "À vélo",
+            "En bus"
+          ],
+          "answer": "En bus"
+        },
+        {
+          "q": "Que fait-elle le soir ?",
+          "options": [
+            "Elle va courir",
+            "Elle prépare le dîner et regarde les informations",
+            "Elle appelle ses amis",
+            "Elle lit un livre"
+          ],
+          "answer": "Elle prépare le dîner et regarde les informations"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u5_02",
+      "unit": 5,
+      "level": 3,
+      "title": "Un bureau animé",
+      "text": "Je travaille dans un grand bureau en ville. Il y a trente personnes dans mon équipe. Nous utilisons des ordinateurs toute la journée. Nous avons des réunions tous les lundis matin. Mon chef explique très bien les choses. J'aime vraiment travailler là-bas.",
+      "questions": [
+        {
+          "q": "Combien de personnes y a-t-il dans l'équipe ?",
+          "options": [
+            "20",
+            "25",
+            "30",
+            "35"
+          ],
+          "answer": "30"
+        },
+        {
+          "q": "Quand ont-ils des réunions ?",
+          "options": [
+            "Le vendredi après-midi",
+            "Le lundi matin",
+            "Le mercredi soir",
+            "Le jeudi matin"
+          ],
+          "answer": "Le lundi matin"
+        },
+        {
+          "q": "Que pense le narrateur de son chef ?",
+          "options": [
+            "Il est difficile",
+            "Il est paresseux",
+            "Il est très bon",
+            "Il est silencieux"
+          ],
+          "answer": "Il est très bon"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u5_03",
+      "unit": 5,
+      "level": 3,
+      "title": "Mon nouveau téléphone",
+      "text": "On m'a offert un nouveau téléphone pour mon anniversaire. Il est très moderne et rapide. Je peux prendre des photos, écouter de la musique et aller sur internet. Ma fonction préférée, c'est l'appareil photo. Je prends mes plats et mes amis en photo tous les jours. La batterie est excellente et tient toute la journée.",
+      "questions": [
+        {
+          "q": "Quand a-t-il reçu le téléphone ?",
+          "options": [
+            "À Noël",
+            "Pour son anniversaire",
+            "Le week-end dernier",
+            "À l'école"
+          ],
+          "answer": "Pour son anniversaire"
+        },
+        {
+          "q": "Quelle est sa fonction préférée ?",
+          "options": [
+            "La musique",
+            "Internet",
+            "L'appareil photo",
+            "La batterie"
+          ],
+          "answer": "L'appareil photo"
+        },
+        {
+          "q": "Combien de temps tient la batterie ?",
+          "options": [
+            "4 heures",
+            "Une demi-journée",
+            "Toute la journée",
+            "2 jours"
+          ],
+          "answer": "Toute la journée"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u6_01",
+      "unit": 6,
+      "level": 3,
+      "title": "Les courses de la semaine",
+      "text": "Chaque week-end, je vais au supermarché. Je fais toujours une liste avant de partir. Cette semaine, j'ai besoin de fruits, de légumes et de viande. Mes courses m'ont coûté soixante euros en tout. J'ai payé avec ma carte bancaire. J'adore cuisiner des produits frais à la maison.",
+      "questions": [
+        {
+          "q": "Quand la personne va-t-elle au supermarché ?",
+          "options": [
+            "Tous les jours",
+            "Chaque week-end",
+            "Le vendredi",
+            "Le lundi"
+          ],
+          "answer": "Chaque week-end"
+        },
+        {
+          "q": "Combien ont coûté les courses ?",
+          "options": [
+            "40 euros",
+            "50 euros",
+            "60 euros",
+            "70 euros"
+          ],
+          "answer": "60 euros"
+        },
+        {
+          "q": "Comment a-t-elle payé ?",
+          "options": [
+            "En espèces",
+            "Par carte de crédit",
+            "Par carte bancaire",
+            "Avec son téléphone"
+          ],
+          "answer": "Par carte bancaire"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u6_02",
+      "unit": 6,
+      "level": 3,
+      "title": "Un dîner au restaurant",
+      "text": "Samedi dernier, nous sommes allés dîner dans un restaurant italien. J'ai commandé des pâtes à la sauce tomate. Ma sœur a pris une salade et du poulet. C'était délicieux. Le serveur était très aimable et serviable. L'addition était de quarante-cinq euros pour deux.",
+      "questions": [
+        {
+          "q": "Dans quel type de restaurant sont-ils allés ?",
+          "options": [
+            "Français",
+            "Chinois",
+            "Italien",
+            "Espagnol"
+          ],
+          "answer": "Italien"
+        },
+        {
+          "q": "Qu'a commandé le narrateur ?",
+          "options": [
+            "Du poulet et une salade",
+            "Des pâtes à la sauce tomate",
+            "Du poisson-frites",
+            "Une pizza"
+          ],
+          "answer": "Des pâtes à la sauce tomate"
+        },
+        {
+          "q": "Combien était l'addition ?",
+          "options": [
+            "30 euros",
+            "35 euros",
+            "40 euros",
+            "45 euros"
+          ],
+          "answer": "45 euros"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u6_03",
+      "unit": 6,
+      "level": 3,
+      "title": "Économiser pour des vacances",
+      "text": "Je veux économiser pour partir en vacances. Chaque mois, je mets cent euros de côté. Je cuisine à la maison au lieu d'aller au restaurant. J'achète des vêtements seulement pendant les soldes. Dans huit mois, j'aurai huit cents euros. Alors je pourrai partir pour les vacances de mes rêves.",
+      "questions": [
+        {
+          "q": "Combien la personne économise-t-elle par mois ?",
+          "options": [
+            "50 euros",
+            "80 euros",
+            "100 euros",
+            "150 euros"
+          ],
+          "answer": "100 euros"
+        },
+        {
+          "q": "Comment économise-t-elle sur la nourriture ?",
+          "options": [
+            "Elle mange moins",
+            "Elle cuisine à la maison",
+            "Elle saute des repas",
+            "Elle achète moins cher"
+          ],
+          "answer": "Elle cuisine à la maison"
+        },
+        {
+          "q": "Dans combien de mois aura-t-elle assez d'argent ?",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "10"
+          ],
+          "answer": "8"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u7_01",
+      "unit": 7,
+      "level": 3,
+      "title": "Préparer un voyage au Japon",
+      "text": "Mon compagnon et moi préparons un voyage au Japon depuis longtemps. Nous avons enfin décidé de partir au printemps, car le Japon est célèbre pour la floraison des cerisiers. Les arbres fleurissent en général entre fin mars et mi-avril. Nous voulons visiter trois villes : Tokyo, Kyoto et Hiroshima. Nous comptons aussi faire une excursion d'une journée au mont Fuji, la plus haute montagne du pays. Mon compagnon a déjà commencé à apprendre quelques phrases de japonais par respect pour la culture locale.",
+      "questions": [
+        {
+          "q": "Pourquoi ont-ils choisi le printemps ?",
+          "options": [
+            "Les vols sont moins chers",
+            "À cause de la floraison des cerisiers",
+            "Pour éviter la chaleur de l'été",
+            "Les musées sont ouverts"
+          ],
+          "answer": "À cause de la floraison des cerisiers"
+        },
+        {
+          "q": "Combien de villes veulent-ils visiter ?",
+          "options": [
+            "Deux",
+            "Trois",
+            "Quatre",
+            "Cinq"
+          ],
+          "answer": "Trois"
+        },
+        {
+          "q": "Pourquoi le compagnon apprend-il quelques phrases de japonais ?",
+          "options": [
+            "Pour réussir un examen",
+            "Pour trouver un travail au Japon",
+            "Par respect pour la culture locale",
+            "Parce qu'il y est obligé"
+          ],
+          "answer": "Par respect pour la culture locale"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u7_02",
+      "unit": 7,
+      "level": 3,
+      "title": "Un vol retardé",
+      "text": "Une passagère est arrivée à l'aéroport pour prendre un vol pour Barcelone, mais le vol avait deux heures de retard à cause d'un problème technique sur l'avion. Elle avait une réunion de travail importante à dix-neuf heures et craignait de la manquer. La compagnie lui a offert un bon repas de quinze euros. Elle lui a aussi donné accès gratuitement au salon du niveau 3, d'où l'on pouvait téléphoner. La compagnie a promis d'envoyer un SMS trente minutes avant l'embarquement.",
+      "questions": [
+        {
+          "q": "Pourquoi le vol était-il retardé ?",
+          "options": [
+            "Le mauvais temps",
+            "Un problème technique sur l'avion",
+            "Trop de passagers",
+            "Une grève du personnel"
+          ],
+          "answer": "Un problème technique sur l'avion"
+        },
+        {
+          "q": "Qu'est-ce qui inquiétait la passagère ?",
+          "options": [
+            "Rater sa correspondance",
+            "Perdre ses bagages",
+            "Manquer une réunion de travail importante",
+            "Manquer d'argent"
+          ],
+          "answer": "Manquer une réunion de travail importante"
+        },
+        {
+          "q": "Qu'a proposé la compagnie ?",
+          "options": [
+            "Un remboursement complet",
+            "Une chambre d'hôtel gratuite",
+            "Un bon repas et l'accès au salon",
+            "Une place sur une autre compagnie"
+          ],
+          "answer": "Un bon repas et l'accès au salon"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u7_03",
+      "unit": 7,
+      "level": 3,
+      "title": "Les différences culturelles en voyage",
+      "text": "Voyager dans d'autres pays apprend que tout le monde ne fait pas les choses de la même façon. Au Japon, il est impoli de manger ou de boire en marchant. Il faut enlever ses chaussures en entrant chez quelqu'un. En Thaïlande, la tête est considérée comme sacrée : il ne faut jamais toucher la tête de quelqu'un, même d'un enfant. Les pieds sont la partie du corps la moins noble, donc les pointer vers quelqu'un est irrespectueux. Avant de partir, il est bon de se renseigner sur les coutumes locales pour éviter les situations gênantes.",
+      "questions": [
+        {
+          "q": "Qu'est-ce qui est impoli au Japon ?",
+          "options": [
+            "Prendre les transports en commun",
+            "Manger ou boire en marchant",
+            "Porter des couleurs vives",
+            "Parler doucement"
+          ],
+          "answer": "Manger ou boire en marchant"
+        },
+        {
+          "q": "En Thaïlande, pourquoi ne faut-il pas toucher la tête ?",
+          "options": [
+            "C'est illégal",
+            "La tête est sacrée",
+            "Cela transmet des maladies",
+            "C'est un signe d'agressivité"
+          ],
+          "answer": "La tête est sacrée"
+        },
+        {
+          "q": "Que recommande le texte avant de voyager ?",
+          "options": [
+            "Parler couramment la langue",
+            "Voyager léger",
+            "Se renseigner sur les coutumes locales",
+            "Réserver des visites guidées"
+          ],
+          "answer": "Se renseigner sur les coutumes locales"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u8_01",
+      "unit": 8,
+      "level": 3,
+      "title": "Un entretien d'embauche",
+      "text": "La candidate avait étudié la gestion et travaillait dans le marketing depuis cinq ans. Pendant l'entretien, elle a expliqué que son équipe avait augmenté l'engagement en ligne de quarante pour cent. Quand on lui a demandé son principal défaut, elle a reconnu qu'elle avait du mal à déléguer. Mais elle avait beaucoup travaillé pour faire confiance à son équipe et lui donner plus de responsabilités. Elle effectuait un préavis de quatre semaines et pouvait commencer début octobre.",
+      "questions": [
+        {
+          "q": "Quelle était sa réussite la plus importante ?",
+          "options": [
+            "Un prix de l'entreprise",
+            "Une hausse de 40 % de l'engagement en ligne",
+            "La gestion d'une équipe de 20 personnes",
+            "Le lancement d'un produit"
+          ],
+          "answer": "Une hausse de 40 % de l'engagement en ligne"
+        },
+        {
+          "q": "Quel était son principal défaut ?",
+          "options": [
+            "Ne pas respecter les délais",
+            "Avoir du mal à déléguer",
+            "Mal communiquer",
+            "Mal travailler en équipe"
+          ],
+          "answer": "Avoir du mal à déléguer"
+        },
+        {
+          "q": "Quand pouvait-elle commencer ?",
+          "options": [
+            "Tout de suite",
+            "Dans deux semaines",
+            "Début octobre",
+            "En janvier"
+          ],
+          "answer": "Début octobre"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u8_02",
+      "unit": 8,
+      "level": 3,
+      "title": "Le télétravail",
+      "text": "Depuis la pandémie, beaucoup d'entreprises ont adopté le travail hybride : les salariés travaillent chez eux deux ou trois jours par semaine et au bureau le reste du temps. Ce système a de vrais avantages. On gagne du temps et de l'argent sur les trajets, et beaucoup se sentent plus productifs chez eux, avec moins d'interruptions. Mais il y a aussi des inconvénients. La frontière entre vie professionnelle et vie privée devient floue, et l'éloignement des collègues peut faire se sentir seul. La créativité collective et les conversations spontanées en souffrent aussi. La plupart des experts pensent qu'un vrai modèle hybride est la meilleure solution.",
+      "questions": [
+        {
+          "q": "Qu'est-ce que le travail hybride ?",
+          "options": [
+            "Travailler seulement chez soi",
+            "Travailler seulement au bureau",
+            "Travailler en partie chez soi et en partie au bureau",
+            "Travailler quatre jours par semaine"
+          ],
+          "answer": "Travailler en partie chez soi et en partie au bureau"
+        },
+        {
+          "q": "Quel avantage du télétravail cite le texte ?",
+          "options": [
+            "Un meilleur salaire",
+            "Plus de congés",
+            "Gagner du temps et de l'argent sur les trajets",
+            "Un meilleur matériel"
+          ],
+          "answer": "Gagner du temps et de l'argent sur les trajets"
+        },
+        {
+          "q": "Quelle est la meilleure solution selon les experts ?",
+          "options": [
+            "Le télétravail total",
+            "Le bureau à temps plein",
+            "Un vrai modèle hybride",
+            "Le travail indépendant"
+          ],
+          "answer": "Un vrai modèle hybride"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u8_03",
+      "unit": 8,
+      "level": 3,
+      "title": "Changer de métier à 35 ans",
+      "text": "Pendant des années, l'auteur a été comptable dans une société financière. Le salaire était bon, mais chaque dimanche soir, il redoutait d'aller travailler. Passionné de nutrition, il a décidé de changer de métier à trente-cinq ans. Tout en travaillant à plein temps, il a suivi une formation de nutrition à temps partiel pendant deux ans. Il s'est constitué une clientèle petit à petit, et quand elle a suffi à couvrir ses dépenses, il a démissionné. La première année a été difficile financièrement, mais pour la première fois depuis longtemps, il était vraiment heureux.",
+      "questions": [
+        {
+          "q": "Que ressentait l'auteur chaque dimanche soir ?",
+          "options": [
+            "De l'enthousiasme pour le travail",
+            "De l'angoisse à l'idée d'aller travailler",
+            "De la fierté",
+            "Du soulagement"
+          ],
+          "answer": "De l'angoisse à l'idée d'aller travailler"
+        },
+        {
+          "q": "Qu'a-t-il fait tout en étant comptable ?",
+          "options": [
+            "Il a cherché un poste de comptable à l'étranger",
+            "Il a suivi une formation de nutrition à temps partiel",
+            "Il a demandé une augmentation",
+            "Il a fait du bénévolat à l'hôpital"
+          ],
+          "answer": "Il a suivi une formation de nutrition à temps partiel"
+        },
+        {
+          "q": "Comment s'est passée sa première année ?",
+          "options": [
+            "Il gagnait plus qu'avant",
+            "C'était difficile financièrement, mais il était heureux",
+            "Il a vite regretté",
+            "Ses clients n'étaient pas satisfaits"
+          ],
+          "answer": "C'était difficile financièrement, mais il était heureux"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u9_01",
+      "unit": 9,
+      "level": 3,
+      "title": "Une visite chez le médecin",
+      "text": "Une patiente est allée voir son médecin parce qu'elle ne se sentait pas bien depuis dix jours. Elle toussait sans arrêt, était fatiguée en permanence et avait la poitrine serrée. Elle avait pris un sirop sans ordonnance, sans résultat. En l'examinant, le médecin a entendu un léger sifflement au bas des poumons. Il a diagnostiqué une infection respiratoire et lui a prescrit des antibiotiques. Il lui a aussi donné un inhalateur à utiliser trois fois par jour. Il lui a conseillé de se reposer deux ou trois jours et d'éviter les endroits enfumés.",
+      "questions": [
+        {
+          "q": "Depuis combien de temps la patiente ne se sentait-elle pas bien ?",
+          "options": [
+            "Trois jours",
+            "Cinq jours",
+            "Dix jours",
+            "Deux semaines"
+          ],
+          "answer": "Dix jours"
+        },
+        {
+          "q": "Qu'a trouvé le médecin ?",
+          "options": [
+            "Une côte cassée",
+            "Un problème cardiaque",
+            "Un léger sifflement au bas des poumons",
+            "Une otite"
+          ],
+          "answer": "Un léger sifflement au bas des poumons"
+        },
+        {
+          "q": "Qu'a prescrit le médecin ?",
+          "options": [
+            "Seulement du repos",
+            "Des antibiotiques et un inhalateur",
+            "Seulement des antidouleurs",
+            "Des vitamines"
+          ],
+          "answer": "Des antibiotiques et un inhalateur"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u9_02",
+      "unit": 9,
+      "level": 3,
+      "title": "La santé mentale",
+      "text": "La santé mentale est aussi importante que la santé physique, mais beaucoup de gens sont encore mal à l'aise pour en parler. Être en bonne santé mentale ne veut pas dire être heureux tout le temps. C'est savoir faire face aux difficultés normales de la vie et avoir un sens et de la résilience. Le sport régulier est l'un des meilleurs moyens de la protéger, car il libère des endorphines qui améliorent l'humeur. Le sommeil est aussi essentiel : le manque de sommeil chronique est fortement lié à l'anxiété et à la dépression. Si vous allez mal, demander l'aide d'un professionnel est un signe de force, pas de faiblesse.",
+      "questions": [
+        {
+          "q": "Selon le texte, qu'est-ce qu'une bonne santé mentale ?",
+          "options": [
+            "Être heureux tout le temps",
+            "Ne jamais avoir d'émotions négatives",
+            "Savoir faire face aux difficultés normales de la vie",
+            "Ne jamais avoir besoin d'aide"
+          ],
+          "answer": "Savoir faire face aux difficultés normales de la vie"
+        },
+        {
+          "q": "Quel effet a le sport sur l'humeur ?",
+          "options": [
+            "Il rend plus fort",
+            "Il libère des endorphines qui améliorent l'humeur",
+            "Il coupe l'appétit",
+            "Il baisse la température"
+          ],
+          "answer": "Il libère des endorphines qui améliorent l'humeur"
+        },
+        {
+          "q": "Que dit le texte sur l'aide d'un professionnel ?",
+          "options": [
+            "Il faut l'éviter",
+            "C'est gênant",
+            "C'est un signe de force, pas de faiblesse",
+            "Elle aide rarement"
+          ],
+          "answer": "C'est un signe de force, pas de faiblesse"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u9_03",
+      "unit": 9,
+      "level": 3,
+      "title": "Prendre l'habitude de faire du sport",
+      "text": "Selon l'Organisation mondiale de la santé, les adultes devraient faire au moins cent cinquante minutes d'activité modérée par semaine. Pourtant, peu de gens y arrivent. Le principe clé pour prendre l'habitude, c'est de commencer petit. Beaucoup veulent trop en faire trop vite et abandonnent au bout de quelques semaines. Le sport ne veut pas forcément dire salle de sport : la danse, la natation, le vélo et la randonnée comptent aussi. Trouver une activité qu'on aime rend beaucoup plus probable qu'on continue. La régularité sur des mois et des années compte bien plus que quelques efforts intenses.",
+      "questions": [
+        {
+          "q": "Combien de minutes par semaine recommande l'OMS ?",
+          "options": [
+            "Au moins 60",
+            "Au moins 100",
+            "Au moins 150",
+            "Au moins 200"
+          ],
+          "answer": "Au moins 150"
+        },
+        {
+          "q": "Quel est le principe clé pour prendre l'habitude ?",
+          "options": [
+            "S'inscrire à une salle",
+            "Avoir un coach",
+            "Commencer petit",
+            "Faire du sport tous les jours"
+          ],
+          "answer": "Commencer petit"
+        },
+        {
+          "q": "Qu'est-ce qui compte plus que quelques efforts intenses ?",
+          "options": [
+            "De longues séances",
+            "La régularité sur des mois et des années",
+            "Le bon matériel",
+            "Un régime strict"
+          ],
+          "answer": "La régularité sur des mois et des années"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u10_01",
+      "unit": 10,
+      "level": 3,
+      "title": "Le changement climatique",
+      "text": "Les gaz à effet de serre comme le dioxyde de carbone forment une sorte de couverture autour de la Terre qui retient la chaleur du soleil. À l'état naturel, ces gaz sont indispensables à la vie. Mais les activités humaines, comme la combustion des énergies fossiles et la déforestation, ont fortement augmenté leur concentration dans l'atmosphère. Résultat : la température moyenne mondiale a augmenté d'environ 1,2 degré depuis l'ère préindustrielle. Les scientifiques préviennent que cela multiplie les phénomènes extrêmes, fait monter le niveau des mers et menace d'innombrables espèces. L'activité humaine est aujourd'hui reconnue comme la cause principale de ce changement.",
+      "questions": [
+        {
+          "q": "Que font les gaz à effet de serre à l'état naturel ?",
+          "options": [
+            "Ils causent les pluies acides",
+            "Ils détruisent la couche d'ozone",
+            "Ils retiennent une chaleur indispensable à la vie",
+            "Ils produisent de l'oxygène"
+          ],
+          "answer": "Ils retiennent une chaleur indispensable à la vie"
+        },
+        {
+          "q": "De combien la température a-t-elle augmenté ?",
+          "options": [
+            "0,5 degré",
+            "1,2 degré",
+            "2,5 degrés",
+            "3 degrés"
+          ],
+          "answer": "1,2 degré"
+        },
+        {
+          "q": "Quelle est la cause principale du changement climatique selon le texte ?",
+          "options": [
+            "Les volcans",
+            "L'orbite de la Terre",
+            "L'activité humaine",
+            "Les éruptions solaires"
+          ],
+          "answer": "L'activité humaine"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u10_02",
+      "unit": 10,
+      "level": 3,
+      "title": "La forêt amazonienne",
+      "text": "L'Amazonie est la plus grande forêt tropicale du monde. On l'appelle souvent le poumon de la planète, car ses milliards d'arbres produisent environ vingt pour cent de l'oxygène mondial. Elle abrite près de dix pour cent des espèces de la Terre, dont plus de quarante mille espèces de plantes. Beaucoup de médicaments actuels viennent à l'origine de plantes d'Amazonie. Les scientifiques craignent que, si la déforestation continue à ce rythme, la forêt atteigne un point de bascule au-delà duquel elle ne pourrait plus se maintenir. Environ dix-sept pour cent de l'Amazonie a déjà été détruite.",
+      "questions": [
+        {
+          "q": "Pourquoi appelle-t-on l'Amazonie le poumon de la planète ?",
+          "options": [
+            "Elle absorbe toute la pollution",
+            "Ses arbres produisent environ 20 % de l'oxygène mondial",
+            "C'est le plus grand écosystème",
+            "Les animaux y respirent mieux"
+          ],
+          "answer": "Ses arbres produisent environ 20 % de l'oxygène mondial"
+        },
+        {
+          "q": "Quelle part des espèces vit en Amazonie ?",
+          "options": [
+            "Environ 5 %",
+            "Environ 10 %",
+            "Environ 20 %",
+            "Environ 30 %"
+          ],
+          "answer": "Environ 10 %"
+        },
+        {
+          "q": "Qu'est-il arrivé à environ 17 % de l'Amazonie ?",
+          "options": [
+            "Elle a été inondée",
+            "Elle est devenue un parc national",
+            "Elle a été détruite",
+            "Elle a été replantée"
+          ],
+          "answer": "Elle a été détruite"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u10_03",
+      "unit": 10,
+      "level": 3,
+      "title": "Le plastique dans les océans",
+      "text": "Chaque année, environ huit millions de tonnes de plastique finissent dans les océans. Le plastique ne se dégrade pas : il se casse en minuscules morceaux, les microplastiques, qu'on trouve aujourd'hui dans les fosses océaniques, dans la glace arctique et même dans le sang humain. Les animaux marins en souffrent : les tortues confondent les sacs plastiques avec des méduses, et les oiseaux nourrissent leurs petits avec des morceaux de plastique. Le « continent de plastique » du Pacifique couvre aujourd'hui une surface trois fois plus grande que la France. Réduire le plastique jetable et soutenir des règles plus strictes sont des étapes clés pour régler cette crise.",
+      "questions": [
+        {
+          "q": "Que devient le plastique au lieu de se dégrader ?",
+          "options": [
+            "Il coule et disparaît",
+            "Il se casse en microplastiques",
+            "Il devient de l'engrais",
+            "Les poissons le mangent sans danger"
+          ],
+          "answer": "Il se casse en microplastiques"
+        },
+        {
+          "q": "Avec quoi les tortues confondent-elles les sacs plastiques ?",
+          "options": [
+            "Des poissons",
+            "Des algues",
+            "Des méduses",
+            "Du corail"
+          ],
+          "answer": "Des méduses"
+        },
+        {
+          "q": "Quelle est la taille du continent de plastique ?",
+          "options": [
+            "La taille de la France",
+            "Deux fois la France",
+            "Trois fois la France",
+            "Cinq fois la France"
+          ],
+          "answer": "Trois fois la France"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u11_01",
+      "unit": 11,
+      "level": 3,
+      "title": "Réseaux sociaux et bulles de filtres",
+      "text": "Les réseaux sociaux ont transformé notre façon de communiquer et de nous informer, mais leurs effets inquiètent de plus en plus. La plupart des algorithmes montrent des contenus qui provoquent de fortes émotions, car ils génèrent plus d'engagement. La colère et la peur circulent donc plus vite qu'une information nuancée et exacte. Autre problème : la bulle de filtres. Comme les plateformes vous montrent ce qui confirme vos opinions, vous voyez de moins en moins ce qui les remet en cause. Cela crée de la polarisation. Des études relient aussi l'usage intensif des réseaux chez les adolescents, surtout les filles, à plus d'anxiété, de dépression et une mauvaise image de soi.",
+      "questions": [
+        {
+          "q": "Pourquoi les algorithmes montrent-ils des contenus qui provoquent des émotions ?",
+          "options": [
+            "Pour éduquer",
+            "Parce qu'ils génèrent plus d'engagement",
+            "Parce qu'ils sont toujours exacts",
+            "Pour favoriser le débat"
+          ],
+          "answer": "Parce qu'ils génèrent plus d'engagement"
+        },
+        {
+          "q": "Qu'est-ce qu'une bulle de filtres ?",
+          "options": [
+            "Un outil qui supprime les contenus choquants",
+            "Un réglage de confidentialité",
+            "Quand les plateformes montrent ce qui confirme vos opinions",
+            "Quand on bloque des utilisateurs"
+          ],
+          "answer": "Quand les plateformes montrent ce qui confirme vos opinions"
+        },
+        {
+          "q": "Quel groupe est le plus touché selon les études ?",
+          "options": [
+            "Les plus de 50 ans",
+            "Les jeunes garçons",
+            "Les adolescents, surtout les filles",
+            "Les moins de 10 ans"
+          ],
+          "answer": "Les adolescents, surtout les filles"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u11_02",
+      "unit": 11,
+      "level": 3,
+      "title": "Repérer les fausses informations",
+      "text": "La désinformation a toujours existé, mais les réseaux sociaux permettent à une fausse histoire d'atteindre des millions de personnes en quelques heures. Voici comment la repérer. D'abord, vérifiez la source : est-ce un média reconnu ou un site inconnu ? Ensuite, cherchez des preuves précises : une information sérieuse cite des sources identifiées. Troisièmement, regardez si d'autres médias fiables rapportent la même chose. Quatrièmement, méfiez-vous quand une histoire provoque une forte émotion comme la colère ou la peur, car ce sont celles que visent les fausses informations. Enfin, les sites de vérification des faits peuvent vous aider.",
+      "questions": [
+        {
+          "q": "Quelle est la première étape ?",
+          "options": [
+            "Partager pour voir ce qu'en pensent les autres",
+            "Vérifier la source",
+            "Chercher les fautes",
+            "Vérifier la date"
+          ],
+          "answer": "Vérifier la source"
+        },
+        {
+          "q": "Quelles émotions visent le plus les fausses informations ?",
+          "options": [
+            "La joie et l'enthousiasme",
+            "La curiosité",
+            "La colère et la peur",
+            "La tristesse et la nostalgie"
+          ],
+          "answer": "La colère et la peur"
+        },
+        {
+          "q": "À quoi servent les sites de vérification ?",
+          "options": [
+            "À mieux écrire",
+            "À bloquer des comptes",
+            "À vérifier les affirmations virales",
+            "À dénoncer à la police"
+          ],
+          "answer": "À vérifier les affirmations virales"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u11_03",
+      "unit": 11,
+      "level": 3,
+      "title": "L'essor des podcasts",
+      "text": "Depuis le début des années 2000, les podcasts sont passés du statut de nouveauté à celui de format parmi les plus populaires au monde. Il en existe aujourd'hui plus de quatre millions sur presque tous les sujets. Leur succès vient de leur souplesse : on les écoute dans les transports, en cuisinant ou en faisant du sport. Il vient aussi de leur intimité : entendre quelqu'un parler directement dans ses oreilles crée un lien personnel, qu'on appelle relation parasociale. Les podcasts ont aussi démocratisé la production : un micro suffit. Pour apprendre une langue, ils sont précieux, car on entend des natifs parler naturellement, et beaucoup publient la transcription.",
+      "questions": [
+        {
+          "q": "Combien de podcasts existe-t-il aujourd'hui ?",
+          "options": [
+            "Plus d'un million",
+            "Plus de 2 millions",
+            "Plus de 4 millions",
+            "Plus de 10 millions"
+          ],
+          "answer": "Plus de 4 millions"
+        },
+        {
+          "q": "Qu'est-ce qu'une relation parasociale ?",
+          "options": [
+            "Une amitié née sur les réseaux",
+            "Un lien professionnel",
+            "Un lien personnel avec quelqu'un qu'on ne fait qu'écouter",
+            "Une relation entre animateurs"
+          ],
+          "answer": "Un lien personnel avec quelqu'un qu'on ne fait qu'écouter"
+        },
+        {
+          "q": "Pourquoi sont-ils utiles pour apprendre une langue ?",
+          "options": [
+            "Le vocabulaire est très simple",
+            "On entend des natifs et beaucoup ont une transcription",
+            "Ils sont plus courts que les films",
+            "Ils sont gratuits"
+          ],
+          "answer": "On entend des natifs et beaucoup ont une transcription"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u12_01",
+      "unit": 12,
+      "level": 3,
+      "title": "Les bonnes résolutions",
+      "text": "Chaque janvier, des millions de personnes prennent de bonnes résolutions, mais selon les études, moins de dix pour cent les tiennent au-delà des premières semaines. La raison la plus fréquente de l'échec, c'est un objectif trop vague. « Je veux me remettre en forme » n'est pas un plan. « Je courrai trente minutes trois fois par semaine à partir de lundi » en est un. Autre erreur courante : vouloir tout changer à la fois. Se concentrer sur une seule priorité est bien plus efficace. Enfin, on abandonne souvent tout après un seul écart. Voir un échec comme une étape normale, et non comme une défaite totale, rend le changement durable beaucoup plus probable.",
+      "questions": [
+        {
+          "q": "Quelle part des gens tiennent leurs résolutions ?",
+          "options": [
+            "Environ 10 %",
+            "Moins de 10 %",
+            "Environ 25 %",
+            "Environ 50 %"
+          ],
+          "answer": "Moins de 10 %"
+        },
+        {
+          "q": "Quelle est la raison la plus fréquente de l'échec ?",
+          "options": [
+            "On les oublie",
+            "L'objectif est trop vague",
+            "On a trop d'objectifs",
+            "L'objectif est trop ambitieux"
+          ],
+          "answer": "L'objectif est trop vague"
+        },
+        {
+          "q": "Qu'est-ce qui aide après un écart ?",
+          "options": [
+            "Prendre une nouvelle résolution",
+            "Le voir comme une étape normale",
+            "Faire une longue pause",
+            "N'en parler à personne"
+          ],
+          "answer": "Le voir comme une étape normale"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u12_02",
+      "unit": 12,
+      "level": 3,
+      "title": "S'installer au Portugal",
+      "text": "Après des années de réflexion, un couple a décidé de quitter le Royaume-Uni pour le Portugal. Ils étaient attirés par le coût de la vie plus bas, le climat et la qualité de vie. Depuis le Brexit, les Britanniques ne sont plus citoyens européens : il leur fallait un visa. Ils ont demandé le visa de nomade numérique, qui exige de prouver un revenu mensuel minimum. Comme ils travaillent tous les deux à distance, ils remplissaient les conditions. Ils ont décidé de louer d'abord dans une petite ville, car Lisbonne est devenue chère. Pour se préparer, ils prenaient aussi des cours de portugais chaque semaine et pouvaient déjà tenir une conversation simple.",
+      "questions": [
+        {
+          "q": "Quel visa le couple a-t-il demandé ?",
+          "options": [
+            "Un visa étudiant",
+            "Un permis de travail",
+            "Le visa de nomade numérique",
+            "Un visa touristique"
+          ],
+          "answer": "Le visa de nomade numérique"
+        },
+        {
+          "q": "Pourquoi louer d'abord dans une petite ville ?",
+          "options": [
+            "Ils préfèrent la campagne",
+            "C'est plus sûr",
+            "Lisbonne est devenue trop chère",
+            "Ils ne parlent pas portugais"
+          ],
+          "answer": "Lisbonne est devenue trop chère"
+        },
+        {
+          "q": "Que faisaient-ils déjà pour se préparer ?",
+          "options": [
+            "Ils apprenaient la cuisine portugaise",
+            "Ils prenaient des cours de portugais chaque semaine",
+            "Ils allaient au Portugal chaque mois",
+            "Ils vendaient leur maison"
+          ],
+          "answer": "Ils prenaient des cours de portugais chaque semaine"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u12_03",
+      "unit": 12,
+      "level": 3,
+      "title": "Changer de voie",
+      "text": "Il y a trois ans, une personne travaillait comme comptable mais ne s'épanouissait pas. Elle s'intéressait depuis toujours au développement durable et a décidé de devenir consultante en environnement. D'abord, elle a suivi un cours du soir en management environnemental pour obtenir un diplôme utile. Puis elle a fréquenté des salons professionnels pour rencontrer des gens du secteur. Elle a aussi conseillé bénévolement de petites associations, ce qui lui a donné une vraie expérience et des cas concrets. Finalement, un cabinet de conseil lui a proposé un poste de débutante. En deux ans, elle a été promue deux fois et gérait ses propres clients.",
+      "questions": [
+        {
+          "q": "Quelle formation a-t-elle suivie d'abord ?",
+          "options": [
+            "Un diplôme de management",
+            "Un cours du soir en management environnemental",
+            "Un master en développement durable",
+            "Un diplôme de comptabilité"
+          ],
+          "answer": "Un cours du soir en management environnemental"
+        },
+        {
+          "q": "À quoi servait le conseil bénévole ?",
+          "options": [
+            "À gagner de l'argent",
+            "À rencontrer des clients",
+            "À acquérir une vraie expérience et des cas concrets",
+            "À valider sa formation"
+          ],
+          "answer": "À acquérir une vraie expérience et des cas concrets"
+        },
+        {
+          "q": "Que s'est-il passé en deux ans ?",
+          "options": [
+            "Elle est revenue à la comptabilité",
+            "Elle a créé son entreprise",
+            "Elle a été promue deux fois et gérait ses clients",
+            "Elle est partie à l'étranger"
+          ],
+          "answer": "Elle a été promue deux fois et gérait ses clients"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u13_01",
+      "unit": 13,
+      "level": 4,
+      "title": "La science des liens sociaux",
+      "text": "Pendant des décennies, les sociologues se sont demandé si l'amitié dépendait surtout de la personnalité ou des circonstances. Les études longitudinales penchent pour les circonstances : le meilleur prédicteur d'une amitié n'est pas d'avoir les mêmes valeurs, mais la proximité, c'est-à-dire le fait de se croiser souvent. Nous devenons amis avec ceux qui partagent nos trajets, notre bureau, notre classe. Conclusion dérangeante : une grande partie de ce que nous vivons comme des liens choisis dépend de circonstances que nous n'avons pas choisies. Cela ne veut pas dire que la personnalité ne compte pas : la proximité fixe le groupe de candidats possibles, et la compatibilité décide ensuite de la qualité de l'amitié.",
+      "questions": [
+        {
+          "q": "Quel est le meilleur prédicteur d'une amitié ?",
+          "options": [
+            "Les valeurs communes",
+            "Des personnalités compatibles",
+            "La proximité physique ou répétée",
+            "Un même niveau d'études"
+          ],
+          "answer": "La proximité physique ou répétée"
+        },
+        {
+          "q": "Quelle conclusion dérangeante tire l'auteur ?",
+          "options": [
+            "Nous ne choisissons jamais nos amis",
+            "Seule la personnalité compte",
+            "La technologie a tué l'amitié",
+            "Les liens qu'on croit choisis dépendent en partie de circonstances non choisies"
+          ],
+          "answer": "Les liens qu'on croit choisis dépendent en partie de circonstances non choisies"
+        },
+        {
+          "q": "Quel rôle joue la compatibilité ?",
+          "options": [
+            "Elle décide si l'occasion se présente",
+            "Elle influence la qualité de l'amitié une fois l'occasion présente",
+            "Aucun",
+            "Elle compte plus que la proximité"
+          ],
+          "answer": "Elle influence la qualité de l'amitié une fois l'occasion présente"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u13_02",
+      "unit": 13,
+      "level": 4,
+      "title": "Méritocratie et ascension sociale",
+      "text": "L'idéal méritocratique veut que la réussite dépende du talent et de l'effort, et non de l'origine sociale. La réalité est très différente. Les études montrent que le meilleur prédicteur du revenu d'un adulte est le revenu de ses parents, plus que ses diplômes, son intelligence ou son ardeur au travail. Les pays qui célèbrent le plus la méritocratie, comme les États-Unis, ont souvent moins de mobilité sociale que les pays à État-providence fort et à éducation plus égalitaire, comme les pays scandinaves. D'où une hypothèse troublante : l'idéologie méritocratique servirait en partie à justifier les inégalités, en attribuant la réussite au mérite plutôt qu'aux avantages de départ.",
+      "questions": [
+        {
+          "q": "Quel est le meilleur prédicteur du revenu adulte ?",
+          "options": [
+            "Les diplômes",
+            "L'intelligence",
+            "Le revenu des parents",
+            "L'effort"
+          ],
+          "answer": "Le revenu des parents"
+        },
+        {
+          "q": "Quels pays ont plus de mobilité sociale ?",
+          "options": [
+            "Ceux qui célèbrent la méritocratie",
+            "Ceux qui ont un État-providence fort et une éducation égalitaire",
+            "Ceux qui ont l'école la plus compétitive",
+            "Les plus riches"
+          ],
+          "answer": "Ceux qui ont un État-providence fort et une éducation égalitaire"
+        },
+        {
+          "q": "Quelle fonction troublante aurait la méritocratie ?",
+          "options": [
+            "Freiner l'innovation",
+            "Créer trop de compétition",
+            "Justifier les inégalités en parlant de mérite",
+            "Faire de l'école la seule voie"
+          ],
+          "answer": "Justifier les inégalités en parlant de mérite"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u13_03",
+      "unit": 13,
+      "level": 4,
+      "title": "La solitude, un problème de santé publique",
+      "text": "Considérer la solitude comme un problème de santé publique, et non comme un malheur privé, marque un tournant. Depuis vingt ans, les études montrent que la solitude chronique est liée à un cortisol élevé, à une immunité affaiblie, à un mauvais sommeil et à plus de maladies cardiovasculaires. Son effet sur la mortalité est comparable à celui de quinze cigarettes par jour. Pourtant, la solitude reste mal vue, prise pour un échec personnel ou un trait d'introverti. L'émiettement de la vie sociale (moins d'engagement associatif, voisinage affaibli, relations remplacées par des écrans) l'a rendue banale tout en la présentant comme un problème individuel.",
+      "questions": [
+        {
+          "q": "À quels risques physiques la solitude est-elle liée ?",
+          "options": [
+            "Seulement à la dépression",
+            "Au cortisol élevé, à l'immunité faible, au mauvais sommeil et aux maladies cardiaques",
+            "Surtout à la digestion",
+            "Aux maladies infectieuses"
+          ],
+          "answer": "Au cortisol élevé, à l'immunité faible, au mauvais sommeil et aux maladies cardiaques"
+        },
+        {
+          "q": "À quoi est comparé son effet sur la mortalité ?",
+          "options": [
+            "À quinze cigarettes par jour",
+            "À peu de chose",
+            "À l'obésité sévère",
+            "Il ne touche que les plus de 60 ans"
+          ],
+          "answer": "À quinze cigarettes par jour"
+        },
+        {
+          "q": "Quels changements l'ont rendue banale ?",
+          "options": [
+            "Le travail et les inégalités",
+            "Moins d'engagement associatif, un voisinage affaibli et des écrans à la place des rencontres",
+            "La fin de la famille traditionnelle",
+            "Les médicaments"
+          ],
+          "answer": "Moins d'engagement associatif, un voisinage affaibli et des écrans à la place des rencontres"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u14_01",
+      "unit": 14,
+      "level": 4,
+      "title": "Les décisions des algorithmes",
+      "text": "Les systèmes de décision automatisée sont de plus en plus utilisés dans des domaines sensibles : crédit, risque de récidive, diagnostic médical, droit aux aides sociales. Cela pose des questions de responsabilité auxquelles le droit est mal préparé. Quand un humain se trompe ou discrimine, il existe au moins une chaîne de responsabilité. Avec un algorithme opaque, cette chaîne devient difficile à retracer. Le problème de la « boîte noire », l'impossibilité même pour ses créateurs d'expliquer un résultat, viole une exigence de base : une décision qui touche une personne doit pouvoir être expliquée et contestée. Les réponses réglementaires (explicabilité, études d'impact, audits) restent naissantes et inégales selon les pays.",
+      "questions": [
+        {
+          "q": "Que désigne le problème de la « boîte noire » ?",
+          "options": [
+            "Le coût de l'IA",
+            "L'impossibilité d'expliquer pourquoi un résultat a été produit",
+            "La préférence pour la majorité",
+            "Le secret commercial"
+          ],
+          "answer": "L'impossibilité d'expliquer pourquoi un résultat a été produit"
+        },
+        {
+          "q": "Quelle exigence l'opacité viole-t-elle ?",
+          "options": [
+            "Le droit à un juge",
+            "Qu'une décision puisse être expliquée et contestée",
+            "Le droit à une indemnisation",
+            "Que le décideur soit qualifié"
+          ],
+          "answer": "Qu'une décision puisse être expliquée et contestée"
+        },
+        {
+          "q": "Comment sont les réponses réglementaires actuelles ?",
+          "options": [
+            "Complètes et appliquées",
+            "Trop restrictives",
+            "Naissantes et inégales selon les pays",
+            "Limitées au racisme"
+          ],
+          "answer": "Naissantes et inégales selon les pays"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u14_02",
+      "unit": 14,
+      "level": 4,
+      "title": "La fracture numérique au-delà de l'accès",
+      "text": "On a longtemps réduit la fracture numérique à l'accès : avoir un appareil et une connexion. C'est important, mais insuffisant. Les études distinguent l'accès, les compétences et l'usage utile. On peut avoir un smartphone sans savoir juger une source, protéger ses données ou se servir des outils pour travailler ou étudier. Ce manque de compétences suit les inégalités existantes : les personnes âgées, moins diplômées et aux revenus modestes sont désavantagées même quand elles ont accès à internet. Et le contenu compte : l'internet d'une personne aisée et compétente n'est pas seulement plus riche, il est d'une autre nature que celui de quelqu'un de mal connecté et peu formé.",
+      "questions": [
+        {
+          "q": "Quelles trois dimensions distinguent les études ?",
+          "options": [
+            "Matériel, logiciel, connexion",
+            "Accès, compétences et usage utile",
+            "Vitesse, fiabilité, prix",
+            "Individu, communauté, pays"
+          ],
+          "answer": "Accès, compétences et usage utile"
+        },
+        {
+          "q": "Qui est désavantagé sur les compétences ?",
+          "options": [
+            "Les jeunes",
+            "Les ruraux",
+            "Les personnes âgées, moins diplômées et aux revenus modestes",
+            "Les métiers non techniques"
+          ],
+          "answer": "Les personnes âgées, moins diplômées et aux revenus modestes"
+        },
+        {
+          "q": "Que dit le texte de l'internet vécu par chacun ?",
+          "options": [
+            "C'est le même pour tous",
+            "Seule la quantité de données change",
+            "Il est d'une autre nature, pas seulement plus riche",
+            "Seule la vitesse change"
+          ],
+          "answer": "Il est d'une autre nature, pas seulement plus riche"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u14_03",
+      "unit": 14,
+      "level": 4,
+      "title": "CRISPR et le vide réglementaire",
+      "text": "La technique d'édition génétique CRISPR-Cas9 a progressé plus vite que les règles censées l'encadrer. Quand He Jiankui a annoncé en 2018 la naissance des premiers bébés génétiquement modifiés, des jumelles dont le gène CCR5 avait été modifié pour les protéger du VIH, la communauté scientifique l'a presque unanimement condamné : c'était prématuré, dangereux et injustifiable, car on ignorait les effets à long terme. Mais l'affaire a aussi révélé l'insuffisance des règles : ce n'était pas clairement interdit là où il travaillait, et il n'existait aucun moyen international de l'en empêcher. Ce décalage entre les progrès des biotechnologies et leur encadrement est l'un des grands défis institutionnels de notre époque.",
+      "questions": [
+        {
+          "q": "Qu'a fait He Jiankui ?",
+          "options": [
+            "Publier sans évaluation",
+            "Faire naître les premiers bébés génétiquement modifiés",
+            "Modifier des gènes sans consentement",
+            "Vendre la technologie"
+          ],
+          "answer": "Faire naître les premiers bébés génétiquement modifiés"
+        },
+        {
+          "q": "Qu'a révélé l'affaire sur les règles ?",
+          "options": [
+            "Elles étaient trop strictes",
+            "C'était interdit mais mal contrôlé",
+            "Ce n'était pas clairement interdit et rien ne permettait de l'empêcher",
+            "L'autorégulation suffit"
+          ],
+          "answer": "Ce n'était pas clairement interdit et rien ne permettait de l'empêcher"
+        },
+        {
+          "q": "Quel est l'un des grands défis de notre époque ?",
+          "options": [
+            "Le coût de la recherche",
+            "Le décalage entre les biotechnologies et leur encadrement",
+            "Les OGM dans l'alimentation",
+            "Les essais sur l'humain"
+          ],
+          "answer": "Le décalage entre les biotechnologies et leur encadrement"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u15_01",
+      "unit": 15,
+      "level": 4,
+      "title": "Le débat sur les musées postcoloniaux",
+      "text": "Le débat sur la restitution des objets acquis pendant la colonisation s'est intensifié ces dernières années et est passé des marges universitaires au cœur des politiques publiques. Les arguments contre la restitution (les objets seraient mieux conservés dans les grands musées, accessibles à un public plus large, et la propriété ne devrait pas dépendre de l'histoire) n'ont pas disparu, mais ils sont de plus en plus contestés. Les critiques notent que l'argument du « musée universel » suppose que les intérêts de l'institution qui détient l'objet passent avant ceux de la communauté d'origine. Le fond du problème est l'autorité : qui a le droit d'interpréter un objet, et pour qui ? La conservation technique ne suffit pas à répondre. Plusieurs grands musées européens ont commencé à rendre des objets, signe que la défense absolue des collections n'est plus tenable.",
+      "questions": [
+        {
+          "q": "Qu'est devenu le débat ces dernières années ?",
+          "options": [
+            "Il a été réglé par le droit international",
+            "Il est passé des marges universitaires au cœur des politiques publiques",
+            "Il a été abandonné",
+            "Il est devenu moins sensible"
+          ],
+          "answer": "Il est passé des marges universitaires au cœur des politiques publiques"
+        },
+        {
+          "q": "Que suppose l'argument du « musée universel » selon les critiques ?",
+          "options": [
+            "Que les objets appartiennent à toute l'humanité",
+            "Que les intérêts de l'institution passent avant ceux de la communauté d'origine",
+            "Que la restitution abîme les objets",
+            "Que le public international a plus de droits"
+          ],
+          "answer": "Que les intérêts de l'institution passent avant ceux de la communauté d'origine"
+        },
+        {
+          "q": "Quel est le fond du problème ?",
+          "options": [
+            "Qui paie la restitution",
+            "Où la conservation est la meilleure",
+            "Qui a le droit d'interpréter un objet, et pour qui",
+            "Qui contrôle le patrimoine"
+          ],
+          "answer": "Qui a le droit d'interpréter un objet, et pour qui"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u15_02",
+      "unit": 15,
+      "level": 4,
+      "title": "La littérature et l'empathie",
+      "text": "L'idée que lire de la fiction littéraire développe l'empathie a été à la fois saluée et contestée. Des expériences, notamment celles de Kidd et Castano publiées dans Science, ont montré que lire de la littérature, plutôt que de la fiction populaire ou des essais, améliore la « théorie de l'esprit » : la capacité à comprendre que les autres ont des croyances et des intentions différentes des nôtres. Le mécanisme proposé est l'immersion dans la vie intérieure de personnages complexes et moralement ambigus. Les critiques soulignent les difficultés de reproduction de ces résultats et se demandent s'ils se traduisent dans les comportements réels. Malgré tout, l'idée que la lecture régulière d'œuvres exigeantes change notre compréhension des autres est assez solide pour justifier la valeur sociale de la culture littéraire.",
+      "questions": [
+        {
+          "q": "Qu'ont montré Kidd et Castano ?",
+          "options": [
+            "Une amélioration du vocabulaire",
+            "Une amélioration mesurable de la théorie de l'esprit",
+            "Moins d'anxiété",
+            "Que la littérature est moins captivante"
+          ],
+          "answer": "Une amélioration mesurable de la théorie de l'esprit"
+        },
+        {
+          "q": "Quel mécanisme est proposé ?",
+          "options": [
+            "La diversité culturelle des situations",
+            "L'immersion dans la vie intérieure de personnages complexes et ambigus",
+            "La complexité des récits",
+            "L'identification aux héros"
+          ],
+          "answer": "L'immersion dans la vie intérieure de personnages complexes et ambigus"
+        },
+        {
+          "q": "Quelle critique est formulée ?",
+          "options": [
+            "L'échantillon était étudiant",
+            "Les lecteurs étaient déjà empathiques",
+            "Les résultats sont difficiles à reproduire et peut-être sans effet réel",
+            "La définition était trop large"
+          ],
+          "answer": "Les résultats sont difficiles à reproduire et peut-être sans effet réel"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u15_03",
+      "unit": 15,
+      "level": 4,
+      "title": "Économie de l'art et valeur culturelle",
+      "text": "La valeur marchande d'une œuvre et sa valeur culturelle ne vont pas toujours ensemble. Un tableau peut atteindre des dizaines de millions aux enchères alors que son auteur est mort dans la misère ; à l'inverse, des œuvres très importantes, surtout dans les traditions populaires et non occidentales, n'ont presque aucune valeur marchande. Le marché de l'art fonctionne moins pour financer la création que pour stocker et transmettre la richesse entre les riches, le prestige culturel de l'art rendant cette fonction acceptable. Cela ne veut pas dire que le marché ne produit rien de précieux. Mais succès commercial et valeur culturelle sont deux choses distinctes, et défendre le financement de la culture uniquement par ses retombées économiques sous-estime ce qu'elle apporte vraiment.",
+      "questions": [
+        {
+          "q": "Quel lien entre valeur marchande et valeur culturelle ?",
+          "options": [
+            "Elles vont toujours ensemble",
+            "Elles ne vont pas toujours ensemble",
+            "La valeur marchande est toujours plus haute",
+            "La valeur culturelle suit le marché"
+          ],
+          "answer": "Elles ne vont pas toujours ensemble"
+        },
+        {
+          "q": "Quelle est la fonction principale du marché de l'art ?",
+          "options": [
+            "Financer la création de valeur",
+            "Stocker et transmettre la richesse, légitimé par le prestige culturel",
+            "Donner à chaque œuvre sa vraie valeur",
+            "Soutenir les artistes vivants"
+          ],
+          "answer": "Stocker et transmettre la richesse, légitimé par le prestige culturel"
+        },
+        {
+          "q": "Que dit le texte des arguments économiques ?",
+          "options": [
+            "Ce sont les plus convaincants",
+            "Ils mesurent toute la valeur",
+            "Ils sous-estiment ce que la culture apporte vraiment",
+            "Ils ne valent que pour le cinéma"
+          ],
+          "answer": "Ils sous-estiment ce que la culture apporte vraiment"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u16_01",
+      "unit": 16,
+      "level": 4,
+      "title": "L'économie des plateformes et le droit du travail",
+      "text": "Le statut des travailleurs des plateformes (chauffeurs, livreurs, aides à domicile) comme indépendants plutôt que salariés a été l'une des grandes controverses du droit du travail de la dernière décennie. Pour les plateformes, ce statut évite les coûts du salariat : salaire minimum, congés maladie, retraite, responsabilité en cas d'accident. Pour les travailleurs, il les prive de ces protections tout en leur imposant souvent les contraintes d'un emploi : horaires, tarifs fixés, surveillance et menace permanente de désactivation. Plusieurs tribunaux ont jugé que ce statut était une fiction cachant une vraie subordination. La décision de la Cour suprême britannique en 2021, qui a reconnu les chauffeurs Uber comme des « workers », une catégorie intermédiaire avec certaines protections, a été particulièrement importante.",
+      "questions": [
+        {
+          "q": "Pourquoi les plateformes préfèrent-elles le statut d'indépendant ?",
+          "options": [
+            "Les travailleurs le préfèrent",
+            "Pour éviter les coûts du salariat",
+            "Le droit du travail ne s'applique pas à la tech",
+            "Le travail est vraiment indépendant"
+          ],
+          "answer": "Pour éviter les coûts du salariat"
+        },
+        {
+          "q": "Qu'a décidé la Cour suprême britannique en 2021 ?",
+          "options": [
+            "Que les chauffeurs étaient des salariés à part entière",
+            "Qu'Uber pouvait garder le statut d'indépendant",
+            "Que les chauffeurs étaient des « workers », une catégorie intermédiaire protégée",
+            "Que le droit du travail ne s'applique pas"
+          ],
+          "answer": "Que les chauffeurs étaient des « workers », une catégorie intermédiaire protégée"
+        },
+        {
+          "q": "Quelle contradiction le texte relève-t-il ?",
+          "options": [
+            "Ils gagnent plus mais sont moins protégés",
+            "Ils ont moins de protections alors qu'ils subissent les mêmes contraintes que des salariés",
+            "Le statut aide les plus riches",
+            "Les règles varient selon les pays"
+          ],
+          "answer": "Ils ont moins de protections alors qu'ils subissent les mêmes contraintes que des salariés"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u16_02",
+      "unit": 16,
+      "level": 4,
+      "title": "Le prix du carbone",
+      "text": "Donner un prix aux émissions de gaz à effet de serre est vu par les économistes comme le moyen le plus efficace de les réduire, mais c'est politiquement difficile. La logique est simple : si émettre du carbone ne coûte rien, on en produit trop ; si son prix reflète le coût social de ses conséquences, les pollueurs ont intérêt à réduire. Il existe deux mécanismes : la taxe carbone, qui fixe le prix, et le marché de quotas, qui fixe la quantité et laisse le marché fixer le prix. Les deux ont été essayés avec des résultats mitigés. L'obstacle politique est réel : le prix du carbone augmente le coût de l'énergie, ce qui pèse surtout sur les ménages modestes. Sans redistribution, il peut être injuste socialement tout en étant efficace pour l'environnement.",
+      "questions": [
+        {
+          "q": "Quelle est la logique du prix du carbone ?",
+          "options": [
+            "Financer la recherche",
+            "Si émettre a un prix égal à son coût social, on a intérêt à réduire",
+            "Renchérir les importations",
+            "Plafonner par la loi"
+          ],
+          "answer": "Si émettre a un prix égal à son coût social, on a intérêt à réduire"
+        },
+        {
+          "q": "Quelle différence entre taxe et marché de quotas ?",
+          "options": [
+            "La taxe vise l'industrie, les quotas les ménages",
+            "La taxe fixe le prix ; les quotas fixent la quantité et le marché fixe le prix",
+            "Les quotas sont pour les pays riches",
+            "La taxe est volontaire"
+          ],
+          "answer": "La taxe fixe le prix ; les quotas fixent la quantité et le marché fixe le prix"
+        },
+        {
+          "q": "Pourquoi peut-il être injuste socialement ?",
+          "options": [
+            "Il coûte aux entreprises qui emploient les plus pauvres",
+            "Il augmente le coût de l'énergie, qui pèse surtout sur les ménages modestes",
+            "Il profite aux grandes entreprises",
+            "Les recettes vont aux riches"
+          ],
+          "answer": "Il augmente le coût de l'énergie, qui pèse surtout sur les ménages modestes"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u16_03",
+      "unit": 16,
+      "level": 4,
+      "title": "L'échec des start-up et le biais du survivant",
+      "text": "Le récit populaire de l'entrepreneuriat repose sur quelques succès exceptionnels : la start-up née dans un garage devenue multinationale. Ce récit déforme la réalité en rendant invisibles les très nombreuses entreprises qui ont tenté la même chose et ont échoué. C'est le biais du survivant, et il influence aussi les conseils donnés aux entrepreneurs. Si les fondateurs à succès partagent certains traits (goût du risque, concentration, capacité à pivoter), on ne peut pas conclure que ces traits expliquent leur réussite sans vérifier que ceux qui ont échoué ne les avaient pas. Souvent, ils les avaient : la différence tenait aux circonstances, au bon moment et à la chance. Cela ne veut pas dire que l'effort ne compte pas, mais qu'il compte moins que ne le laisse croire le récit des survivants.",
+      "questions": [
+        {
+          "q": "Qu'est-ce que le biais du survivant ?",
+          "options": [
+            "Les anciens conseillent les jeunes",
+            "La déformation causée par l'étude des seuls succès",
+            "L'avantage des entrepreneurs en série",
+            "Croire que la persévérance paie toujours"
+          ],
+          "answer": "La déformation causée par l'étude des seuls succès"
+        },
+        {
+          "q": "Quel problème logique le texte relève-t-il ?",
+          "options": [
+            "Il y a trop peu de succès",
+            "On ne peut pas dire qu'un trait explique le succès sans vérifier que les échecs ne l'avaient pas",
+            "Les traits changent trop",
+            "Ils dépendent de la culture"
+          ],
+          "answer": "On ne peut pas dire qu'un trait explique le succès sans vérifier que les échecs ne l'avaient pas"
+        },
+        {
+          "q": "Que dit le texte de la chance ?",
+          "options": [
+            "Elle est séparée du talent",
+            "Elle explique tout",
+            "Elle compte plus que ne le laisse croire le récit des survivants",
+            "On la provoque en se préparant"
+          ],
+          "answer": "Elle compte plus que ne le laisse croire le récit des survivants"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u17_01",
+      "unit": 17,
+      "level": 4,
+      "title": "Le recul démocratique de l'intérieur",
+      "text": "Au début du XXIe siècle, la plus grande menace pour la démocratie n'est pas venue de l'armée ou d'un coup d'État, mais de l'érosion progressive des institutions par des dirigeants élus démocratiquement. C'est le recul démocratique, et il opère à travers les mécanismes démocratiques : les élections ont lieu, les tribunaux fonctionnent, le Parlement siège, mais chaque institution est peu à peu affaiblie, remplie de fidèles ou discréditée. Le processus commence souvent par des attaques contre les obstacles : justice indépendante, presse libre, commission électorale autonome, présentées comme des corrections nécessaires. Quand les dégâts sont graves, les institutions qui auraient pu résister sont déjà compromises. Il est bien plus difficile de réparer que de prévenir : la vigilance a un coût permanent, mais son absence peut être irréversible.",
+      "questions": [
+        {
+          "q": "Qu'est-ce qui distingue le recul démocratique ?",
+          "options": [
+            "Il vient de l'étranger",
+            "Il opère à travers les mécanismes démocratiques",
+            "Il suspend toujours les élections",
+            "Il naît des crises économiques"
+          ],
+          "answer": "Il opère à travers les mécanismes démocratiques"
+        },
+        {
+          "q": "Quelle est sa première cible ?",
+          "options": [
+            "Les mairies",
+            "L'armée",
+            "Les institutions qui font obstacle : justice, presse, commission électorale",
+            "Les universités"
+          ],
+          "answer": "Les institutions qui font obstacle : justice, presse, commission électorale"
+        },
+        {
+          "q": "Quel fardeau inégal pèse sur les citoyens ?",
+          "options": [
+            "Ils financent sans profiter",
+            "La vigilance coûte en permanence, mais son absence peut être irréversible",
+            "Ils doivent voter même sans candidat",
+            "Les élites prennent les bénéfices"
+          ],
+          "answer": "La vigilance coûte en permanence, mais son absence peut être irréversible"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u17_02",
+      "unit": 17,
+      "level": 4,
+      "title": "Le climat, un problème d'action collective",
+      "text": "Le changement climatique est l'un des problèmes d'action collective les plus difficiles de l'histoire : réduire les émissions coûte aujourd'hui à des acteurs précis, alors que les bénéfices profitent plus tard à des populations diffuses, dont beaucoup ne sont pas encore nées. S'y ajoute le fait que le monde est organisé en États souverains, sans autorité supérieure capable d'imposer le respect des engagements. Chaque État a intérêt à profiter des efforts des autres sans payer sa part. Les accords climatiques combinent engagements nationaux, transparence et, de plus en plus, mesures commerciales contre les importations très polluantes. Mais le problème de fond demeure : le droit international repose sur la bonne volonté, et l'écart entre les promesses et les émissions réelles reste important.",
+      "questions": [
+        {
+          "q": "Pourquoi le climat est-il un problème d'action collective difficile ?",
+          "options": [
+            "La science est trop complexe",
+            "Les coûts sont présents et ciblés, les bénéfices futurs et diffus",
+            "La technologie n'existe pas",
+            "Chaque pays est touché différemment"
+          ],
+          "answer": "Les coûts sont présents et ciblés, les bénéfices futurs et diffus"
+        },
+        {
+          "q": "Qu'est-ce que le comportement de « passager clandestin » ?",
+          "options": [
+            "Vendre des technologies vertes",
+            "Profiter des efforts des autres sans payer sa part",
+            "Payer les pays pauvres",
+            "Adopter tôt les énergies propres"
+          ],
+          "answer": "Profiter des efforts des autres sans payer sa part"
+        },
+        {
+          "q": "Quel problème de fond n'est pas résolu ?",
+          "options": [
+            "L'absence de consensus scientifique",
+            "L'impossibilité de mesurer les émissions",
+            "Le droit international repose sur la bonne volonté, sans contrainte",
+            "Le manque d'argent des pays pauvres"
+          ],
+          "answer": "Le droit international repose sur la bonne volonté, sans contrainte"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u17_03",
+      "unit": 17,
+      "level": 4,
+      "title": "L'éthique de l'intervention humanitaire",
+      "text": "La « responsabilité de protéger », adoptée par l'ONU en 2005, voulait créer une nouvelle norme : la souveraineté d'un État n'est pas un bouclier absolu quand un gouvernement commet ou laisse commettre des atrocités de masse contre sa population. C'était un changement profond : la souveraineté devenait conditionnelle, liée au respect de ses devoirs envers les citoyens. En pratique, l'application a été très inégale et a suivi les intérêts des membres permanents du Conseil de sécurité plutôt qu'un principe. On est intervenu quand cela arrangeait les grandes puissances, et on a bloqué l'intervention sinon. Cette incohérence est elle-même nuisible : une norme appliquée de façon sélective ne protège pas ceux qu'elle prétend protéger et discrédite les institutions qui l'invoquent.",
+      "questions": [
+        {
+          "q": "Qu'a établi la responsabilité de protéger ?",
+          "options": [
+            "Une souveraineté absolue",
+            "Une souveraineté conditionnelle, liée aux devoirs envers les citoyens",
+            "Un droit d'intervention dans tout conflit",
+            "Des poursuites contre tout gouvernement"
+          ],
+          "answer": "Une souveraineté conditionnelle, liée aux devoirs envers les citoyens"
+        },
+        {
+          "q": "Qu'est-ce qui a guidé son application ?",
+          "options": [
+            "Un principe cohérent",
+            "La gravité des violations",
+            "Les intérêts des membres permanents du Conseil de sécurité",
+            "Les organisations régionales"
+          ],
+          "answer": "Les intérêts des membres permanents du Conseil de sécurité"
+        },
+        {
+          "q": "Pourquoi l'application sélective est-elle nuisible ?",
+          "options": [
+            "Elle rend les interventions plus dangereuses",
+            "Elle empêche de futurs accords",
+            "Elle ne protège pas et discrédite les institutions qui l'invoquent",
+            "Elle donne trop de pouvoir au Conseil"
+          ],
+          "answer": "Elle ne protège pas et discrédite les institutions qui l'invoquent"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u18_01",
+      "unit": 18,
+      "level": 4,
+      "title": "Les neurosciences de la créativité",
+      "text": "Au début du XXIe siècle, le modèle dominant faisait de l'attention concentrée et analytique la forme idéale du travail intellectuel. Le travail, l'école et la culture de la productivité reposaient sur l'idée que la concentration sans distraction est la condition du travail de valeur. Les neurosciences ont nuancé ce tableau. Le réseau du mode par défaut, un ensemble de régions du cerveau longtemps considéré comme l'état de repos, est en fait l'un des plus actifs quand l'esprit vagabonde. Il intervient dans la mémoire autobiographique, la compréhension des autres, la projection dans l'avenir et, surtout pour la créativité, dans la création spontanée de liens entre des domaines éloignés. Conséquence paradoxale : les conditions les plus favorables à l'intuition créative (l'ennui, la rêverie, un environnement peu exigeant) sont justement celles que la culture du travail actuelle supprime.",
+      "questions": [
+        {
+          "q": "Que pensait-on autrefois du réseau du mode par défaut ?",
+          "options": [
+            "Qu'il servait à la pensée analytique",
+            "Que c'était l'état de repos du cerveau, inactif pendant le vrai travail",
+            "Qu'il gérait les émotions",
+            "Qu'il n'agissait que pendant le sommeil"
+          ],
+          "answer": "Que c'était l'état de repos du cerveau, inactif pendant le vrai travail"
+        },
+        {
+          "q": "Quelles fonctions soutient-il ?",
+          "options": [
+            "Le langage et le calcul",
+            "La mémoire autobiographique, la compréhension des autres, la projection et les associations nouvelles",
+            "La motricité",
+            "La mémoire de travail"
+          ],
+          "answer": "La mémoire autobiographique, la compréhension des autres, la projection et les associations nouvelles"
+        },
+        {
+          "q": "Quelle est la conséquence paradoxale ?",
+          "options": [
+            "La concentration est plus productive qu'on ne le croit",
+            "Les conditions favorables à la créativité sont celles que le travail actuel supprime",
+            "La créativité s'apprend à l'école",
+            "Les créatifs travaillent plus longtemps"
+          ],
+          "answer": "Les conditions favorables à la créativité sont celles que le travail actuel supprime"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u18_02",
+      "unit": 18,
+      "level": 4,
+      "title": "La biologie du vieillissement",
+      "text": "Notre compréhension du vieillissement a fait des progrès énormes en vingt ans, au point que les chercheurs ne le voient plus comme une fatalité biologique. Le cadre des « caractéristiques du vieillissement », présenté en 2013 et mis à jour en 2023, recense les processus cellulaires et moléculaires qui produisent la détérioration liée à l'âge : instabilité du génome, raccourcissement des télomères, altérations épigénétiques, dysfonctionnement des mitochondries, sénescence cellulaire, épuisement des cellules souches, etc. Plusieurs interventions ciblant ces processus ont prolongé la vie en bonne santé chez l'animal. Le passage à l'humain se heurte à des difficultés : les essais sont beaucoup plus longs et l'organisme humain bien plus complexe que celui de la souris. Pourtant, de plus en plus d'entreprises de biotechnologie s'y intéressent, et la question n'est plus de savoir si c'est possible, mais si c'est réalisable et souhaitable.",
+      "questions": [
+        {
+          "q": "Comment les chercheurs voient-ils désormais le vieillissement ?",
+          "options": [
+            "Comme une maladie à traiter",
+            "Plus comme une fatalité biologique immuable",
+            "Comme un problème uniquement génétique",
+            "Comme impossible à ralentir"
+          ],
+          "answer": "Plus comme une fatalité biologique immuable"
+        },
+        {
+          "q": "Que recense le cadre des « caractéristiques du vieillissement » ?",
+          "options": [
+            "Les modes de vie liés à une mort précoce",
+            "Les processus cellulaires et moléculaires qui produisent la détérioration",
+            "Les mutations des maladies rares",
+            "Les facteurs environnementaux"
+          ],
+          "answer": "Les processus cellulaires et moléculaires qui produisent la détérioration"
+        },
+        {
+          "q": "Quelle difficulté pose le passage à l'humain ?",
+          "options": [
+            "Personne ne veut participer",
+            "L'éthique l'interdit",
+            "Les essais sont plus longs et l'organisme plus complexe",
+            "C'est trop cher"
+          ],
+          "answer": "Les essais sont plus longs et l'organisme plus complexe"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u18_03",
+      "unit": 18,
+      "level": 4,
+      "title": "La conscience et les esprits artificiels",
+      "text": "Une machine peut-elle être consciente, et comment le saurions-nous ? C'est l'une des questions les plus importantes et les plus difficiles posées par l'intelligence artificielle. La difficulté est conceptuelle. Le philosophe David Chalmers distingue les problèmes « faciles », expliquer les mécanismes de l'attention, de la mémoire ou de la perception, et le problème « difficile » : expliquer pourquoi ces mécanismes s'accompagnent d'une expérience vécue, pourquoi cela fait quelque chose d'être conscient. Les IA actuelles traitent l'information de façon si sophistiquée que leurs réponses ressemblent souvent à celles d'un humain. Mais le comportement seul ne permet pas de savoir s'il y a une expérience intérieure, justement parce que le problème difficile échappe à toute réponse fonctionnelle. D'où une incertitude réelle sur le statut moral des IA avancées, que nos cadres éthiques ne savent pas traiter.",
+      "questions": [
+        {
+          "q": "Que distingue Chalmers ?",
+          "options": [
+            "La conscience naturelle et artificielle",
+            "Les problèmes faciles (les mécanismes) et le problème difficile (l'expérience vécue)",
+            "Le conscient et l'inconscient",
+            "Le calcul et la biologie"
+          ],
+          "answer": "Les problèmes faciles (les mécanismes) et le problème difficile (l'expérience vécue)"
+        },
+        {
+          "q": "Pourquoi le comportement ne suffit-il pas ?",
+          "options": [
+            "Il est trop complexe à mesurer",
+            "Parce que le problème difficile échappe à toute réponse fonctionnelle",
+            "Parce que l'IA suit un script",
+            "Parce que nous sommes biaisés"
+          ],
+          "answer": "Parce que le problème difficile échappe à toute réponse fonctionnelle"
+        },
+        {
+          "q": "Quelle incertitude en découle ?",
+          "options": [
+            "Si l'IA décide bien",
+            "Si l'IA deviendra dangereuse",
+            "Sur le statut moral des IA avancées",
+            "S'il faut arrêter l'IA"
+          ],
+          "answer": "Sur le statut moral des IA avancées"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u19_01",
+      "unit": 19,
+      "level": 5,
+      "title": "L'érosion des normes constitutionnelles",
+      "text": "Le recul démocratique, l'érosion progressive des institutions et des normes, est devenu une préoccupation majeure de la science politique. Contrairement aux coups d'État militaires du XXe siècle, il avance par petites mesures, chacune défendable, qui affaiblissent ensemble les contre-pouvoirs. Les dirigeants en place utilisent les outils de la démocratie (majorité, procédures, nominations de juges) pour s'enraciner tout en gardant une façade légitime. La justice est visée en premier : cours constitutionnelles remplies de fidèles, magistrats moins protégés, procureurs indépendants écartés. Viennent ensuite les élections : découpages manipulés, règles de vote durcies pour les opposants, médias contrôlés. Le processus est d'autant plus pernicieux qu'il reste légal : il est difficile de dire à quel moment la démocratie s'est éteinte. On parle de « hardball constitutionnel » pour ces tactiques légales mais douteuses qui repoussent les limites admises.",
+      "questions": [
+        {
+          "q": "En quoi le recul actuel diffère-t-il des effondrements passés ?",
+          "options": [
+            "Il vient de l'étranger",
+            "Il avance par petites mesures défendables, sans coup d'État",
+            "Il est mené par l'armée",
+            "Il touche surtout l'économie"
+          ],
+          "answer": "Il avance par petites mesures défendables, sans coup d'État"
+        },
+        {
+          "q": "Pourquoi est-il si pernicieux ?",
+          "options": [
+            "Une grande partie du peuple le soutient",
+            "Il vise l'économie",
+            "Il reste légal, si bien qu'on ne voit pas quand la démocratie s'éteint",
+            "Il est organisé de l'étranger"
+          ],
+          "answer": "Il reste légal, si bien qu'on ne voit pas quand la démocratie s'éteint"
+        },
+        {
+          "q": "Que désigne le « hardball constitutionnel » ?",
+          "options": [
+            "Des affrontements violents",
+            "Des tactiques légales mais douteuses qui repoussent les limites admises",
+            "Les référendums",
+            "Les recours contre les élections"
+          ],
+          "answer": "Des tactiques légales mais douteuses qui repoussent les limites admises"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u19_02",
+      "unit": 19,
+      "level": 5,
+      "title": "Populisme et politique du ressentiment",
+      "text": "Le populisme n'est pas tant une idéologie qu'une logique politique : il présente la politique comme une lutte morale entre un « peuple » vertueux et homogène et une « élite » corrompue. Cette vision manichéenne, qui réduit la complexité sociale à une opposition binaire, se retrouve dans des contextes très différents, de la gauche latino-américaine aux nationalistes européens. Sa force vient de sa capacité à exprimer des colères légitimes (insécurité économique, sentiment de déclassement, méfiance envers les institutions) tout en les dirigeant vers des boucs émissaires plutôt que vers des réformes. Les populistes se présentent comme l'incarnation de la volonté populaire face aux contraintes de l'État de droit, ce qui crée une tension avec la démocratie représentative. Les analystes distinguent un populisme « mince », l'appel anti-système, et le contenu idéologique « épais » qui s'y ajoute selon les cas.",
+      "questions": [
+        {
+          "q": "Comment le texte définit-il le populisme ?",
+          "options": [
+            "Une idéologie de gauche",
+            "Une logique qui oppose un peuple vertueux à une élite corrompue",
+            "Un nationalisme culturel",
+            "Une technocratie"
+          ],
+          "answer": "Une logique qui oppose un peuple vertueux à une élite corrompue"
+        },
+        {
+          "q": "D'où vient sa force rhétorique ?",
+          "options": [
+            "De solutions concrètes",
+            "Du charisme",
+            "De sa capacité à exprimer des colères légitimes en les dirigeant vers des boucs émissaires",
+            "Des réseaux sociaux"
+          ],
+          "answer": "De sa capacité à exprimer des colères légitimes en les dirigeant vers des boucs émissaires"
+        },
+        {
+          "q": "Que distinguent les analystes ?",
+          "options": [
+            "Le populisme des pays riches et pauvres",
+            "Le populisme populaire et élitiste",
+            "L'appel anti-système et le contenu idéologique qui s'y ajoute",
+            "Le populisme démocratique et autoritaire"
+          ],
+          "answer": "L'appel anti-système et le contenu idéologique qui s'y ajoute"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u19_03",
+      "unit": 19,
+      "level": 5,
+      "title": "La séparation des pouvoirs et l'État de droit",
+      "text": "La séparation des pouvoirs, partage de l'autorité entre législatif, exécutif et judiciaire, a été pensée comme un rempart contre la concentration du pouvoir. Pour Montesquieu, la liberté n'est préservée que si le pouvoir de faire les lois, de les exécuter et de juger appartient à des institutions distinctes qui se contrôlent mutuellement. Aucune démocratie n'atteint une séparation pure ; on vise plutôt un système de freins et de contrepoids. L'indépendance de la justice est essentielle : les juges doivent pouvoir contrôler la légalité des actes de l'exécutif et la constitutionnalité des lois sans craindre de représailles. L'État de droit en dépend. Quand les tribunaux obéissent à l'exécutif, le règne du droit devient le règne des hommes, et les procédures démocratiques deviennent des outils de pouvoir. Le subjonctif, très présent dans la langue juridique française, traduit cette culture de l'obligation : il est essentiel que chaque institution reste dans les limites de ses compétences.",
+      "questions": [
+        {
+          "q": "Quel était le but de la séparation des pouvoirs ?",
+          "options": [
+            "L'égalité de représentation",
+            "Empêcher la concentration du pouvoir",
+            "Une administration efficace",
+            "Protéger les minorités"
+          ],
+          "answer": "Empêcher la concentration du pouvoir"
+        },
+        {
+          "q": "Pourquoi l'indépendance de la justice est-elle essentielle ?",
+          "options": [
+            "Les juges sont plus compétents",
+            "Les juges doivent contrôler l'exécutif et les lois sans craindre de représailles",
+            "Les nominations sont démocratiques",
+            "Les juges échappent à la critique"
+          ],
+          "answer": "Les juges doivent contrôler l'exécutif et les lois sans craindre de représailles"
+        },
+        {
+          "q": "Que se passe-t-il quand les tribunaux obéissent à l'exécutif ?",
+          "options": [
+            "Les lois sont votées plus vite",
+            "Le règne du droit devient le règne des hommes",
+            "On ne croit plus aux élections",
+            "La justice est supprimée"
+          ],
+          "answer": "Le règne du droit devient le règne des hommes"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u20_01",
+      "unit": 20,
+      "level": 5,
+      "title": "La connaissance morale et le relativisme",
+      "text": "Peut-on connaître la morale comme on connaît les sciences ou les mathématiques ? Les réalistes moraux pensent qu'il existe des faits moraux objectifs, indépendants de ce que croient les individus ou les cultures : une affirmation morale peut être vraie ou fausse, et le progrès moral consiste à s'en rapprocher. Les relativistes, eux, pensent que les normes morales dépendent des cultures et qu'aucun point de vue neutre ne permet de juger une culture supérieure à une autre. Cette position semble tolérante, mais elle a une conséquence troublante : si la morale n'est qu'un consensus culturel, les réformes de Wilberforce ou de Mandela, qui ont défié le consensus de leur époque, n'étaient pas des progrès mais de simples changements de goût. Le constructivisme tente une voie médiane : fonder les normes sur la délibération rationnelle plutôt que sur des faits extérieurs ou un consensus culturel.",
+      "questions": [
+        {
+          "q": "Que pensent les réalistes moraux ?",
+          "options": [
+            "Que la morale varie selon les cultures",
+            "Qu'il existe des faits moraux objectifs indépendants des croyances",
+            "Que la morale se construit par la délibération",
+            "Que le progrès moral est impossible"
+          ],
+          "answer": "Qu'il existe des faits moraux objectifs indépendants des croyances"
+        },
+        {
+          "q": "Quelle conséquence troublante du relativisme ?",
+          "options": [
+            "Le dialogue entre cultures devient impossible",
+            "Les réformes de Wilberforce ou de Mandela ne seraient pas de vrais progrès",
+            "On ne peut pas régler les conflits internes",
+            "Il se contredit"
+          ],
+          "answer": "Les réformes de Wilberforce ou de Mandela ne seraient pas de vrais progrès"
+        },
+        {
+          "q": "En quoi le constructivisme diffère-t-il ?",
+          "options": [
+            "Il accepte le relativisme",
+            "Il fonde les normes sur la délibération rationnelle",
+            "Il rejette toute connaissance morale",
+            "Il fait de la morale un ordre divin"
+          ],
+          "answer": "Il fonde les normes sur la délibération rationnelle"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u20_02",
+      "unit": 20,
+      "level": 5,
+      "title": "Libre arbitre, déterminisme et responsabilité",
+      "text": "Le problème du libre arbitre (pouvons-nous vraiment agir autrement ?) touche directement nos pratiques d'éloge, de blâme et de sanction. Les déterministes stricts affirment que chaque action est le produit inévitable de causes antérieures (gènes, éducation, état du cerveau) que nous n'avons pas choisies ; la responsabilité morale serait donc une illusion, et punir un coupable serait aussi absurde que de blâmer une pierre qui tombe. Les libertariens répondent que l'être humain possède une capacité de choix réellement indéterminée. Les compatibilistes, majoritaires chez les philosophes, refusent ce dilemme : la liberté nécessaire à la responsabilité ne suppose pas d'avoir pu faire autrement au sens métaphysique, mais seulement que l'action découle de nos propres raisons, sans contrainte. Cette position préserve la responsabilité tout en acceptant la vision scientifique d'un monde causalement fermé.",
+      "questions": [
+        {
+          "q": "Que disent les déterministes stricts ?",
+          "options": [
+            "Que la responsabilité exige le libre arbitre",
+            "Que la responsabilité existe si l'on agit selon ses désirs",
+            "Que la responsabilité est une illusion, car tout est déterminé",
+            "Qu'elle dépend de la prévision des conséquences"
+          ],
+          "answer": "Que la responsabilité est une illusion, car tout est déterminé"
+        },
+        {
+          "q": "Qu'est-ce qui distingue le compatibilisme ?",
+          "options": [
+            "Il nie le déterminisme",
+            "La liberté exige seulement d'agir selon ses raisons, sans contrainte",
+            "Libre arbitre et déterminisme sont faux",
+            "La liberté est réservée à quelques-uns"
+          ],
+          "answer": "La liberté exige seulement d'agir selon ses raisons, sans contrainte"
+        },
+        {
+          "q": "Quelle comparaison utilisent les déterministes ?",
+          "options": [
+            "L'ordinateur programmé",
+            "Punir un coupable serait aussi absurde que blâmer une pierre qui tombe",
+            "Une fiction sociale",
+            "Les neurosciences"
+          ],
+          "answer": "Punir un coupable serait aussi absurde que blâmer une pierre qui tombe"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u20_03",
+      "unit": 20,
+      "level": 5,
+      "title": "L'utilitarisme et ses critiques",
+      "text": "L'utilitarisme, associé à Bentham et développé par Mill, affirme que la bonne action est celle qui produit le plus grand bien-être pour le plus grand nombre. Il séduit par son esprit démocratique : le bien-être de chacun compte autant. Mais il a de sérieuses objections. La première concerne la justice : il pourrait justifier de punir un innocent ou d'exploiter une minorité si cela profitait à la majorité, ce qui heurte l'idée que les individus ont des droits non négociables. La deuxième concerne l'intégrité : il pourrait nous obliger à renoncer à nos engagements les plus profonds pour un gain collectif minime. Bernard Williams reprochait à une telle morale de pouvoir exiger d'un pacifiste un acte violent pour éviter une violence un peu plus grande. L'utilitarisme des préférences de Peter Singer, centré sur la satisfaction des préférences éclairées plutôt que sur le plaisir et la douleur, répond à certaines objections mais en soulève d'autres.",
+      "questions": [
+        {
+          "q": "Quel est le principe de l'utilitarisme ?",
+          "options": [
+            "Les droits sont inviolables",
+            "La bonne action produit le plus grand bien-être pour le plus grand nombre",
+            "La morale découle de la raison universelle",
+            "La vertu fonde la morale"
+          ],
+          "answer": "La bonne action produit le plus grand bien-être pour le plus grand nombre"
+        },
+        {
+          "q": "Qu'est-ce que l'objection de l'intégrité ?",
+          "options": [
+            "Il ignore la répartition du bien-être",
+            "Le bien-être est impossible à mesurer",
+            "Il peut obliger à renoncer à ses engagements profonds pour un gain minime",
+            "Il favorise le présent"
+          ],
+          "answer": "Il peut obliger à renoncer à ses engagements profonds pour un gain minime"
+        },
+        {
+          "q": "En quoi l'utilitarisme des préférences diffère-t-il ?",
+          "options": [
+            "Il vise la satisfaction des préférences éclairées plutôt que le plaisir et la douleur",
+            "Il ne concerne que les humains",
+            "Il exige l'égalité",
+            "Il se fonde sur un contrat social"
+          ],
+          "answer": "Il vise la satisfaction des préférences éclairées plutôt que le plaisir et la douleur"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u21_01",
+      "unit": 21,
+      "level": 5,
+      "title": "La crise de la reproductibilité",
+      "text": "La crise de la reproductibilité, c'est-à-dire l'échec massif à reproduire les résultats d'études déjà publiées, a ébranlé la confiance dans plusieurs sciences empiriques, surtout la psychologie sociale, la nutrition et la médecine. Elle est devenue visible quand un grand projet collaboratif a tenté de reproduire cent études de psychologie publiées : moins de la moitié ont donné des résultats compatibles avec les originaux. Le problème vient d'incitations et de pratiques qui poussent la littérature vers les résultats positifs. Le biais de publication, la tendance des revues à accepter les études aux résultats significatifs et à refuser les autres, déforme l'image des données disponibles. Les chercheurs y répondent par des « pratiques de recherche douteuses » : ne rapporter que certaines variables, continuer à collecter des données jusqu'à obtenir un résultat significatif (le « p-hacking »), ou présenter une analyse exploratoire comme si l'hypothèse avait été formulée avant. Les réformes misent sur le préenregistrement, qui oblige à déclarer hypothèses, méthodes et plan d'analyse avant la collecte, sur le partage des données et sur la reconnaissance des études de réplication comme des contributions publiables.",
+      "questions": [
+        {
+          "q": "Qu'a montré le projet qui a tenté de reproduire cent études ?",
+          "options": [
+            "Que toutes donnaient les mêmes résultats",
+            "Qu'environ la moitié étaient compatibles",
+            "Que moins de la moitié donnaient des résultats compatibles avec les originaux",
+            "Que la plupart avaient été falsifiées"
+          ],
+          "answer": "Que moins de la moitié donnaient des résultats compatibles avec les originaux"
+        },
+        {
+          "q": "Qu'est-ce que le « p-hacking » ?",
+          "options": [
+            "Falsifier des statistiques",
+            "Continuer à collecter des données jusqu'à obtenir un résultat significatif",
+            "Publier la même étude plusieurs fois",
+            "Faire calculer les résultats par un ordinateur"
+          ],
+          "answer": "Continuer à collecter des données jusqu'à obtenir un résultat significatif"
+        },
+        {
+          "q": "Qu'est-ce que le préenregistrement ?",
+          "options": [
+            "Une autorisation éthique",
+            "Déclarer hypothèses, méthodes et plan d'analyse avant la collecte des données",
+            "Partager les données avant la publication",
+            "Faire une étude pilote"
+          ],
+          "answer": "Déclarer hypothèses, méthodes et plan d'analyse avant la collecte des données"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u21_02",
+      "unit": 21,
+      "level": 5,
+      "title": "Corrélation et causalité",
+      "text": "L'une des distinctions les plus importantes de la science empirique est celle entre corrélation et causalité. Deux variables peuvent évoluer ensemble sans que l'une cause l'autre. Exemple classique : les ventes de glaces et les noyades augmentent toutes les deux en été, mais aucune ne cause l'autre ; toutes deux dépendent d'une variable cachée, la chaleur. Dans les études d'observation, où l'on enregistre des phénomènes naturels sans manipuler les variables, il est très difficile d'établir une vraie relation de cause à effet : toute association observée peut refléter l'effet de facteurs de confusion, mesurés ou non. Les statistiques permettent de contrôler les facteurs connus, mais les facteurs non mesurés restent une source d'incertitude. L'essai contrôlé randomisé contourne le problème en répartissant les participants au hasard entre les groupes : en moyenne, tous les facteurs, mesurés ou non, sont alors répartis de façon égale. Mais ces essais sont souvent impossibles pour des raisons éthiques, pratiques ou financières, notamment en épidémiologie et en économie, où l'on doit se contenter de méthodes quasi expérimentales.",
+      "questions": [
+        {
+          "q": "Qu'illustre l'exemple des glaces et des noyades ?",
+          "options": [
+            "Les problèmes éthiques des données",
+            "Deux variables peuvent être corrélées sans que l'une cause l'autre",
+            "La difficulté de collecter des données",
+            "Que seuls les essais randomisés sont valables"
+          ],
+          "answer": "Deux variables peuvent être corrélées sans que l'une cause l'autre"
+        },
+        {
+          "q": "Pourquoi est-il difficile d'établir une causalité dans les études d'observation ?",
+          "options": [
+            "On n'y utilise pas de statistiques",
+            "L'association peut venir de facteurs de confusion non mesurés",
+            "Les échantillons sont trop petits",
+            "Les participants connaissent les hypothèses"
+          ],
+          "answer": "L'association peut venir de facteurs de confusion non mesurés"
+        },
+        {
+          "q": "Quel est l'avantage de l'essai randomisé ?",
+          "options": [
+            "Il est moins cher",
+            "Le hasard répartit également tous les facteurs, mesurés ou non",
+            "Il se passe de statistiques",
+            "Il n'a pas de contraintes éthiques"
+          ],
+          "answer": "Le hasard répartit également tous les facteurs, mesurés ou non"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u21_03",
+      "unit": 21,
+      "level": 5,
+      "title": "Des données probantes aux politiques publiques",
+      "text": "Le mouvement des politiques fondées sur les données probantes veut que les décisions publiques s'appuient sur une recherche rigoureuse plutôt que sur l'idéologie, la tradition ou l'intérêt politique. L'idée est simple : avec des ressources limitées, il faut savoir ce qui marche, pour qui, dans quelles conditions et à quel coût. En pratique, la relation entre recherche et décision est bien plus complexe que le modèle linéaire « la recherche produit un savoir, le savoir guide la politique ». Les décisions se prennent dans un environnement politique où s'affrontent intérêts et valeurs, où la recherche est souvent incomplète ou contradictoire et où le temps presse. De plus, un résultat obtenu dans un contexte, par exemple dans des écoles urbaines d'un pays donné, peut ne pas valoir ailleurs. D'où l'importance de la validité externe : un résultat juste à l'intérieur d'une étude peut avoir peu d'intérêt pour une population, des institutions ou une culture différentes. La relation la plus honnête entre recherche et politique est donc un dialogue continu, où chercheurs et décideurs évaluent ensemble ce que les données permettent ou non de dire.",
+      "questions": [
+        {
+          "q": "Quelle est l'idée centrale de ce mouvement ?",
+          "options": [
+            "Les experts doivent remplacer les élus",
+            "Les décisions doivent s'appuyer sur des données systématiques sur ce qui marche",
+            "Toute politique doit passer par un essai randomisé",
+            "Le quantitatif vaut toujours mieux que l'expérience"
+          ],
+          "answer": "Les décisions doivent s'appuyer sur des données systématiques sur ce qui marche"
+        },
+        {
+          "q": "Quelle limite du modèle linéaire le texte signale-t-il ?",
+          "options": [
+            "La recherche est toujours trop lente",
+            "Les décisions se prennent dans un environnement où les données rivalisent avec les intérêts et les valeurs",
+            "Les chercheurs communiquent mal",
+            "Les gouvernements refusent de financer la recherche"
+          ],
+          "answer": "Les décisions se prennent dans un environnement où les données rivalisent avec les intérêts et les valeurs"
+        },
+        {
+          "q": "Pourquoi la validité externe est-elle importante ?",
+          "options": [
+            "Elle garantit l'éthique",
+            "Un résultat valable dans un contexte peut ne pas valoir dans un autre",
+            "Elle associe les décideurs à la recherche",
+            "Elle mesure le rapport coût-efficacité"
+          ],
+          "answer": "Un résultat valable dans un contexte peut ne pas valoir dans un autre"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u22_01",
+      "unit": 22,
+      "level": 5,
+      "title": "Les algorithmes et l'information",
+      "text": "L'essor de la sélection algorithmique des contenus, ces systèmes d'apprentissage automatique qui choisissent et classent l'information pour chaque utilisateur selon l'engagement prévu, a transformé le débat public. Au XXe siècle, l'information passait surtout par les choix éditoriaux de journalistes professionnels, qui filtraient selon des normes de métier. Aujourd'hui, elle est façonnée par des algorithmes qui maximisent le temps passé, les partages et les réactions. Le problème n'est pas seulement que les algorithmes sont indifférents à la vérité : les émotions qui produisent de l'engagement en ligne sont liées aux contenus qui suscitent l'indignation, la peur et l'esprit de camp, plutôt qu'aux contenus nuancés. Des études ont montré que les fausses informations circulent plus vite, plus loin et plus largement que les vraies, sans doute parce que la nouveauté et l'émotion génèrent plus de partages. Il en résulte un biais structurel en faveur de la désinformation, non parce que les plateformes la promeuvent, mais parce que leur modèle économique la récompense. Les plateformes se disent de simples intermédiaires neutres ; leurs critiques répondent que concevoir des algorithmes aux effets prévisibles est une décision éditoriale qui exige d'en rendre compte.",
+      "questions": [
+        {
+          "q": "Comment le filtrage de l'information a-t-il changé ?",
+          "options": [
+            "De la censure à l'autorégulation",
+            "Du jugement éditorial professionnel à l'optimisation algorithmique de l'engagement",
+            "De la presse écrite à la télévision",
+            "Des médias nationaux aux plateformes mondiales"
+          ],
+          "answer": "Du jugement éditorial professionnel à l'optimisation algorithmique de l'engagement"
+        },
+        {
+          "q": "Que montrent les études sur la désinformation ?",
+          "options": [
+            "Elle vient surtout des États",
+            "Les fausses informations circulent plus vite, plus loin et plus largement que les vraies",
+            "Elle touche surtout les personnes âgées",
+            "Les plateformes l'ont bien limitée"
+          ],
+          "answer": "Les fausses informations circulent plus vite, plus loin et plus largement que les vraies"
+        },
+        {
+          "q": "Que répondent les critiques à la prétendue neutralité des plateformes ?",
+          "options": [
+            "Qu'il faut les nationaliser",
+            "Que les algorithmes ont été faits pour désinformer",
+            "Que concevoir des algorithmes aux effets prévisibles est une décision éditoriale dont il faut rendre compte",
+            "Qu'il faut revenir aux éditeurs humains"
+          ],
+          "answer": "Que concevoir des algorithmes aux effets prévisibles est une décision éditoriale dont il faut rendre compte"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u22_02",
+      "unit": 22,
+      "level": 5,
+      "title": "Liberté de la presse et démocratie",
+      "text": "La relation entre liberté de la presse et démocratie n'est pas une simple corrélation : elle est fonctionnelle. Une presse indépendante joue trois rôles indispensables : elle surveille le pouvoir et révèle les abus ; elle donne aux citoyens l'information nécessaire pour voter en connaissance de cause ; et elle offre un espace où les idées s'expriment et se discutent. L'image du « quatrième pouvoir » résume ce rôle, même si le journalisme n'a pas toujours été à la hauteur de cet idéal. Le journalisme d'investigation, qui dévoile les abus de pouvoir, est le plus utile à la société mais aussi le plus fragile : il coûte cher, prend du temps et comporte des risques juridiques, comme les procès en diffamation. Or le modèle économique qui le finançait, la publicité des grands journaux, a été largement détruit par le passage de la publicité vers les plateformes numériques. Les conséquences sont visibles : effondrement de la presse locale dans de nombreux pays, concentration des médias entre les mains de milliardaires aux idées affirmées, et affaiblissement des protections qui mettaient le journalisme à l'abri des pressions commerciales et politiques.",
+      "questions": [
+        {
+          "q": "Quels sont les trois rôles d'une presse indépendante ?",
+          "options": [
+            "Divertir, informer et commenter l'économie",
+            "Surveiller le pouvoir, informer les électeurs et offrir un espace de débat",
+            "Soutenir des candidats, enquêter et mobiliser",
+            "Archiver, créer des normes et représenter les minorités"
+          ],
+          "answer": "Surveiller le pouvoir, informer les électeurs et offrir un espace de débat"
+        },
+        {
+          "q": "Pourquoi le journalisme d'investigation est-il le plus fragile ?",
+          "options": [
+            "Les journalistes manquent de formation juridique",
+            "Il coûte cher, prend du temps, comporte des risques et son modèle économique a été détruit",
+            "Les gouvernements le censurent",
+            "Il a peu de lecteurs"
+          ],
+          "answer": "Il coûte cher, prend du temps, comporte des risques et son modèle économique a été détruit"
+        },
+        {
+          "q": "Quelles conséquences le texte cite-t-il ?",
+          "options": [
+            "La disparition totale de l'investigation",
+            "Plus d'argent public pour les médias",
+            "L'effondrement de la presse locale, la concentration des médias et l'affaiblissement des protections",
+            "Le départ des journalistes vers les plateformes"
+          ],
+          "answer": "L'effondrement de la presse locale, la concentration des médias et l'affaiblissement des protections"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u22_03",
+      "unit": 22,
+      "level": 5,
+      "title": "Hypertrucages et crise de la preuve",
+      "text": "La multiplication des contenus synthétiques, images, sons et vidéos créés ou modifiés par l'intelligence artificielle, menace les fondements du débat public. Les hypertrucages (« deepfakes »), capables de montrer de façon très convaincante une personne réelle disant ce qu'elle n'a jamais dit, ne sont que la partie la plus spectaculaire d'un problème plus large : l'enregistrement perd sa valeur de preuve. Pendant longtemps, une vidéo d'une personne qui parle prouvait ce qu'elle avait dit ; cette évidence, essentielle au journalisme, à la justice et à la responsabilité politique, ne va plus de soi. Même si la plupart des gens ne voient jamais d'hypertrucage convaincant, savoir que la technique existe suffit à jeter le doute sur les enregistrements authentiques. C'est le « dividende du menteur » : la possibilité, pour un menteur, de faire passer une vraie preuve pour un faux. Des outils de détection sont développés, mais l'IA générative progresse plus vite qu'eux. Certains chercheurs pensent donc que la solution est moins technique qu'institutionnelle : des organismes de vérification de confiance, des normes de traçabilité pour les vidéos et des lois contre la fraude par contenus synthétiques.",
+      "questions": [
+        {
+          "q": "Quelle évidence les hypertrucages remettent-ils en cause ?",
+          "options": [
+            "Que les vidéos sont accessibles à tous",
+            "Qu'un enregistrement prouvait ce qui s'était réellement passé",
+            "Qu'on distingue l'IA d'un humain",
+            "Que les journalistes jugent mieux les preuves"
+          ],
+          "answer": "Qu'un enregistrement prouvait ce qui s'était réellement passé"
+        },
+        {
+          "q": "Qu'est-ce que le « dividende du menteur » ?",
+          "options": [
+            "Le profit des plateformes",
+            "La possibilité de faire passer une vraie preuve pour un faux en invoquant les hypertrucages",
+            "L'avantage des politiciens qui mentent",
+            "Le plaisir de partager une fausse nouvelle"
+          ],
+          "answer": "La possibilité de faire passer une vraie preuve pour un faux en invoquant les hypertrucages"
+        },
+        {
+          "q": "Quelle solution proposent certains chercheurs ?",
+          "options": [
+            "Interdire l'IA générative",
+            "Renforcer les institutions de vérification plutôt que compter seulement sur la détection",
+            "Faire valider tout contenu par l'État",
+            "Un filigrane universel"
+          ],
+          "answer": "Renforcer les institutions de vérification plutôt que compter seulement sur la détection"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u23_01",
+      "unit": 23,
+      "level": 5,
+      "title": "Les points de bascule du climat",
+      "text": "On a longtemps vu le changement climatique comme une réponse graduelle et proportionnelle à l'augmentation des gaz à effet de serre. Cette vision est remise en cause par la découverte de dynamiques non linéaires et de possibles points de bascule. Un point de bascule est un seuil au-delà duquel une petite perturbation supplémentaire peut faire passer un système d'un état stable à un autre, de façon auto-entretenue. La grande circulation océanique de l'Atlantique, qui transporte l'eau chaude vers le nord et adoucit le climat de l'Europe de l'Ouest, risque de s'effondrer à cause de l'eau douce venue de la fonte des glaces. L'Amazonie, le pergélisol de Sibérie et du Canada, les calottes du Groenland et de l'Antarctique de l'Ouest et plusieurs récifs coralliens sont aussi des éléments de bascule possibles. L'inquiétude principale est qu'ils interagissent en cascade : la chute de l'un pourrait entraîner les autres, comme des dominos, vers un état beaucoup plus chaud. Une analyse de 2018 parlait d'une trajectoire de « Terre étuve », qui deviendrait impossible à arrêter une fois lancée. L'objectif de 1,5 à 2 degrés de l'Accord de Paris pourrait donc ne pas suffire.",
+      "questions": [
+        {
+          "q": "Comment voyait-on traditionnellement le changement climatique ?",
+          "options": [
+            "Comme une transformation brutale",
+            "Comme une réponse graduelle et proportionnelle aux gaz à effet de serre",
+            "Comme un cycle solaire",
+            "Comme un problème local"
+          ],
+          "answer": "Comme une réponse graduelle et proportionnelle aux gaz à effet de serre"
+        },
+        {
+          "q": "Quelle est l'inquiétude principale concernant les éléments de bascule ?",
+          "options": [
+            "Ils rendent la science trop complexe",
+            "Ils pourraient interagir en cascade, comme des dominos, vers un état beaucoup plus chaud",
+            "Ils empêchent de calculer le budget carbone",
+            "Ils provoqueraient un refroidissement"
+          ],
+          "answer": "Ils pourraient interagir en cascade, comme des dominos, vers un état beaucoup plus chaud"
+        },
+        {
+          "q": "Que suggère l'analyse de la « Terre étuve » ?",
+          "options": [
+            "L'objectif est atteignable d'ici 2030",
+            "La technologie résoudra tout",
+            "L'objectif de 1,5 à 2 degrés pourrait ne pas suffire",
+            "Il faut abandonner l'Accord de Paris"
+          ],
+          "answer": "L'objectif de 1,5 à 2 degrés pourrait ne pas suffire"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u23_02",
+      "unit": 23,
+      "level": 5,
+      "title": "Marchés du carbone et compensation",
+      "text": "Les économistes recommandent largement de donner un prix au carbone, par une taxe ou par un marché de quotas, parce que cela laisse le marché trouver les réductions d'émissions les moins coûteuses. La taxe carbone fixe un prix pour chaque tonne de CO2 émise : on a intérêt à réduire ses émissions chaque fois que cela coûte moins cher que la taxe. Le marché de quotas fixe un plafond global et distribue ou vend des permis échangeables : ceux qui réduisent facilement vendent leurs permis en trop à ceux pour qui c'est plus cher. En pratique, les prix du carbone sont souvent bien trop bas, et les industries puissantes ont obtenu exemptions et quotas gratuits. Le marché volontaire de la compensation, où l'on achète des crédits correspondant à des réductions faites ailleurs, est très critiqué. Des enquêtes ont montré qu'une grande partie des projets certifiés, surtout forestiers, ne produisent pas les réductions annoncées : on paie pour protéger des forêts qui n'étaient pas menacées ou pour un stockage de carbone temporaire. Pour les critiques, la compensation permet aux grands pollueurs d'acheter l'apparence de l'action climatique : c'est de l'écoblanchiment.",
+      "questions": [
+        {
+          "q": "Pourquoi les économistes recommandent-ils un prix du carbone ?",
+          "options": [
+            "Il rapporte de l'argent à l'État",
+            "Il laisse le marché trouver les réductions les moins coûteuses",
+            "C'est le seul moyen prouvé d'atteindre zéro émission",
+            "Il répartit les coûts équitablement"
+          ],
+          "answer": "Il laisse le marché trouver les réductions les moins coûteuses"
+        },
+        {
+          "q": "Qu'ont révélé les enquêtes sur la compensation volontaire ?",
+          "options": [
+            "Elle profite aux pays riches",
+            "Une grande partie des projets ne produisent pas les réductions annoncées",
+            "Elle est dominée par des fraudeurs",
+            "Elle a protégé la moitié des forêts tropicales"
+          ],
+          "answer": "Une grande partie des projets ne produisent pas les réductions annoncées"
+        },
+        {
+          "q": "Que reprochent les critiques au marché de la compensation ?",
+          "options": [
+            "Il faut l'abolir",
+            "Il permet aux grands pollueurs d'acheter l'apparence de l'action climatique : de l'écoblanchiment",
+            "Il devrait être réservé aux États",
+            "Il faut exclure les forêts"
+          ],
+          "answer": "Il permet aux grands pollueurs d'acheter l'apparence de l'action climatique : de l'écoblanchiment"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u23_03",
+      "unit": 23,
+      "level": 5,
+      "title": "La sixième extinction de masse",
+      "text": "Selon les scientifiques, la Terre vit une sixième extinction de masse : une perte rapide d'espèces causée par l'homme, comparable en ampleur, mais pas en vitesse, aux cinq grandes extinctions de l'histoire géologique. Les espèces disparaissent cent à mille fois plus vite que le rythme naturel, surtout à cause de la destruction des habitats, de l'agriculture intensive, de la pollution, des espèces invasives et, de plus en plus, du changement climatique. Contrairement aux cinq précédentes, dues à des événements géologiques ou astronomiques, celle-ci est le produit de l'activité humaine : elle pourrait donc, en principe, être freinée par des changements de comportements et de politiques. Protéger la biodiversité n'est pas seulement une question morale, c'est aussi une nécessité pratique. Les écosystèmes rendent d'immenses services : ils régulent le climat et l'eau, entretiennent la fertilité des sols, pollinisent les cultures, purifient l'air et l'eau et fournissent la matière première des médicaments. Mais ces services sont des biens publics, que le marché sous-évalue parce que personne ne peut en capter le bénéfice pour soi. C'est pourquoi la protection de la biodiversité ne peut pas être laissée au seul marché ni à la bonne volonté.",
+      "questions": [
+        {
+          "q": "Comment les scientifiques qualifient-ils la perte actuelle de biodiversité ?",
+          "options": [
+            "Une fluctuation passagère",
+            "Une sixième extinction de masse, comparable en ampleur aux cinq précédentes",
+            "Un phénomène régional",
+            "Un événement sans précédent dans l'histoire de la Terre"
+          ],
+          "answer": "Une sixième extinction de masse, comparable en ampleur aux cinq précédentes"
+        },
+        {
+          "q": "Qu'est-ce qui la distingue des cinq précédentes ?",
+          "options": [
+            "Elle est beaucoup plus courte",
+            "Elle est causée par l'homme et pourrait en principe être freinée",
+            "Elle touche surtout la mer",
+            "Elle n'a qu'une seule cause"
+          ],
+          "answer": "Elle est causée par l'homme et pourrait en principe être freinée"
+        },
+        {
+          "q": "Pourquoi ne peut-on pas la laisser au seul marché ?",
+          "options": [
+            "La protection coûte toujours plus qu'elle ne rapporte",
+            "Les services des écosystèmes sont des biens publics que le marché sous-évalue",
+            "Il faut une coopération internationale",
+            "Le droit international l'interdit"
+          ],
+          "answer": "Les services des écosystèmes sont des biens publics que le marché sous-évalue"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u24_01",
+      "unit": 24,
+      "level": 5,
+      "title": "La responsabilité de protéger",
+      "text": "La « responsabilité de protéger », adoptée par l'Assemblée générale des Nations unies au Sommet mondial de 2005, marque une évolution importante, bien que contestée, des fondements de l'ordre international. Auparavant, le principe westphalien de souveraineté dominait : chaque État a une autorité exclusive sur son territoire et les autres n'ont aucun droit d'intervenir dans ses affaires intérieures. La nouvelle doctrine affirme que la souveraineté comporte aussi des devoirs, en particulier celui de protéger la population contre le génocide, les crimes de guerre, le nettoyage ethnique et les crimes contre l'humanité. Si un État ne veut pas ou ne peut pas remplir ce devoir, la communauté internationale, par l'intermédiaire du Conseil de sécurité, a la responsabilité d'intervenir. La doctrine a été appliquée, avec plus ou moins de succès, en Libye en 2011, et invoquée à propos de la Syrie et des Rohingyas. Ses critiques lui reprochent d'être appliquée de façon sélective, au service des intérêts des grandes puissances. Elle se heurte aussi au droit de veto des membres permanents du Conseil de sécurité, qui peut bloquer toute action justement quand leurs intérêts sont en jeu.",
+      "questions": [
+        {
+          "q": "Quel principe traditionnel cette doctrine remet-elle en cause ?",
+          "options": [
+            "La sécurité collective",
+            "La souveraineté westphalienne, exclusive et sans ingérence",
+            "Le droit des peuples à disposer d'eux-mêmes",
+            "L'immunité diplomatique"
+          ],
+          "answer": "La souveraineté westphalienne, exclusive et sans ingérence"
+        },
+        {
+          "q": "Quand la communauté internationale doit-elle intervenir ?",
+          "options": [
+            "Quand un État viole un traité",
+            "Quand un État ne veut pas ou ne peut pas protéger sa population des crimes les plus graves",
+            "Quand un gouvernement n'est pas démocratique",
+            "Quand le Conseil de sécurité est unanime"
+          ],
+          "answer": "Quand un État ne veut pas ou ne peut pas protéger sa population des crimes les plus graves"
+        },
+        {
+          "q": "Quelle limite institutionnelle le texte signale-t-il ?",
+          "options": [
+            "L'absence d'armée de l'ONU",
+            "Le veto des membres permanents, qui peut bloquer l'action quand leurs intérêts sont en jeu",
+            "L'absence de définition des crimes",
+            "L'unanimité exigée à l'Assemblée"
+          ],
+          "answer": "Le veto des membres permanents, qui peut bloquer l'action quand leurs intérêts sont en jeu"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u24_02",
+      "unit": 24,
+      "level": 5,
+      "title": "La justice pénale internationale",
+      "text": "La création de la Cour pénale internationale en 2002 a couronné un siècle d'efforts pour juger de façon permanente les individus responsables des crimes les plus graves : génocide, crimes contre l'humanité, crimes de guerre et crime d'agression. La justice pénale internationale repose sur une idée : la responsabilité pénale individuelle est plus juste et plus dissuasive que la responsabilité collective des États. En poursuivant personnellement ceux qui ordonnent ou laissent commettre des crimes, elle veut mettre fin à l'impunité qui protégeait les puissants derrière leur fonction officielle. En pratique, la Cour rencontre de grandes difficultés. Sa compétence se limite aux crimes commis sur le territoire des États parties ou par leurs ressortissants, ce qui laisse en grande partie hors de sa portée les citoyens des grandes puissances, comme les États-Unis, la Chine et la Russie. Le Conseil de sécurité peut lui confier des affaires, mais le veto pèse là aussi. Des gouvernements africains l'accusent de viser surtout l'Afrique tout en évitant d'enquêter sur les acteurs occidentaux. Ces critiques montrent la tension entre l'ambition universelle du droit pénal international et les réalités du rapport de forces.",
+      "questions": [
+        {
+          "q": "Sur quelle idée repose la justice pénale internationale ?",
+          "options": [
+            "Les États doivent répondre des crimes de guerre",
+            "La responsabilité individuelle est plus juste et plus dissuasive que celle des États",
+            "Les tribunaux militaires sont plus légitimes",
+            "Seul le génocide compte"
+          ],
+          "answer": "La responsabilité individuelle est plus juste et plus dissuasive que celle des États"
+        },
+        {
+          "q": "Quelle est la principale limite de compétence de la Cour ?",
+          "options": [
+            "Elle ne juge que les affaires envoyées par les États",
+            "Elle se limite aux crimes commis sur le territoire des États parties ou par leurs ressortissants",
+            "Elle ne peut pas condamner à la prison",
+            "Elle attend toujours la justice nationale"
+          ],
+          "answer": "Elle se limite aux crimes commis sur le territoire des États parties ou par leurs ressortissants"
+        },
+        {
+          "q": "Que lui reprochent des gouvernements africains ?",
+          "options": [
+            "Sa lenteur",
+            "De viser surtout l'Afrique sans enquêter sur les acteurs occidentaux : un double standard",
+            "De juger les conflits internes",
+            "Ses statuts dépassés"
+          ],
+          "answer": "De viser surtout l'Afrique sans enquêter sur les acteurs occidentaux : un double standard"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u24_03",
+      "unit": 24,
+      "level": 5,
+      "title": "Rivalité des puissances et ordre mondial",
+      "text": "L'ordre international libéral, ce réseau d'institutions multilatérales, d'accords commerciaux, d'alliances et de normes créé sous direction américaine après la Seconde Guerre mondiale, subit une pression sans précédent. L'ascension de la Chine comme rivale des États-Unis, l'attitude révisionniste de la Russie aux marges de l'Europe et l'érosion de la démocratie libérale dans plusieurs démocraties anciennes créent une incertitude inconnue depuis la guerre froide. Ses défenseurs affirment que ses institutions (l'ONU, l'Organisation mondiale du commerce, le Traité de non-prolifération, le système des droits de l'homme) ont favorisé la plus longue paix entre grandes puissances de l'histoire moderne et une prospérité inédite. Ses critiques, réalistes ou postcoloniaux, y voient surtout un instrument de la puissance américaine qui reproduit les inégalités mondiales. L'expression « ordre fondé sur des règles » est particulièrement contestée : l'État qui l'invoque le plus serait aussi l'un des plus sélectifs dans son respect. Le monde multipolaire qui émerge comporte des risques, car il affaiblit les mécanismes qui gèrent le climat, la prolifération nucléaire ou les pandémies, mais aussi des chances : il ouvre la voie à des modèles plus pluralistes, peut-être plus légitimes et plus durables.",
+      "questions": [
+        {
+          "q": "Quelles évolutions mettent l'ordre libéral sous pression ?",
+          "options": [
+            "Le climat, le nucléaire et les inégalités",
+            "L'ascension de la Chine, le révisionnisme russe et l'érosion de la démocratie libérale",
+            "Le retrait américain, le terrorisme et la récession",
+            "Les armes, les réfugiés et le commerce"
+          ],
+          "answer": "L'ascension de la Chine, le révisionnisme russe et l'érosion de la démocratie libérale"
+        },
+        {
+          "q": "Que lui reprochent les critiques réalistes et postcoloniaux ?",
+          "options": [
+            "De ne pas avoir arrêté la Russie et la Chine",
+            "D'être un instrument de la puissance américaine qui reproduit les inégalités mondiales",
+            "D'être trop bureaucratique",
+            "De préférer l'économie aux droits de l'homme"
+          ],
+          "answer": "D'être un instrument de la puissance américaine qui reproduit les inégalités mondiales"
+        },
+        {
+          "q": "Quel risque et quelle chance présente le monde multipolaire ?",
+          "options": [
+            "La guerre nucléaire et l'innovation",
+            "L'affaiblissement de la gestion des problèmes communs et des modèles plus pluralistes",
+            "La démondialisation et l'intégration régionale",
+            "Le recul démocratique et plus de droits de l'homme"
+          ],
+          "answer": "L'affaiblissement de la gestion des problèmes communs et des modèles plus pluralistes"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u25_01",
+      "unit": 25,
+      "level": 6,
+      "title": "Le triangle rhétorique",
+      "text": "Le cadre d'Aristote, ethos, pathos et logos, les trois modes de persuasion, reste l'outil le plus durable de la rhétorique parce qu'il reconnaît une chose que des siècles de philosophie n'ont pas pu effacer : les êtres humains ne jugent pas les arguments sur leur seule valeur logique. Le logos, l'appel à la raison par les preuves et le raisonnement, est nécessaire mais insuffisant. Un syllogisme parfait présenté par un orateur dont on se méfie peut échouer, alors qu'un argument plus faible, porté avec l'émotion juste et une intégrité évidente, peut convaincre. Ce n'est pas un défaut que l'éducation corrigerait : c'est ainsi que l'on décide face à la complexité, au manque de temps et à l'information incomplète. L'ethos, la crédibilité de l'orateur, sert de raccourci : comme on ne peut pas tout vérifier soi-même, la confiance dans la source devient un critère raisonnable. Le pathos n'est pas de la manipulation mais une orientation : la colère, la peur, la fierté ou la compassion attirent l'attention sur ce qui est en jeu et rendent possible le jugement rationnel. Le bon rhétoricien sait que ces trois dimensions ne s'opposent pas : elles forment un seul acte de persuasion, où chacune renforce ou affaiblit les autres.",
+      "questions": [
+        {
+          "q": "Pourquoi le logos seul ne suffit-il pas ?",
+          "options": [
+            "Le public manque d'éducation",
+            "On décide face à la complexité et à l'information incomplète, et la crédibilité de la source est un critère raisonnable",
+            "L'émotion est toujours plus forte",
+            "La logique est invérifiable"
+          ],
+          "answer": "On décide face à la complexité et à l'information incomplète, et la crédibilité de la source est un critère raisonnable"
+        },
+        {
+          "q": "Comment le texte présente-t-il le pathos ?",
+          "options": [
+            "Une technique réservée aux orateurs honnêtes",
+            "Une orientation émotionnelle qui attire l'attention sur l'enjeu et rend possible le jugement",
+            "Le plus puissant des trois modes",
+            "Un substitut aux preuves"
+          ],
+          "answer": "Une orientation émotionnelle qui attire l'attention sur l'enjeu et rend possible le jugement"
+        },
+        {
+          "q": "Quelle est l'idée centrale sur les trois modes ?",
+          "options": [
+            "L'ethos est le plus important",
+            "Ils forment un seul acte de persuasion, chacun renforçant ou affaiblissant les autres",
+            "Le logos est la base, les autres des compléments",
+            "Leur importance varie selon les cultures"
+          ],
+          "answer": "Ils forment un seul acte de persuasion, chacun renforçant ou affaiblissant les autres"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u25_02",
+      "unit": 25,
+      "level": 6,
+      "title": "L'effet de cadrage et le langage politique",
+      "text": "L'effet de cadrage, le fait que la façon de présenter un choix ou un argument influence la manière dont on le juge, est l'un des résultats les plus importants des sciences du comportement pour comprendre le discours politique. L'expérience classique de Kahneman et Tversky a montré que les mêmes informations sur une mesure de santé publique produisaient des choix différents selon qu'elles étaient présentées en vies sauvées ou en vies perdues, ce qu'aucun modèle de décision purement rationnelle ne peut expliquer. En politique, le cadrage agit à chaque choix de mots. Appeler la même mesure « impôt sur la fortune », « pénalité sur la réussite » ou « contribution à l'investissement » n'est pas une simple question de vocabulaire : chaque mot active des associations différentes et oriente le jugement avant tout argument. De même, parler de l'immigration comme d'une « crise », d'un « défi », d'un « flux » ou d'une « chance » reflète et renforce des présupposés très différents. Les critiques de cette théorie notent que les publics avertis résistent au cadrage quand ils le repèrent. Mais cette capacité est inégalement répartie et dépend de ressources mentales qui manquent en situation de stress, de manque de temps ou de surcharge d'information.",
+      "questions": [
+        {
+          "q": "Qu'a montré l'expérience de Kahneman et Tversky ?",
+          "options": [
+            "On préfère toujours les gains",
+            "Les mêmes informations produisent des choix différents selon qu'on parle de vies sauvées ou perdues",
+            "L'émotion convainc mieux que les faits",
+            "Le cadrage est plus fort quand l'enjeu est grand"
+          ],
+          "answer": "Les mêmes informations produisent des choix différents selon qu'on parle de vies sauvées ou perdues"
+        },
+        {
+          "q": "Comment le texte illustre-t-il le cadrage par les mots ?",
+          "options": [
+            "Par les groupes de discussion des partis",
+            "Par les noms différents d'une même mesure, qui activent des associations avant tout argument",
+            "Le langage politique est plus sensible que le langage juridique",
+            "Les métaphores valent plus que les chiffres"
+          ],
+          "answer": "Par les noms différents d'une même mesure, qui activent des associations avant tout argument"
+        },
+        {
+          "q": "Quelle nuance le texte apporte-t-il sur la résistance au cadrage ?",
+          "options": [
+            "Les logiciens y résistent toujours",
+            "Elle est inégalement répartie et dépend de ressources mentales qui manquent sous la pression",
+            "Le cadrage n'agit que sur les ignorants",
+            "Elle augmente avec l'âge"
+          ],
+          "answer": "Elle est inégalement répartie et dépend de ressources mentales qui manquent sous la pression"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u25_03",
+      "unit": 25,
+      "level": 6,
+      "title": "Propagande et éthique de la rhétorique",
+      "text": "La frontière entre persuasion légitime et propagande est difficile à tracer avec précision, mais cela ne veut pas dire qu'elle n'existe pas. D'un côté, le propagandiste cache son intention, ne choisit que les preuves qui l'arrangent, manipule les émotions pour court-circuiter le jugement et exploite des faiblesses que le public refuserait s'il les voyait. De l'autre, l'orateur transparent présente ouvertement son argument, reconnaît les objections, fait appel aux émotions en proportion de l'enjeu réel et laisse le public juger par lui-même. La plupart des discours politiques se situent entre les deux. La vraie différence n'est pas entre raison et émotion, car la persuasion comme la propagande utilisent l'émotion, mais entre ce qui respecte et ce qui détruit l'autonomie de jugement du public. La propagande se définit non par ce qu'elle dit mais par sa manière de le dire : elle cherche à faire croire sans permettre d'examiner. Le problème est que la même technique, l'image émouvante, le récit personnel, la statistique bien choisie, peut servir l'une ou l'autre. L'éducation rhétorique, qui apprend à reconnaître et à produire ces techniques, est donc autant une compétence civique que linguistique.",
+      "questions": [
+        {
+          "q": "Quelle distinction le texte retient-il finalement ?",
+          "options": [
+            "La propagande n'utilise que l'émotion",
+            "La propagande cherche à faire croire sans permettre d'examiner, contre l'autonomie de jugement",
+            "La propagande ment, la persuasion dit vrai",
+            "La propagande vise les masses"
+          ],
+          "answer": "La propagande cherche à faire croire sans permettre d'examiner, contre l'autonomie de jugement"
+        },
+        {
+          "q": "Pourquoi ne pas définir la propagande par l'émotion ?",
+          "options": [
+            "L'émotion n'est un problème que pour les publics fragiles",
+            "La persuasion et la propagande utilisent toutes deux l'émotion ; tout dépend de la manière",
+            "L'émotion n'est pas plus efficace que la raison",
+            "Les lois ne parlent pas d'émotion"
+          ],
+          "answer": "La persuasion et la propagande utilisent toutes deux l'émotion ; tout dépend de la manière"
+        },
+        {
+          "q": "Quelle est la portée civique de l'éducation rhétorique ?",
+          "options": [
+            "Produire de meilleurs arguments",
+            "Apprendre à reconnaître et à produire ces techniques : une compétence civique autant que linguistique",
+            "Donner le vocabulaire des débats",
+            "Réduire les préjugés partisans"
+          ],
+          "answer": "Apprendre à reconnaître et à produire ces techniques : une compétence civique autant que linguistique"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u26_01",
+      "unit": 26,
+      "level": 6,
+      "title": "Le narrateur peu fiable",
+      "text": "La notion de narrateur peu fiable, introduite par Wayne Booth en 1961, est devenue l'un des concepts les plus féconds de la théorie du récit, car elle pose en miniature les questions de la connaissance, du témoignage et de la confiance. Le narrateur peu fiable est une voix dont on ne peut pas prendre le récit au pied de la lettre : soit il lui manque des informations, soit une incapacité psychologique ou morale déforme son récit, soit, cas le plus intéressant, il se ment à lui-même, et le lecteur attentif découvre un écart entre ce qu'il présente comme vrai et ce que suggèrent les indices du texte. La gouvernante du « Tour d'écrou » d'Henry James en est l'exemple le plus célèbre : le texte permet deux lectures incompatibles, les fantômes sont réels, ou la gouvernante projette ses désirs refoulés sur les enfants, sans jamais trancher ; c'est l'interprétation du lecteur qui devient l'objet du récit. Ce procédé est riche parce qu'il éclaire la façon dont nous construisons un savoir à partir d'un témoignage. Le bon lecteur doit comprendre l'histoire telle que le narrateur la raconte et, en même temps, reconstruire une autre version à partir des indices qu'il laisse échapper : une double lecture qui vaut aussi pour les témoignages de la vie réelle.",
+      "questions": [
+        {
+          "q": "Quelles sont les trois formes de narration peu fiable ?",
+          "options": [
+            "Le mensonge, l'erreur et l'omission",
+            "Le manque d'information, une incapacité psychologique ou morale, et le mensonge à soi-même",
+            "La première, la troisième personne et l'omniscience",
+            "La manipulation, l'oubli et l'idéologie"
+          ],
+          "answer": "Le manque d'information, une incapacité psychologique ou morale, et le mensonge à soi-même"
+        },
+        {
+          "q": "Qu'a de remarquable « Le Tour d'écrou » ?",
+          "options": [
+            "La gouvernante reconnaît qu'elle se trompe",
+            "Le texte permet deux lectures incompatibles sans trancher, et l'interprétation du lecteur devient l'objet du récit",
+            "James a donné une autre lecture dans sa préface",
+            "Les critiques ne l'ont compris que bien plus tard"
+          ],
+          "answer": "Le texte permet deux lectures incompatibles sans trancher, et l'interprétation du lecteur devient l'objet du récit"
+        },
+        {
+          "q": "Quelle portée générale a ce procédé ?",
+          "options": [
+            "La fiction dit mieux la vérité que les faits",
+            "Sa double lecture est un modèle d'attention critique envers les témoignages de la vie réelle",
+            "Il permet d'éviter le jugement de l'auteur",
+            "La première personne est plus raffinée"
+          ],
+          "answer": "Sa double lecture est un modèle d'attention critique envers les témoignages de la vie réelle"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u26_02",
+      "unit": 26,
+      "level": 6,
+      "title": "Le modernisme et la fin du récit sûr de lui",
+      "text": "Les expériences formelles du modernisme littéraire, flux de conscience, chronologie éclatée, points de vue multiples et peu fiables, personnages et intrigues qui se défont, ne sont pas de simples provocations esthétiques. Elles répondent à une expérience historique : l'effondrement de la vision cohérente du monde qui fondait la confiance du XIXe siècle dans le progrès, la raison et la connaissance de soi. La Première Guerre mondiale a montré que les grands récits du progrès n'étaient pas seulement trop optimistes, mais faux, car ils cachaient la violence qui rendait ce « progrès » possible. La réponse moderniste n'a pas été le désespoir mais l'invention : si le narrateur omniscient et la chronologie linéaire du roman traditionnel reproduisaient la fausse cohérence d'une idéologie qui venait de détruire une génération, il fallait de nouvelles formes pour dire l'expérience telle qu'on la vit : discontinue, multiple, incapable de tout rassembler. Le flux de conscience, chez Woolf, Joyce ou Faulkner, et la mémoire involontaire chez Proust, cherchent à rendre la texture réelle de la conscience, ses associations plutôt que sa logique, ses couches de perception et de souvenir. Ces textes ne sont pas difficiles pour défier le lecteur : la difficulté est nécessaire, car elle fait éprouver la complexité qu'elle décrit.",
+      "questions": [
+        {
+          "q": "Comment le texte explique-t-il les expériences modernistes ?",
+          "options": [
+            "Par l'avant-garde européenne",
+            "Comme une réponse à la Première Guerre mondiale, qui a brisé les récits du progrès",
+            "Comme une révolte contre la morale",
+            "Par les progrès de l'imprimerie"
+          ],
+          "answer": "Comme une réponse à la Première Guerre mondiale, qui a brisé les récits du progrès"
+        },
+        {
+          "q": "Que reproche le texte aux conventions du roman traditionnel ?",
+          "options": [
+            "Leur narrateur omniscient et leur chronologie linéaire reproduisaient la fausse cohérence d'une idéologie détruite par la guerre",
+            "Leur réalisme ignorait la psychologie",
+            "L'intrigue empêchait les idées",
+            "Elles étaient épuisées"
+          ],
+          "answer": "Leur narrateur omniscient et leur chronologie linéaire reproduisaient la fausse cohérence d'une idéologie détruite par la guerre"
+        },
+        {
+          "q": "Comment le texte défend-il la difficulté des textes modernistes ?",
+          "options": [
+            "On s'y habitue",
+            "La difficulté est nécessaire, car elle fait éprouver la complexité qu'elle décrit",
+            "Les romans anciens semblaient aussi difficiles",
+            "La difficulté respecte le lecteur"
+          ],
+          "answer": "La difficulté est nécessaire, car elle fait éprouver la complexité qu'elle décrit"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u26_03",
+      "unit": 26,
+      "level": 6,
+      "title": "Le canon littéraire et l'inclusion",
+      "text": "Savoir quelles œuvres méritent d'entrer dans le canon, celles qu'on enseigne à l'université, qu'on inscrit au programme et qu'on considère comme le patrimoine culturel, n'est pas une question purement esthétique qu'on réglerait par des critères intemporels d'excellence. Le canon a toujours dépendu de l'identité de ceux qui avaient le pouvoir de le construire et de le transmettre : jusqu'à la fin du XXe siècle, la plupart des œuvres canoniques étaient écrites par des hommes blancs et européens, ce qui reflétait la composition et les idées des institutions plutôt qu'un jugement universel sur la qualité. Les débats sur le canon dans les universités américaines des années 1980 et 1990 ont été présentés comme un choix entre les « grands livres » et la « politique des identités ». Ce cadrage n'était pas neutre : il laissait entendre que le canon existant reposait sur des critères purement littéraires et que ses adversaires introduisaient pour la première fois des considérations extérieures. En réalité, comme l'ont montré plusieurs critiques, le statut canonique résulte toujours de processus institutionnels de sélection et de transmission où les rapports de pouvoir sont présents. Les jugements esthétiques comptent, mais ils se font dans des contextes sociaux qui façonnent à la fois les critères et les textes disponibles.",
+      "questions": [
+        {
+          "q": "Qu'avait de trompeur le cadrage des débats sur le canon ?",
+          "options": [
+            "Il ne parlait que de race et de genre",
+            "Opposer « grands livres » et « politique des identités » laissait croire que le canon reposait sur des critères purement esthétiques",
+            "Les débats étaient menés par des non-spécialistes",
+            "On parlait des listes et pas de l'édition"
+          ],
+          "answer": "Opposer « grands livres » et « politique des identités » laissait croire que le canon reposait sur des critères purement esthétiques"
+        },
+        {
+          "q": "Quelle est la position du texte sur le jugement esthétique ?",
+          "options": [
+            "Il est subjectif et sans valeur",
+            "Il compte, mais se fait dans des contextes sociaux qui façonnent les critères et les textes disponibles",
+            "Il doit être le seul critère",
+            "Il faut le combiner avec l'influence historique"
+          ],
+          "answer": "Il compte, mais se fait dans des contextes sociaux qui façonnent les critères et les textes disponibles"
+        },
+        {
+          "q": "Quel fait historique appuie la thèse du texte ?",
+          "options": [
+            "Le canon a changé à l'époque romantique",
+            "Jusqu'à la fin du XXe siècle, la plupart des œuvres canoniques étaient d'hommes blancs et européens",
+            "Les succès commerciaux sont absents du canon",
+            "Chaque pays a son propre canon"
+          ],
+          "answer": "Jusqu'à la fin du XXe siècle, la plupart des œuvres canoniques étaient d'hommes blancs et européens"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u27_01",
+      "unit": 27,
+      "level": 6,
+      "title": "La satire, le pouvoir et les limites du rire",
+      "text": "La satire occupe une place paradoxale dans la culture démocratique : on la célèbre parce qu'elle dit la vérité au pouvoir, mais on lui reproche, non sans raison, de réduire la politique à un divertissement qui fait rire sans pousser à agir. La tradition va d'Aristophane à Swift, Voltaire et Molière, jusqu'aux humoristes de télévision et aux dessinateurs de presse d'aujourd'hui : tous utilisent l'ironie, l'exagération et la parodie pour montrer l'écart entre l'image officielle et la réalité. La force de la satire vient de plusieurs sources. Elle dégonfle la prétention des puissants en les rendant ridicules plutôt que simplement en tort : le rire refuse à la cible la dignité d'une discussion sérieuse. Elle touche un public que le commentaire sérieux n'atteint pas : celui qui zappe un documentaire regardera et partagera un sketch qui dit la même chose. Et l'exagération rend visible ce qu'une description directe laisserait dans l'ombre. Mais ses limites sont aussi réelles. Les études montrent que la satire politique augmente le cynisme envers la politique sans augmenter la participation : le citoyen qui rit de l'absurdité des dirigeants n'en vote pas davantage, et parfois moins.",
+      "questions": [
+        {
+          "q": "Quel paradoxe le texte relève-t-il ?",
+          "options": [
+            "Elle marche mieux dans les dictatures",
+            "On la célèbre pour dire la vérité au pouvoir, mais elle fait rire sans pousser à agir",
+            "Elle dépend de la presse libre et la menace",
+            "Ses auteurs sont des privilégiés"
+          ],
+          "answer": "On la célèbre pour dire la vérité au pouvoir, mais elle fait rire sans pousser à agir"
+        },
+        {
+          "q": "Pourquoi le rire est-il parfois plus efficace que l'argument ?",
+          "options": [
+            "Il circule plus vite sur les réseaux",
+            "Il refuse à la cible la dignité d'une discussion sérieuse et la rend ridicule",
+            "Le cerveau retient mieux l'humour",
+            "Le public accepte mieux la critique quand il s'amuse"
+          ],
+          "answer": "Il refuse à la cible la dignité d'une discussion sérieuse et la rend ridicule"
+        },
+        {
+          "q": "Que montrent les études sur ses effets ?",
+          "options": [
+            "Les amateurs de satire sont mieux informés",
+            "Elle augmente le cynisme sans augmenter la participation politique",
+            "La satire écrite est plus efficace",
+            "Elle ne touche que les jeunes déjà engagés"
+          ],
+          "answer": "Elle augmente le cynisme sans augmenter la participation politique"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u27_02",
+      "unit": 27,
+      "level": 6,
+      "title": "Les trois ironies",
+      "text": "Le mot « ironie » est l'un des plus chargés du vocabulaire critique français. Il recouvre au moins trois phénomènes qui partagent une même structure, un écart entre l'apparence et la réalité, ou entre ce qui est dit et ce qui est voulu dire, mais qui diffèrent par la manière dont cet écart se forme. L'ironie verbale est le fait d'un locuteur qui veut dire autre chose, souvent le contraire, de ce qu'il dit : qualifier une présentation catastrophique d'« absolument passionnante », c'est exprimer du mépris sous l'apparence d'un éloge. L'ironie de situation est un écart entre l'attente et le résultat, inscrit dans les événements et non dans le langage : la caserne de pompiers qui brûle, le conseiller conjugal dont le couple éclate. Personne ne la veut ; elle naît du choc entre ce qu'on attendait et ce qui arrive. L'ironie dramatique est propre au récit : le public sait une chose que le personnage ignore, ce qui produit soit le suspense tragique, quand le personnage court sans le savoir à sa perte, soit le comique, quand il agit sur de fausses hypothèses. Dans tous les cas, l'ironie suppose de percevoir deux niveaux de sens à la fois. C'est pourquoi elle exige un public capable de les tenir ensemble, ce qui la rend dépendante de la culture et du contexte.",
+      "questions": [
+        {
+          "q": "Quelle structure commune ont les trois ironies ?",
+          "options": [
+            "L'exagération critique",
+            "Un écart entre l'apparence et la réalité, ou entre ce qui est dit et ce qui est voulu dire",
+            "Un ton contraire au contenu",
+            "La conscience que le public rira"
+          ],
+          "answer": "Un écart entre l'apparence et la réalité, ou entre ce qui est dit et ce qui est voulu dire"
+        },
+        {
+          "q": "En quoi l'ironie de situation diffère-t-elle de l'ironie verbale ?",
+          "options": [
+            "Elle est inscrite dans les événements et personne ne la veut, alors que l'ironie verbale est voulue",
+            "Elle n'existe qu'en littérature",
+            "Elle n'existe que dans le registre familier",
+            "Elle n'a pas besoin de public"
+          ],
+          "answer": "Elle est inscrite dans les événements et personne ne la veut, alors que l'ironie verbale est voulue"
+        },
+        {
+          "q": "Pourquoi l'ironie dépend-elle de la culture ?",
+          "options": [
+            "Elle demande un vocabulaire spécial",
+            "Elle exige un public capable de tenir deux niveaux de sens à la fois",
+            "Elle repose sur des références historiques",
+            "Elle suppose une distance sociale"
+          ],
+          "answer": "Elle exige un public capable de tenir deux niveaux de sens à la fois"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u27_03",
+      "unit": 27,
+      "level": 6,
+      "title": "L'humour, le tabou et la sociologie du rire",
+      "text": "La sociologie de l'humour montre que la limite entre le drôle et le blessant ne tient pas à la blague elle-même : c'est une négociation sociale qui dépend de l'identité de celui qui parle et de ceux qui écoutent, du contexte, de l'intention et du fait que l'humour conteste ou renforce les rapports de pouvoir. La théorie de la supériorité, formulée par Hobbes, voit dans le rire la soudaine fierté de se sentir supérieur à la faiblesse d'autrui. Elle explique beaucoup de choses, mais pas pourquoi nous rions de nous-mêmes, de l'absurde ou de situations qui nous rabaissent. La théorie de la libération, associée à Freud, situe l'énergie du rire dans la décharge d'une tension liée aux tabous : la blague offre un canal autorisé à des pulsions que les normes interdisent. La théorie de l'incongruité, la plus admise aujourd'hui, dit que l'humour naît de la surprise devant une combinaison inattendue, puis de la découverte que cette combinaison a un sens : ce « déclic » produit l'amusement. Chaque théorie saisit une part de vérité, et la meilleure explication d'une blague puise souvent dans les trois. Une chose est sûre : l'humour n'est jamais innocent. Qui rit, de quoi et aux dépens de qui sont des faits sociaux qui ont une portée morale.",
+      "questions": [
+        {
+          "q": "Pourquoi la limite entre drôle et blessant ne tient-elle pas à la blague ?",
+          "options": [
+            "Seule l'intention méchante blesse",
+            "C'est une négociation sociale qui dépend des personnes, du contexte, de l'intention et du pouvoir",
+            "L'humour est subjectif",
+            "Les humoristes ont d'autres règles"
+          ],
+          "answer": "C'est une négociation sociale qui dépend des personnes, du contexte, de l'intention et du pouvoir"
+        },
+        {
+          "q": "Quelle limite a la théorie de Hobbes ?",
+          "options": [
+            "Elle prévoit trop de rire",
+            "Elle n'explique pas pourquoi nous rions de nous-mêmes, de l'absurde ou de ce qui nous rabaisse",
+            "Elle est antérieure à la psychologie",
+            "Elle ne vaut que dans la compétition"
+          ],
+          "answer": "Elle n'explique pas pourquoi nous rions de nous-mêmes, de l'absurde ou de ce qui nous rabaisse"
+        },
+        {
+          "q": "Que décrit la théorie de l'incongruité ?",
+          "options": [
+            "Des éléments familiers dans un cadre nouveau",
+            "La surprise d'une combinaison inattendue, puis la découverte qu'elle a un sens : le déclic de l'amusement",
+            "Une erreur d'attente corrigée",
+            "Le choix de l'interprétation la plus surprenante"
+          ],
+          "answer": "La surprise d'une combinaison inattendue, puis la découverte qu'elle a un sens : le déclic de l'amusement"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u28_01",
+      "unit": 28,
+      "level": 6,
+      "title": "La langue du droit",
+      "text": "La langue juridique est l'un des registres spécialisés les plus étudiés et les plus lourds de conséquences. Ses traits typiques, phrases longues aux propositions imbriquées, termes définis, tournures passives qui effacent l'agent, formules anciennes conservées pour leur précision et listes complètes d'exceptions, ne sont pas de simples habitudes de métier : ils ont une fonction. Chaque clause ajoutée à un contrat tente de fermer une faille qu'on pourrait exploiter ; chaque terme défini empêche le sens courant d'un mot de créer une ambiguïté. Pourtant, l'idéal de précision totale se contredit lui-même : la langue n'est pas assez fine pour prévoir toutes les situations futures, et vouloir énumérer toutes les exceptions crée de nouvelles failles aux marges de l'énumération. Les textes juridiques doivent donc toujours être interprétés, par les juges, les praticiens et les parties, et une plus grande précision ne supprime pas l'interprétation : elle la déplace à un niveau plus abstrait. C'est pourquoi l'interprétation des lois est si disputée : savoir si le juge découvre ou crée le droit, ou s'il faut privilégier l'intention du législateur ou la lettre du texte, revient finalement à débattre des limites du langage lui-même.",
+      "questions": [
+        {
+          "q": "Comment le texte explique-t-il les traits de la rédaction juridique ?",
+          "options": [
+            "Par la tradition et l'inertie",
+            "Par leur fonction : fermer les failles et empêcher l'ambiguïté du sens courant",
+            "Par la volonté d'exclure les non-juristes",
+            "Par la jurisprudence ancienne"
+          ],
+          "answer": "Par leur fonction : fermer les failles et empêcher l'ambiguïté du sens courant"
+        },
+        {
+          "q": "Pourquoi l'idéal de précision totale se contredit-il ?",
+          "options": [
+            "Plus un texte est précis, plus on le conteste",
+            "Vouloir énumérer toutes les exceptions crée de nouvelles failles aux marges",
+            "Le citoyen ne le comprend pas",
+            "Les documents deviennent trop longs"
+          ],
+          "answer": "Vouloir énumérer toutes les exceptions crée de nouvelles failles aux marges"
+        },
+        {
+          "q": "Que dit le texte de l'interprétation des lois ?",
+          "options": [
+            "Elle vient des ambiguïtés voulues par le législateur",
+            "La précision ne la supprime pas, elle la déplace : c'est un débat sur les limites du langage",
+            "Le juge doit s'en tenir à la lettre",
+            "L'histoire peut régler ces débats"
+          ],
+          "answer": "La précision ne la supprime pas, elle la déplace : c'est un débat sur les limites du langage"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u28_02",
+      "unit": 28,
+      "level": 6,
+      "title": "L'écriture universitaire",
+      "text": "L'écriture universitaire a une fonction particulière : elle ne se contente pas de transmettre un savoir, elle montre publiquement, à une communauté de pairs, comment ce savoir a été produit, validé et nuancé. Ses conventions, la revue de la littérature qui situe la contribution, la partie méthodologique qui rend les procédés transparents et reproductibles, l'affirmation prudente qui reflète le degré de certitude des données, la reconnaissance des limites, ne sont pas des exigences arbitraires des éditeurs : elles traduisent les normes de la communauté savante. La voix passive dans l'écriture scientifique (« les échantillons ont été analysés ») n'est pas une fuite : elle exprime l'idée que le résultat aurait été le même quel que soit l'auteur de l'analyse ; la grammaire efface l'agent particulier. De même, les précautions de langage (« les données suggèrent », « les résultats sont compatibles avec ») ne sont pas de la timidité mais de l'exactitude : elles indiquent le degré de certitude que permettent les données et distinguent le chercheur honnête du polémiste. Maîtriser ce registre, ce n'est donc pas seulement apprendre un style, c'est faire siennes les valeurs d'une communauté : sur la preuve, l'incertitude, la dette envers les autres et le caractère collectif du savoir.",
+      "questions": [
+        {
+          "q": "Quelle fonction distingue l'écriture universitaire ?",
+          "options": [
+            "Son vocabulaire technique",
+            "Elle montre publiquement comment le savoir est produit, validé et nuancé",
+            "L'évaluation par les pairs",
+            "Le mélange de recherche et de littérature"
+          ],
+          "answer": "Elle montre publiquement comment le savoir est produit, validé et nuancé"
+        },
+        {
+          "q": "Comment le texte interprète-t-il la voix passive scientifique ?",
+          "options": [
+            "Une habitude sans fonction",
+            "L'idée que le résultat serait le même quel que soit l'auteur de l'analyse",
+            "Un moyen d'éviter la responsabilité",
+            "Une distance professionnelle"
+          ],
+          "answer": "L'idée que le résultat serait le même quel que soit l'auteur de l'analyse"
+        },
+        {
+          "q": "Que demande la maîtrise du registre universitaire ?",
+          "options": [
+            "Connaître les normes de citation",
+            "Faire siennes les valeurs d'une communauté sur la preuve, l'incertitude et le savoir collectif",
+            "Satisfaire les éditeurs",
+            "Vulgariser pour le grand public"
+          ],
+          "answer": "Faire siennes les valeurs d'une communauté sur la preuve, l'incertitude et le savoir collectif"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u28_03",
+      "unit": 28,
+      "level": 6,
+      "title": "La langue diplomatique",
+      "text": "La langue diplomatique a des qualités qui, vues de l'extérieur, semblent des défauts : détours, ambiguïté, formules toutes faites, refus soigneux de dire les choses clairement. Ce sont en réalité des adaptations à un milieu où la clarté peut être aussi dangereuse que le mensonge. Le diplomate gère des relations durables entre États aux intérêts parfois incompatibles ; chaque déclaration crée un précédent qu'on citera plus tard, et une concession facile en privé devient trop coûteuse une fois rendue publique. L'ambiguïté stratégique permet de montrer de la souplesse à l'autre partie sans paraître céder devant une opinion intérieure qui attend de la fermeté. La formule « les deux parties sont convenues de poursuivre le dialogue » ne décrit pas un accord mais son absence ; sa valeur est de présenter l'absence d'accord comme un progrès et d'offrir à chacun une sortie honorable. De même, dans un communiqué, « a pris note », « est convenu » et « approuve » marquent des degrés d'engagement précis que les spécialistes lisent bien et que le grand public ne voit pas. Ce registre crée un espace de négociation, où l'on explore des positions sans s'engager, et ménage la face de chacun, car les parties devront continuer à traiter ensemble quoi qu'il arrive.",
+      "questions": [
+        {
+          "q": "Pourquoi les « défauts » de la langue diplomatique sont-ils utiles ?",
+          "options": [
+            "Elle s'adresse surtout à l'opinion intérieure",
+            "Ce sont des adaptations à un milieu où la clarté est dangereuse, où tout crée un précédent et où la relation doit durer",
+            "La formation les cultive comme marque de prestige",
+            "Le droit international l'exige"
+          ],
+          "answer": "Ce sont des adaptations à un milieu où la clarté est dangereuse, où tout crée un précédent et où la relation doit durer"
+        },
+        {
+          "q": "Que fait vraiment la formule « les deux parties sont convenues de poursuivre le dialogue » ?",
+          "options": [
+            "Elle confirme un engagement commun",
+            "Elle présente l'absence d'accord comme un progrès et offre une sortie honorable",
+            "Elle rassure l'opinion",
+            "Elle crée une obligation juridique"
+          ],
+          "answer": "Elle présente l'absence d'accord comme un progrès et offre une sortie honorable"
+        },
+        {
+          "q": "Quelle fonction sociale a ce registre ?",
+          "options": [
+            "Éviter les fuites dans la presse",
+            "Créer un espace pour explorer des positions sans s'engager et ménager la face de chacun",
+            "Fixer les procédures",
+            "Garantir la précision juridique"
+          ],
+          "answer": "Créer un espace pour explorer des positions sans s'engager et ménager la face de chacun"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u29_01",
+      "unit": 29,
+      "level": 6,
+      "title": "La métaphore comme pensée",
+      "text": "La parution des « Métaphores dans la vie quotidienne » de Lakoff et Johnson, en 1980, a changé la linguistique en montrant que la métaphore n'est pas un ornement de la littérature, mais le mécanisme de base qui structure les concepts abstraits. Selon la vision classique, la métaphore est une figure de style qui décrit une chose par une autre : un écart facultatif par rapport au sens propre, qu'on peut paraphraser et qui appartient à la poésie. Lakoff et Johnson ont montré que c'est faux : la pensée ordinaire est pleine de métaphores qui ne sont ni facultatives, ni entièrement paraphrasables, ni choisies consciemment. Nous ne parlons pas seulement de la discussion comme d'une guerre (« j'ai défendu ma position », « ses arguments étaient indéfendables », « il a attaqué tous mes points faibles ») : nous la pensons ainsi, et cela détermine ce que nous remarquons et les coups qui nous semblent possibles. Il en va de même pour le temps (« le temps, c'est de l'argent ») ou les idées (« je n'arrive pas à digérer tout ça », « laisse-moi ruminer »). Changer la métaphore change ce qu'on peut penser : parler d'« invasion » pour l'immigration active un cadre militaire de menace et de défense, alors que parler de « flux » active un cadre de gestion plutôt que d'affrontement.",
+      "questions": [
+        {
+          "q": "Quelle vision classique Lakoff et Johnson ont-ils contestée ?",
+          "options": [
+            "La métaphore est universelle",
+            "La métaphore est un ornement facultatif, propre à la poésie",
+            "Elle repose sur l'analogie",
+            "Elle sert à dire les émotions"
+          ],
+          "answer": "La métaphore est un ornement facultatif, propre à la poésie"
+        },
+        {
+          "q": "Que montre l'exemple « la discussion, c'est la guerre » ?",
+          "options": [
+            "Le français est une langue agressive",
+            "La métaphore structure notre façon de penser la discussion : ce que nous remarquons et les coups possibles",
+            "Les métaphores se voient mieux en série",
+            "Parler de bataille aggrave les conflits"
+          ],
+          "answer": "La métaphore structure notre façon de penser la discussion : ce que nous remarquons et les coups possibles"
+        },
+        {
+          "q": "Comment le texte illustre-t-il l'enjeu politique des métaphores ?",
+          "options": [
+            "Les politiciens en utilisent plus",
+            "« Invasion » et « flux » pour l'immigration activent des cadres différents aux conséquences différentes",
+            "Elles sont plus fortes à l'oral",
+            "La même métaphore sert des positions opposées"
+          ],
+          "answer": "« Invasion » et « flux » pour l'immigration activent des cadres différents aux conséquences différentes"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u29_02",
+      "unit": 29,
+      "level": 6,
+      "title": "Collocations, expressions figées et limites de la composition",
+      "text": "Le principe de compositionnalité, l'idée que le sens d'une expression complexe découle du sens de ses parties et des règles qui les combinent, fonde la linguistique formelle. Mais pour apprendre et utiliser une langue, il est assez trompeur. Une très grande partie de la parole réelle ne se compose pas de phrases nouvelles construites selon des règles, mais d'unités toutes faites, collocations, expressions figées, locutions verbales, connecteurs, que l'on mémorise et retrouve d'un bloc. Conséquence pour l'enseignement : on ne peut pas se limiter aux mots isolés et aux règles. L'apprenant qui connaît « faire » et « attention » ne saura pas forcément dire « faire attention », car « faire » se combine avec certains noms qu'on ne peut pas deviner à partir de son sens général. De même, connaître « casser » et « pipe » ne permet pas de comprendre « casser sa pipe » (mourir) : le sens figé est stocké comme une entrée à part. La linguistique de corpus, qui analyse de grandes bases de textes réels, a mesuré l'ampleur du phénomène : une part importante, peut-être la majorité, des textes est faite de combinaisons récurrentes. L'avantage du locuteur natif tient donc moins à la grammaire qu'à l'étendue et à la disponibilité de son stock de blocs mémorisés.",
+      "questions": [
+        {
+          "q": "Qu'a de trompeur la compositionnalité pour l'apprentissage ?",
+          "options": [
+            "Elle ignore le contexte",
+            "Une grande partie de la parole réelle est faite d'unités toutes faites mémorisées d'un bloc",
+            "Les règles sont trop complexes",
+            "Elle ne vaut qu'à l'écrit"
+          ],
+          "answer": "Une grande partie de la parole réelle est faite d'unités toutes faites mémorisées d'un bloc"
+        },
+        {
+          "q": "Que montre l'exemple « faire attention » ?",
+          "options": [
+            "Les locutions ont une autre grammaire",
+            "Connaître le sens des mots ne suffit pas sans connaître leurs combinaisons habituelles",
+            "Les collocations comptent plus que la grammaire",
+            "Les expressions figées sont imprécises"
+          ],
+          "answer": "Connaître le sens des mots ne suffit pas sans connaître leurs combinaisons habituelles"
+        },
+        {
+          "q": "Que montre la linguistique de corpus, et qu'en conclut le texte ?",
+          "options": [
+            "Les expressions figées sont plus fréquentes à l'oral",
+            "Une grande part des textes est faite de combinaisons récurrentes : l'avantage du natif est son stock de blocs mémorisés",
+            "Les collocations sont l'erreur la plus fréquente",
+            "Le registre soutenu a moins d'expressions figées"
+          ],
+          "answer": "Une grande part des textes est faite de combinaisons récurrentes : l'avantage du natif est son stock de blocs mémorisés"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u29_03",
+      "unit": 29,
+      "level": 6,
+      "title": "Connotation, registre et choix des mots",
+      "text": "La distinction entre dénotation et connotation est l'une des plus utiles pour comprendre comment la langue façonne la pensée, et pourtant l'enseignement la sous-estime : il traite souvent les quasi-synonymes comme interchangeables dès que leur sens de base est connu. Des mots de même dénotation peuvent avoir des connotations très différentes : les significations sociales, affectives et évaluatives que l'usage dépose sur eux. Ces connotations ne sont pas des accidents : elles portent les jugements de valeur, les hiérarchies et les idéologies des communautés qui parlent la langue, et chaque emploi du mot les renforce. Appeler la même personne « résistant » ou « terroriste » n'est pas une question de faits : c'est un choix politique qui contient déjà un jugement sur la légitimité de ses actes et qui oriente toute l'évaluation qui suit. De même, dire « clandestin », « sans-papiers » ou « demandeur d'asile » pour la même personne active des cadres différents, pénal, administratif ou humanitaire, qui préparent l'auditeur à des réponses politiques différentes. L'utilisateur avancé doit donc acquérir une véritable culture des connotations : reconnaître la charge évaluative des mots et faire des choix délibérés, et non involontaires, sur les idées que porte chaque mot.",
+      "questions": [
+        {
+          "q": "Que dit le texte de l'importance pratique de cette distinction ?",
+          "options": [
+            "La connotation porte l'émotion, la dénotation les faits",
+            "Les quasi-synonymes ne sont pas interchangeables, car leurs connotations portent des jugements de valeur",
+            "La connotation est plus difficile à apprendre",
+            "Elle ne compte qu'en littérature"
+          ],
+          "answer": "Les quasi-synonymes ne sont pas interchangeables, car leurs connotations portent des jugements de valeur"
+        },
+        {
+          "q": "À quoi sert l'exemple « résistant / terroriste » ?",
+          "options": [
+            "Décrire un acte de façon neutre",
+            "Montrer que choisir l'un ou l'autre est un choix politique qui juge déjà la légitimité des actes",
+            "Exiger un vocabulaire juridique",
+            "Montrer que les connotations changent"
+          ],
+          "answer": "Montrer que choisir l'un ou l'autre est un choix politique qui juge déjà la légitimité des actes"
+        },
+        {
+          "q": "Qu'entend le texte par « culture des connotations » ?",
+          "options": [
+            "Utiliser les connotations en littérature",
+            "Reconnaître la charge évaluative des mots et choisir délibérément les idées qu'ils portent",
+            "Maîtriser tous les registres",
+            "Préférer les mots positifs"
+          ],
+          "answer": "Reconnaître la charge évaluative des mots et choisir délibérément les idées qu'ils portent"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u30_01",
+      "unit": 30,
+      "level": 6,
+      "title": "La médiation et l'éthique de la traduction",
+      "text": "La traduction, forme la plus visible de médiation linguistique, concentre les dilemmes de toute communication médiatisée. Le traducteur doit concilier deux devoirs : la fidélité au texte source, à son sens, à son ton, à son contexte culturel et à sa forme ; et l'accessibilité pour le lecteur de la langue cible, dont les ressources, les références et les habitudes de lecture peuvent être très différentes. Ces devoirs sont en principe inconciliables : une traduction très fidèle restera étrangère au lecteur ; une traduction très accessible « naturalisera » le texte et donc le déformera. La traduction naturalisante rend familier l'étranger ; la traduction étrangéisante lui garde son étrangeté. Aucune n'est neutre : chacune décide quelle culture impose ses normes et quel public voit ses attentes satisfaites. Ce dilemme n'est pas propre aux traducteurs : celui qui explique un document technique à des non-spécialistes, le médiateur qui transmet la position d'une partie à une autre culture, le dirigeant qui reformule une décision pour différents publics, tous font face au même choix entre fidélité et accessibilité, et tous, consciemment ou non, façonnent non seulement la réception du message, mais le message même qui est reçu.",
+      "questions": [
+        {
+          "q": "Quels sont les deux devoirs inconciliables du traducteur ?",
+          "options": [
+            "Garder la forme et écrire naturellement",
+            "La fidélité au sens et au contexte du texte source, et l'accessibilité pour le lecteur cible",
+            "L'auteur et l'éditeur",
+            "Les faits et les émotions"
+          ],
+          "answer": "La fidélité au sens et au contexte du texte source, et l'accessibilité pour le lecteur cible"
+        },
+        {
+          "q": "Que dit le texte des deux stratégies de traduction ?",
+          "options": [
+            "L'étrangéisante est toujours meilleure",
+            "Toutes deux font des choix idéologiques sur la culture qui impose ses normes",
+            "L'une est commerciale, l'autre littéraire",
+            "Le texte décide, pas le traducteur"
+          ],
+          "answer": "Toutes deux font des choix idéologiques sur la culture qui impose ses normes"
+        },
+        {
+          "q": "Comment le texte élargit-il le dilemme ?",
+          "options": [
+            "Tout locuteur d'une langue étrangère est traducteur",
+            "Médiateurs, vulgarisateurs et dirigeants font face au même choix entre fidélité et accessibilité",
+            "Il vaut aussi pour le droit et la diplomatie",
+            "La traduction automatique le résoudra"
+          ],
+          "answer": "Médiateurs, vulgarisateurs et dirigeants font face au même choix entre fidélité et accessibilité"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u30_02",
+      "unit": 30,
+      "level": 6,
+      "title": "La cohérence et l'art de la synthèse",
+      "text": "Savoir écrire de façon cohérente, produire un texte que le lecteur suit comme un argument unifié plutôt que comme une suite de remarques, est l'une des compétences universitaires les plus appréciées et les plus difficiles, et elle repose sur d'autres savoir-faire que la correction grammaticale. Une série de phrases parfaitement correctes ne fait pas un texte cohérent : la cohérence est une propriété des relations entre les phrases, pas de chaque phrase. Au niveau lexical, la cohésion vient de la reprise des mots clés, des synonymes et des termes génériques qui renvoient aux notions déjà introduites, et des pronoms et démonstratifs qui forment des chaînes de reprise. Au niveau du discours, les idées doivent suivre un ordre que le lecteur peut suivre : du connu au nouveau dans la phrase, du général au particulier dans le paragraphe, de l'introduction au développement et à la conclusion dans le texte. Le plus difficile n'est pas d'exprimer clairement chaque idée, mais de faire la synthèse de plusieurs sources et points de vue en un argument structuré, qui respecte leur complexité tout en gardant un fil conducteur. Cela demande une compétence macrostructurelle : la capacité de voir et de façonner l'architecture d'ensemble du texte, et pas seulement ses détails.",
+      "questions": [
+        {
+          "q": "Quelle différence le texte fait-il entre correction grammaticale et cohérence ?",
+          "options": [
+            "La correction est nécessaire mais ne suffit pas : la cohérence tient aux relations entre les phrases",
+            "La correction compte à l'écrit, la cohérence à l'oral",
+            "Les natifs sont cohérents sans effort",
+            "La cohérence ne concerne que le texte entier"
+          ],
+          "answer": "La correction est nécessaire mais ne suffit pas : la cohérence tient aux relations entre les phrases"
+        },
+        {
+          "q": "Quels sont les moyens de cohésion au niveau lexical ?",
+          "options": [
+            "L'accord et la concordance des temps",
+            "La reprise des mots clés, les synonymes et termes génériques, et les pronoms et démonstratifs",
+            "Les connecteurs comme « cependant »",
+            "Les phrases d'introduction de paragraphe"
+          ],
+          "answer": "La reprise des mots clés, les synonymes et termes génériques, et les pronoms et démonstratifs"
+        },
+        {
+          "q": "Quelle compétence le texte place-t-il au plus haut niveau ?",
+          "options": [
+            "La richesse lexicale",
+            "La compétence macrostructurelle : voir et façonner l'architecture d'ensemble du texte",
+            "La synthèse sans perte",
+            "La compétence pragmatique"
+          ],
+          "answer": "La compétence macrostructurelle : voir et façonner l'architecture d'ensemble du texte"
+        }
+      ]
+    },
+    {
+      "id": "rcp_u30_03",
+      "unit": 30,
+      "level": 6,
+      "title": "Le niveau C2 : habiter la langue",
+      "text": "Ce qui sépare un apprenant avancé d'un locuteur vraiment compétent n'est pas d'abord la taille du vocabulaire, la correction grammaticale ou même la compétence pragmatique, même si tout cela est nécessaire. C'est la relation à la langue : l'utilise-t-on comme un outil qui demande un effort, ou l'habite-t-on comme un milieu dans lequel on pense, on ressent et on s'oriente dans le monde ? Cette différence a des conséquences pratiques. Celui pour qui le français reste un outil, même très perfectionné, doit consacrer à la production de la langue des ressources que le locuteur compétent peut consacrer à la tâche elle-même : l'argument, la relation, le texte. L'automatisme, l'exécution inconsciente d'opérations complexes, libère l'attention pour le travail de haut niveau. Le Cadre européen commun de référence décrit le niveau C2 non par une liste de compétences, mais par la capacité de s'exprimer « spontanément, très couramment et de façon précise », en distinguant « de fines nuances de sens ». Ces nuances, la différence entre « persuader » et « convaincre », entre « éminent » et « imminent », entre « conjecture » et « conjoncture », entre une maladresse et un choix de style, ne tiennent dans aucune liste. Elles naissent d'une relation à la langue construite par un long contact avec tous ses usages réels.",
+      "questions": [
+        {
+          "q": "Qu'est-ce qui distingue fondamentalement l'apprenant avancé du locuteur compétent ?",
+          "options": [
+            "L'étendue du vocabulaire",
+            "Utiliser la langue comme un outil ou l'habiter comme un milieu où l'on pense et ressent",
+            "La connaissance consciente des règles",
+            "Parler sans erreur sous pression"
+          ],
+          "answer": "Utiliser la langue comme un outil ou l'habiter comme un milieu où l'on pense et ressent"
+        },
+        {
+          "q": "Quelle conséquence pratique le texte en tire-t-il ?",
+          "options": [
+            "L'habitant de la langue est plus créatif",
+            "Celui qui utilise un outil consacre à la langue des ressources que l'autre consacre à la tâche",
+            "Le locuteur compétent choisit tout consciemment",
+            "Il faut plus de contact avec la culture qu'avec la langue"
+          ],
+          "answer": "Celui qui utilise un outil consacre à la langue des ressources que l'autre consacre à la tâche"
+        },
+        {
+          "q": "Comment le texte décrit-il les « fines nuances de sens » ?",
+          "options": [
+            "Une liste qu'on peut enseigner",
+            "Le fruit d'une relation à la langue construite par un long contact, impossible à mettre en liste",
+            "Des distinctions pragmatiques",
+            "Des figures de style littéraires"
+          ],
+          "answer": "Le fruit d'une relation à la langue construite par un long contact, impossible à mettre en liste"
+        }
+      ]
+    }
+  ]
+}

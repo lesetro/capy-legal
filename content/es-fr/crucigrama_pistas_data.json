@@ -1,0 +1,225 @@
+{
+  "_comentario": "Pistas tipo definición del Crucigrama para es-fr: nativo en castellano, meta en francés (tools/fr/modulos/armar_modulos_fr.py).",
+  "categorias": {
+    "adjective": {
+      "nativo": "Una cualidad o característica",
+      "meta": "Une qualité ou une caractéristique"
+    },
+    "animal": {
+      "nativo": "Un animal",
+      "meta": "Un animal"
+    },
+    "appliance": {
+      "nativo": "Un aparato o electrodoméstico",
+      "meta": "Un appareil ménager"
+    },
+    "article": {
+      "nativo": "Una palabra pequeña que acompaña a un sustantivo",
+      "meta": "Un petit mot qui accompagne le nom"
+    },
+    "business": {
+      "nativo": "Algo relacionado con los negocios",
+      "meta": "Quelque chose lié aux affaires"
+    },
+    "city": {
+      "nativo": "Algo que podés encontrar en una ciudad",
+      "meta": "Quelque chose qu'on trouve en ville"
+    },
+    "colour": {
+      "nativo": "Un color",
+      "meta": "Une couleur"
+    },
+    "connector": {
+      "nativo": "Una palabra que conecta ideas en una oración",
+      "meta": "Un mot qui relie les idées dans une phrase"
+    },
+    "culture": {
+      "nativo": "Algo relacionado con la cultura",
+      "meta": "Quelque chose lié à la culture"
+    },
+    "environment": {
+      "nativo": "Algo relacionado con el medio ambiente",
+      "meta": "Quelque chose lié à l'environnement"
+    },
+    "family": {
+      "nativo": "Un miembro de la familia",
+      "meta": "Un membre de la famille"
+    },
+    "food": {
+      "nativo": "Algo que se come",
+      "meta": "Quelque chose qui se mange"
+    },
+    "general": {
+      "nativo": "Una palabra de uso general",
+      "meta": "Un mot d'usage courant"
+    },
+    "global": {
+      "nativo": "Algo relacionado con el mundo globalizado",
+      "meta": "Quelque chose lié au monde globalisé"
+    },
+    "globalisation": {
+      "nativo": "Algo relacionado con la globalización",
+      "meta": "Quelque chose lié à la mondialisation"
+    },
+    "greeting": {
+      "nativo": "Una forma de saludar",
+      "meta": "Une façon de saluer quelqu'un"
+    },
+    "gym": {
+      "nativo": "Algo que ves en un gimnasio",
+      "meta": "Quelque chose qu'on voit à la salle de sport"
+    },
+    "health": {
+      "nativo": "Algo relacionado con la salud",
+      "meta": "Quelque chose lié à la santé"
+    },
+    "house": {
+      "nativo": "Algo que podés encontrar en una casa",
+      "meta": "Quelque chose qu'on trouve dans une maison"
+    },
+    "humour": {
+      "nativo": "Algo relacionado con el humor",
+      "meta": "Quelque chose lié à l'humour"
+    },
+    "idioms": {
+      "nativo": "Una expresión idiomática",
+      "meta": "Une expression idiomatique"
+    },
+    "interest": {
+      "nativo": "Un interés o afición",
+      "meta": "Un centre d'intérêt ou un loisir"
+    },
+    "kitchen": {
+      "nativo": "Algo que se usa en la cocina",
+      "meta": "Quelque chose qu'on utilise en cuisine"
+    },
+    "language_identity": {
+      "nativo": "Algo relacionado con el idioma o la identidad",
+      "meta": "Quelque chose lié à la langue ou à l'identité"
+    },
+    "law": {
+      "nativo": "Algo relacionado con la ley",
+      "meta": "Quelque chose lié au droit"
+    },
+    "literature": {
+      "nativo": "Algo relacionado con la literatura",
+      "meta": "Quelque chose lié à la littérature"
+    },
+    "mastery": {
+      "nativo": "Algo relacionado con dominar una habilidad",
+      "meta": "Quelque chose lié à la maîtrise d'une compétence"
+    },
+    "media": {
+      "nativo": "Algo relacionado con los medios de comunicación",
+      "meta": "Quelque chose lié aux médias"
+    },
+    "money": {
+      "nativo": "Algo relacionado con el dinero",
+      "meta": "Quelque chose lié à l'argent"
+    },
+    "nationality": {
+      "nativo": "Una nacionalidad",
+      "meta": "Une nationalité"
+    },
+    "nature": {
+      "nativo": "Algo de la naturaleza",
+      "meta": "Quelque chose de la nature"
+    },
+    "number": {
+      "nativo": "Un número",
+      "meta": "Un nombre"
+    },
+    "object": {
+      "nativo": "Un objeto",
+      "meta": "Un objet"
+    },
+    "philosophy": {
+      "nativo": "Algo relacionado con la filosofía",
+      "meta": "Quelque chose lié à la philosophie"
+    },
+    "place": {
+      "nativo": "Un lugar",
+      "meta": "Un lieu"
+    },
+    "plans": {
+      "nativo": "Algo relacionado con hacer planes",
+      "meta": "Quelque chose lié aux projets"
+    },
+    "politics": {
+      "nativo": "Algo relacionado con la política",
+      "meta": "Quelque chose lié à la politique"
+    },
+    "preposition": {
+      "nativo": "Una palabra que indica posición o relación",
+      "meta": "Un mot qui indique une position ou une relation"
+    },
+    "pronoun": {
+      "nativo": "Una palabra que reemplaza a un sustantivo",
+      "meta": "Un mot qui remplace un nom"
+    },
+    "question": {
+      "nativo": "Una palabra para preguntar",
+      "meta": "Un mot interrogatif"
+    },
+    "registers": {
+      "nativo": "Algo relacionado con el registro del lenguaje (formal/informal)",
+      "meta": "Quelque chose lié au registre de langue (soutenu, familier)"
+    },
+    "research": {
+      "nativo": "Algo relacionado con la investigación",
+      "meta": "Quelque chose lié à la recherche"
+    },
+    "rhetoric": {
+      "nativo": "Algo relacionado con la forma de argumentar o hablar",
+      "meta": "Quelque chose lié à la rhétorique"
+    },
+    "school": {
+      "nativo": "Algo relacionado con la escuela",
+      "meta": "Quelque chose lié à l'école"
+    },
+    "science": {
+      "nativo": "Algo relacionado con la ciencia",
+      "meta": "Quelque chose lié aux sciences"
+    },
+    "society": {
+      "nativo": "Algo relacionado con la sociedad",
+      "meta": "Quelque chose lié à la société"
+    },
+    "sport": {
+      "nativo": "Algo relacionado con el deporte",
+      "meta": "Quelque chose lié au sport"
+    },
+    "technology": {
+      "nativo": "Algo relacionado con la tecnología",
+      "meta": "Quelque chose lié à la technologie"
+    },
+    "transport": {
+      "nativo": "Un medio de transporte o algo relacionado",
+      "meta": "Un moyen de transport ou quelque chose de lié"
+    },
+    "travel": {
+      "nativo": "Algo relacionado con viajar",
+      "meta": "Quelque chose lié aux voyages"
+    },
+    "vehicle": {
+      "nativo": "Un vehículo",
+      "meta": "Un véhicule"
+    },
+    "verb": {
+      "nativo": "Una acción",
+      "meta": "Une action"
+    },
+    "weather": {
+      "nativo": "Algo relacionado con el clima",
+      "meta": "Quelque chose lié à la météo"
+    },
+    "work": {
+      "nativo": "Algo relacionado con el trabajo",
+      "meta": "Quelque chose lié au travail"
+    }
+  },
+  "generica": {
+    "nativo": "Una palabra del vocabulario",
+    "meta": "Un mot du vocabulaire"
+  }
+}

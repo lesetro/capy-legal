@@ -11,7 +11,7 @@
       "l2_name": "Español",
       "title": "English → Español",
       "units": 30,
-      "size_kb": 3768,
+      "size_kb": 3770,
       "status": "ready",
       "missing_modules": []
     },
@@ -24,9 +24,37 @@
       "l2_name": "English",
       "title": "Español → Inglés",
       "units": 30,
-      "size_kb": 5476,
+      "size_kb": 5478,
       "status": "ready",
       "missing_modules": []
+    },
+    {
+      "id": "es-fr",
+      "version": 1,
+      "l1": "es",
+      "l2": "fr",
+      "l1_name": "Español",
+      "l2_name": "Français",
+      "title": "Español → Francés",
+      "units": 30,
+      "size_kb": 4489,
+      "status": "ready_min_app",
+      "missing_modules": [],
+      "min_app": 15
+    },
+    {
+      "id": "fr-es",
+      "version": 1,
+      "l1": "fr",
+      "l2": "es",
+      "l1_name": "Français",
+      "l2_name": "Español",
+      "title": "Français → Espagnol",
+      "units": 30,
+      "size_kb": 3795,
+      "status": "ready_min_app",
+      "missing_modules": [],
+      "min_app": 15
     }
   ]
 }

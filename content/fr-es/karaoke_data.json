@@ -1,0 +1,109 @@
+{
+  "format_version": 2,
+  "canciones": [
+    {
+      "id": "cielito_lindo",
+      "titulo": "Cielito Lindo",
+      "estrofas": [
+        {
+          "texto": "Ay, ay, ay, ay,\ncanta y no llores,",
+          "traduccion": "Ay, ay, ay, ay,\nchante et ne pleure pas,",
+          "fonetica": "aï, aï, aï, aï,\nKANN-ta i no YO-rés,"
+        },
+        {
+          "texto": "Porque cantando se alegran,\ncielito lindo, los corazones.",
+          "traduccion": "Car en chantant, les cœurs\nse réjouissent, ma jolie.",
+          "fonetica": "POR-ké kann-TANN-do sé a-LÉ-grann,\nsié-LI-to LINN-do, los ko-ra-SO-nés."
+        },
+        {
+          "texto": "De la Sierra Morena,\ncielito lindo, vienen bajando,",
+          "traduccion": "De la Sierra Morena,\nma jolie, ils descendent,",
+          "fonetica": "dé la SIÉ-rra mo-RÉ-na,\nsié-LI-to LINN-do, BIÉ-nénn ba-KHANN-do,"
+        },
+        {
+          "texto": "Un par de ojitos negros,\ncielito lindo, de contrabando.",
+          "traduccion": "Deux petits yeux noirs,\nma jolie, en contrebande.",
+          "fonetica": "ounn par dé o-KHI-tos NÉ-gros,\nsié-LI-to LINN-do, dé konn-tra-BANN-do."
+        }
+      ]
+    },
+    {
+      "id": "de_colores",
+      "titulo": "De Colores",
+      "estrofas": [
+        {
+          "texto": "De colores, de colores\nse visten los campos en la primavera,",
+          "traduccion": "De couleurs, de couleurs\nse parent les champs au printemps,",
+          "fonetica": "dé ko-LO-rés, dé ko-LO-rés\nsé BIS-ténn los KAMM-pos énn la pri-ma-BÉ-ra,"
+        },
+        {
+          "texto": "De colores, de colores\nson los pajaritos que vienen de afuera,",
+          "traduccion": "De couleurs, de couleurs\nsont les oiseaux qui viennent du dehors,",
+          "fonetica": "dé ko-LO-rés, dé ko-LO-rés\nsonn los pa-kha-RI-tos ké BIÉ-nénn dé a-FOUÉ-ra,"
+        },
+        {
+          "texto": "De colores, de colores\nes el arco iris que vemos lucir,",
+          "traduccion": "De couleurs, de couleurs\nest l'arc-en-ciel que l'on voit briller,",
+          "fonetica": "dé ko-LO-rés, dé ko-LO-rés\nés él AR-ko I-ris ké BÉ-mos lou-SIR,"
+        },
+        {
+          "texto": "Y por eso los grandes amores\nde muchos colores me gustan a mí.",
+          "traduccion": "Et c'est pourquoi les grands amours\nde toutes les couleurs, je les aime.",
+          "fonetica": "i por É-so los GRANN-dés a-MO-rés\ndé MOU-tchos ko-LO-rés mé GOUS-tann a mi."
+        }
+      ]
+    },
+    {
+      "id": "las_mananitas",
+      "titulo": "Las Mañanitas",
+      "estrofas": [
+        {
+          "texto": "Estas son las mañanitas\nque cantaba el rey David,",
+          "traduccion": "Voici les petites aubades\nque chantait le roi David,",
+          "fonetica": "ÉS-tas sonn las ma-gna-NI-tas\nké kann-TA-ba él rréï da-BID,"
+        },
+        {
+          "texto": "Hoy por ser día de tu santo\nte las cantamos a ti.",
+          "traduccion": "Aujourd'hui, pour ta fête,\nnous te les chantons.",
+          "fonetica": "oï por sér DI-a dé tou SANN-to\nté las kann-TA-mos a ti."
+        },
+        {
+          "texto": "Despierta, mi bien, despierta,\nmira que ya amaneció,",
+          "traduccion": "Réveille-toi, ma chérie, réveille-toi,\nregarde, le jour s'est déjà levé,",
+          "fonetica": "dés-PIÉR-ta, mi biénn, dés-PIÉR-ta,\nMI-ra ké ya a-ma-né-SIO,"
+        },
+        {
+          "texto": "Ya los pajarillos cantan,\nla luna ya se metió.",
+          "traduccion": "Les oiseaux chantent déjà,\nla lune est déjà couchée.",
+          "fonetica": "ya los pa-kha-RI-yos KANN-tann,\nla LOU-na ya sé mé-TIO."
+        }
+      ]
+    },
+    {
+      "id": "arroz_con_leche",
+      "titulo": "Arroz con Leche",
+      "estrofas": [
+        {
+          "texto": "Arroz con leche,\nme quiero casar,",
+          "traduccion": "Riz au lait,\nje veux me marier,",
+          "fonetica": "a-RROS konn LÉ-tché,\nmé KIÉ-ro ka-SAR,"
+        },
+        {
+          "texto": "con una señorita\nde este lugar,",
+          "traduccion": "avec une demoiselle\nde ce village,",
+          "fonetica": "konn OU-na sé-gno-RI-ta\ndé ÉS-té lou-GAR,"
+        },
+        {
+          "texto": "que sepa coser,\nque sepa bordar,",
+          "traduccion": "qui sache coudre,\nqui sache broder,",
+          "fonetica": "ké SÉ-pa ko-SÉR,\nké SÉ-pa bor-DAR,"
+        },
+        {
+          "texto": "que sepa abrir la puerta\npara ir a jugar.",
+          "traduccion": "qui sache ouvrir la porte\npour aller jouer.",
+          "fonetica": "ké SÉ-pa a-BRIR la POUÉR-ta\nPA-ra ir a khou-GAR."
+        }
+      ]
+    }
+  ]
+}

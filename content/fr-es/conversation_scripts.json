@@ -1,0 +1,3730 @@
+{
+  "pair": "fr-es",
+  "format_version": 2,
+  "_comment": "Conversaciones de en-es. El bot habla español -el idioma que se aprende- y titulo, descripcion y pista van en ingles. Las keywords son españolas: son lo que se busca en la respuesta del alumno.",
+  "scripts": [
+    {
+      "id": "first_meeting",
+      "unit": 1,
+      "title": "Rencontrer quelqu'un",
+      "description": "Dis bonjour, donne ton nom et demande le sien",
+      "bot_role": "Quelqu'un que tu viens de rencontrer",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "¡Hola! Buenos días.",
+          "bot_native": "Bonjour ! Bonne journée.",
+          "example_responses": [
+            {
+              "target": "¡Hola! Buenos días.",
+              "native": "Bonjour ! Bonne journée.",
+              "en": "¡Hola! Buenos días.",
+              "es": "Bonjour ! Bonne journée."
+            },
+            {
+              "target": "Buenos días, ¿qué tal?",
+              "native": "Bonjour, comment ça va ?",
+              "en": "Buenos días, ¿qué tal?",
+              "es": "Bonjour, comment ça va ?"
+            }
+          ],
+          "keywords": [
+            "hola",
+            "buenos",
+            "días",
+            "buenas",
+            "qué tal"
+          ],
+          "min_length": 3,
+          "hint": "Réponds au salut. Essaie hola ou buenos días.",
+          "redirect": "Perdón, no te escuché. ¿Me saludás otra vez?",
+          "bot_es": "Bonjour ! Bonne journée."
+        },
+        {
+          "bot": "Me llamo Ana. ¿Y vos, cómo te llamás?",
+          "bot_native": "Je m'appelle Ana. Et toi, comment tu t'appelles ?",
+          "example_responses": [
+            {
+              "target": "Me llamo Peter.",
+              "native": "Je m'appelle Peter.",
+              "en": "Me llamo Peter.",
+              "es": "Je m'appelle Peter."
+            },
+            {
+              "target": "Yo me llamo Sarah, mucho gusto.",
+              "native": "Je m'appelle Sarah, enchantée.",
+              "en": "Yo me llamo Sarah, mucho gusto.",
+              "es": "Je m'appelle Sarah, enchantée."
+            }
+          ],
+          "keywords": [
+            "me llamo",
+            "soy",
+            "nombre"
+          ],
+          "min_length": 3,
+          "hint": "Donne ton nom : me llamo et ensuite ton nom.",
+          "redirect": "¿Cómo te llamás?",
+          "bot_es": "Je m'appelle Ana. Et toi, comment tu t'appelles ?"
+        },
+        {
+          "bot": "Mucho gusto. ¿De dónde sos?",
+          "bot_native": "Enchantée. D'où tu viens ?",
+          "example_responses": [
+            {
+              "target": "Soy de Irlanda.",
+              "native": "Je viens d'Irlande.",
+              "en": "Soy de Irlanda.",
+              "es": "Je viens d'Irlande."
+            },
+            {
+              "target": "Soy de Estados Unidos, de Chicago.",
+              "native": "Je viens des États-Unis, de Chicago.",
+              "en": "Soy de Estados Unidos, de Chicago.",
+              "es": "Je viens des États-Unis, de Chicago."
+            }
+          ],
+          "keywords": [
+            "soy de",
+            "vengo de",
+            "de"
+          ],
+          "min_length": 3,
+          "hint": "Dis d'où tu viens : soy de et le pays.",
+          "redirect": "¿De qué país sos?",
+          "bot_es": "Enchantée. D'où tu viens ?"
+        },
+        {
+          "bot": "¡Qué bien! ¿Y hablás español?",
+          "bot_native": "Super ! Et tu parles espagnol ?",
+          "example_responses": [
+            {
+              "target": "Hablo un poco de español.",
+              "native": "Je parle un peu espagnol.",
+              "en": "Hablo un poco de español.",
+              "es": "Je parle un peu espagnol."
+            },
+            {
+              "target": "Sí, hablo un poco. Estoy aprendiendo.",
+              "native": "Oui, un peu. J'apprends.",
+              "en": "Sí, hablo un poco. Estoy aprendiendo.",
+              "es": "Oui, un peu. J'apprends."
+            }
+          ],
+          "keywords": [
+            "hablo",
+            "un poco",
+            "sí",
+            "aprendiendo"
+          ],
+          "min_length": 3,
+          "hint": "Dis que tu parles un peu : hablo un poco.",
+          "redirect": "¿Hablás español?",
+          "bot_es": "Super ! Et tu parles espagnol ?"
+        }
+      ]
+    },
+    {
+      "id": "family_chat",
+      "unit": 2,
+      "title": "Parler de sa famille",
+      "description": "Dis qui il y a dans ta famille et quel âge ils ont",
+      "bot_role": "Un nouveau collègue",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Contame, ¿tenés hermanos?",
+          "bot_native": "Dis-moi, tu as des frères et sœurs ?",
+          "example_responses": [
+            {
+              "target": "Tengo dos hermanos.",
+              "native": "J'ai deux frères et sœurs.",
+              "en": "Tengo dos hermanos.",
+              "es": "J'ai deux frères et sœurs."
+            },
+            {
+              "target": "No tengo hermanos, soy hijo único.",
+              "native": "Je n'en ai pas, je suis enfant unique.",
+              "en": "No tengo hermanos, soy hijo único.",
+              "es": "Je n'en ai pas, je suis enfant unique."
+            }
+          ],
+          "keywords": [
+            "tengo",
+            "no tengo",
+            "hermano",
+            "hermana"
+          ],
+          "min_length": 3,
+          "hint": "Utilise tengo ou no tengo, plus le nombre.",
+          "redirect": "¿Tenés hermanos o hermanas?",
+          "bot_es": "Dis-moi, tu as des frères et sœurs ?"
+        },
+        {
+          "bot": "¿Y cuántos años tienen?",
+          "bot_native": "Et quel âge ils ont ?",
+          "example_responses": [
+            {
+              "target": "Mi hermana tiene treinta años.",
+              "native": "Ma sœur a trente ans.",
+              "en": "Mi hermana tiene treinta años.",
+              "es": "Ma sœur a trente ans."
+            },
+            {
+              "target": "Tienen veinte y veinticinco años.",
+              "native": "Ils ont vingt et vingt-cinq ans.",
+              "en": "Tienen veinte y veinticinco años.",
+              "es": "Ils ont vingt et vingt-cinq ans."
+            }
+          ],
+          "keywords": [
+            "tiene",
+            "tienen",
+            "años"
+          ],
+          "min_length": 3,
+          "hint": "Comme en français, on A des années : tiene treinta años.",
+          "redirect": "¿Qué edad tienen?",
+          "bot_es": "Et quel âge ils ont ?"
+        },
+        {
+          "bot": "¿Y tus padres, dónde viven?",
+          "bot_native": "Et tes parents, où ils habitent ?",
+          "example_responses": [
+            {
+              "target": "Mis padres viven en Londres.",
+              "native": "Mes parents habitent à Londres.",
+              "en": "Mis padres viven en Londres.",
+              "es": "Mes parents habitent à Londres."
+            },
+            {
+              "target": "Viven cerca de mí.",
+              "native": "Ils habitent près de chez moi.",
+              "en": "Viven cerca de mí.",
+              "es": "Ils habitent près de chez moi."
+            }
+          ],
+          "keywords": [
+            "viven",
+            "padres",
+            "en",
+            "cerca"
+          ],
+          "min_length": 3,
+          "hint": "Mis padres viven en, et le lieu.",
+          "redirect": "¿Dónde viven tus padres?",
+          "bot_es": "Et tes parents, où ils habitent ?"
+        },
+        {
+          "bot": "¿A qué se dedican?",
+          "bot_native": "Qu'est-ce qu'ils font comme travail ?",
+          "example_responses": [
+            {
+              "target": "Mi padre es profesor.",
+              "native": "Mon père est professeur.",
+              "en": "Mi padre es profesor.",
+              "es": "Mon père est professeur."
+            },
+            {
+              "target": "Mi madre es médica y mi padre está jubilado.",
+              "native": "Ma mère est médecin et mon père est à la retraite.",
+              "en": "Mi madre es médica y mi padre está jubilado.",
+              "es": "Ma mère est médecin et mon père est à la retraite."
+            }
+          ],
+          "keywords": [
+            "es",
+            "son",
+            "trabaja",
+            "profesor",
+            "médic",
+            "jubilad"
+          ],
+          "min_length": 3,
+          "hint": "Pas d'article : es profesor, jamais es un profesor (comme « il est professeur »).",
+          "redirect": "¿En qué trabajan?",
+          "bot_es": "Qu'est-ce qu'ils font comme travail ?"
+        }
+      ]
+    },
+    {
+      "id": "daily_routine",
+      "unit": 3,
+      "title": "Ta journée type",
+      "description": "Décris ta journée et dis à quelle heure tu fais les choses",
+      "bot_role": "Un ami",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "¿A qué hora te levantás normalmente?",
+          "bot_native": "À quelle heure tu te lèves d'habitude ?",
+          "example_responses": [
+            {
+              "target": "Me levanto a las siete.",
+              "native": "Je me lève à sept heures.",
+              "en": "Me levanto a las siete.",
+              "es": "Je me lève à sept heures."
+            },
+            {
+              "target": "Me levanto muy temprano, a las seis.",
+              "native": "Je me lève très tôt, à six heures.",
+              "en": "Me levanto muy temprano, a las seis.",
+              "es": "Je me lève très tôt, à six heures."
+            }
+          ],
+          "keywords": [
+            "me levanto",
+            "a las",
+            "temprano",
+            "tarde"
+          ],
+          "min_length": 3,
+          "hint": "N'oublie pas le me : me levanto a las siete.",
+          "redirect": "¿A qué hora te levantás?",
+          "bot_es": "À quelle heure tu te lèves d'habitude ?"
+        },
+        {
+          "bot": "¿Y qué hacés después?",
+          "bot_native": "Et qu'est-ce que tu fais après ?",
+          "example_responses": [
+            {
+              "target": "Desayuno y voy a trabajar.",
+              "native": "Je prends mon petit-déjeuner et je vais travailler.",
+              "en": "Desayuno y voy a trabajar.",
+              "es": "Je prends mon petit-déjeuner et je vais travailler."
+            },
+            {
+              "target": "Me ducho y desayuno rápido.",
+              "native": "Je me douche et je prends un petit-déjeuner rapide.",
+              "en": "Me ducho y desayuno rápido.",
+              "es": "Je me douche et je prends un petit-déjeuner rapide."
+            }
+          ],
+          "keywords": [
+            "desayuno",
+            "ducho",
+            "trabajo",
+            "voy"
+          ],
+          "min_length": 3,
+          "hint": "Deux ou trois verbes reliés par y, c'est largement suffisant.",
+          "redirect": "¿Qué hacés después de levantarte?",
+          "bot_es": "Et qu'est-ce que tu fais après ?"
+        },
+        {
+          "bot": "¿Dónde trabajás?",
+          "bot_native": "Où est-ce que tu travailles ?",
+          "example_responses": [
+            {
+              "target": "Trabajo en una oficina en el centro.",
+              "native": "Je travaille dans un bureau du centre.",
+              "en": "Trabajo en una oficina en el centro.",
+              "es": "Je travaille dans un bureau du centre."
+            },
+            {
+              "target": "Trabajo en casa.",
+              "native": "Je travaille depuis chez moi.",
+              "en": "Trabajo en casa.",
+              "es": "Je travaille depuis chez moi."
+            }
+          ],
+          "keywords": [
+            "trabajo",
+            "en",
+            "oficina",
+            "casa"
+          ],
+          "min_length": 3,
+          "hint": "Trabajo en, et le lieu. En sert pour « dans », « sur » et « à ».",
+          "redirect": "¿En qué lugar trabajás?",
+          "bot_es": "Où est-ce que tu travailles ?"
+        },
+        {
+          "bot": "¿Hay un café cerca de tu trabajo?",
+          "bot_native": "Il y a un café près de ton travail ?",
+          "example_responses": [
+            {
+              "target": "Sí, hay dos cafés muy cerca.",
+              "native": "Oui, il y a deux cafés tout près.",
+              "en": "Sí, hay dos cafés muy cerca.",
+              "es": "Oui, il y a deux cafés tout près."
+            },
+            {
+              "target": "No hay ninguno cerca.",
+              "native": "Il n'y en a pas à côté.",
+              "en": "No hay ninguno cerca.",
+              "es": "Il n'y en a pas à côté."
+            }
+          ],
+          "keywords": [
+            "hay",
+            "no hay",
+            "cerca",
+            "café"
+          ],
+          "min_length": 3,
+          "hint": "Hay veut dire « il y a », au singulier comme au pluriel.",
+          "redirect": "¿Hay algún café cerca?",
+          "bot_es": "Il y a un café près de ton travail ?"
+        }
+      ]
+    },
+    {
+      "id": "asking_the_way",
+      "unit": 4,
+      "title": "Demander son chemin",
+      "description": "Arrête quelqu'un dans la rue et trouve la gare",
+      "bot_role": "Un passant",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "¿Sí? ¿En qué te puedo ayudar?",
+          "bot_native": "Oui ? Je peux vous aider ?",
+          "example_responses": [
+            {
+              "target": "Perdone, ¿dónde está la estación?",
+              "native": "Excusez-moi, où est la gare ?",
+              "en": "Perdone, ¿dónde está la estación?",
+              "es": "Excusez-moi, où est la gare ?"
+            },
+            {
+              "target": "Perdone, busco la estación de tren.",
+              "native": "Excusez-moi, je cherche la gare.",
+              "en": "Perdone, busco la estación de tren.",
+              "es": "Excusez-moi, je cherche la gare."
+            }
+          ],
+          "keywords": [
+            "perdone",
+            "dónde está",
+            "busco",
+            "estación"
+          ],
+          "min_length": 3,
+          "hint": "Commence par perdone, puis ¿dónde está…?",
+          "redirect": "¿Qué estás buscando?",
+          "bot_es": "Oui ? Je peux vous aider ?"
+        },
+        {
+          "bot": "Seguí todo recto y girá a la derecha en el semáforo.",
+          "bot_native": "Allez tout droit et tournez à droite au feu.",
+          "example_responses": [
+            {
+              "target": "¿A la derecha en el semáforo?",
+              "native": "À droite au feu ?",
+              "en": "¿A la derecha en el semáforo?",
+              "es": "À droite au feu ?"
+            },
+            {
+              "target": "Perdón, ¿podés repetir más despacio?",
+              "native": "Pardon, vous pouvez répéter plus lentement ?",
+              "en": "Perdón, ¿podés repetir más despacio?",
+              "es": "Pardon, vous pouvez répéter plus lentement ?"
+            }
+          ],
+          "keywords": [
+            "derecha",
+            "izquierda",
+            "recto",
+            "repetir",
+            "despacio"
+          ],
+          "min_length": 3,
+          "hint": "Répète ce qu'on t'a dit, ou demande de parler plus lentement.",
+          "redirect": "¿Entendiste o te lo repito?",
+          "bot_es": "Allez tout droit et tournez à droite au feu."
+        },
+        {
+          "bot": "Sí, en el semáforo. Está a dos cuadras.",
+          "bot_native": "Oui, au feu. C'est à deux rues.",
+          "example_responses": [
+            {
+              "target": "¿Está lejos?",
+              "native": "C'est loin ?",
+              "en": "¿Está lejos?",
+              "es": "C'est loin ?"
+            },
+            {
+              "target": "¿Puedo ir caminando?",
+              "native": "Je peux y aller à pied ?",
+              "en": "¿Puedo ir caminando?",
+              "es": "Je peux y aller à pied ?"
+            }
+          ],
+          "keywords": [
+            "lejos",
+            "cerca",
+            "caminando",
+            "puedo",
+            "cuánto"
+          ],
+          "min_length": 3,
+          "hint": "Demande si c'est loin, ou si tu peux y aller à pied.",
+          "redirect": "¿Querés saber algo más?",
+          "bot_es": "Oui, au feu. C'est à deux rues."
+        },
+        {
+          "bot": "No, está muy cerca. Cinco minutos caminando.",
+          "bot_native": "Non, c'est tout près. À cinq minutes à pied.",
+          "example_responses": [
+            {
+              "target": "Muchas gracias, muy amable.",
+              "native": "Merci beaucoup, c'est très gentil.",
+              "en": "Muchas gracias, muy amable.",
+              "es": "Merci beaucoup, c'est très gentil."
+            },
+            {
+              "target": "Gracias, hasta luego.",
+              "native": "Merci, au revoir.",
+              "en": "Gracias, hasta luego.",
+              "es": "Merci, au revoir."
+            }
+          ],
+          "keywords": [
+            "gracias",
+            "amable",
+            "hasta luego",
+            "adiós"
+          ],
+          "min_length": 3,
+          "hint": "Remercie et dis au revoir.",
+          "redirect": "¿Necesitás algo más?",
+          "bot_es": "Non, c'est tout près. À cinq minutes à pied."
+        }
+      ]
+    },
+    {
+      "id": "free_time",
+      "unit": 5,
+      "title": "Ce que tu aimes faire",
+      "description": "Parle de ton temps libre et de ce qui te plaît",
+      "bot_role": "Un ami",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "¿Qué te gusta hacer en tu tiempo libre?",
+          "bot_native": "Qu'est-ce que tu aimes faire pendant ton temps libre ?",
+          "example_responses": [
+            {
+              "target": "Me gusta leer y caminar.",
+              "native": "J'aime lire et me promener.",
+              "en": "Me gusta leer y caminar.",
+              "es": "J'aime lire et me promener."
+            },
+            {
+              "target": "Me gusta mucho cocinar.",
+              "native": "J'adore cuisiner.",
+              "en": "Me gusta mucho cocinar.",
+              "es": "J'adore cuisiner."
+            }
+          ],
+          "keywords": [
+            "me gusta",
+            "me encanta",
+            "leer",
+            "cocinar",
+            "caminar"
+          ],
+          "min_length": 3,
+          "hint": "Me gusta plus un infinitif reste au singulier, même pour deux choses.",
+          "redirect": "¿Qué hacés cuando no trabajás?",
+          "bot_es": "Qu'est-ce que tu aimes faire pendant ton temps libre ?"
+        },
+        {
+          "bot": "¿Te gustan las películas?",
+          "bot_native": "Tu aimes le cinéma ?",
+          "example_responses": [
+            {
+              "target": "Sí, me gustan mucho las películas.",
+              "native": "Oui, j'aime beaucoup le cinéma.",
+              "en": "Sí, me gustan mucho las películas.",
+              "es": "Oui, j'aime beaucoup le cinéma."
+            },
+            {
+              "target": "No me gustan, prefiero las series.",
+              "native": "Je n'aime pas ça, je préfère les séries.",
+              "en": "No me gustan, prefiero las series.",
+              "es": "Je n'aime pas ça, je préfère les séries."
+            }
+          ],
+          "keywords": [
+            "me gustan",
+            "no me gustan",
+            "prefiero"
+          ],
+          "min_length": 3,
+          "hint": "Chose au pluriel, verbe au pluriel : me gustan.",
+          "redirect": "¿Te gustan las películas o no?",
+          "bot_es": "Tu aimes le cinéma ?"
+        },
+        {
+          "bot": "¿Y qué tipo de música te gusta?",
+          "bot_native": "Et quel genre de musique tu aimes ?",
+          "example_responses": [
+            {
+              "target": "Me encanta la música clásica.",
+              "native": "J'adore la musique classique.",
+              "en": "Me encanta la música clásica.",
+              "es": "J'adore la musique classique."
+            },
+            {
+              "target": "Me gusta el rock, sobre todo el antiguo.",
+              "native": "J'aime le rock, surtout l'ancien.",
+              "en": "Me gusta el rock, sobre todo el antiguo.",
+              "es": "J'aime le rock, surtout l'ancien."
+            }
+          ],
+          "keywords": [
+            "me gusta",
+            "me encanta",
+            "música",
+            "rock",
+            "clásica"
+          ],
+          "min_length": 3,
+          "hint": "Essaie me encanta — mais jamais me encanta mucho.",
+          "redirect": "¿Qué música escuchás?",
+          "bot_es": "Et quel genre de musique tu aimes ?"
+        },
+        {
+          "bot": "¿Cuándo salís normalmente, entre semana o los fines?",
+          "bot_native": "Tu sors plutôt en semaine ou le week-end ?",
+          "example_responses": [
+            {
+              "target": "Salgo los fines de semana.",
+              "native": "Je sors le week-end.",
+              "en": "Salgo los fines de semana.",
+              "es": "Je sors le week-end."
+            },
+            {
+              "target": "Casi siempre los sábados.",
+              "native": "Presque toujours le samedi.",
+              "en": "Casi siempre los sábados.",
+              "es": "Presque toujours le samedi."
+            }
+          ],
+          "keywords": [
+            "salgo",
+            "fin de semana",
+            "sábado",
+            "siempre",
+            "a veces"
+          ],
+          "min_length": 3,
+          "hint": "Los sábados veut dire « le samedi » (chaque samedi) — sans préposition.",
+          "redirect": "¿Qué días salís?",
+          "bot_es": "Tu sors plutôt en semaine ou le week-end ?"
+        }
+      ]
+    },
+    {
+      "id": "describing_a_place",
+      "unit": 6,
+      "title": "Décrire ta ville",
+      "description": "Décris l'endroit où tu vis et compare-le avec un autre",
+      "bot_role": "Quelqu'un de curieux à propos de ta ville",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "¿Cómo es la ciudad donde vivís?",
+          "bot_native": "Comment est la ville où tu habites ?",
+          "example_responses": [
+            {
+              "target": "Es una ciudad grande y muy bonita.",
+              "native": "C'est une grande ville, très jolie.",
+              "en": "Es una ciudad grande y muy bonita.",
+              "es": "C'est une grande ville, très jolie."
+            },
+            {
+              "target": "Es pequeña pero tranquila.",
+              "native": "Elle est petite mais tranquille.",
+              "en": "Es pequeña pero tranquila.",
+              "es": "Elle est petite mais tranquille."
+            }
+          ],
+          "keywords": [
+            "es",
+            "grande",
+            "pequeña",
+            "bonita",
+            "tranquila"
+          ],
+          "min_length": 3,
+          "hint": "L'adjectif va en général APRÈS le nom : una ciudad grande.",
+          "redirect": "Describime tu ciudad.",
+          "bot_es": "Comment est la ville où tu habites ?"
+        },
+        {
+          "bot": "¿Es más grande que Madrid?",
+          "bot_native": "Elle est plus grande que Madrid ?",
+          "example_responses": [
+            {
+              "target": "No, es más pequeña que Madrid.",
+              "native": "Non, elle est plus petite que Madrid.",
+              "en": "No, es más pequeña que Madrid.",
+              "es": "Non, elle est plus petite que Madrid."
+            },
+            {
+              "target": "Sí, es más grande.",
+              "native": "Oui, elle est plus grande.",
+              "en": "Sí, es más grande.",
+              "es": "Oui, elle est plus grande."
+            }
+          ],
+          "keywords": [
+            "más",
+            "menos",
+            "que",
+            "grande",
+            "pequeña"
+          ],
+          "min_length": 3,
+          "hint": "Comme en français : más grande que (« plus grand que »).",
+          "redirect": "¿Cuál es más grande?",
+          "bot_es": "Elle est plus grande que Madrid ?"
+        },
+        {
+          "bot": "¿Y qué es lo mejor de vivir ahí?",
+          "bot_native": "Et qu'est-ce qu'il y a de mieux quand on vit là-bas ?",
+          "example_responses": [
+            {
+              "target": "Lo mejor es la gente.",
+              "native": "Le mieux, ce sont les gens.",
+              "en": "Lo mejor es la gente.",
+              "es": "Le mieux, ce sont les gens."
+            },
+            {
+              "target": "Lo mejor son los parques.",
+              "native": "Le mieux, ce sont les parcs.",
+              "en": "Lo mejor son los parques.",
+              "es": "Le mieux, ce sont les parcs."
+            }
+          ],
+          "keywords": [
+            "lo mejor",
+            "la gente",
+            "el mejor",
+            "es"
+          ],
+          "min_length": 3,
+          "hint": "Lo mejor transforme un adjectif en chose, comme « le mieux ».",
+          "redirect": "¿Qué es lo que más te gusta de ahí?",
+          "bot_es": "Et qu'est-ce qu'il y a de mieux quand on vit là-bas ?"
+        },
+        {
+          "bot": "¿Vas seguido al centro?",
+          "bot_native": "Tu vas souvent dans le centre ?",
+          "example_responses": [
+            {
+              "target": "Voy a veces, los fines de semana.",
+              "native": "J'y vais parfois, le week-end.",
+              "en": "Voy a veces, los fines de semana.",
+              "es": "J'y vais parfois, le week-end."
+            },
+            {
+              "target": "Nunca voy, vivo lejos.",
+              "native": "Je n'y vais jamais, j'habite loin.",
+              "en": "Nunca voy, vivo lejos.",
+              "es": "Je n'y vais jamais, j'habite loin."
+            }
+          ],
+          "keywords": [
+            "siempre",
+            "a veces",
+            "nunca",
+            "voy"
+          ],
+          "min_length": 3,
+          "hint": "Nunca voy n'a pas besoin d'un autre no — mais no voy nunca, oui.",
+          "redirect": "¿Cada cuánto vas al centro?",
+          "bot_es": "Tu vas souvent dans le centre ?"
+        }
+      ]
+    },
+    {
+      "id": "last_weekend",
+      "unit": 7,
+      "title": "Le week-end dernier",
+      "description": "Dis ce que tu as fait et ce que tu vas faire ensuite",
+      "bot_role": "Un collègue le lundi matin",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "¿Qué hiciste el fin de semana?",
+          "bot_native": "Qu'est-ce que tu as fait ce week-end ?",
+          "example_responses": [
+            {
+              "target": "Fui al cine con unos amigos.",
+              "native": "Je suis allé au cinéma avec des amis.",
+              "en": "Fui al cine con unos amigos.",
+              "es": "Je suis allé au cinéma avec des amis."
+            },
+            {
+              "target": "No hice nada, me quedé en casa.",
+              "native": "Je n'ai rien fait, je suis resté à la maison.",
+              "en": "No hice nada, me quedé en casa.",
+              "es": "Je n'ai rien fait, je suis resté à la maison."
+            }
+          ],
+          "keywords": [
+            "fui",
+            "hice",
+            "comí",
+            "salí",
+            "quedé"
+          ],
+          "min_length": 3,
+          "hint": "Utilise le passé simple espagnol (pretérito) : fui, hice, comí. Une action terminée.",
+          "redirect": "¿Qué hiciste el sábado?",
+          "bot_es": "Qu'est-ce que tu as fait ce week-end ?"
+        },
+        {
+          "bot": "¿Y comiste afuera?",
+          "bot_native": "Et tu as mangé dehors ?",
+          "example_responses": [
+            {
+              "target": "Sí, comí en un restaurante italiano.",
+              "native": "Oui, j'ai mangé dans un restaurant italien.",
+              "en": "Sí, comí en un restaurante italiano.",
+              "es": "Oui, j'ai mangé dans un restaurant italien."
+            },
+            {
+              "target": "No, cociné en casa.",
+              "native": "Non, j'ai cuisiné à la maison.",
+              "en": "No, cociné en casa.",
+              "es": "Non, j'ai cuisiné à la maison."
+            }
+          ],
+          "keywords": [
+            "comí",
+            "cociné",
+            "restaurante",
+            "casa"
+          ],
+          "min_length": 3,
+          "hint": "Comí, cociné — la terminaison en -í marque le passé.",
+          "redirect": "¿Dónde comiste?",
+          "bot_es": "Et tu as mangé dehors ?"
+        },
+        {
+          "bot": "¿Hace cuánto que no salís un sábado?",
+          "bot_native": "Ça fait combien de temps que tu n'es pas sorti un samedi ?",
+          "example_responses": [
+            {
+              "target": "Hace dos semanas que no salgo.",
+              "native": "Ça fait deux semaines que je ne suis pas sorti.",
+              "en": "Hace dos semanas que no salgo.",
+              "es": "Ça fait deux semaines que je ne suis pas sorti."
+            },
+            {
+              "target": "Hace mucho tiempo.",
+              "native": "Ça fait longtemps.",
+              "en": "Hace mucho tiempo.",
+              "es": "Ça fait longtemps."
+            }
+          ],
+          "keywords": [
+            "hace",
+            "semanas",
+            "meses",
+            "tiempo"
+          ],
+          "min_length": 3,
+          "hint": "Hace se place EN PREMIER, comme « il y a » : hace dos semanas.",
+          "redirect": "¿Hace cuánto tiempo?",
+          "bot_es": "Ça fait combien de temps que tu n'es pas sorti un samedi ?"
+        },
+        {
+          "bot": "¿Y qué vas a hacer el próximo fin de semana?",
+          "bot_native": "Et qu'est-ce que tu vas faire le week-end prochain ?",
+          "example_responses": [
+            {
+              "target": "Voy a visitar a mi familia.",
+              "native": "Je vais rendre visite à ma famille.",
+              "en": "Voy a visitar a mi familia.",
+              "es": "Je vais rendre visite à ma famille."
+            },
+            {
+              "target": "Voy a descansar, nada más.",
+              "native": "Je vais me reposer, c'est tout.",
+              "en": "Voy a descansar, nada más.",
+              "es": "Je vais me reposer, c'est tout."
+            }
+          ],
+          "keywords": [
+            "voy a",
+            "vamos a",
+            "visitar",
+            "descansar"
+          ],
+          "min_length": 3,
+          "hint": "Le a n'est pas facultatif : voy a visitar.",
+          "redirect": "¿Qué planes tenés?",
+          "bot_es": "Et qu'est-ce que tu vas faire le week-end prochain ?"
+        }
+      ]
+    },
+    {
+      "id": "childhood",
+      "unit": 8,
+      "title": "Quand tu étais petit",
+      "description": "Décris comment étaient les choses avant",
+      "bot_role": "Un ami qui se souvient du passé",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "¿Dónde vivías cuando eras chico?",
+          "bot_native": "Où tu habitais quand tu étais petit ?",
+          "example_responses": [
+            {
+              "target": "Vivía en un pueblo pequeño.",
+              "native": "J'habitais dans un petit village.",
+              "en": "Vivía en un pueblo pequeño.",
+              "es": "J'habitais dans un petit village."
+            },
+            {
+              "target": "Vivíamos en el campo.",
+              "native": "Nous habitions à la campagne.",
+              "en": "Vivíamos en el campo.",
+              "es": "Nous habitions à la campagne."
+            }
+          ],
+          "keywords": [
+            "vivía",
+            "vivíamos",
+            "era",
+            "pueblo",
+            "campo"
+          ],
+          "min_length": 3,
+          "hint": "L'imparfait : vivía, era. Sans limites, juste comment étaient les choses.",
+          "redirect": "¿Dónde vivías de chico?",
+          "bot_es": "Où tu habitais quand tu étais petit ?"
+        },
+        {
+          "bot": "¿Y cómo era tu colegio?",
+          "bot_native": "Et comment était ton école ?",
+          "example_responses": [
+            {
+              "target": "Era muy grande y tenía un patio enorme.",
+              "native": "Elle était très grande et avait une immense cour.",
+              "en": "Era muy grande y tenía un patio enorme.",
+              "es": "Elle était très grande et avait une immense cour."
+            },
+            {
+              "target": "Era pequeño, éramos veinte alumnos.",
+              "native": "Elle était petite, nous étions vingt élèves.",
+              "en": "Era pequeño, éramos veinte alumnos.",
+              "es": "Elle était petite, nous étions vingt élèves."
+            }
+          ],
+          "keywords": [
+            "era",
+            "tenía",
+            "éramos",
+            "había"
+          ],
+          "min_length": 3,
+          "hint": "Era, tenía, había — la description prend toujours ce temps.",
+          "redirect": "Describime tu colegio.",
+          "bot_es": "Et comment était ton école ?"
+        },
+        {
+          "bot": "¿Qué hacías los domingos?",
+          "bot_native": "Qu'est-ce que tu faisais le dimanche ?",
+          "example_responses": [
+            {
+              "target": "Iba a casa de mis abuelos.",
+              "native": "J'allais chez mes grands-parents.",
+              "en": "Iba a casa de mis abuelos.",
+              "es": "J'allais chez mes grands-parents."
+            },
+            {
+              "target": "Jugaba al fútbol todo el día.",
+              "native": "Je jouais au foot toute la journée.",
+              "en": "Jugaba al fútbol todo el día.",
+              "es": "Je jouais au foot toute la journée."
+            }
+          ],
+          "keywords": [
+            "iba",
+            "jugaba",
+            "comía",
+            "domingos"
+          ],
+          "min_length": 3,
+          "hint": "Iba est l'un des trois seuls verbes irréguliers à ce temps.",
+          "redirect": "¿Qué hacías los fines de semana de chico?",
+          "bot_es": "Qu'est-ce que tu faisais le dimanche ?"
+        },
+        {
+          "bot": "¿Tenías que ayudar en casa?",
+          "bot_native": "Tu devais aider à la maison ?",
+          "example_responses": [
+            {
+              "target": "Sí, tenía que lavar los platos.",
+              "native": "Oui, je devais faire la vaisselle.",
+              "en": "Sí, tenía que lavar los platos.",
+              "es": "Oui, je devais faire la vaisselle."
+            },
+            {
+              "target": "No, no tenía que hacer nada.",
+              "native": "Non, je ne devais rien faire.",
+              "en": "No, no tenía que hacer nada.",
+              "es": "Non, je ne devais rien faire."
+            }
+          ],
+          "keywords": [
+            "tenía que",
+            "debía",
+            "ayudar",
+            "lavar"
+          ],
+          "min_length": 3,
+          "hint": "Tenía que plus infinitif : l'obligation de tous les jours.",
+          "redirect": "¿Te hacían ayudar en casa?",
+          "bot_es": "Tu devais aider à la maison ?"
+        }
+      ]
+    },
+    {
+      "id": "at_the_doctor",
+      "unit": 9,
+      "title": "Chez le médecin",
+      "description": "Explique où tu as mal et suis les instructions",
+      "bot_role": "Un médecin",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Buenos días, pase y siéntese. ¿Qué le pasa?",
+          "bot_native": "Bonjour, entrez et asseyez-vous. Qu'est-ce qui ne va pas ?",
+          "example_responses": [
+            {
+              "target": "Me duele la cabeza desde ayer.",
+              "native": "J'ai mal à la tête depuis hier.",
+              "en": "Me duele la cabeza desde ayer.",
+              "es": "J'ai mal à la tête depuis hier."
+            },
+            {
+              "target": "Me duele mucho la garganta.",
+              "native": "J'ai très mal à la gorge.",
+              "en": "Me duele mucho la garganta.",
+              "es": "J'ai très mal à la gorge."
+            }
+          ],
+          "keywords": [
+            "me duele",
+            "me duelen",
+            "cabeza",
+            "garganta",
+            "estómago"
+          ],
+          "min_length": 3,
+          "hint": "Me duele la cabeza — avec l'article, pas mi (comme « j'ai mal à la tête »).",
+          "redirect": "¿Dónde le duele?",
+          "bot_es": "Bonjour, entrez et asseyez-vous. Qu'est-ce qui ne va pas ?"
+        },
+        {
+          "bot": "¿Y le duelen también los músculos?",
+          "bot_native": "Et vous avez aussi mal aux muscles ?",
+          "example_responses": [
+            {
+              "target": "Sí, me duelen las piernas.",
+              "native": "Oui, j'ai mal aux jambes.",
+              "en": "Sí, me duelen las piernas.",
+              "es": "Oui, j'ai mal aux jambes."
+            },
+            {
+              "target": "No, sólo la cabeza.",
+              "native": "Non, seulement à la tête.",
+              "en": "No, sólo la cabeza.",
+              "es": "Non, seulement à la tête."
+            }
+          ],
+          "keywords": [
+            "me duelen",
+            "no",
+            "piernas",
+            "brazos",
+            "sólo"
+          ],
+          "min_length": 3,
+          "hint": "Partie du corps au pluriel, verbe au pluriel : me duelen.",
+          "redirect": "¿Le duele algo más?",
+          "bot_es": "Et vous avez aussi mal aux muscles ?"
+        },
+        {
+          "bot": "Tome esta pastilla dos veces al día y descanse.",
+          "bot_native": "Prenez ce comprimé deux fois par jour et reposez-vous.",
+          "example_responses": [
+            {
+              "target": "¿Cuántos días tengo que tomarla?",
+              "native": "Pendant combien de jours je dois le prendre ?",
+              "en": "¿Cuántos días tengo que tomarla?",
+              "es": "Pendant combien de jours je dois le prendre ?"
+            },
+            {
+              "target": "¿Puedo trabajar mañana?",
+              "native": "Je peux travailler demain ?",
+              "en": "¿Puedo trabajar mañana?",
+              "es": "Je peux travailler demain ?"
+            }
+          ],
+          "keywords": [
+            "cuántos",
+            "días",
+            "puedo",
+            "tengo que",
+            "trabajar"
+          ],
+          "min_length": 3,
+          "hint": "Pose une question en retour — cuántos días ou puedo… ?",
+          "redirect": "¿Tiene alguna duda?",
+          "bot_es": "Prenez ce comprimé deux fois par jour et reposez-vous."
+        },
+        {
+          "bot": "Tres días. Y no tome café, que no ayuda.",
+          "bot_native": "Trois jours. Et ne buvez pas de café, ça n'aide pas.",
+          "example_responses": [
+            {
+              "target": "Está bien, muchas gracias.",
+              "native": "D'accord, merci beaucoup.",
+              "en": "Está bien, muchas gracias.",
+              "es": "D'accord, merci beaucoup."
+            },
+            {
+              "target": "De acuerdo, no voy a tomar café.",
+              "native": "Bien, je ne boirai pas de café.",
+              "en": "De acuerdo, no voy a tomar café.",
+              "es": "Bien, je ne boirai pas de café."
+            }
+          ],
+          "keywords": [
+            "gracias",
+            "de acuerdo",
+            "está bien",
+            "no voy"
+          ],
+          "min_length": 3,
+          "hint": "Remarque no tome — l'impératif négatif a d'autres terminaisons.",
+          "redirect": "¿Quedó claro?",
+          "bot_es": "Trois jours. Et ne buvez pas de café, ça n'aide pas."
+        }
+      ]
+    },
+    {
+      "id": "future_plans",
+      "unit": 10,
+      "title": "Les projets de l'année",
+      "description": "Parle de ce que tu feras et de ce que tu aimerais faire",
+      "bot_role": "Un ami",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "¿Qué harás el año que viene?",
+          "bot_native": "Qu'est-ce que tu feras l'année prochaine ?",
+          "example_responses": [
+            {
+              "target": "Cambiaré de trabajo.",
+              "native": "Je changerai de travail.",
+              "en": "Cambiaré de trabajo.",
+              "es": "Je changerai de travail."
+            },
+            {
+              "target": "Viviré en España seis meses.",
+              "native": "Je vivrai six mois en Espagne.",
+              "en": "Viviré en España seis meses.",
+              "es": "Je vivrai six mois en Espagne."
+            }
+          ],
+          "keywords": [
+            "haré",
+            "cambiaré",
+            "viviré",
+            "iré",
+            "tendré"
+          ],
+          "min_length": 3,
+          "hint": "La terminaison du futur s'ajoute à l'infinitif entier : viviré.",
+          "redirect": "¿Qué planes tenés para el año que viene?",
+          "bot_es": "Qu'est-ce que tu feras l'année prochaine ?"
+        },
+        {
+          "bot": "¿Y tendrás tiempo para estudiar español?",
+          "bot_native": "Et tu auras le temps d'étudier l'espagnol ?",
+          "example_responses": [
+            {
+              "target": "Sí, tendré más tiempo.",
+              "native": "Oui, j'aurai plus de temps.",
+              "en": "Sí, tendré más tiempo.",
+              "es": "Oui, j'aurai plus de temps."
+            },
+            {
+              "target": "Creo que no tendré mucho tiempo.",
+              "native": "Je ne crois pas que j'aurai beaucoup de temps.",
+              "en": "Creo que no tendré mucho tiempo.",
+              "es": "Je ne crois pas que j'aurai beaucoup de temps."
+            }
+          ],
+          "keywords": [
+            "tendré",
+            "tiempo",
+            "creo",
+            "no"
+          ],
+          "min_length": 3,
+          "hint": "Tendré est irrégulier — mais le même radical sert au conditionnel.",
+          "redirect": "¿Vas a tener tiempo?",
+          "bot_es": "Et tu auras le temps d'étudier l'espagnol ?"
+        },
+        {
+          "bot": "Si pudieras vivir en cualquier país, ¿cuál elegirías?",
+          "bot_native": "Si tu pouvais vivre dans n'importe quel pays, lequel tu choisirais ?",
+          "example_responses": [
+            {
+              "target": "Elegiría Argentina.",
+              "native": "Je choisirais l'Argentine.",
+              "en": "Elegiría Argentina.",
+              "es": "Je choisirais l'Argentine."
+            },
+            {
+              "target": "Me gustaría vivir en México.",
+              "native": "J'aimerais vivre au Mexique.",
+              "en": "Me gustaría vivir en México.",
+              "es": "J'aimerais vivre au Mexique."
+            }
+          ],
+          "keywords": [
+            "elegiría",
+            "me gustaría",
+            "iría",
+            "viviría"
+          ],
+          "min_length": 3,
+          "hint": "Le conditionnel : elegiría, me gustaría.",
+          "redirect": "¿Qué país elegirías?",
+          "bot_es": "Si tu pouvais vivre dans n'importe quel pays, lequel tu choisirais ?"
+        },
+        {
+          "bot": "¿Y qué es lo que más te gustaría hacer allí?",
+          "bot_native": "Et qu'est-ce que tu aimerais le plus faire là-bas ?",
+          "example_responses": [
+            {
+              "target": "Lo que más me gustaría es conocer gente.",
+              "native": "Ce que j'aimerais le plus, c'est rencontrer des gens.",
+              "en": "Lo que más me gustaría es conocer gente.",
+              "es": "Ce que j'aimerais le plus, c'est rencontrer des gens."
+            },
+            {
+              "target": "Me gustaría trabajar y viajar.",
+              "native": "J'aimerais travailler et voyager.",
+              "en": "Me gustaría trabajar y viajar.",
+              "es": "J'aimerais travailler et voyager."
+            }
+          ],
+          "keywords": [
+            "me gustaría",
+            "lo que",
+            "conocer",
+            "viajar"
+          ],
+          "min_length": 3,
+          "hint": "Lo que más me gustaría es — une tournure très courante.",
+          "redirect": "¿Qué te gustaría hacer?",
+          "bot_es": "Et qu'est-ce que tu aimerais le plus faire là-bas ?"
+        }
+      ]
+    },
+    {
+      "id": "experiences",
+      "unit": 11,
+      "title": "Ce que tu as déjà fait",
+      "description": "Parle de tes expériences avec le passé composé",
+      "bot_role": "Quelqu'un à une fête",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "¿Has estado alguna vez en Sudamérica?",
+          "bot_native": "Tu es déjà allé en Amérique du Sud ?",
+          "example_responses": [
+            {
+              "target": "Sí, he estado en Perú.",
+              "native": "Oui, je suis allé au Pérou.",
+              "en": "Sí, he estado en Perú.",
+              "es": "Oui, je suis allé au Pérou."
+            },
+            {
+              "target": "No, nunca he estado.",
+              "native": "Non, je n'y suis jamais allé.",
+              "en": "No, nunca he estado.",
+              "es": "Non, je n'y suis jamais allé."
+            }
+          ],
+          "keywords": [
+            "he estado",
+            "he ido",
+            "nunca",
+            "sí",
+            "no"
+          ],
+          "min_length": 3,
+          "hint": "He plus participe — et rien ne se met entre les deux.",
+          "redirect": "¿Conocés Sudamérica?",
+          "bot_es": "Tu es déjà allé en Amérique du Sud ?"
+        },
+        {
+          "bot": "¿Y has probado la comida peruana?",
+          "bot_native": "Et tu as goûté la cuisine péruvienne ?",
+          "example_responses": [
+            {
+              "target": "Sí, he probado el ceviche.",
+              "native": "Oui, j'ai goûté le ceviche.",
+              "en": "Sí, he probado el ceviche.",
+              "es": "Oui, j'ai goûté le ceviche."
+            },
+            {
+              "target": "Todavía no la he probado.",
+              "native": "Je ne l'ai pas encore goûtée.",
+              "en": "Todavía no la he probado.",
+              "es": "Je ne l'ai pas encore goûtée."
+            }
+          ],
+          "keywords": [
+            "he probado",
+            "todavía no",
+            "ceviche",
+            "sí"
+          ],
+          "min_length": 3,
+          "hint": "Les pronoms se placent avant haber : la he probado.",
+          "redirect": "¿Probaste la comida de allá?",
+          "bot_es": "Et tu as goûté la cuisine péruvienne ?"
+        },
+        {
+          "bot": "¿Qué es lo más interesante que has hecho este año?",
+          "bot_native": "Quelle est la chose la plus intéressante que tu as faite cette année ?",
+          "example_responses": [
+            {
+              "target": "He empezado a estudiar español.",
+              "native": "J'ai commencé à apprendre l'espagnol.",
+              "en": "He empezado a estudiar español.",
+              "es": "J'ai commencé à apprendre l'espagnol."
+            },
+            {
+              "target": "He cambiado de trabajo.",
+              "native": "J'ai changé de travail.",
+              "en": "He cambiado de trabajo.",
+              "es": "J'ai changé de travail."
+            }
+          ],
+          "keywords": [
+            "he",
+            "empezado",
+            "cambiado",
+            "hecho",
+            "visto"
+          ],
+          "min_length": 3,
+          "hint": "Attention aux participes irréguliers : hecho, visto, escrito.",
+          "redirect": "¿Qué hiciste este año que valga la pena contar?",
+          "bot_es": "Quelle est la chose la plus intéressante que tu as faite cette année ?"
+        },
+        {
+          "bot": "¡Qué bien! Espero que sigas con el español.",
+          "bot_native": "C'est super ! J'espère que tu vas continuer l'espagnol.",
+          "example_responses": [
+            {
+              "target": "Gracias, espero que sí.",
+              "native": "Merci, je l'espère.",
+              "en": "Gracias, espero que sí.",
+              "es": "Merci, je l'espère."
+            },
+            {
+              "target": "Sí, quiero seguir aprendiendo.",
+              "native": "Oui, je veux continuer à apprendre.",
+              "en": "Sí, quiero seguir aprendiendo.",
+              "es": "Oui, je veux continuer à apprendre."
+            }
+          ],
+          "keywords": [
+            "espero",
+            "gracias",
+            "quiero",
+            "seguir"
+          ],
+          "min_length": 3,
+          "hint": "Remarque espero que sigas — c'est le subjonctif qui arrive.",
+          "redirect": "¿Vas a seguir estudiando?",
+          "bot_es": "C'est super ! J'espère que tu vas continuer l'espagnol."
+        }
+      ]
+    },
+    {
+      "id": "making_plans",
+      "unit": 12,
+      "title": "Se donner rendez-vous",
+      "description": "Fais des projets et dis ce que tu veux que l'autre fasse",
+      "bot_role": "Un ami qui organise quelque chose",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Quiero que vengas a cenar el viernes. ¿Podés?",
+          "bot_native": "Je veux que tu viennes dîner vendredi. Tu peux ?",
+          "example_responses": [
+            {
+              "target": "Sí, puedo ir el viernes.",
+              "native": "Oui, je peux venir vendredi.",
+              "en": "Sí, puedo ir el viernes.",
+              "es": "Oui, je peux venir vendredi."
+            },
+            {
+              "target": "Me encantaría, pero trabajo hasta tarde.",
+              "native": "J'aimerais bien, mais je travaille tard.",
+              "en": "Me encantaría, pero trabajo hasta tarde.",
+              "es": "J'aimerais bien, mais je travaille tard."
+            }
+          ],
+          "keywords": [
+            "puedo",
+            "sí",
+            "no",
+            "encantaría",
+            "trabajo"
+          ],
+          "min_length": 3,
+          "hint": "Deux sujets, donc quiero QUE vengas — le subjonctif, comme en français.",
+          "redirect": "¿Podés venir el viernes?",
+          "bot_es": "Je veux que tu viennes dîner vendredi. Tu peux ?"
+        },
+        {
+          "bot": "Perfecto. Cuando llegues, llamame desde abajo.",
+          "bot_native": "Parfait. Quand tu arrives, appelle-moi d'en bas.",
+          "example_responses": [
+            {
+              "target": "Está bien, te llamo cuando llegue.",
+              "native": "D'accord, je t'appelle en arrivant.",
+              "en": "Está bien, te llamo cuando llegue.",
+              "es": "D'accord, je t'appelle en arrivant."
+            },
+            {
+              "target": "De acuerdo, te aviso.",
+              "native": "D'accord, je te préviens.",
+              "en": "De acuerdo, te aviso.",
+              "es": "D'accord, je te préviens."
+            }
+          ],
+          "keywords": [
+            "cuando",
+            "llegue",
+            "llamo",
+            "aviso",
+            "de acuerdo"
+          ],
+          "min_length": 3,
+          "hint": "Cuando llegue, pas cuando llego — en espagnol, le futur après cuando se dit au subjonctif.",
+          "redirect": "¿Me avisás cuando llegues?",
+          "bot_es": "Parfait. Quand tu arrives, appelle-moi d'en bas."
+        },
+        {
+          "bot": "¿Querés que prepare algo en especial?",
+          "bot_native": "Tu veux que je prépare quelque chose en particulier ?",
+          "example_responses": [
+            {
+              "target": "No, lo que quieras.",
+              "native": "Non, ce que tu veux.",
+              "en": "No, lo que quieras.",
+              "es": "Non, ce que tu veux."
+            },
+            {
+              "target": "Espero que hagas esa pasta que hacés.",
+              "native": "J'espère que tu feras tes fameuses pâtes.",
+              "en": "Espero que hagas esa pasta que hacés.",
+              "es": "J'espère que tu feras tes fameuses pâtes."
+            }
+          ],
+          "keywords": [
+            "quieras",
+            "espero",
+            "hagas",
+            "no",
+            "lo que"
+          ],
+          "min_length": 3,
+          "hint": "Lo que quieras — le subjonctif pour quelque chose de non décidé.",
+          "redirect": "¿Preferís algo?",
+          "bot_es": "Tu veux que je prépare quelque chose en particulier ?"
+        },
+        {
+          "bot": "Ojalá no llueva ese día.",
+          "bot_native": "Pourvu qu'il ne pleuve pas ce jour-là.",
+          "example_responses": [
+            {
+              "target": "Ojalá, así vamos a la terraza.",
+              "native": "Pourvu que oui, comme ça on pourra s'asseoir dehors.",
+              "en": "Ojalá, así vamos a la terraza.",
+              "es": "Pourvu que oui, comme ça on pourra s'asseoir dehors."
+            },
+            {
+              "target": "Espero que haga buen tiempo.",
+              "native": "J'espère qu'il fera beau.",
+              "en": "Espero que haga buen tiempo.",
+              "es": "J'espère qu'il fera beau."
+            }
+          ],
+          "keywords": [
+            "ojalá",
+            "espero",
+            "haga",
+            "llueva",
+            "tiempo"
+          ],
+          "min_length": 3,
+          "hint": "Ojalá prend toujours le subjonctif — le mot vient de l'arabe.",
+          "redirect": "¿Qué tiempo esperás que haga?",
+          "bot_es": "Pourvu qu'il ne pleuve pas ce jour-là."
+        }
+      ]
+    },
+    {
+      "id": "giving_opinions",
+      "unit": 13,
+      "title": "Donner son avis",
+      "description": "Exprime ton accord, ton désaccord et tes doutes",
+      "bot_role": "Un collègue dans une discussion",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Creo que trabajar desde casa es mejor. ¿Vos qué pensás?",
+          "bot_native": "Je pense que le télétravail, c'est mieux. Tu en penses quoi ?",
+          "example_responses": [
+            {
+              "target": "No creo que sea mejor para todos.",
+              "native": "Je ne crois pas que ce soit mieux pour tout le monde.",
+              "en": "No creo que sea mejor para todos.",
+              "es": "Je ne crois pas que ce soit mieux pour tout le monde."
+            },
+            {
+              "target": "Creo que tenés razón.",
+              "native": "Je crois que tu as raison.",
+              "en": "Creo que tenés razón.",
+              "es": "Je crois que tu as raison."
+            }
+          ],
+          "keywords": [
+            "creo",
+            "no creo",
+            "sea",
+            "pienso",
+            "razón"
+          ],
+          "min_length": 3,
+          "hint": "Creo que ES, mais no creo que SEA. La négation change le mode, comme en français.",
+          "redirect": "¿Estás de acuerdo o no?",
+          "bot_es": "Je pense que le télétravail, c'est mieux. Tu en penses quoi ?"
+        },
+        {
+          "bot": "¿Y por qué no estás del todo de acuerdo?",
+          "bot_native": "Et pourquoi tu n'es pas tout à fait d'accord ?",
+          "example_responses": [
+            {
+              "target": "Porque dudo que funcione en todos los trabajos.",
+              "native": "Parce que je doute que ça marche dans tous les métiers.",
+              "en": "Porque dudo que funcione en todos los trabajos.",
+              "es": "Parce que je doute que ça marche dans tous les métiers."
+            },
+            {
+              "target": "Es posible que sea peor para los que empiezan.",
+              "native": "Il se peut que ce soit pire pour ceux qui débutent.",
+              "en": "Es posible que sea peor para los que empiezan.",
+              "es": "Il se peut que ce soit pire pour ceux qui débutent."
+            }
+          ],
+          "keywords": [
+            "porque",
+            "dudo",
+            "posible",
+            "funcione",
+            "sea"
+          ],
+          "min_length": 3,
+          "hint": "Dudar et es posible que prennent tous les deux le subjonctif.",
+          "redirect": "¿Cuál es tu razón?",
+          "bot_es": "Et pourquoi tu n'es pas tout à fait d'accord ?"
+        },
+        {
+          "bot": "Antes yo también dudaba que funcionara.",
+          "bot_native": "Avant, je doutais que ça marche aussi bien.",
+          "example_responses": [
+            {
+              "target": "¿Y qué te hizo cambiar de opinión?",
+              "native": "Qu'est-ce qui t'a fait changer d'avis ?",
+              "en": "¿Y qué te hizo cambiar de opinión?",
+              "es": "Qu'est-ce qui t'a fait changer d'avis ?"
+            },
+            {
+              "target": "¿Qué pasó para que cambiaras?",
+              "native": "Qu'est-ce qui s'est passé pour que tu changes ?",
+              "en": "¿Qué pasó para que cambiaras?",
+              "es": "Qu'est-ce qui s'est passé pour que tu changes ?"
+            }
+          ],
+          "keywords": [
+            "qué",
+            "cambiar",
+            "opinión",
+            "pasó",
+            "por qué"
+          ],
+          "min_length": 3,
+          "hint": "Demande ce qui l'a fait changer d'avis.",
+          "redirect": "¿Preguntame algo?",
+          "bot_es": "Avant, je doutais que ça marche aussi bien."
+        },
+        {
+          "bot": "Que lo probé dos años y no se cayó nada.",
+          "bot_native": "Le fait que je l'ai essayé pendant deux ans et que rien ne s'est effondré.",
+          "example_responses": [
+            {
+              "target": "Es cierto que eso pesa.",
+              "native": "C'est vrai que ça compte.",
+              "en": "Es cierto que eso pesa.",
+              "es": "C'est vrai que ça compte."
+            },
+            {
+              "target": "Sin embargo, no todos los equipos son iguales.",
+              "native": "Cependant, toutes les équipes ne sont pas pareilles.",
+              "en": "Sin embargo, no todos los equipos son iguales.",
+              "es": "Cependant, toutes les équipes ne sont pas pareilles."
+            }
+          ],
+          "keywords": [
+            "cierto",
+            "sin embargo",
+            "pero",
+            "aunque",
+            "verdad"
+          ],
+          "min_length": 3,
+          "hint": "Concède d'abord, puis objecte : es cierto que… sin embargo…",
+          "redirect": "¿Te convence?",
+          "bot_es": "Le fait que je l'ai essayé pendant deux ans et que rien ne s'est effondré."
+        }
+      ]
+    },
+    {
+      "id": "reporting_a_chat",
+      "unit": 14,
+      "title": "Rapporter une conversation",
+      "description": "Raconte à quelqu'un ce qu'une autre personne a dit",
+      "bot_role": "Un ami qui a manqué la réunion",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "No pude ir a la reunión. ¿Qué dijo Marta?",
+          "bot_native": "Je n'ai pas pu venir à la réunion. Qu'est-ce que Marta a dit ?",
+          "example_responses": [
+            {
+              "target": "Dijo que el proyecto estaba retrasado.",
+              "native": "Elle a dit que le projet était en retard.",
+              "en": "Dijo que el proyecto estaba retrasado.",
+              "es": "Elle a dit que le projet était en retard."
+            },
+            {
+              "target": "Dijo que teníamos más tiempo.",
+              "native": "Elle a dit que nous avions plus de temps.",
+              "en": "Dijo que teníamos más tiempo.",
+              "es": "Elle a dit que nous avions plus de temps."
+            }
+          ],
+          "keywords": [
+            "dijo que",
+            "comentó",
+            "estaba",
+            "tenía"
+          ],
+          "min_length": 3,
+          "hint": "Le présent devient imparfait : está devient dijo que estaba.",
+          "redirect": "¿Qué comentó Marta?",
+          "bot_es": "Je n'ai pas pu venir à la réunion. Qu'est-ce que Marta a dit ?"
+        },
+        {
+          "bot": "¿Y dijo cuándo lo van a entregar?",
+          "bot_native": "Et elle a dit quand ils le livreront ?",
+          "example_responses": [
+            {
+              "target": "Dijo que lo entregarían en junio.",
+              "native": "Elle a dit qu'ils le livreraient en juin.",
+              "en": "Dijo que lo entregarían en junio.",
+              "es": "Elle a dit qu'ils le livreraient en juin."
+            },
+            {
+              "target": "No dijo nada de fechas.",
+              "native": "Elle n'a rien dit sur les dates.",
+              "en": "No dijo nada de fechas.",
+              "es": "Elle n'a rien dit sur les dates."
+            }
+          ],
+          "keywords": [
+            "dijo",
+            "entregarían",
+            "junio",
+            "nada",
+            "fecha"
+          ],
+          "min_length": 3,
+          "hint": "Le futur devient conditionnel : entregarán devient entregarían.",
+          "redirect": "¿Dio alguna fecha?",
+          "bot_es": "Et elle a dit quand ils le livreront ?"
+        },
+        {
+          "bot": "¿Y a vos te pidió algo?",
+          "bot_native": "Et elle t'a demandé quelque chose ?",
+          "example_responses": [
+            {
+              "target": "Me pidió que revisara el informe.",
+              "native": "Elle m'a demandé de relire le rapport.",
+              "en": "Me pidió que revisara el informe.",
+              "es": "Elle m'a demandé de relire le rapport."
+            },
+            {
+              "target": "Me dijo que hablara con vos.",
+              "native": "Elle m'a dit de parler avec toi.",
+              "en": "Me dijo que hablara con vos.",
+              "es": "Elle m'a dit de parler avec toi."
+            }
+          ],
+          "keywords": [
+            "pidió que",
+            "dijo que",
+            "revisara",
+            "hablara"
+          ],
+          "min_length": 3,
+          "hint": "Un ordre devient subjonctif imparfait : que revisara.",
+          "redirect": "¿Te pidió que hicieras algo?",
+          "bot_es": "Et elle t'a demandé quelque chose ?"
+        },
+        {
+          "bot": "Uy. ¿Y ya lo habías leído?",
+          "bot_native": "Ah. Et tu l'avais déjà lu ?",
+          "example_responses": [
+            {
+              "target": "No, todavía no lo había leído.",
+              "native": "Non, je ne l'avais pas encore lu.",
+              "en": "No, todavía no lo había leído.",
+              "es": "Non, je ne l'avais pas encore lu."
+            },
+            {
+              "target": "Sí, ya lo había leído entero.",
+              "native": "Oui, je l'avais déjà lu en entier.",
+              "en": "Sí, ya lo había leído entero.",
+              "es": "Oui, je l'avais déjà lu en entier."
+            }
+          ],
+          "keywords": [
+            "había",
+            "leído",
+            "todavía",
+            "ya"
+          ],
+          "min_length": 3,
+          "hint": "Le plus-que-parfait fonctionne comme en français : « j'avais lu ».",
+          "redirect": "¿Lo habías leído o no?",
+          "bot_es": "Ah. Et tu l'avais déjà lu ?"
+        }
+      ]
+    },
+    {
+      "id": "reacting_to_news",
+      "unit": 15,
+      "title": "Réagir à une nouvelle",
+      "description": "Réagis à de bonnes et de mauvaises nouvelles",
+      "bot_role": "Un ami qui a une nouvelle",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Te cuento: me dieron el trabajo que quería.",
+          "bot_native": "Devine quoi : j'ai eu le poste que je voulais.",
+          "example_responses": [
+            {
+              "target": "¡Me alegro mucho de que te lo hayan dado!",
+              "native": "Je suis tellement content qu'on te l'ait donné !",
+              "en": "¡Me alegro mucho de que te lo hayan dado!",
+              "es": "Je suis tellement content qu'on te l'ait donné !"
+            },
+            {
+              "target": "Qué bueno, me alegro por vos.",
+              "native": "C'est génial, je suis content pour toi.",
+              "en": "Qué bueno, me alegro por vos.",
+              "es": "C'est génial, je suis content pour toi."
+            }
+          ],
+          "keywords": [
+            "me alegro",
+            "qué bueno",
+            "felicidades",
+            "genial"
+          ],
+          "min_length": 3,
+          "hint": "Me alegro de que prend le subjonctif, comme « je suis content que ».",
+          "redirect": "¿Qué te parece la noticia?",
+          "bot_es": "Devine quoi : j'ai eu le poste que je voulais."
+        },
+        {
+          "bot": "Gracias. Aunque me da pena dejar el equipo de acá.",
+          "bot_native": "Merci. Même si ça me rend triste de quitter l'équipe ici.",
+          "example_responses": [
+            {
+              "target": "Es una pena que te vayas.",
+              "native": "C'est dommage que tu partes.",
+              "en": "Es una pena que te vayas.",
+              "es": "C'est dommage que tu partes."
+            },
+            {
+              "target": "Es normal que te dé pena.",
+              "native": "C'est normal que tu ressentes ça.",
+              "en": "Es normal que te dé pena.",
+              "es": "C'est normal que tu ressentes ça."
+            }
+          ],
+          "keywords": [
+            "pena",
+            "lástima",
+            "normal",
+            "vayas",
+            "dé"
+          ],
+          "min_length": 3,
+          "hint": "Es una pena que et es normal que — les deux au subjonctif.",
+          "redirect": "¿Qué le decís?",
+          "bot_es": "Merci. Même si ça me rend triste de quitter l'équipe ici."
+        },
+        {
+          "bot": "Sí. Fue la decisión más difícil que tomé este año.",
+          "bot_native": "Oui. C'est la décision la plus difficile que j'ai prise cette année.",
+          "example_responses": [
+            {
+              "target": "Me imagino que fue dificilísimo.",
+              "native": "J'imagine que ça a été extrêmement difficile.",
+              "en": "Me imagino que fue dificilísimo.",
+              "es": "J'imagine que ça a été extrêmement difficile."
+            },
+            {
+              "target": "Seguro que lo pensaste muchísimo.",
+              "native": "Je suis sûr que tu y as beaucoup réfléchi.",
+              "en": "Seguro que lo pensaste muchísimo.",
+              "es": "Je suis sûr que tu y as beaucoup réfléchi."
+            }
+          ],
+          "keywords": [
+            "dificilísimo",
+            "muchísimo",
+            "imagino",
+            "seguro"
+          ],
+          "min_length": 3,
+          "hint": "Essaie la terminaison -ísimo : dificilísimo, muchísimo.",
+          "redirect": "¿Cómo lo ves?",
+          "bot_es": "Oui. C'est la décision la plus difficile que j'ai prise cette année."
+        },
+        {
+          "bot": "¿Y si nos juntamos a festejar el sábado?",
+          "bot_native": "Et si on se retrouvait samedi pour fêter ça ?",
+          "example_responses": [
+            {
+              "target": "Ojalá pudiera, pero estoy fuera.",
+              "native": "J'aimerais bien, mais je ne suis pas là.",
+              "en": "Ojalá pudiera, pero estoy fuera.",
+              "es": "J'aimerais bien, mais je ne suis pas là."
+            },
+            {
+              "target": "Dale, me encantaría.",
+              "native": "Bien sûr, avec plaisir.",
+              "en": "Dale, me encantaría.",
+              "es": "Bien sûr, avec plaisir."
+            }
+          ],
+          "keywords": [
+            "ojalá",
+            "encantaría",
+            "dale",
+            "pudiera",
+            "sí"
+          ],
+          "min_length": 3,
+          "hint": "Ojalá pudiera — un souhait sur le présent prend le subjonctif imparfait.",
+          "redirect": "¿Te va el sábado?",
+          "bot_es": "Et si on se retrouvait samedi pour fêter ça ?"
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals",
+      "unit": 16,
+      "title": "Que ferais-tu ?",
+      "description": "Parle de situations imaginaires",
+      "bot_role": "Un ami qui joue à un jeu",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Si te tocara la lotería, ¿qué harías?",
+          "bot_native": "Si tu gagnais au loto, qu'est-ce que tu ferais ?",
+          "example_responses": [
+            {
+              "target": "Si me tocara, dejaría de trabajar.",
+              "native": "Si je gagnais, j'arrêterais de travailler.",
+              "en": "Si me tocara, dejaría de trabajar.",
+              "es": "Si je gagnais, j'arrêterais de travailler."
+            },
+            {
+              "target": "Compraría una casa y viajaría.",
+              "native": "J'achèterais une maison et je voyagerais.",
+              "en": "Compraría una casa y viajaría.",
+              "es": "J'achèterais une maison et je voyagerais."
+            }
+          ],
+          "keywords": [
+            "si",
+            "tocara",
+            "haría",
+            "dejaría",
+            "compraría"
+          ],
+          "min_length": 3,
+          "hint": "Si + subjonctif imparfait, puis le conditionnel. Jamais si tendría (comme jamais « si j'aurais »).",
+          "redirect": "¿Qué harías con ese dinero?",
+          "bot_es": "Si tu gagnais au loto, qu'est-ce que tu ferais ?"
+        },
+        {
+          "bot": "¿Y si hubieras nacido en otro país? ¿Cuál elegirías?",
+          "bot_native": "Et si tu étais né dans un autre pays ? Lequel tu choisirais ?",
+          "example_responses": [
+            {
+              "target": "Si hubiera nacido en otro país, elegiría Italia.",
+              "native": "Si j'étais né ailleurs, je choisirais l'Italie.",
+              "en": "Si hubiera nacido en otro país, elegiría Italia.",
+              "es": "Si j'étais né ailleurs, je choisirais l'Italie."
+            },
+            {
+              "target": "Me habría gustado nacer en España.",
+              "native": "J'aurais aimé naître en Espagne.",
+              "en": "Me habría gustado nacer en España.",
+              "es": "J'aurais aimé naître en Espagne."
+            }
+          ],
+          "keywords": [
+            "hubiera",
+            "habría",
+            "elegiría",
+            "gustado"
+          ],
+          "min_length": 3,
+          "hint": "Passé irréel : si hubiera… habría… Jamais si habría.",
+          "redirect": "¿Qué país elegirías?",
+          "bot_es": "Et si tu étais né dans un autre pays ? Lequel tu choisirais ?"
+        },
+        {
+          "bot": "Yo, si hubiera estudiado otra cosa, ahora sería arquitecto.",
+          "bot_native": "Si j'avais étudié autre chose, je serais architecte maintenant.",
+          "example_responses": [
+            {
+              "target": "¿Y por qué no lo estudiaste?",
+              "native": "Et pourquoi tu ne l'as pas étudié ?",
+              "en": "¿Y por qué no lo estudiaste?",
+              "es": "Et pourquoi tu ne l'as pas étudié ?"
+            },
+            {
+              "target": "Todavía estás a tiempo.",
+              "native": "Tu es encore à temps.",
+              "en": "Todavía estás a tiempo.",
+              "es": "Tu es encore à temps."
+            }
+          ],
+          "keywords": [
+            "por qué",
+            "estudiaste",
+            "todavía",
+            "tiempo"
+          ],
+          "min_length": 3,
+          "hint": "Remarque la condition mixte : cause passée, résultat présent.",
+          "redirect": "¿Qué le dirías?",
+          "bot_es": "Si j'avais étudié autre chose, je serais architecte maintenant."
+        },
+        {
+          "bot": "Ya es tarde para eso, aunque nunca se sabe.",
+          "bot_native": "C'est trop tard pour ça, mais on ne sait jamais.",
+          "example_responses": [
+            {
+              "target": "Aunque sea tarde, podrías intentarlo.",
+              "native": "Même s'il est tard, tu pourrais essayer.",
+              "en": "Aunque sea tarde, podrías intentarlo.",
+              "es": "Même s'il est tard, tu pourrais essayer."
+            },
+            {
+              "target": "Nunca es tarde, aunque cueste.",
+              "native": "Il n'est jamais trop tard, même si c'est difficile.",
+              "en": "Nunca es tarde, aunque cueste.",
+              "es": "Il n'est jamais trop tard, même si c'est difficile."
+            }
+          ],
+          "keywords": [
+            "aunque",
+            "sea",
+            "podrías",
+            "nunca",
+            "tarde"
+          ],
+          "min_length": 3,
+          "hint": "Aunque sea balaie l'objection ; aunque es la concéderait.",
+          "redirect": "¿Le insistís o no?",
+          "bot_es": "C'est trop tard pour ça, mais on ne sait jamais."
+        }
+      ]
+    },
+    {
+      "id": "job_interview",
+      "unit": 17,
+      "title": "Un entretien d'embauche",
+      "description": "Réponds de façon formelle et pose des questions indirectes",
+      "bot_role": "Un recruteur",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Buenos días. Cuénteme, ¿por qué le interesa este puesto?",
+          "bot_native": "Bonjour. Dites-moi, pourquoi ce poste vous intéresse-t-il ?",
+          "example_responses": [
+            {
+              "target": "Me interesa porque busco un equipo más grande.",
+              "native": "Il m'intéresse parce que je cherche une équipe plus grande.",
+              "en": "Me interesa porque busco un equipo más grande.",
+              "es": "Il m'intéresse parce que je cherche une équipe plus grande."
+            },
+            {
+              "target": "Me atrae el proyecto y el tipo de trabajo.",
+              "native": "Le projet et le type de travail me plaisent.",
+              "en": "Me atrae el proyecto y el tipo de trabajo.",
+              "es": "Le projet et le type de travail me plaisent."
+            }
+          ],
+          "keywords": [
+            "me interesa",
+            "porque",
+            "busco",
+            "atrae",
+            "proyecto"
+          ],
+          "min_length": 3,
+          "hint": "Remarque usted : cuénteme, le interesa. Garde le registre formel.",
+          "redirect": "¿Qué le atrae del puesto?",
+          "bot_es": "Bonjour. Dites-moi, pourquoi ce poste vous intéresse-t-il ?"
+        },
+        {
+          "bot": "¿Y sabe cuántas personas hay en el equipo?",
+          "bot_native": "Et vous savez combien de personnes compte l'équipe ?",
+          "example_responses": [
+            {
+              "target": "No sé cuántas personas son exactamente.",
+              "native": "Je ne sais pas exactement combien de personnes il y a.",
+              "en": "No sé cuántas personas son exactamente.",
+              "es": "Je ne sais pas exactement combien de personnes il y a."
+            },
+            {
+              "target": "Me gustaría saber cuántos son.",
+              "native": "J'aimerais savoir combien ils sont.",
+              "en": "Me gustaría saber cuántos son.",
+              "es": "J'aimerais savoir combien ils sont."
+            }
+          ],
+          "keywords": [
+            "no sé",
+            "cuántas",
+            "cuántos",
+            "saber",
+            "gustaría"
+          ],
+          "min_length": 3,
+          "hint": "Le mot interrogatif garde son accent dans la phrase : cuántas.",
+          "redirect": "¿Sabe el tamaño del equipo?",
+          "bot_es": "Et vous savez combien de personnes compte l'équipe ?"
+        },
+        {
+          "bot": "Somos doce. ¿Quiere preguntarme algo?",
+          "bot_native": "Nous sommes douze. Vous voulez me poser une question ?",
+          "example_responses": [
+            {
+              "target": "Sí, ¿podría decirme si hay trabajo remoto?",
+              "native": "Oui, pourriez-vous me dire s'il y a du télétravail ?",
+              "en": "Sí, ¿podría decirme si hay trabajo remoto?",
+              "es": "Oui, pourriez-vous me dire s'il y a du télétravail ?"
+            },
+            {
+              "target": "Me gustaría saber cómo se organiza el equipo.",
+              "native": "J'aimerais savoir comment l'équipe est organisée.",
+              "en": "Me gustaría saber cómo se organiza el equipo.",
+              "es": "J'aimerais savoir comment l'équipe est organisée."
+            }
+          ],
+          "keywords": [
+            "podría",
+            "decirme",
+            "si",
+            "cómo",
+            "saber"
+          ],
+          "min_length": 3,
+          "hint": "Pour une question indirecte fermée, utilise si, pas que.",
+          "redirect": "¿Tiene alguna pregunta?",
+          "bot_es": "Nous sommes douze. Vous voulez me poser une question ?"
+        },
+        {
+          "bot": "Se trabaja tres días desde casa. La decisión se tomará el viernes.",
+          "bot_native": "On travaille trois jours depuis chez soi. La décision sera prise vendredi.",
+          "example_responses": [
+            {
+              "target": "Perfecto, quedo a la espera.",
+              "native": "Parfait, j'attends de vos nouvelles.",
+              "en": "Perfecto, quedo a la espera.",
+              "es": "Parfait, j'attends de vos nouvelles."
+            },
+            {
+              "target": "Muchas gracias por su tiempo.",
+              "native": "Merci beaucoup pour votre temps.",
+              "en": "Muchas gracias por su tiempo.",
+              "es": "Merci beaucoup pour votre temps."
+            }
+          ],
+          "keywords": [
+            "gracias",
+            "espera",
+            "quedo",
+            "tiempo"
+          ],
+          "min_length": 3,
+          "hint": "Remarque se trabaja et se tomará — la tournure impersonnelle, très courante à l'écrit formel.",
+          "redirect": "¿Cómo cierra la entrevista?",
+          "bot_es": "On travaille trois jours depuis chez soi. La décision sera prise vendredi."
+        }
+      ]
+    },
+    {
+      "id": "work_meeting",
+      "unit": 18,
+      "title": "Une réunion de projet",
+      "description": "Rends compte de l'avancement et engage-toi sur un délai",
+      "bot_role": "Ton responsable",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "¿Cómo vamos con el informe? ¿Lo habrás terminado para el viernes?",
+          "bot_native": "Où en est le rapport ? Tu l'auras fini d'ici vendredi ?",
+          "example_responses": [
+            {
+              "target": "Sí, para el viernes lo habré terminado.",
+              "native": "Oui, je l'aurai fini d'ici vendredi.",
+              "en": "Sí, para el viernes lo habré terminado.",
+              "es": "Oui, je l'aurai fini d'ici vendredi."
+            },
+            {
+              "target": "Creo que sí, aunque falta la última parte.",
+              "native": "Je crois que oui, même s'il manque la dernière partie.",
+              "en": "Creo que sí, aunque falta la última parte.",
+              "es": "Je crois que oui, même s'il manque la dernière partie."
+            }
+          ],
+          "keywords": [
+            "habré",
+            "terminado",
+            "viernes",
+            "falta",
+            "creo"
+          ],
+          "min_length": 3,
+          "hint": "Futur antérieur avec para : para el viernes lo habré terminado.",
+          "redirect": "¿Estará listo para el viernes?",
+          "bot_es": "Où en est le rapport ? Tu l'auras fini d'ici vendredi ?"
+        },
+        {
+          "bot": "Necesito que me avises si se complica.",
+          "bot_native": "J'ai besoin que tu me dises si ça se complique.",
+          "example_responses": [
+            {
+              "target": "Por supuesto, te aviso en cuanto lo sepa.",
+              "native": "Bien sûr, je te le dis dès que je le sais.",
+              "en": "Por supuesto, te aviso en cuanto lo sepa.",
+              "es": "Bien sûr, je te le dis dès que je le sais."
+            },
+            {
+              "target": "Claro, te escribo si veo problemas.",
+              "native": "Bien sûr, je t'écris si je vois des problèmes.",
+              "en": "Claro, te escribo si veo problemas.",
+              "es": "Bien sûr, je t'écris si je vois des problèmes."
+            }
+          ],
+          "keywords": [
+            "aviso",
+            "en cuanto",
+            "sepa",
+            "escribo",
+            "claro"
+          ],
+          "min_length": 3,
+          "hint": "En cuanto lo sepa — futur, donc subjonctif.",
+          "redirect": "¿Me vas a avisar?",
+          "bot_es": "J'ai besoin que tu me dises si ça se complique."
+        },
+        {
+          "bot": "Ana me dijo que ya había revisado los datos. ¿Los viste?",
+          "bot_native": "Ana m'a dit qu'elle avait déjà vérifié les données. Tu les as vues ?",
+          "example_responses": [
+            {
+              "target": "Sí, me los mandó ayer.",
+              "native": "Oui, elle me les a envoyées hier.",
+              "en": "Sí, me los mandó ayer.",
+              "es": "Oui, elle me les a envoyées hier."
+            },
+            {
+              "target": "Todavía no me los ha mandado.",
+              "native": "Elle ne me les a pas encore envoyées.",
+              "en": "Todavía no me los ha mandado.",
+              "es": "Elle ne me les a pas encore envoyées."
+            }
+          ],
+          "keywords": [
+            "mandó",
+            "mandado",
+            "los",
+            "me",
+            "todavía"
+          ],
+          "min_length": 3,
+          "hint": "Deux pronoms : me los mandó. L'indirect d'abord.",
+          "redirect": "¿Te llegaron los datos?",
+          "bot_es": "Ana m'a dit qu'elle avait déjà vérifié les données. Tu les as vues ?"
+        },
+        {
+          "bot": "Bien. Se ha decidido adelantar la entrega una semana.",
+          "bot_native": "Bien. Il a été décidé d'avancer la livraison d'une semaine.",
+          "example_responses": [
+            {
+              "target": "Entiendo, aunque será difícil.",
+              "native": "Je comprends, même si ce sera difficile.",
+              "en": "Entiendo, aunque será difícil.",
+              "es": "Je comprends, même si ce sera difficile."
+            },
+            {
+              "target": "Me temo que no llegaremos con esos plazos.",
+              "native": "J'ai peur que nous ne tenions pas ces délais.",
+              "en": "Me temo que no llegaremos con esos plazos.",
+              "es": "J'ai peur que nous ne tenions pas ces délais."
+            }
+          ],
+          "keywords": [
+            "entiendo",
+            "difícil",
+            "me temo",
+            "plazos",
+            "aunque"
+          ],
+          "min_length": 3,
+          "hint": "Me temo que — pour exprimer un désaccord sans affronter.",
+          "redirect": "¿Qué opinás del cambio?",
+          "bot_es": "Bien. Il a été décidé d'avancer la livraison d'une semaine."
+        }
+      ]
+    },
+    {
+      "id": "disagreeing",
+      "unit": 19,
+      "title": "Un désaccord amical",
+      "description": "Concède un point et défends ta position",
+      "bot_role": "Un collègue aux idées bien arrêtées",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Aunque digas lo que digas, la reunión fue una pérdida de tiempo.",
+          "bot_native": "Tu peux dire ce que tu veux, cette réunion était une perte de temps.",
+          "example_responses": [
+            {
+              "target": "Aunque fue larga, se decidieron dos cosas.",
+              "native": "Même si elle a été longue, deux choses ont été décidées.",
+              "en": "Aunque fue larga, se decidieron dos cosas.",
+              "es": "Même si elle a été longue, deux choses ont été décidées."
+            },
+            {
+              "target": "Es cierto que fue larga, pero sirvió.",
+              "native": "C'est vrai qu'elle a été longue, mais elle a été utile.",
+              "en": "Es cierto que fue larga, pero sirvió.",
+              "es": "C'est vrai qu'elle a été longue, mais elle a été utile."
+            }
+          ],
+          "keywords": [
+            "aunque",
+            "cierto",
+            "pero",
+            "sirvió",
+            "decidieron"
+          ],
+          "min_length": 3,
+          "hint": "Aunque fue — à l'indicatif, parce que tu concèdes un fait.",
+          "redirect": "¿Estás de acuerdo con eso?",
+          "bot_es": "Tu peux dire ce que tu veux, cette réunion était une perte de temps."
+        },
+        {
+          "bot": "Por mucho que lo defiendas, no se resolvió nada.",
+          "bot_native": "Tu auras beau la défendre, rien n'a été réglé.",
+          "example_responses": [
+            {
+              "target": "No es que no se resolviera nada, sino que llevó tiempo.",
+              "native": "Ce n'est pas que rien n'a été réglé, c'est que ça a pris du temps.",
+              "en": "No es que no se resolviera nada, sino que llevó tiempo.",
+              "es": "Ce n'est pas que rien n'a été réglé, c'est que ça a pris du temps."
+            },
+            {
+              "target": "Se resolvió el presupuesto, que no es poco.",
+              "native": "Le budget a été réglé, ce qui n'est pas rien.",
+              "en": "Se resolvió el presupuesto, que no es poco.",
+              "es": "Le budget a été réglé, ce qui n'est pas rien."
+            }
+          ],
+          "keywords": [
+            "no es que",
+            "sino",
+            "resolvió",
+            "presupuesto"
+          ],
+          "min_length": 3,
+          "hint": "No es que… sino que… corrige une interprétation au lieu de nier un fait.",
+          "redirect": "¿Qué le respondés?",
+          "bot_es": "Tu auras beau la défendre, rien n'a été réglé."
+        },
+        {
+          "bot": "Bueno, eso sí. El presupuesto quedó cerrado.",
+          "bot_native": "Bon, c'est vrai. Le budget a été réglé.",
+          "example_responses": [
+            {
+              "target": "Y eso que costó llegar ahí.",
+              "native": "Et ça, malgré toute la difficulté pour y arriver.",
+              "en": "Y eso que costó llegar ahí.",
+              "es": "Et ça, malgré toute la difficulté pour y arriver."
+            },
+            {
+              "target": "Sí, aunque haya llevado dos horas.",
+              "native": "Oui, même si ça a pris deux heures.",
+              "en": "Sí, aunque haya llevado dos horas.",
+              "es": "Oui, même si ça a pris deux heures."
+            }
+          ],
+          "keywords": [
+            "y eso que",
+            "aunque",
+            "haya",
+            "costó"
+          ],
+          "min_length": 3,
+          "hint": "Y eso que est oral et prend toujours l'indicatif.",
+          "redirect": "¿Agregás algo?",
+          "bot_es": "Bon, c'est vrai. Le budget a été réglé."
+        },
+        {
+          "bot": "Pase lo que pase, la próxima la hacemos en media hora.",
+          "bot_native": "Quoi qu'il arrive, la prochaine fois on la fait en une demi-heure.",
+          "example_responses": [
+            {
+              "target": "Sea como sea, hay que acortarlas.",
+              "native": "D'une façon ou d'une autre, il faut les raccourcir.",
+              "en": "Sea como sea, hay que acortarlas.",
+              "es": "D'une façon ou d'une autre, il faut les raccourcir."
+            },
+            {
+              "target": "De acuerdo, cueste lo que cueste.",
+              "native": "D'accord, coûte que coûte.",
+              "en": "De acuerdo, cueste lo que cueste.",
+              "es": "D'accord, coûte que coûte."
+            }
+          ],
+          "keywords": [
+            "sea como sea",
+            "cueste",
+            "acortar",
+            "de acuerdo"
+          ],
+          "min_length": 3,
+          "hint": "Les structures à verbe redoublé : pase lo que pase, sea como sea.",
+          "redirect": "¿Cerrás el tema?",
+          "bot_es": "Quoi qu'il arrive, la prochaine fois on la fait en une demi-heure."
+        }
+      ]
+    },
+    {
+      "id": "negotiating",
+      "unit": 20,
+      "title": "Demander un changement",
+      "description": "Demande quelque chose sans trop insister",
+      "bot_role": "Ton responsable",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Me dijiste que querías hablar. ¿De qué se trata?",
+          "bot_native": "Tu as dit que tu voulais parler. C'est à quel sujet ?",
+          "example_responses": [
+            {
+              "target": "Quería preguntarte por el horario.",
+              "native": "Je voulais te parler de mes horaires.",
+              "en": "Quería preguntarte por el horario.",
+              "es": "Je voulais te parler de mes horaires."
+            },
+            {
+              "target": "Venía a plantearte un cambio de horario.",
+              "native": "Je suis venu te proposer un changement d'horaires.",
+              "en": "Venía a plantearte un cambio de horario.",
+              "es": "Je suis venu te proposer un changement d'horaires."
+            }
+          ],
+          "keywords": [
+            "quería",
+            "venía",
+            "preguntarte",
+            "horario",
+            "plantear"
+          ],
+          "min_length": 3,
+          "hint": "L'imparfait adoucit : quería preguntarte, pas quiero.",
+          "redirect": "¿Qué querías comentarme?",
+          "bot_es": "Tu as dit que tu voulais parler. C'est à quel sujet ?"
+        },
+        {
+          "bot": "Contame. ¿Qué necesitarías?",
+          "bot_native": "Vas-y. De quoi tu aurais besoin ?",
+          "example_responses": [
+            {
+              "target": "Me gustaría empezar una hora más tarde.",
+              "native": "J'aimerais commencer une heure plus tard.",
+              "en": "Me gustaría empezar una hora más tarde.",
+              "es": "J'aimerais commencer une heure plus tard."
+            },
+            {
+              "target": "Sería posible entrar a las diez?",
+              "native": "Ce serait possible de commencer à dix heures ?",
+              "en": "Sería posible entrar a las diez?",
+              "es": "Ce serait possible de commencer à dix heures ?"
+            }
+          ],
+          "keywords": [
+            "me gustaría",
+            "sería",
+            "posible",
+            "más tarde"
+          ],
+          "min_length": 3,
+          "hint": "Le conditionnel partout : me gustaría, sería posible.",
+          "redirect": "¿Qué cambio proponés?",
+          "bot_es": "Vas-y. De quoi tu aurais besoin ?"
+        },
+        {
+          "bot": "Puede que se pueda. Habría que ver cómo queda el equipo.",
+          "bot_native": "C'est peut-être possible. Il faudrait voir comment ça laisse l'équipe.",
+          "example_responses": [
+            {
+              "target": "Claro, entiendo que hay que mirarlo.",
+              "native": "Bien sûr, je comprends qu'il faut l'étudier.",
+              "en": "Claro, entiendo que hay que mirarlo.",
+              "es": "Bien sûr, je comprends qu'il faut l'étudier."
+            },
+            {
+              "target": "Por supuesto. Cabría probarlo un mes.",
+              "native": "Bien sûr. Ça vaudrait peut-être la peine d'essayer pendant un mois.",
+              "en": "Por supuesto. Cabría probarlo un mes.",
+              "es": "Bien sûr. Ça vaudrait peut-être la peine d'essayer pendant un mois."
+            }
+          ],
+          "keywords": [
+            "entiendo",
+            "claro",
+            "cabría",
+            "probar",
+            "mes"
+          ],
+          "min_length": 3,
+          "hint": "Cabría probarlo propose sans insister.",
+          "redirect": "¿Qué le contestás?",
+          "bot_es": "C'est peut-être possible. Il faudrait voir comment ça laisse l'équipe."
+        },
+        {
+          "bot": "Buena idea. Lo probamos un mes y lo revisamos.",
+          "bot_native": "Bonne idée. On essaie pendant un mois et on fait le point.",
+          "example_responses": [
+            {
+              "target": "Te lo agradezco mucho.",
+              "native": "Je te remercie vraiment.",
+              "en": "Te lo agradezco mucho.",
+              "es": "Je te remercie vraiment."
+            },
+            {
+              "target": "Perfecto, gracias por escucharme.",
+              "native": "Parfait, merci de m'avoir écouté.",
+              "en": "Perfecto, gracias por escucharme.",
+              "es": "Parfait, merci de m'avoir écouté."
+            }
+          ],
+          "keywords": [
+            "agradezco",
+            "gracias",
+            "perfecto",
+            "escuchar"
+          ],
+          "min_length": 3,
+          "hint": "Termine en remerciant.",
+          "redirect": "¿Cómo cerrás?",
+          "bot_es": "Bonne idée. On essaie pendant un mois et on fait le point."
+        }
+      ]
+    },
+    {
+      "id": "seminar",
+      "unit": 21,
+      "title": "Présenter dans un séminaire",
+      "description": "Présente des résultats et réponds à une question de façon académique",
+      "bot_role": "Quelqu'un dans le public",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Interesante. ¿En qué se basa esa conclusión?",
+          "bot_native": "Intéressant. Sur quoi repose cette conclusion ?",
+          "example_responses": [
+            {
+              "target": "Se basa en los datos de tres estudios previos.",
+              "native": "Elle repose sur les données de trois études précédentes.",
+              "en": "Se basa en los datos de tres estudios previos.",
+              "es": "Elle repose sur les données de trois études précédentes."
+            },
+            {
+              "target": "Los datos sugieren esa relación, aunque con reservas.",
+              "native": "Les données suggèrent ce lien, mais avec des réserves.",
+              "en": "Los datos sugieren esa relación, aunque con reservas.",
+              "es": "Les données suggèrent ce lien, mais avec des réserves."
+            }
+          ],
+          "keywords": [
+            "se basa",
+            "datos",
+            "sugieren",
+            "estudios",
+            "reservas"
+          ],
+          "min_length": 3,
+          "hint": "Se impersonnel et verbes prudents : sugieren, pas demuestran.",
+          "redirect": "¿En qué se apoya?",
+          "bot_es": "Intéressant. Sur quoi repose cette conclusion ?"
+        },
+        {
+          "bot": "¿Y cabe descartar que haya otros factores?",
+          "bot_native": "Et peut-on écarter d'autres facteurs ?",
+          "example_responses": [
+            {
+              "target": "No cabe descartar que existan otros factores.",
+              "native": "On ne peut pas écarter d'autres facteurs.",
+              "en": "No cabe descartar que existan otros factores.",
+              "es": "On ne peut pas écarter d'autres facteurs."
+            },
+            {
+              "target": "Es posible que haya variables que no medimos.",
+              "native": "Il se peut qu'il y ait des variables que nous n'avons pas mesurées.",
+              "en": "Es posible que haya variables que no medimos.",
+              "es": "Il se peut qu'il y ait des variables que nous n'avons pas mesurées."
+            }
+          ],
+          "keywords": [
+            "no cabe",
+            "descartar",
+            "existan",
+            "posible",
+            "haya"
+          ],
+          "min_length": 3,
+          "hint": "No cabe descartar que prend le subjonctif.",
+          "redirect": "¿Podría haber otras causas?",
+          "bot_es": "Et peut-on écarter d'autres facteurs ?"
+        },
+        {
+          "bot": "Cabe señalar que la muestra es pequeña.",
+          "bot_native": "Il convient de noter que l'échantillon est réduit.",
+          "example_responses": [
+            {
+              "target": "Tiene razón, si bien es representativa.",
+              "native": "Vous avez raison, même s'il est représentatif.",
+              "en": "Tiene razón, si bien es representativa.",
+              "es": "Vous avez raison, même s'il est représentatif."
+            },
+            {
+              "target": "Es cierto; ahora bien, coincide con estudios mayores.",
+              "native": "C'est vrai ; cela dit, il concorde avec des études plus larges.",
+              "en": "Es cierto; ahora bien, coincide con estudios mayores.",
+              "es": "C'est vrai ; cela dit, il concorde avec des études plus larges."
+            }
+          ],
+          "keywords": [
+            "si bien",
+            "ahora bien",
+            "cierto",
+            "razón",
+            "muestra"
+          ],
+          "min_length": 3,
+          "hint": "Si bien et ahora bien appartiennent à ce registre.",
+          "redirect": "¿Cómo responde a la crítica?",
+          "bot_es": "Il convient de noter que l'échantillon est réduit."
+        },
+        {
+          "bot": "De ahí que convenga repetirlo con más casos.",
+          "bot_native": "D'où l'intérêt de la refaire avec davantage de cas.",
+          "example_responses": [
+            {
+              "target": "Estamos de acuerdo; es el siguiente paso.",
+              "native": "Nous sommes d'accord ; c'est la prochaine étape.",
+              "en": "Estamos de acuerdo; es el siguiente paso.",
+              "es": "Nous sommes d'accord ; c'est la prochaine étape."
+            },
+            {
+              "target": "Así es. Convendría ampliar la muestra.",
+              "native": "En effet. Il faudrait élargir l'échantillon.",
+              "en": "Así es. Convendría ampliar la muestra.",
+              "es": "En effet. Il faudrait élargir l'échantillon."
+            }
+          ],
+          "keywords": [
+            "de acuerdo",
+            "convendría",
+            "ampliar",
+            "paso"
+          ],
+          "min_length": 3,
+          "hint": "De ahí que prend toujours le subjonctif.",
+          "redirect": "¿Qué propone hacer?",
+          "bot_es": "D'où l'intérêt de la refaire avec davantage de cas."
+        }
+      ]
+    },
+    {
+      "id": "panel_discussion",
+      "unit": 22,
+      "title": "Une table ronde",
+      "description": "Insiste sur ton idée et marque ton opinion",
+      "bot_role": "Un autre intervenant",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Para mí el problema es el presupuesto. ¿Usted qué opina?",
+          "bot_native": "Pour moi, le problème, c'est le budget. Quel est votre avis ?",
+          "example_responses": [
+            {
+              "target": "Desde mi punto de vista, el problema es otro.",
+              "native": "De mon point de vue, le problème est ailleurs.",
+              "en": "Desde mi punto de vista, el problema es otro.",
+              "es": "De mon point de vue, le problème est ailleurs."
+            },
+            {
+              "target": "Lo que falla no es el presupuesto, sino la planificación.",
+              "native": "Ce qui ne va pas, ce n'est pas le budget, c'est la planification.",
+              "en": "Lo que falla no es el presupuesto, sino la planificación.",
+              "es": "Ce qui ne va pas, ce n'est pas le budget, c'est la planification."
+            }
+          ],
+          "keywords": [
+            "desde mi punto",
+            "lo que",
+            "sino",
+            "opino",
+            "problema"
+          ],
+          "min_length": 3,
+          "hint": "Lo que falla es… — l'espagnol met en relief en restructurant la phrase.",
+          "redirect": "¿Cuál es su posición?",
+          "bot_es": "Pour moi, le problème, c'est le budget. Quel est votre avis ?"
+        },
+        {
+          "bot": "¿Y quién debería decidirlo entonces?",
+          "bot_native": "Et qui devrait en décider, alors ?",
+          "example_responses": [
+            {
+              "target": "Fue el comité quien lo decidió la última vez.",
+              "native": "C'est le comité qui a décidé la dernière fois.",
+              "en": "Fue el comité quien lo decidió la última vez.",
+              "es": "C'est le comité qui a décidé la dernière fois."
+            },
+            {
+              "target": "Son los equipos quienes deberían proponerlo.",
+              "native": "Ce sont les équipes qui devraient le proposer.",
+              "en": "Son los equipos quienes deberían proponerlo.",
+              "es": "Ce sont les équipes qui devraient le proposer."
+            }
+          ],
+          "keywords": [
+            "fue",
+            "quien",
+            "quienes",
+            "comité",
+            "equipos"
+          ],
+          "min_length": 3,
+          "hint": "Fue el comité quien — ser s'accorde en temps avec le verbe principal.",
+          "redirect": "¿Quién tendría que decidir?",
+          "bot_es": "Et qui devrait en décider, alors ?"
+        },
+        {
+          "bot": "No me parece que los equipos tengan esa información.",
+          "bot_native": "Je ne crois pas que les équipes disposent de ces informations.",
+          "example_responses": [
+            {
+              "target": "No es que no la tengan, sino que no la piden.",
+              "native": "Ce n'est pas qu'elles ne l'ont pas, c'est qu'elles ne la demandent pas.",
+              "en": "No es que no la tengan, sino que no la piden.",
+              "es": "Ce n'est pas qu'elles ne l'ont pas, c'est qu'elles ne la demandent pas."
+            },
+            {
+              "target": "Es cierto en parte, si bien la podrían pedir.",
+              "native": "C'est en partie vrai, même si elles pourraient la demander.",
+              "en": "Es cierto en parte, si bien la podrían pedir.",
+              "es": "C'est en partie vrai, même si elles pourraient la demander."
+            }
+          ],
+          "keywords": [
+            "no es que",
+            "sino",
+            "si bien",
+            "cierto",
+            "podrían"
+          ],
+          "min_length": 3,
+          "hint": "No me parece que TENGAN — la négation amène le subjonctif.",
+          "redirect": "¿Le responde?",
+          "bot_es": "Je ne crois pas que les équipes disposent de ces informations."
+        },
+        {
+          "bot": "En eso puede que tenga razón.",
+          "bot_native": "Vous avez peut-être raison sur ce point.",
+          "example_responses": [
+            {
+              "target": "Sin lugar a dudas hay que revisarlo.",
+              "native": "Il ne fait aucun doute qu'il faut le revoir.",
+              "en": "Sin lugar a dudas hay que revisarlo.",
+              "es": "Il ne fait aucun doute qu'il faut le revoir."
+            },
+            {
+              "target": "Convendría, al menos, plantearlo.",
+              "native": "Ça vaudrait au moins la peine de le soulever.",
+              "en": "Convendría, al menos, plantearlo.",
+              "es": "Ça vaudrait au moins la peine de le soulever."
+            }
+          ],
+          "keywords": [
+            "sin lugar a dudas",
+            "convendría",
+            "revisar",
+            "plantear"
+          ],
+          "min_length": 3,
+          "hint": "Puede que prend le subjonctif ; a lo mejor, non.",
+          "redirect": "¿Cómo cierra?",
+          "bot_es": "Vous avez peut-être raison sur ce point."
+        }
+      ]
+    },
+    {
+      "id": "formal_complaint",
+      "unit": 23,
+      "title": "Faire une réclamation",
+      "description": "Fais une réclamation formelle sans perdre ton calme",
+      "bot_role": "Le service client",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Buenos días, ¿en qué puedo ayudarle?",
+          "bot_native": "Bonjour, en quoi puis-je vous aider ?",
+          "example_responses": [
+            {
+              "target": "Quisiera trasladarle un problema con mi pedido.",
+              "native": "Je voudrais vous signaler un problème avec ma commande.",
+              "en": "Quisiera trasladarle un problema con mi pedido.",
+              "es": "Je voudrais vous signaler un problème avec ma commande."
+            },
+            {
+              "target": "Llamo porque no me ha llegado ningún pedido.",
+              "native": "J'appelle parce qu'aucune commande n'est arrivée.",
+              "en": "Llamo porque no me ha llegado ningún pedido.",
+              "es": "J'appelle parce qu'aucune commande n'est arrivée."
+            }
+          ],
+          "keywords": [
+            "quisiera",
+            "trasladar",
+            "problema",
+            "pedido",
+            "ningún"
+          ],
+          "min_length": 3,
+          "hint": "Quisiera trasladarle — la façon formelle de présenter une réclamation.",
+          "redirect": "¿Cuál es el motivo de su llamada?",
+          "bot_es": "Bonjour, en quoi puis-je vous aider ?"
+        },
+        {
+          "bot": "Lo lamento. ¿Cuándo hizo el pedido?",
+          "bot_native": "Je suis désolé. Quand avez-vous passé la commande ?",
+          "example_responses": [
+            {
+              "target": "Hace dos semanas, y no ha llegado nada.",
+              "native": "Il y a deux semaines, et rien n'est arrivé.",
+              "en": "Hace dos semanas, y no ha llegado nada.",
+              "es": "Il y a deux semaines, et rien n'est arrivé."
+            },
+            {
+              "target": "El día tres. Nadie me ha avisado de nada.",
+              "native": "Le trois. Personne ne m'a rien dit.",
+              "en": "El día tres. Nadie me ha avisado de nada.",
+              "es": "Le trois. Personne ne m'a rien dit."
+            }
+          ],
+          "keywords": [
+            "hace",
+            "semanas",
+            "nada",
+            "nadie",
+            "llegado"
+          ],
+          "min_length": 3,
+          "hint": "No ha llegado nada — la double négation est obligatoire.",
+          "redirect": "¿Qué fecha fue?",
+          "bot_es": "Je suis désolé. Quand avez-vous passé la commande ?"
+        },
+        {
+          "bot": "Veo que hubo un error. ¿Prefiere el reembolso o un envío nuevo?",
+          "bot_native": "Je vois qu'il y a eu une erreur. Vous préférez un remboursement ou un nouvel envoi ?",
+          "example_responses": [
+            {
+              "target": "Prefiero el reembolso, si es posible.",
+              "native": "Je préférerais le remboursement, si possible.",
+              "en": "Prefiero el reembolso, si es posible.",
+              "es": "Je préférerais le remboursement, si possible."
+            },
+            {
+              "target": "Cualquiera de las dos me sirve.",
+              "native": "L'un ou l'autre me convient.",
+              "en": "Cualquiera de las dos me sirve.",
+              "es": "L'un ou l'autre me convient."
+            }
+          ],
+          "keywords": [
+            "prefiero",
+            "reembolso",
+            "cualquiera",
+            "envío"
+          ],
+          "min_length": 3,
+          "hint": "Cualquiera comme pronom garde le -a.",
+          "redirect": "¿Cuál de las dos opciones prefiere?",
+          "bot_es": "Je vois qu'il y a eu une erreur. Vous préférez un remboursement ou un nouvel envoi ?"
+        },
+        {
+          "bot": "Perfecto. Se lo tramito ahora mismo.",
+          "bot_native": "Parfait. Je m'en occupe tout de suite.",
+          "example_responses": [
+            {
+              "target": "Se lo agradezco mucho.",
+              "native": "Je vous en suis très reconnaissant.",
+              "en": "Se lo agradezco mucho.",
+              "es": "Je vous en suis très reconnaissant."
+            },
+            {
+              "target": "Muchas gracias por resolverlo.",
+              "native": "Merci de l'avoir réglé.",
+              "en": "Muchas gracias por resolverlo.",
+              "es": "Merci de l'avoir réglé."
+            }
+          ],
+          "keywords": [
+            "agradezco",
+            "gracias",
+            "resolver",
+            "amable"
+          ],
+          "min_length": 3,
+          "hint": "Se lo agradezco — le devient se devant lo.",
+          "redirect": "¿Cómo se despide?",
+          "bot_es": "Parfait. Je m'en occupe tout de suite."
+        }
+      ]
+    },
+    {
+      "id": "public_office",
+      "unit": 24,
+      "title": "Dans une administration",
+      "description": "Comprends une consigne officielle et pose des questions",
+      "bot_role": "Un fonctionnaire",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Deberá aportar la documentación acreditativa en diez días hábiles.",
+          "bot_native": "Vous devez fournir des justificatifs dans un délai de dix jours ouvrables.",
+          "example_responses": [
+            {
+              "target": "Perdone, ¿qué documentación exactamente?",
+              "native": "Pardon, quels justificatifs exactement ?",
+              "en": "Perdone, ¿qué documentación exactamente?",
+              "es": "Pardon, quels justificatifs exactement ?"
+            },
+            {
+              "target": "¿Podría decirme qué papeles necesito?",
+              "native": "Pourriez-vous me dire de quels papiers j'ai besoin ?",
+              "en": "¿Podría decirme qué papeles necesito?",
+              "es": "Pourriez-vous me dire de quels papiers j'ai besoin ?"
+            }
+          ],
+          "keywords": [
+            "perdone",
+            "qué",
+            "documentación",
+            "papeles",
+            "podría"
+          ],
+          "min_length": 3,
+          "hint": "Deberá est l'obligation juridique habituelle. Demande ce que ça veut dire.",
+          "redirect": "¿Qué necesita saber?",
+          "bot_es": "Vous devez fournir des justificatifs dans un délai de dix jours ouvrables."
+        },
+        {
+          "bot": "El certificado de empadronamiento y un justificante de pago.",
+          "bot_native": "Votre justificatif de domicile et un reçu de paiement.",
+          "example_responses": [
+            {
+              "target": "¿Los diez días son hábiles o naturales?",
+              "native": "Les dix jours sont ouvrables ou calendaires ?",
+              "en": "¿Los diez días son hábiles o naturales?",
+              "es": "Les dix jours sont ouvrables ou calendaires ?"
+            },
+            {
+              "target": "¿Cuentan los fines de semana?",
+              "native": "Les week-ends comptent ?",
+              "en": "¿Cuentan los fines de semana?",
+              "es": "Les week-ends comptent ?"
+            }
+          ],
+          "keywords": [
+            "hábiles",
+            "naturales",
+            "días",
+            "fines de semana",
+            "cuentan"
+          ],
+          "min_length": 3,
+          "hint": "Días hábiles exclut les week-ends — ça vaut la peine de vérifier.",
+          "redirect": "¿Alguna duda sobre el plazo?",
+          "bot_es": "Votre justificatif de domicile et un reçu de paiement."
+        },
+        {
+          "bot": "Hábiles. No cuentan sábados, domingos ni festivos.",
+          "bot_native": "Des jours ouvrables. Les samedis, dimanches et jours fériés ne comptent pas.",
+          "example_responses": [
+            {
+              "target": "Entendido. ¿Y desde cuándo cuenta el plazo?",
+              "native": "Compris. Et à partir de quand court le délai ?",
+              "en": "Entendido. ¿Y desde cuándo cuenta el plazo?",
+              "es": "Compris. Et à partir de quand court le délai ?"
+            },
+            {
+              "target": "¿Se cuenta desde hoy o desde la carta?",
+              "native": "Il compte à partir d'aujourd'hui ou de la lettre ?",
+              "en": "¿Se cuenta desde hoy o desde la carta?",
+              "es": "Il compte à partir d'aujourd'hui ou de la lettre ?"
+            }
+          ],
+          "keywords": [
+            "desde",
+            "cuenta",
+            "plazo",
+            "carta",
+            "hoy"
+          ],
+          "min_length": 3,
+          "hint": "Demande à partir de quand court le délai — c'est là que les gens se font piéger.",
+          "redirect": "¿Desde cuándo quiere saber?",
+          "bot_es": "Des jours ouvrables. Les samedis, dimanches et jours fériés ne comptent pas."
+        },
+        {
+          "bot": "Desde la recepción de la notificación. Queda constancia en el expediente.",
+          "bot_native": "À compter de la réception de la notification. C'est indiqué dans le dossier.",
+          "example_responses": [
+            {
+              "target": "De acuerdo, muchas gracias.",
+              "native": "D'accord, merci beaucoup.",
+              "en": "De acuerdo, muchas gracias.",
+              "es": "D'accord, merci beaucoup."
+            },
+            {
+              "target": "Perfecto. ¿Me da un comprobante?",
+              "native": "Parfait. Je peux avoir un récépissé ?",
+              "en": "Perfecto. ¿Me da un comprobante?",
+              "es": "Parfait. Je peux avoir un récépissé ?"
+            }
+          ],
+          "keywords": [
+            "de acuerdo",
+            "gracias",
+            "comprobante",
+            "perfecto"
+          ],
+          "min_length": 3,
+          "hint": "Queda constancia — une formule administrative figée.",
+          "redirect": "¿Necesita algo más?",
+          "bot_es": "À compter de la réception de la notification. C'est indiqué dans le dossier."
+        }
+      ]
+    },
+    {
+      "id": "persuading",
+      "unit": 25,
+      "title": "Défendre sa position",
+      "description": "Convaincs un comité de soutenir ta proposition",
+      "bot_role": "Un membre du comité",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Su propuesta es interesante, pero cara. ¿Por qué deberíamos aprobarla?",
+          "bot_native": "Votre proposition est intéressante mais coûteuse. Pourquoi devrions-nous l'approuver ?",
+          "example_responses": [
+            {
+              "target": "Es cierto que es cara; ahora bien, se amortiza en dos años.",
+              "native": "C'est vrai qu'elle est chère ; cela dit, elle est rentabilisée en deux ans.",
+              "en": "Es cierto que es cara; ahora bien, se amortiza en dos años.",
+              "es": "C'est vrai qu'elle est chère ; cela dit, elle est rentabilisée en deux ans."
+            },
+            {
+              "target": "No es que sea cara, sino que el gasto se adelanta.",
+              "native": "Ce n'est pas qu'elle est chère, c'est que le coût arrive plus tôt.",
+              "en": "No es que sea cara, sino que el gasto se adelanta.",
+              "es": "Ce n'est pas qu'elle est chère, c'est que le coût arrive plus tôt."
+            }
+          ],
+          "keywords": [
+            "es cierto",
+            "ahora bien",
+            "no es que",
+            "sino",
+            "amortiza"
+          ],
+          "min_length": 3,
+          "hint": "Concède d'abord, puis change de cap : es cierto que… ahora bien…",
+          "redirect": "¿Cómo justifica el coste?",
+          "bot_es": "Votre proposition est intéressante mais coûteuse. Pourquoi devrions-nous l'approuver ?"
+        },
+        {
+          "bot": "¿Y qué pasa si no funciona?",
+          "bot_native": "Et si ça ne marche pas ?",
+          "example_responses": [
+            {
+              "target": "¿No sería más caro no hacer nada?",
+              "native": "Ne rien faire ne coûterait-il pas plus cher ?",
+              "en": "¿No sería más caro no hacer nada?",
+              "es": "Ne rien faire ne coûterait-il pas plus cher ?"
+            },
+            {
+              "target": "Cabría preguntarse cuánto cuesta no intentarlo.",
+              "native": "On pourrait se demander ce que coûte le fait de ne pas essayer.",
+              "en": "Cabría preguntarse cuánto cuesta no intentarlo.",
+              "es": "On pourrait se demander ce que coûte le fait de ne pas essayer."
+            }
+          ],
+          "keywords": [
+            "no sería",
+            "cabría",
+            "preguntarse",
+            "caro",
+            "nada"
+          ],
+          "min_length": 3,
+          "hint": "Une question négative invite à répondre oui. C'est le geste persuasif.",
+          "redirect": "¿Y si sale mal?",
+          "bot_es": "Et si ça ne marche pas ?"
+        },
+        {
+          "bot": "Puede ser. Aun así, el comité es prudente.",
+          "bot_native": "C'est possible. Malgré tout, le comité est prudent.",
+          "example_responses": [
+            {
+              "target": "Por muy prudente que sea, hay que decidir.",
+              "native": "Aussi prudent qu'il soit, il faut prendre une décision.",
+              "en": "Por muy prudente que sea, hay que decidir.",
+              "es": "Aussi prudent qu'il soit, il faut prendre une décision."
+            },
+            {
+              "target": "Aun cuando fuera arriesgado, no decidir también lo es.",
+              "native": "Même si c'était risqué, ne pas décider l'est aussi.",
+              "en": "Aun cuando fuera arriesgado, no decidir también lo es.",
+              "es": "Même si c'était risqué, ne pas décider l'est aussi."
+            }
+          ],
+          "keywords": [
+            "por muy",
+            "que sea",
+            "aun cuando",
+            "fuera",
+            "decidir"
+          ],
+          "min_length": 3,
+          "hint": "Por muy prudente que sea — remarque le muy obligatoire.",
+          "redirect": "¿Insiste?",
+          "bot_es": "C'est possible. Malgré tout, le comité est prudent."
+        },
+        {
+          "bot": "De acuerdo. Lo llevaremos a votación.",
+          "bot_native": "Très bien. Nous allons la mettre au vote.",
+          "example_responses": [
+            {
+              "target": "Se lo agradezco. Quedo a su disposición.",
+              "native": "Je vous remercie. Je reste à votre disposition.",
+              "en": "Se lo agradezco. Quedo a su disposición.",
+              "es": "Je vous remercie. Je reste à votre disposition."
+            },
+            {
+              "target": "Muchas gracias por considerarlo.",
+              "native": "Merci de l'envisager.",
+              "en": "Muchas gracias por considerarlo.",
+              "es": "Merci de l'envisager."
+            }
+          ],
+          "keywords": [
+            "agradezco",
+            "disposición",
+            "gracias",
+            "considerar"
+          ],
+          "min_length": 3,
+          "hint": "Termine de façon formelle.",
+          "redirect": "¿Cómo cierra?",
+          "bot_es": "Très bien. Nous allons la mettre au vote."
+        }
+      ]
+    },
+    {
+      "id": "about_a_book",
+      "unit": 26,
+      "title": "Parler d'un livre",
+      "description": "Décris un roman et sa façon d'être écrit",
+      "bot_role": "Un ami du club de lecture",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "¿Qué te pareció la novela?",
+          "bot_native": "Qu'est-ce que tu as pensé du roman ?",
+          "example_responses": [
+            {
+              "target": "Me pareció buenísima, sobre todo el principio.",
+              "native": "Je l'ai trouvé excellent, surtout le début.",
+              "en": "Me pareció buenísima, sobre todo el principio.",
+              "es": "Je l'ai trouvé excellent, surtout le début."
+            },
+            {
+              "target": "Me costó entrar, aunque después me atrapó.",
+              "native": "J'ai eu du mal à entrer dedans, mais ensuite il m'a captivé.",
+              "en": "Me costó entrar, aunque después me atrapó.",
+              "es": "J'ai eu du mal à entrer dedans, mais ensuite il m'a captivé."
+            }
+          ],
+          "keywords": [
+            "me pareció",
+            "buenísima",
+            "costó",
+            "atrapó"
+          ],
+          "min_length": 3,
+          "hint": "Me pareció plus adjectif — la façon habituelle de donner son avis.",
+          "redirect": "¿Te gustó o no?",
+          "bot_es": "Qu'est-ce que tu as pensé du roman ?"
+        },
+        {
+          "bot": "A mí lo que más me gustó fue cómo está contada.",
+          "bot_native": "Ce qui m'a le plus plu, c'est la façon dont il est raconté.",
+          "example_responses": [
+            {
+              "target": "Sí, el narrador se mete en la cabeza del personaje.",
+              "native": "Oui, le narrateur entre dans la tête du personnage.",
+              "en": "Sí, el narrador se mete en la cabeza del personaje.",
+              "es": "Oui, le narrateur entre dans la tête du personnage."
+            },
+            {
+              "target": "Es cierto, no se sabe quién está hablando.",
+              "native": "C'est vrai, on ne sait pas qui parle.",
+              "en": "Es cierto, no se sabe quién está hablando.",
+              "es": "C'est vrai, on ne sait pas qui parle."
+            }
+          ],
+          "keywords": [
+            "narrador",
+            "personaje",
+            "cabeza",
+            "hablando",
+            "cierto"
+          ],
+          "min_length": 3,
+          "hint": "C'est le style indirect libre — très courant dans le roman espagnol.",
+          "redirect": "¿Qué te pareció la voz narrativa?",
+          "bot_es": "Ce qui m'a le plus plu, c'est la façon dont il est raconté."
+        },
+        {
+          "bot": "Y esas descripciones largas, con el imperfecto todo el tiempo.",
+          "bot_native": "Et ces longues descriptions, toutes à l'imparfait.",
+          "example_responses": [
+            {
+              "target": "Claro, porque describe, no cuenta.",
+              "native": "Exactement, parce qu'il décrit plus qu'il ne raconte.",
+              "en": "Claro, porque describe, no cuenta.",
+              "es": "Exactement, parce qu'il décrit plus qu'il ne raconte."
+            },
+            {
+              "target": "Sí, y cuando pasa algo cambia al pretérito.",
+              "native": "Oui, et quand il se passe quelque chose, il passe au passé simple.",
+              "en": "Sí, y cuando pasa algo cambia al pretérito.",
+              "es": "Oui, et quand il se passe quelque chose, il passe au passé simple."
+            }
+          ],
+          "keywords": [
+            "imperfecto",
+            "pretérito",
+            "describe",
+            "cuenta",
+            "cambia"
+          ],
+          "min_length": 3,
+          "hint": "L'imparfait peint, le passé simple fait avancer.",
+          "redirect": "¿Por qué usa ese tiempo?",
+          "bot_es": "Et ces longues descriptions, toutes à l'imparfait."
+        },
+        {
+          "bot": "Exacto. ¿Se la recomendarías a alguien?",
+          "bot_native": "Exactement. Tu le recommanderais à quelqu'un ?",
+          "example_responses": [
+            {
+              "target": "Se la recomendaría a quien tenga paciencia.",
+              "native": "Je le recommanderais à quelqu'un de patient.",
+              "en": "Se la recomendaría a quien tenga paciencia.",
+              "es": "Je le recommanderais à quelqu'un de patient."
+            },
+            {
+              "target": "Sí, aunque no es para todo el mundo.",
+              "native": "Oui, même s'il n'est pas pour tout le monde.",
+              "en": "Sí, aunque no es para todo el mundo.",
+              "es": "Oui, même s'il n'est pas pour tout le monde."
+            }
+          ],
+          "keywords": [
+            "recomendaría",
+            "quien",
+            "tenga",
+            "aunque",
+            "todo el mundo"
+          ],
+          "min_length": 3,
+          "hint": "A quien tenga — la personne est hypothétique, donc subjonctif.",
+          "redirect": "¿La recomendás?",
+          "bot_es": "Exactement. Tu le recommanderais à quelqu'un ?"
+        }
+      ]
+    },
+    {
+      "id": "banter",
+      "unit": 27,
+      "title": "Se taquiner",
+      "description": "Reconnais l'ironie et réponds sur le même ton",
+      "bot_role": "Un ami proche",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Llegaste sólo cuarenta minutos tarde. ¡Qué puntual!",
+          "bot_native": "Tu n'as que quarante minutes de retard. Quelle ponctualité !",
+          "example_responses": [
+            {
+              "target": "Ya, ya. Es que había un tráfico terrible.",
+              "native": "Oui, oui. Il y avait une circulation terrible.",
+              "en": "Ya, ya. Es que había un tráfico terrible.",
+              "es": "Oui, oui. Il y avait une circulation terrible."
+            },
+            {
+              "target": "Vaya recibimiento. Gracias, eh.",
+              "native": "Quel accueil. Merci beaucoup.",
+              "en": "Vaya recibimiento. Gracias, eh.",
+              "es": "Quel accueil. Merci beaucoup."
+            }
+          ],
+          "keywords": [
+            "ya",
+            "es que",
+            "vaya",
+            "tráfico",
+            "gracias"
+          ],
+          "min_length": 3,
+          "hint": "¡Qué puntual! après un retard, c'est de l'ironie. Réponds sur le même ton.",
+          "redirect": "¿Le seguís el chiste o te defendés?",
+          "bot_es": "Tu n'as que quarante minutes de retard. Quelle ponctualité !"
+        },
+        {
+          "bot": "Será verdad, pero siempre te pasa lo mismo.",
+          "bot_native": "C'est peut-être vrai, mais ça t'arrive toujours à toi.",
+          "example_responses": [
+            {
+              "target": "Tampoco es que llegue tarde siempre.",
+              "native": "Ce n'est pas comme si j'étais toujours en retard.",
+              "en": "Tampoco es que llegue tarde siempre.",
+              "es": "Ce n'est pas comme si j'étais toujours en retard."
+            },
+            {
+              "target": "Hombre, tampoco es para tanto.",
+              "native": "Allez, ce n'est pas si grave.",
+              "en": "Hombre, tampoco es para tanto.",
+              "es": "Allez, ce n'est pas si grave."
+            }
+          ],
+          "keywords": [
+            "tampoco",
+            "no es para tanto",
+            "hombre",
+            "siempre"
+          ],
+          "min_length": 3,
+          "hint": "Será verdad, pero… concède seulement pour démolir.",
+          "redirect": "¿Cómo te defendés?",
+          "bot_es": "C'est peut-être vrai, mais ça t'arrive toujours à toi."
+        },
+        {
+          "bot": "Bueno, dejalo. ¿Pedimos algo? Me muero de hambre.",
+          "bot_native": "Bon, laisse tomber. On commande ? Je meurs de faim.",
+          "example_responses": [
+            {
+              "target": "Yo también, no comí nada en todo el día.",
+              "native": "Moi aussi, je n'ai rien mangé de la journée.",
+              "en": "Yo también, no comí nada en todo el día.",
+              "es": "Moi aussi, je n'ai rien mangé de la journée."
+            },
+            {
+              "target": "Dale, pidamos ya.",
+              "native": "Bien sûr, commandons maintenant.",
+              "en": "Dale, pidamos ya.",
+              "es": "Bien sûr, commandons maintenant."
+            }
+          ],
+          "keywords": [
+            "también",
+            "hambre",
+            "dale",
+            "comí",
+            "pidamos"
+          ],
+          "min_length": 3,
+          "hint": "Me muero de hambre est une exagération, pas un bilan médical.",
+          "redirect": "¿Pedimos o no?",
+          "bot_es": "Bon, laisse tomber. On commande ? Je meurs de faim."
+        },
+        {
+          "bot": "Un problemita: me olvidé la billetera.",
+          "bot_native": "Petit problème : j'ai oublié mon portefeuille.",
+          "example_responses": [
+            {
+              "target": "¿Cómo que te la olvidaste?",
+              "native": "Comment ça, tu l'as oublié ?",
+              "en": "¿Cómo que te la olvidaste?",
+              "es": "Comment ça, tu l'as oublié ?"
+            },
+            {
+              "target": "Lo que faltaba. Pago yo, entonces.",
+              "native": "Il ne manquait plus que ça. Je paie, alors.",
+              "en": "Lo que faltaba. Pago yo, entonces.",
+              "es": "Il ne manquait plus que ça. Je paie, alors."
+            }
+          ],
+          "keywords": [
+            "cómo que",
+            "lo que faltaba",
+            "pago",
+            "olvidaste"
+          ],
+          "min_length": 3,
+          "hint": "Un problemita annonce en général un gros problème. ¿Cómo que…? exprime l'incrédulité.",
+          "redirect": "¿Qué le decís?",
+          "bot_es": "Petit problème : j'ai oublié mon portefeuille."
+        }
+      ]
+    },
+    {
+      "id": "changing_register",
+      "unit": 28,
+      "title": "Le même message, deux registres",
+      "description": "Dis la même chose de façon formelle, puis familière",
+      "bot_role": "Un collègue",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Necesito avisar que no voy a la reunión. ¿Cómo se lo escribo al director?",
+          "bot_native": "Je dois dire que je ne viens pas à la réunion. Comment je l'écris à la directrice ?",
+          "example_responses": [
+            {
+              "target": "Le comunico que no podré asistir a la reunión.",
+              "native": "Je vous écris pour vous informer que je ne pourrai pas y assister.",
+              "en": "Le comunico que no podré asistir a la reunión.",
+              "es": "Je vous écris pour vous informer que je ne pourrai pas y assister."
+            },
+            {
+              "target": "Lamento comunicarle que no podré asistir.",
+              "native": "J'ai le regret de vous informer que je ne pourrai pas y assister.",
+              "en": "Lamento comunicarle que no podré asistir.",
+              "es": "J'ai le regret de vous informer que je ne pourrai pas y assister."
+            }
+          ],
+          "keywords": [
+            "le comunico",
+            "lamento",
+            "no podré",
+            "asistir"
+          ],
+          "min_length": 3,
+          "hint": "Formel : usted, verbes soutenus, futur.",
+          "redirect": "¿Cómo se lo escribís a él?",
+          "bot_es": "Je dois dire que je ne viens pas à la réunion. Comment je l'écris à la directrice ?"
+        },
+        {
+          "bot": "¿Y a mí, que somos amigos?",
+          "bot_native": "Et à moi, vu qu'on est amis ?",
+          "example_responses": [
+            {
+              "target": "Oye, que al final no puedo ir.",
+              "native": "Écoute, finalement je ne peux pas venir.",
+              "en": "Oye, que al final no puedo ir.",
+              "es": "Écoute, finalement je ne peux pas venir."
+            },
+            {
+              "target": "Che, no llego a la reunión.",
+              "native": "Dis, je ne vais pas arriver à temps pour la réunion.",
+              "en": "Che, no llego a la reunión.",
+              "es": "Dis, je ne vais pas arriver à temps pour la réunion."
+            }
+          ],
+          "keywords": [
+            "oye",
+            "che",
+            "no puedo",
+            "no llego",
+            "al final"
+          ],
+          "min_length": 3,
+          "hint": "Familier : tú ou vos, verbes simples, ir a au lieu du futur.",
+          "redirect": "¿Y a un amigo?",
+          "bot_es": "Et à moi, vu qu'on est amis ?"
+        },
+        {
+          "bot": "Bien. ¿Y si tenés que pedir los papeles del proyecto?",
+          "bot_native": "Bien. Et si tu dois demander les documents du projet ?",
+          "example_responses": [
+            {
+              "target": "Agradecería que me remitieran la documentación.",
+              "native": "Je vous serais reconnaissant de bien vouloir m'envoyer les documents.",
+              "en": "Agradecería que me remitieran la documentación.",
+              "es": "Je vous serais reconnaissant de bien vouloir m'envoyer les documents."
+            },
+            {
+              "target": "¿Me podés pasar los papeles?",
+              "native": "Tu peux m'envoyer les papiers ?",
+              "en": "¿Me podés pasar los papeles?",
+              "es": "Tu peux m'envoyer les papiers ?"
+            }
+          ],
+          "keywords": [
+            "agradecería",
+            "remitieran",
+            "podés",
+            "pasar",
+            "papeles"
+          ],
+          "min_length": 3,
+          "hint": "Agradecería que prend le subjonctif imparfait.",
+          "redirect": "Decilo de las dos formas.",
+          "bot_es": "Bien. Et si tu dois demander les documents du projet ?"
+        },
+        {
+          "bot": "Perfecto. Lo importante es no mezclar los dos registros.",
+          "bot_native": "Parfait. L'essentiel, c'est de ne pas mélanger les deux registres.",
+          "example_responses": [
+            {
+              "target": "Claro, si no queda raro.",
+              "native": "C'est vrai, sinon ça sonne bizarre.",
+              "en": "Claro, si no queda raro.",
+              "es": "C'est vrai, sinon ça sonne bizarre."
+            },
+            {
+              "target": "Sí, una frase coloquial arruina un texto formal.",
+              "native": "Oui, une phrase familière gâche un texte formel.",
+              "en": "Sí, una frase coloquial arruina un texto formal.",
+              "es": "Oui, une phrase familière gâche un texte formel."
+            }
+          ],
+          "keywords": [
+            "claro",
+            "raro",
+            "coloquial",
+            "formal",
+            "mezclar"
+          ],
+          "min_length": 3,
+          "hint": "Une seule phrase familière dans un texte formel, et ça se voit.",
+          "redirect": "¿Estás de acuerdo?",
+          "bot_es": "Parfait. L'essentiel, c'est de ne pas mélanger les deux registres."
+        }
+      ]
+    },
+    {
+      "id": "catching_up",
+      "unit": 29,
+      "title": "Prendre des nouvelles d'un ami",
+      "description": "Utilise des expressions courantes avec naturel",
+      "bot_role": "Un vieil ami",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "¡Cuánto tiempo! ¿Cómo te va?",
+          "bot_native": "Ça fait une éternité ! Comment ça va ?",
+          "example_responses": [
+            {
+              "target": "Bien, tirando. ¿Y vos?",
+              "native": "Bien, on fait aller. Et toi ?",
+              "en": "Bien, tirando. ¿Y vos?",
+              "es": "Bien, on fait aller. Et toi ?"
+            },
+            {
+              "target": "Con mucho trabajo, pero bien.",
+              "native": "Très occupé, mais bien.",
+              "en": "Con mucho trabajo, pero bien.",
+              "es": "Très occupé, mais bien."
+            }
+          ],
+          "keywords": [
+            "bien",
+            "tirando",
+            "trabajo",
+            "vos",
+            "tú"
+          ],
+          "min_length": 3,
+          "hint": "Tirando, c'est la réponse sincère de tous les jours.",
+          "redirect": "¿Cómo andás?",
+          "bot_es": "Ça fait une éternité ! Comment ça va ?"
+        },
+        {
+          "bot": "Me enteré de que cambiaste de trabajo. ¿Qué tal?",
+          "bot_native": "J'ai appris que tu avais changé de travail. Ça se passe comment ?",
+          "example_responses": [
+            {
+              "target": "Al principio me costó, pero le fui agarrando la mano.",
+              "native": "Au début, c'était dur, mais j'ai pris le coup.",
+              "en": "Al principio me costó, pero le fui agarrando la mano.",
+              "es": "Au début, c'était dur, mais j'ai pris le coup."
+            },
+            {
+              "target": "Está bien, aunque me costó un ojo de la cara mudarme.",
+              "native": "Ça va, même si le déménagement m'a coûté les yeux de la tête.",
+              "en": "Está bien, aunque me costó un ojo de la cara mudarme.",
+              "es": "Ça va, même si le déménagement m'a coûté les yeux de la tête."
+            }
+          ],
+          "keywords": [
+            "costó",
+            "agarrando",
+            "ojo de la cara",
+            "mudarme"
+          ],
+          "min_length": 3,
+          "hint": "Costar un ojo de la cara — familier (« coûter les yeux de la tête »), ça passe entre amis.",
+          "redirect": "¿Cómo te está yendo?",
+          "bot_es": "J'ai appris que tu avais changé de travail. Ça se passe comment ?"
+        },
+        {
+          "bot": "Me alegro. ¿Y te llevás bien con la gente?",
+          "bot_native": "Ça me fait plaisir. Et tu t'entends bien avec les gens ?",
+          "example_responses": [
+            {
+              "target": "Sí, nos llevamos muy bien.",
+              "native": "Oui, on s'entend très bien.",
+              "en": "Sí, nos llevamos muy bien.",
+              "es": "Oui, on s'entend très bien."
+            },
+            {
+              "target": "Con casi todos, sí. Uno se hace el sueco.",
+              "native": "Avec presque tout le monde. Il y en a un qui fait l'idiot.",
+              "en": "Con casi todos, sí. Uno se hace el sueco.",
+              "es": "Avec presque tout le monde. Il y en a un qui fait l'idiot."
+            }
+          ],
+          "keywords": [
+            "me llevo",
+            "nos llevamos",
+            "bien",
+            "hace el sueco"
+          ],
+          "min_length": 3,
+          "hint": "Llevarse bien con — la collocation habituelle.",
+          "redirect": "¿Te llevás bien con ellos?",
+          "bot_es": "Ça me fait plaisir. Et tu t'entends bien avec les gens ?"
+        },
+        {
+          "bot": "Bueno, no te vayas por las ramas. ¿Cuándo nos vemos?",
+          "bot_native": "Bon, ne tourne pas autour du pot. On se voit quand ?",
+          "example_responses": [
+            {
+              "target": "Cuando quieras, decime vos.",
+              "native": "Quand tu veux, tu me dis.",
+              "en": "Cuando quieras, decime vos.",
+              "es": "Quand tu veux, tu me dis."
+            },
+            {
+              "target": "La semana que viene, sin falta.",
+              "native": "La semaine prochaine, sans faute.",
+              "en": "La semana que viene, sin falta.",
+              "es": "La semaine prochaine, sans faute."
+            }
+          ],
+          "keywords": [
+            "cuando quieras",
+            "semana",
+            "sin falta",
+            "decime"
+          ],
+          "min_length": 3,
+          "hint": "Cuando quieras — futur, donc subjonctif.",
+          "redirect": "¿Cuándo se ven?",
+          "bot_es": "Bon, ne tourne pas autour du pot. On se voit quand ?"
+        }
+      ]
+    },
+    {
+      "id": "explaining_a_letter",
+      "unit": 30,
+      "title": "Expliquer une lettre officielle",
+      "description": "Fais la médiation : explique un texte formel avec des mots simples",
+      "bot_role": "Un voisin qui a besoin d'aide",
+      "user_role": "Toi",
+      "turns": [
+        {
+          "bot": "Me llegó esta carta y no entiendo nada. ¿Me la explicás?",
+          "bot_native": "J'ai reçu cette lettre et je n'y comprends rien. Tu peux me l'expliquer ?",
+          "example_responses": [
+            {
+              "target": "Claro. A ver qué dice.",
+              "native": "Bien sûr. Voyons ce qu'elle dit.",
+              "en": "Claro. A ver qué dice.",
+              "es": "Bien sûr. Voyons ce qu'elle dit."
+            },
+            {
+              "target": "Sí, dámela y te la resumo.",
+              "native": "Oui, donne-la-moi et je te la résume.",
+              "en": "Sí, dámela y te la resumo.",
+              "es": "Oui, donne-la-moi et je te la résume."
+            }
+          ],
+          "keywords": [
+            "claro",
+            "a ver",
+            "resumo",
+            "explico",
+            "dámela"
+          ],
+          "min_length": 3,
+          "hint": "Propose de résumer — resumir, pas interpretar.",
+          "redirect": "¿La ayudás?",
+          "bot_es": "J'ai reçu cette lettre et je n'y comprends rien. Tu peux me l'expliquer ?"
+        },
+        {
+          "bot": "Dice que debo aportar documentación acreditativa. ¿Eso qué es?",
+          "bot_native": "Elle dit que je dois fournir des justificatifs. C'est quoi ?",
+          "example_responses": [
+            {
+              "target": "Quiere decir que tenés que llevar papeles que lo demuestren.",
+              "native": "Ça veut dire que tu dois apporter des papiers qui le prouvent.",
+              "en": "Quiere decir que tenés que llevar papeles que lo demuestren.",
+              "es": "Ça veut dire que tu dois apporter des papiers qui le prouvent."
+            },
+            {
+              "target": "Dicho de otro modo: papeles que prueben lo que decís.",
+              "native": "Autrement dit : des papiers qui prouvent ce que tu déclares.",
+              "en": "Dicho de otro modo: papeles que prueben lo que decís.",
+              "es": "Autrement dit : des papiers qui prouvent ce que tu déclares."
+            }
+          ],
+          "keywords": [
+            "quiere decir",
+            "dicho de otro modo",
+            "papeles",
+            "demuestren"
+          ],
+          "min_length": 3,
+          "hint": "Explique le terme, ne le traduis pas mot à mot.",
+          "redirect": "¿Qué significa eso?",
+          "bot_es": "Elle dit que je dois fournir des justificatifs. C'est quoi ?"
+        },
+        {
+          "bot": "¿Y lo de diez días hábiles?",
+          "bot_native": "Et les dix jours ouvrables ?",
+          "example_responses": [
+            {
+              "target": "Son diez días de semana, sin contar sábados ni domingos.",
+              "native": "Dix jours de semaine, sans compter les samedis et dimanches.",
+              "en": "Son diez días de semana, sin contar sábados ni domingos.",
+              "es": "Dix jours de semaine, sans compter les samedis et dimanches."
+            },
+            {
+              "target": "Es decir, unas dos semanas reales.",
+              "native": "C'est-à-dire environ deux vraies semaines.",
+              "en": "Es decir, unas dos semanas reales.",
+              "es": "C'est-à-dire environ deux vraies semaines."
+            }
+          ],
+          "keywords": [
+            "hábiles",
+            "sábados",
+            "domingos",
+            "es decir",
+            "semanas"
+          ],
+          "min_length": 3,
+          "hint": "Explique días hábiles au lieu de le répéter.",
+          "redirect": "¿Cuánto tiempo tiene?",
+          "bot_es": "Et les dix jours ouvrables ?"
+        },
+        {
+          "bot": "Ah, ahora sí. ¿Y qué hago primero?",
+          "bot_native": "Ah, maintenant je comprends. Et je fais quoi en premier ?",
+          "example_responses": [
+            {
+              "target": "En resumen: llevá el DNI y una factura reciente.",
+              "native": "En bref : apporte ta pièce d'identité et une facture récente.",
+              "en": "En resumen: llevá el DNI y una factura reciente.",
+              "es": "En bref : apporte ta pièce d'identité et une facture récente."
+            },
+            {
+              "target": "Primero conseguí los papeles, después vas.",
+              "native": "D'abord, rassemble les papiers, ensuite vas-y.",
+              "en": "Primero conseguí los papeles, después vas.",
+              "es": "D'abord, rassemble les papiers, ensuite vas-y."
+            }
+          ],
+          "keywords": [
+            "en resumen",
+            "primero",
+            "después",
+            "llevá",
+            "papeles"
+          ],
+          "min_length": 3,
+          "hint": "Simplifie la langue, jamais le délai ni l'exigence.",
+          "redirect": "¿Qué le aconsejás?",
+          "bot_es": "Ah, maintenant je comprends. Et je fais quoi en premier ?"
+        }
+      ]
+    }
+  ]
+}

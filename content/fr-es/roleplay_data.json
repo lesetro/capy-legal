@@ -1,0 +1,3908 @@
+{
+  "format_version": 1,
+  "scenarios": [
+    {
+      "id": "cafe",
+      "title": "Acheter un café",
+      "emoji": "☕",
+      "band": 1,
+      "roles": [
+        {
+          "id": "cliente",
+          "name": "Client",
+          "emoji": "🧍",
+          "mission": [
+            "Dire bonjour",
+            "Commander ton café",
+            "Demander le prix",
+            "Payer et dire au revoir"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour",
+              "target": "Hola, buenas",
+              "phonetic": "",
+              "en": "Hola, buenas",
+              "es": "Bonjour"
+            },
+            {
+              "native": "Un café au lait, s'il vous plaît",
+              "target": "Un café con leche, por favor",
+              "phonetic": "",
+              "en": "Un café con leche, por favor",
+              "es": "Un café au lait, s'il vous plaît"
+            },
+            {
+              "native": "Grand, à emporter",
+              "target": "Grande, para llevar",
+              "phonetic": "",
+              "en": "Grande, para llevar",
+              "es": "Grand, à emporter"
+            },
+            {
+              "native": "Sans sucre, merci",
+              "target": "Sin azúcar, gracias",
+              "phonetic": "",
+              "en": "Sin azúcar, gracias",
+              "es": "Sans sucre, merci"
+            },
+            {
+              "native": "Je voudrais aussi un croissant",
+              "target": "También quiero una medialuna",
+              "phonetic": "",
+              "en": "También quiero una medialuna",
+              "es": "Je voudrais aussi un croissant"
+            },
+            {
+              "native": "Ça fait combien ?",
+              "target": "¿Cuánto es todo?",
+              "phonetic": "",
+              "en": "¿Cuánto es todo?",
+              "es": "Ça fait combien ?"
+            },
+            {
+              "native": "Je peux payer par carte ?",
+              "target": "¿Puedo pagar con tarjeta?",
+              "phonetic": "",
+              "en": "¿Puedo pagar con tarjeta?",
+              "es": "Je peux payer par carte ?"
+            },
+            {
+              "native": "Voilà",
+              "target": "Acá tenés",
+              "phonetic": "",
+              "en": "Acá tenés",
+              "es": "Voilà"
+            },
+            {
+              "native": "Où sont les toilettes ?",
+              "target": "¿Dónde está el baño?",
+              "phonetic": "",
+              "en": "¿Dónde está el baño?",
+              "es": "Où sont les toilettes ?"
+            },
+            {
+              "native": "Merci, bonne journée !",
+              "target": "¡Gracias, que andes bien!",
+              "phonetic": "",
+              "en": "¡Gracias, que andes bien!",
+              "es": "Merci, bonne journée !"
+            }
+          ]
+        },
+        {
+          "id": "barista",
+          "name": "Barista",
+          "emoji": "👨‍🍳",
+          "mission": [
+            "Dire bonjour",
+            "Prendre la commande",
+            "Dire le prix",
+            "Encaisser et dire au revoir"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour ! Je vous sers quoi ?",
+              "target": "¡Hola! ¿Qué te doy?",
+              "phonetic": "",
+              "en": "¡Hola! ¿Qué te doy?",
+              "es": "Bonjour ! Je vous sers quoi ?"
+            },
+            {
+              "native": "Grand ou petit ?",
+              "target": "¿Grande o chico?",
+              "phonetic": "",
+              "en": "¿Grande o chico?",
+              "es": "Grand ou petit ?"
+            },
+            {
+              "native": "Sur place ou à emporter ?",
+              "target": "¿Para acá o para llevar?",
+              "phonetic": "",
+              "en": "¿Para acá o para llevar?",
+              "es": "Sur place ou à emporter ?"
+            },
+            {
+              "native": "Avec du sucre ?",
+              "target": "¿Con azúcar?",
+              "phonetic": "",
+              "en": "¿Con azúcar?",
+              "es": "Avec du sucre ?"
+            },
+            {
+              "native": "Autre chose ?",
+              "target": "¿Algo más?",
+              "phonetic": "",
+              "en": "¿Algo más?",
+              "es": "Autre chose ?"
+            },
+            {
+              "native": "Ça fait cinq dollars",
+              "target": "Son cinco dólares",
+              "phonetic": "",
+              "en": "Son cinco dólares",
+              "es": "Ça fait cinq dollars"
+            },
+            {
+              "native": "Bien sûr, approchez la carte ici",
+              "target": "Sí, claro, pasala por acá",
+              "phonetic": "",
+              "en": "Sí, claro, pasala por acá",
+              "es": "Bien sûr, approchez la carte ici"
+            },
+            {
+              "native": "Merci",
+              "target": "Gracias",
+              "phonetic": "",
+              "en": "Gracias",
+              "es": "Merci"
+            },
+            {
+              "native": "Au fond, à droite",
+              "target": "Al fondo a la derecha",
+              "phonetic": "",
+              "en": "Al fondo a la derecha",
+              "es": "Au fond, à droite"
+            },
+            {
+              "native": "Bonne dégustation !",
+              "target": "¡Que lo disfrutes!",
+              "phonetic": "",
+              "en": "¡Que lo disfrutes!",
+              "es": "Bonne dégustation !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "title": "Commander une pizza",
+      "emoji": "🍕",
+      "band": 2,
+      "roles": [
+        {
+          "id": "cliente",
+          "name": "Client",
+          "emoji": "🧍",
+          "mission": [
+            "Commander la pizza",
+            "Choisir le goût et la taille",
+            "Demander l'attente",
+            "Demander l'addition"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour, je voudrais commander une pizza",
+              "target": "Hola, quiero pedir una pizza",
+              "phonetic": "",
+              "en": "Hola, quiero pedir una pizza",
+              "es": "Bonjour, je voudrais commander une pizza"
+            },
+            {
+              "native": "Une grande, s'il vous plaît",
+              "target": "Una grande, por favor",
+              "phonetic": "",
+              "en": "Una grande, por favor",
+              "es": "Une grande, s'il vous plaît"
+            },
+            {
+              "native": "Fromage, s'il vous plaît",
+              "target": "De muzzarella",
+              "phonetic": "",
+              "en": "De muzzarella",
+              "es": "Fromage, s'il vous plaît"
+            },
+            {
+              "native": "Vous pouvez ajouter du jambon ?",
+              "target": "¿Le pueden agregar jamón?",
+              "phonetic": "",
+              "en": "¿Le pueden agregar jamón?",
+              "es": "Vous pouvez ajouter du jambon ?"
+            },
+            {
+              "native": "Vous avez des plats sans gluten ?",
+              "target": "¿Tienen opciones sin gluten?",
+              "phonetic": "",
+              "en": "¿Tienen opciones sin gluten?",
+              "es": "Vous avez des plats sans gluten ?"
+            },
+            {
+              "native": "À boire, un soda",
+              "target": "Para tomar, una gaseosa",
+              "phonetic": "",
+              "en": "Para tomar, una gaseosa",
+              "es": "À boire, un soda"
+            },
+            {
+              "native": "Ça va prendre combien de temps ?",
+              "target": "¿Cuánto tarda?",
+              "phonetic": "",
+              "en": "¿Cuánto tarda?",
+              "es": "Ça va prendre combien de temps ?"
+            },
+            {
+              "native": "C'est pour manger sur place",
+              "target": "Es para comer acá",
+              "phonetic": "",
+              "en": "Es para comer acá",
+              "es": "C'est pour manger sur place"
+            },
+            {
+              "native": "Vous pouvez apporter l'addition ?",
+              "target": "¿Nos traés la cuenta?",
+              "phonetic": "",
+              "en": "¿Nos traés la cuenta?",
+              "es": "Vous pouvez apporter l'addition ?"
+            },
+            {
+              "native": "Tout était délicieux, merci",
+              "target": "Estaba todo muy rico, gracias",
+              "phonetic": "",
+              "en": "Estaba todo muy rico, gracias",
+              "es": "Tout était délicieux, merci"
+            }
+          ]
+        },
+        {
+          "id": "mozo",
+          "name": "Serveur",
+          "emoji": "🧑‍🍳",
+          "mission": [
+            "Prendre la commande",
+            "Proposer des suppléments",
+            "Dire le temps que ça prend",
+            "Apporter l'addition"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour ! Vous désirez ?",
+              "target": "¡Hola! ¿Qué van a pedir?",
+              "phonetic": "",
+              "en": "¡Hola! ¿Qué van a pedir?",
+              "es": "Bonjour ! Vous désirez ?"
+            },
+            {
+              "native": "Grande ou familiale ?",
+              "target": "¿Grande o familiar?",
+              "phonetic": "",
+              "en": "¿Grande o familiar?",
+              "es": "Grande ou familiale ?"
+            },
+            {
+              "native": "Quel goût ?",
+              "target": "¿De qué gusto?",
+              "phonetic": "",
+              "en": "¿De qué gusto?",
+              "es": "Quel goût ?"
+            },
+            {
+              "native": "Oui, pas de problème",
+              "target": "Sí, sin problema",
+              "phonetic": "",
+              "en": "Sí, sin problema",
+              "es": "Oui, pas de problème"
+            },
+            {
+              "native": "Oui, on a une pâte sans gluten",
+              "target": "Tenemos masa sin gluten, sí",
+              "phonetic": "",
+              "en": "Tenemos masa sin gluten, sí",
+              "es": "Oui, on a une pâte sans gluten"
+            },
+            {
+              "native": "Quelque chose à boire ?",
+              "target": "¿Algo para tomar?",
+              "phonetic": "",
+              "en": "¿Algo para tomar?",
+              "es": "Quelque chose à boire ?"
+            },
+            {
+              "native": "Environ vingt minutes",
+              "target": "Unos veinte minutos",
+              "phonetic": "",
+              "en": "Unos veinte minutos",
+              "es": "Environ vingt minutes"
+            },
+            {
+              "native": "Parfait, je la prépare",
+              "target": "Perfecto, ya se las preparo",
+              "phonetic": "",
+              "en": "Perfecto, ya se las preparo",
+              "es": "Parfait, je la prépare"
+            },
+            {
+              "native": "Voici l'addition",
+              "target": "Acá tienen la cuenta",
+              "phonetic": "",
+              "en": "Acá tienen la cuenta",
+              "es": "Voici l'addition"
+            },
+            {
+              "native": "Merci, à bientôt !",
+              "target": "¡Gracias, vuelvan pronto!",
+              "phonetic": "",
+              "en": "¡Gracias, vuelvan pronto!",
+              "es": "Merci, à bientôt !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kiosco",
+      "title": "Acheter et payer",
+      "emoji": "🛒",
+      "band": 2,
+      "roles": [
+        {
+          "id": "cliente",
+          "name": "Client",
+          "emoji": "🧍",
+          "mission": [
+            "Demander ce que tu veux",
+            "Demander le prix",
+            "Choisir comment payer",
+            "Demander ta monnaie"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour",
+              "target": "Hola, buenas tardes",
+              "phonetic": "",
+              "en": "Hola, buenas tardes",
+              "es": "Bonjour"
+            },
+            {
+              "native": "Je peux avoir un pack de sodas ?",
+              "target": "¿Me das un pack de gaseosas?",
+              "phonetic": "",
+              "en": "¿Me das un pack de gaseosas?",
+              "es": "Je peux avoir un pack de sodas ?"
+            },
+            {
+              "native": "Et deux tablettes de chocolat",
+              "target": "Y dos chocolates",
+              "phonetic": "",
+              "en": "Y dos chocolates",
+              "es": "Et deux tablettes de chocolat"
+            },
+            {
+              "native": "Ça fait combien ?",
+              "target": "¿Cuánto es todo?",
+              "phonetic": "",
+              "en": "¿Cuánto es todo?",
+              "es": "Ça fait combien ?"
+            },
+            {
+              "native": "Vous prenez la carte ?",
+              "target": "¿Aceptan tarjeta?",
+              "phonetic": "",
+              "en": "¿Aceptan tarjeta?",
+              "es": "Vous prenez la carte ?"
+            },
+            {
+              "native": "Finalement, je paie en espèces",
+              "target": "Mejor pago en efectivo",
+              "phonetic": "",
+              "en": "Mejor pago en efectivo",
+              "es": "Finalement, je paie en espèces"
+            },
+            {
+              "native": "Je paie avec un billet de vingt",
+              "target": "Te pago con veinte",
+              "phonetic": "",
+              "en": "Te pago con veinte",
+              "es": "Je paie avec un billet de vingt"
+            },
+            {
+              "native": "Je peux avoir ma monnaie ?",
+              "target": "¿Me das el vuelto?",
+              "phonetic": "",
+              "en": "¿Me das el vuelto?",
+              "es": "Je peux avoir ma monnaie ?"
+            },
+            {
+              "native": "Je peux avoir un sac ?",
+              "target": "¿Me das una bolsa?",
+              "phonetic": "",
+              "en": "¿Me das una bolsa?",
+              "es": "Je peux avoir un sac ?"
+            },
+            {
+              "native": "Merci, à plus",
+              "target": "Gracias, hasta luego",
+              "phonetic": "",
+              "en": "Gracias, hasta luego",
+              "es": "Merci, à plus"
+            }
+          ]
+        },
+        {
+          "id": "cajero",
+          "name": "Caissier",
+          "emoji": "🧑‍💼",
+          "mission": [
+            "Servir le client",
+            "Dire le total",
+            "Demander comment il paie",
+            "Rendre la monnaie"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour ! Qu'est-ce qu'il vous faut ?",
+              "target": "¡Hola! ¿Qué necesitás?",
+              "phonetic": "",
+              "en": "¡Hola! ¿Qué necesitás?",
+              "es": "Bonjour ! Qu'est-ce qu'il vous faut ?"
+            },
+            {
+              "native": "Frais ou à température ambiante ?",
+              "target": "¿Frías o del tiempo?",
+              "phonetic": "",
+              "en": "¿Frías o del tiempo?",
+              "es": "Frais ou à température ambiante ?"
+            },
+            {
+              "native": "Autre chose ?",
+              "target": "¿Algo más?",
+              "phonetic": "",
+              "en": "¿Algo más?",
+              "es": "Autre chose ?"
+            },
+            {
+              "native": "Ça fait quinze en tout",
+              "target": "Son quince en total",
+              "phonetic": "",
+              "en": "Son quince en total",
+              "es": "Ça fait quinze en tout"
+            },
+            {
+              "native": "Oui",
+              "target": "Sí, aceptamos",
+              "phonetic": "",
+              "en": "Sí, aceptamos",
+              "es": "Oui"
+            },
+            {
+              "native": "Bien sûr, comme vous voulez",
+              "target": "Dale, como quieras",
+              "phonetic": "",
+              "en": "Dale, como quieras",
+              "es": "Bien sûr, comme vous voulez"
+            },
+            {
+              "native": "Parfait",
+              "target": "Perfecto",
+              "phonetic": "",
+              "en": "Perfecto",
+              "es": "Parfait"
+            },
+            {
+              "native": "Voilà, cinq de monnaie",
+              "target": "Acá va, cinco de vuelto",
+              "phonetic": "",
+              "en": "Acá va, cinco de vuelto",
+              "es": "Voilà, cinq de monnaie"
+            },
+            {
+              "native": "Bien sûr, en voici un",
+              "target": "Sí, tomala",
+              "phonetic": "",
+              "en": "Sí, tomala",
+              "es": "Bien sûr, en voici un"
+            },
+            {
+              "native": "Merci, bonne journée !",
+              "target": "¡Gracias, que estés bien!",
+              "phonetic": "",
+              "en": "¡Gracias, que estés bien!",
+              "es": "Merci, bonne journée !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "direcciones",
+      "title": "Demander son chemin",
+      "emoji": "🧭",
+      "band": 2,
+      "roles": [
+        {
+          "id": "turista",
+          "name": "Touriste",
+          "emoji": "🧳",
+          "mission": [
+            "Arrêter quelqu'un",
+            "Demander comment y aller",
+            "Confirmer le chemin",
+            "Dire merci"
+          ],
+          "lines": [
+            {
+              "native": "Excusez-moi, une petite question",
+              "target": "Perdón, una consulta",
+              "phonetic": "",
+              "en": "Perdón, una consulta",
+              "es": "Excusez-moi, une petite question"
+            },
+            {
+              "native": "Je suis un peu perdu",
+              "target": "Estoy un poco perdido",
+              "phonetic": "",
+              "en": "Estoy un poco perdido",
+              "es": "Je suis un peu perdu"
+            },
+            {
+              "native": "Comment on va à la gare ?",
+              "target": "¿Cómo llego a la estación?",
+              "phonetic": "",
+              "en": "¿Cómo llego a la estación?",
+              "es": "Comment on va à la gare ?"
+            },
+            {
+              "native": "C'est loin d'ici ?",
+              "target": "¿Está lejos de acá?",
+              "phonetic": "",
+              "en": "¿Está lejos de acá?",
+              "es": "C'est loin d'ici ?"
+            },
+            {
+              "native": "Je vais à pied ou je prends le bus ?",
+              "target": "¿Voy caminando o tomo un colectivo?",
+              "phonetic": "",
+              "en": "¿Voy caminando o tomo un colectivo?",
+              "es": "Je vais à pied ou je prends le bus ?"
+            },
+            {
+              "native": "Donc je vais tout droit ?",
+              "target": "¿Entonces sigo derecho?",
+              "phonetic": "",
+              "en": "¿Entonces sigo derecho?",
+              "es": "Donc je vais tout droit ?"
+            },
+            {
+              "native": "Et après je tourne à droite ?",
+              "target": "¿Y después doblo a la derecha?",
+              "phonetic": "",
+              "en": "¿Y después doblo a la derecha?",
+              "es": "Et après je tourne à droite ?"
+            },
+            {
+              "native": "Vous pouvez me montrer sur le plan ?",
+              "target": "¿Me lo mostrás en el mapa?",
+              "phonetic": "",
+              "en": "¿Me lo mostrás en el mapa?",
+              "es": "Vous pouvez me montrer sur le plan ?"
+            },
+            {
+              "native": "Parfait, j'ai compris",
+              "target": "Perfecto, ya entendí",
+              "phonetic": "",
+              "en": "Perfecto, ya entendí",
+              "es": "Parfait, j'ai compris"
+            },
+            {
+              "native": "Merci beaucoup pour votre aide",
+              "target": "Muchas gracias por la ayuda",
+              "phonetic": "",
+              "en": "Muchas gracias por la ayuda",
+              "es": "Merci beaucoup pour votre aide"
+            }
+          ]
+        },
+        {
+          "id": "local",
+          "name": "Habitant",
+          "emoji": "🧍‍♂️",
+          "mission": [
+            "Proposer de l'aide",
+            "Indiquer le chemin",
+            "Dire la distance",
+            "Dire au revoir"
+          ],
+          "lines": [
+            {
+              "native": "Bien sûr, allez-y",
+              "target": "Sí, claro, decime",
+              "phonetic": "",
+              "en": "Sí, claro, decime",
+              "es": "Bien sûr, allez-y"
+            },
+            {
+              "native": "Où voulez-vous aller ?",
+              "target": "¿A dónde querés ir?",
+              "phonetic": "",
+              "en": "¿A dónde querés ir?",
+              "es": "Où voulez-vous aller ?"
+            },
+            {
+              "native": "Ah, la gare, facile",
+              "target": "Ah, la estación, fácil",
+              "phonetic": "",
+              "en": "Ah, la estación, fácil",
+              "es": "Ah, la gare, facile"
+            },
+            {
+              "native": "Non, c'est tout près",
+              "target": "No, está cerca",
+              "phonetic": "",
+              "en": "No, está cerca",
+              "es": "Non, c'est tout près"
+            },
+            {
+              "native": "Mieux vaut y aller à pied, c'est à cinq minutes",
+              "target": "Mejor caminando, son cinco minutos",
+              "phonetic": "",
+              "en": "Mejor caminando, son cinco minutos",
+              "es": "Mieux vaut y aller à pied, c'est à cinq minutes"
+            },
+            {
+              "native": "Oui, allez tout droit deux rues",
+              "target": "Sí, seguí derecho dos cuadras",
+              "phonetic": "",
+              "en": "Sí, seguí derecho dos cuadras",
+              "es": "Oui, allez tout droit deux rues"
+            },
+            {
+              "native": "Exactement, tournez au feu",
+              "target": "Exacto, doblá en el semáforo",
+              "phonetic": "",
+              "en": "Exacto, doblá en el semáforo",
+              "es": "Exactement, tournez au feu"
+            },
+            {
+              "native": "Regardez, c'est par là",
+              "target": "Mirá, es por acá",
+              "phonetic": "",
+              "en": "Mirá, es por acá",
+              "es": "Regardez, c'est par là"
+            },
+            {
+              "native": "Voilà, vous ne pouvez pas la rater",
+              "target": "Eso, no tiene pérdida",
+              "phonetic": "",
+              "en": "Eso, no tiene pérdida",
+              "es": "Voilà, vous ne pouvez pas la rater"
+            },
+            {
+              "native": "De rien, bonne journée !",
+              "target": "¡De nada, que la pases bien!",
+              "phonetic": "",
+              "en": "¡De nada, que la pases bien!",
+              "es": "De rien, bonne journée !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taxi",
+      "title": "Prendre un taxi",
+      "emoji": "🚕",
+      "band": 2,
+      "roles": [
+        {
+          "id": "pasajero",
+          "name": "Passager",
+          "emoji": "🧍",
+          "mission": [
+            "Dire où tu vas",
+            "Demander le prix",
+            "Discuter un peu",
+            "Payer et descendre"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour",
+              "target": "Hola, buenas",
+              "phonetic": "",
+              "en": "Hola, buenas",
+              "es": "Bonjour"
+            },
+            {
+              "native": "Au centre-ville, s'il vous plaît",
+              "target": "Al centro, por favor",
+              "phonetic": "",
+              "en": "Al centro, por favor",
+              "es": "Au centre-ville, s'il vous plaît"
+            },
+            {
+              "native": "À cette adresse",
+              "target": "A esta dirección",
+              "phonetic": "",
+              "en": "A esta dirección",
+              "es": "À cette adresse"
+            },
+            {
+              "native": "C'est combien, à peu près ?",
+              "target": "¿Cuánto sale más o menos?",
+              "phonetic": "",
+              "en": "¿Cuánto sale más o menos?",
+              "es": "C'est combien, à peu près ?"
+            },
+            {
+              "native": "Il y a beaucoup de circulation ?",
+              "target": "¿Hay mucho tráfico?",
+              "phonetic": "",
+              "en": "¿Hay mucho tráfico?",
+              "es": "Il y a beaucoup de circulation ?"
+            },
+            {
+              "native": "Je suis un peu pressé",
+              "target": "Estoy un poco apurado",
+              "phonetic": "",
+              "en": "Estoy un poco apurado",
+              "es": "Je suis un peu pressé"
+            },
+            {
+              "native": "Vous pouvez mettre de la musique ?",
+              "target": "¿Podés poner algo de música?",
+              "phonetic": "",
+              "en": "¿Podés poner algo de música?",
+              "es": "Vous pouvez mettre de la musique ?"
+            },
+            {
+              "native": "Arrêtez-vous ici, s'il vous plaît",
+              "target": "Pará acá, por favor",
+              "phonetic": "",
+              "en": "Pará acá, por favor",
+              "es": "Arrêtez-vous ici, s'il vous plaît"
+            },
+            {
+              "native": "Vous prenez la carte ?",
+              "target": "¿Cobrás con tarjeta?",
+              "phonetic": "",
+              "en": "¿Cobrás con tarjeta?",
+              "es": "Vous prenez la carte ?"
+            },
+            {
+              "native": "Gardez la monnaie, merci",
+              "target": "Quedate con el vuelto, gracias",
+              "phonetic": "",
+              "en": "Quedate con el vuelto, gracias",
+              "es": "Gardez la monnaie, merci"
+            }
+          ]
+        },
+        {
+          "id": "taxista",
+          "name": "Chauffeur de taxi",
+          "emoji": "🧑‍✈️",
+          "mission": [
+            "Demander où il va",
+            "Dire le prix",
+            "Discuter",
+            "Encaisser"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour ! Montez",
+              "target": "¡Hola! Suba",
+              "phonetic": "",
+              "en": "¡Hola! Suba",
+              "es": "Bonjour ! Montez"
+            },
+            {
+              "native": "Le centre, parfait",
+              "target": "Al centro, perfecto",
+              "phonetic": "",
+              "en": "Al centro, perfecto",
+              "es": "Le centre, parfait"
+            },
+            {
+              "native": "Oui, je connais",
+              "target": "Sí, la conozco",
+              "phonetic": "",
+              "en": "Sí, la conozco",
+              "es": "Oui, je connais"
+            },
+            {
+              "native": "Environ dix dollars",
+              "target": "Unos diez dólares",
+              "phonetic": "",
+              "en": "Unos diez dólares",
+              "es": "Environ dix dollars"
+            },
+            {
+              "native": "À cette heure-ci, un peu",
+              "target": "A esta hora, un poco",
+              "phonetic": "",
+              "en": "A esta hora, un poco",
+              "es": "À cette heure-ci, un peu"
+            },
+            {
+              "native": "Ne vous inquiétez pas, on y sera à temps",
+              "target": "Tranquilo, llegamos bien",
+              "phonetic": "",
+              "en": "Tranquilo, llegamos bien",
+              "es": "Ne vous inquiétez pas, on y sera à temps"
+            },
+            {
+              "native": "Bien sûr, qu'est-ce que vous aimez ?",
+              "target": "Claro, ¿qué te gusta?",
+              "phonetic": "",
+              "en": "Claro, ¿qué te gusta?",
+              "es": "Bien sûr, qu'est-ce que vous aimez ?"
+            },
+            {
+              "native": "Nous y voilà",
+              "target": "Acá estamos",
+              "phonetic": "",
+              "en": "Acá estamos",
+              "es": "Nous y voilà"
+            },
+            {
+              "native": "Oui, pas de problème",
+              "target": "Sí, sin problema",
+              "phonetic": "",
+              "en": "Sí, sin problema",
+              "es": "Oui, pas de problème"
+            },
+            {
+              "native": "Merci, bon voyage !",
+              "target": "¡Gracias, buen viaje!",
+              "phonetic": "",
+              "en": "¡Gracias, buen viaje!",
+              "es": "Merci, bon voyage !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "presentarse",
+      "title": "Se rencontrer à une fête",
+      "emoji": "🎉",
+      "band": 1,
+      "roles": [
+        {
+          "id": "a",
+          "name": "Toi",
+          "emoji": "🙋",
+          "mission": [
+            "Dire bonjour",
+            "Te présenter",
+            "Poser des questions sur l'autre",
+            "Dire au revoir gentiment"
+          ],
+          "lines": [
+            {
+              "native": "Salut ! Ça va ?",
+              "target": "¡Hola! ¿Cómo va?",
+              "phonetic": "",
+              "en": "¡Hola! ¿Cómo va?",
+              "es": "Salut ! Ça va ?"
+            },
+            {
+              "native": "Je suis nouveau ici",
+              "target": "Soy nuevo por acá",
+              "phonetic": "",
+              "en": "Soy nuevo por acá",
+              "es": "Je suis nouveau ici"
+            },
+            {
+              "native": "Sympa, cet endroit, non ?",
+              "target": "Lindo lugar, ¿no?",
+              "phonetic": "",
+              "en": "Lindo lugar, ¿no?",
+              "es": "Sympa, cet endroit, non ?"
+            },
+            {
+              "native": "Tu viens d'où ?",
+              "target": "¿De dónde sos?",
+              "phonetic": "",
+              "en": "¿De dónde sos?",
+              "es": "Tu viens d'où ?"
+            },
+            {
+              "native": "Et tu fais quoi dans la vie ?",
+              "target": "¿Y a qué te dedicás?",
+              "phonetic": "",
+              "en": "¿Y a qué te dedicás?",
+              "es": "Et tu fais quoi dans la vie ?"
+            },
+            {
+              "native": "C'est cool ! J'adore",
+              "target": "¡Qué bueno! Me encanta eso",
+              "phonetic": "",
+              "en": "¡Qué bueno! Me encanta eso",
+              "es": "C'est cool ! J'adore"
+            },
+            {
+              "native": "Tu aimes quelle musique ?",
+              "target": "¿Qué música te gusta?",
+              "phonetic": "",
+              "en": "¿Qué música te gusta?",
+              "es": "Tu aimes quelle musique ?"
+            },
+            {
+              "native": "Tu connais beaucoup de monde ici ?",
+              "target": "¿Conocés a mucha gente acá?",
+              "phonetic": "",
+              "en": "¿Conocés a mucha gente acá?",
+              "es": "Tu connais beaucoup de monde ici ?"
+            },
+            {
+              "native": "Hé, c'était sympa de discuter",
+              "target": "Che, fue un gusto charlar",
+              "phonetic": "",
+              "en": "Che, fue un gusto charlar",
+              "es": "Hé, c'était sympa de discuter"
+            },
+            {
+              "native": "À plus !",
+              "target": "¡Nos vemos por ahí!",
+              "phonetic": "",
+              "en": "¡Nos vemos por ahí!",
+              "es": "À plus !"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "name": "L'autre personne",
+          "emoji": "🧍",
+          "mission": [
+            "Rendre le bonjour",
+            "Parler de toi",
+            "Poser des questions à ton tour",
+            "Dire au revoir"
+          ],
+          "lines": [
+            {
+              "native": "Salut ! Ça va, et toi ?",
+              "target": "¡Hola! Todo bien, ¿vos?",
+              "phonetic": "",
+              "en": "¡Hola! Todo bien, ¿vos?",
+              "es": "Salut ! Ça va, et toi ?"
+            },
+            {
+              "native": "Ah, bienvenue !",
+              "target": "¡Ah, bienvenido!",
+              "phonetic": "",
+              "en": "¡Ah, bienvenido!",
+              "es": "Ah, bienvenue !"
+            },
+            {
+              "native": "Oui, c'est génial",
+              "target": "Sí, está buenísimo",
+              "phonetic": "",
+              "en": "Sí, está buenísimo",
+              "es": "Oui, c'est génial"
+            },
+            {
+              "native": "Je suis d'ici, de la ville",
+              "target": "Soy de acá, de la ciudad",
+              "phonetic": "",
+              "en": "Soy de acá, de la ciudad",
+              "es": "Je suis d'ici, de la ville"
+            },
+            {
+              "native": "Je suis étudiant, et toi ?",
+              "target": "Soy estudiante, ¿y vos?",
+              "phonetic": "",
+              "en": "Soy estudiante, ¿y vos?",
+              "es": "Je suis étudiant, et toi ?"
+            },
+            {
+              "native": "Merci ! Depuis un moment",
+              "target": "¡Gracias! Hace rato",
+              "phonetic": "",
+              "en": "¡Gracias! Hace rato",
+              "es": "Merci ! Depuis un moment"
+            },
+            {
+              "native": "J'adore le rock",
+              "target": "Me encanta el rock",
+              "phonetic": "",
+              "en": "Me encanta el rock",
+              "es": "J'adore le rock"
+            },
+            {
+              "native": "Quelques-uns, oui",
+              "target": "A algunos, sí",
+              "phonetic": "",
+              "en": "A algunos, sí",
+              "es": "Quelques-uns, oui"
+            },
+            {
+              "native": "Pareil, vraiment sympa",
+              "target": "Igualmente, re copado",
+              "phonetic": "",
+              "en": "Igualmente, re copado",
+              "es": "Pareil, vraiment sympa"
+            },
+            {
+              "native": "Bien sûr, salut !",
+              "target": "¡Dale, chau!",
+              "phonetic": "",
+              "en": "¡Dale, chau!",
+              "es": "Bien sûr, salut !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "invitar",
+      "title": "Proposer une sortie",
+      "emoji": "📞",
+      "band": 2,
+      "roles": [
+        {
+          "id": "invita",
+          "name": "Toi",
+          "emoji": "🧍",
+          "mission": [
+            "Dire bonjour",
+            "Proposer un plan",
+            "Fixer le jour et le lieu",
+            "Conclure le plan"
+          ],
+          "lines": [
+            {
+              "native": "Salut ! Comment ça va ?",
+              "target": "¡Hola! ¿Cómo estás?",
+              "phonetic": "",
+              "en": "¡Hola! ¿Cómo estás?",
+              "es": "Salut ! Comment ça va ?"
+            },
+            {
+              "native": "Tu as des projets ce week-end ?",
+              "target": "¿Tenés planes para el finde?",
+              "phonetic": "",
+              "en": "¿Tenés planes para el finde?",
+              "es": "Tu as des projets ce week-end ?"
+            },
+            {
+              "native": "Ça te dirait de prendre un verre ?",
+              "target": "¿Te gustaría ir a tomar algo?",
+              "phonetic": "",
+              "en": "¿Te gustaría ir a tomar algo?",
+              "es": "Ça te dirait de prendre un verre ?"
+            },
+            {
+              "native": "Je connais un endroit vraiment sympa",
+              "target": "Conozco un lugar re lindo",
+              "phonetic": "",
+              "en": "Conozco un lugar re lindo",
+              "es": "Je connais un endroit vraiment sympa"
+            },
+            {
+              "native": "Samedi, ça te va ?",
+              "target": "¿El sábado te queda bien?",
+              "phonetic": "",
+              "en": "¿El sábado te queda bien?",
+              "es": "Samedi, ça te va ?"
+            },
+            {
+              "native": "L'après-midi ou le soir ?",
+              "target": "¿A la tarde o a la noche?",
+              "phonetic": "",
+              "en": "¿A la tarde o a la noche?",
+              "es": "L'après-midi ou le soir ?"
+            },
+            {
+              "native": "Super, à huit heures ?",
+              "target": "Dale, ¿a las ocho?",
+              "phonetic": "",
+              "en": "Dale, ¿a las ocho?",
+              "es": "Super, à huit heures ?"
+            },
+            {
+              "native": "Je passe te chercher ?",
+              "target": "¿Paso a buscarte?",
+              "phonetic": "",
+              "en": "¿Paso a buscarte?",
+              "es": "Je passe te chercher ?"
+            },
+            {
+              "native": "Parfait, on se voit là-bas",
+              "target": "Perfecto, nos vemos allá",
+              "phonetic": "",
+              "en": "Perfecto, nos vemos allá",
+              "es": "Parfait, on se voit là-bas"
+            },
+            {
+              "native": "Génial, à samedi !",
+              "target": "¡Buenísimo, hasta el sábado!",
+              "phonetic": "",
+              "en": "¡Buenísimo, hasta el sábado!",
+              "es": "Génial, à samedi !"
+            }
+          ]
+        },
+        {
+          "id": "responde",
+          "name": "L'autre personne",
+          "emoji": "🧍‍♀️",
+          "mission": [
+            "Dire bonjour",
+            "Dire si l'idée te plaît",
+            "Se mettre d'accord sur les détails",
+            "Confirmer"
+          ],
+          "lines": [
+            {
+              "native": "Salut ! Ça va",
+              "target": "¡Hola! Todo bien",
+              "phonetic": "",
+              "en": "¡Hola! Todo bien",
+              "es": "Salut ! Ça va"
+            },
+            {
+              "native": "Non, je suis libre",
+              "target": "No, estoy libre",
+              "phonetic": "",
+              "en": "No, estoy libre",
+              "es": "Non, je suis libre"
+            },
+            {
+              "native": "Avec plaisir !",
+              "target": "¡Me encantaría!",
+              "phonetic": "",
+              "en": "¡Me encantaría!",
+              "es": "Avec plaisir !"
+            },
+            {
+              "native": "Ah, ça a l'air super",
+              "target": "¡Ah, qué ganas!",
+              "phonetic": "",
+              "en": "¡Ah, qué ganas!",
+              "es": "Ah, ça a l'air super"
+            },
+            {
+              "native": "Samedi, ça me va très bien",
+              "target": "El sábado me viene bárbaro",
+              "phonetic": "",
+              "en": "El sábado me viene bárbaro",
+              "es": "Samedi, ça me va très bien"
+            },
+            {
+              "native": "L'après-midi, c'est mieux",
+              "target": "Mejor a la tarde",
+              "phonetic": "",
+              "en": "Mejor a la tarde",
+              "es": "L'après-midi, c'est mieux"
+            },
+            {
+              "native": "Huit heures, ça marche",
+              "target": "A las ocho, dale",
+              "phonetic": "",
+              "en": "A las ocho, dale",
+              "es": "Huit heures, ça marche"
+            },
+            {
+              "native": "Retrouvons-nous directement là-bas",
+              "target": "Mejor nos encontramos allá",
+              "phonetic": "",
+              "en": "Mejor nos encontramos allá",
+              "es": "Retrouvons-nous directement là-bas"
+            },
+            {
+              "native": "Bien sûr, je t'envoie l'adresse",
+              "target": "Dale, te paso la dirección",
+              "phonetic": "",
+              "en": "Dale, te paso la dirección",
+              "es": "Bien sûr, je t'envoie l'adresse"
+            },
+            {
+              "native": "C'est noté, à tout à l'heure !",
+              "target": "¡Listo, ahí nos vemos!",
+              "phonetic": "",
+              "en": "¡Listo, ahí nos vemos!",
+              "es": "C'est noté, à tout à l'heure !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "title": "Arrivée à l'hôtel",
+      "emoji": "🏨",
+      "band": 3,
+      "roles": [
+        {
+          "id": "huesped",
+          "name": "Client",
+          "emoji": "🧳",
+          "mission": [
+            "Dire bonjour et que tu as réservé",
+            "Poser des questions sur les services",
+            "Demander quelque chose",
+            "Dire merci"
+          ],
+          "lines": [
+            {
+              "native": "Bonsoir",
+              "target": "Hola, buenas noches",
+              "phonetic": "",
+              "en": "Hola, buenas noches",
+              "es": "Bonsoir"
+            },
+            {
+              "native": "J'ai une réservation",
+              "target": "Tengo una reserva",
+              "phonetic": "",
+              "en": "Tengo una reserva",
+              "es": "J'ai une réservation"
+            },
+            {
+              "native": "Au nom de deux personnes",
+              "target": "A nombre de dos personas",
+              "phonetic": "",
+              "en": "A nombre de dos personas",
+              "es": "Au nom de deux personnes"
+            },
+            {
+              "native": "Le petit-déjeuner est compris ?",
+              "target": "¿Está incluido el desayuno?",
+              "phonetic": "",
+              "en": "¿Está incluido el desayuno?",
+              "es": "Le petit-déjeuner est compris ?"
+            },
+            {
+              "native": "Il faut libérer la chambre à quelle heure ?",
+              "target": "¿A qué hora es el check-out?",
+              "phonetic": "",
+              "en": "¿A qué hora es el check-out?",
+              "es": "Il faut libérer la chambre à quelle heure ?"
+            },
+            {
+              "native": "Il y a le wifi dans la chambre ?",
+              "target": "¿Hay wifi en la habitación?",
+              "phonetic": "",
+              "en": "¿Hay wifi en la habitación?",
+              "es": "Il y a le wifi dans la chambre ?"
+            },
+            {
+              "native": "Il n'y a pas de serviettes dans la chambre",
+              "target": "La habitación no tiene toallas",
+              "phonetic": "",
+              "en": "La habitación no tiene toallas",
+              "es": "Il n'y a pas de serviettes dans la chambre"
+            },
+            {
+              "native": "Vous pouvez garder mes bagages demain ?",
+              "target": "¿Me pueden guardar las valijas mañana?",
+              "phonetic": "",
+              "en": "¿Me pueden guardar las valijas mañana?",
+              "es": "Vous pouvez garder mes bagages demain ?"
+            },
+            {
+              "native": "Vous avez un parking ?",
+              "target": "¿Tienen estacionamiento?",
+              "phonetic": "",
+              "en": "¿Tienen estacionamiento?",
+              "es": "Vous avez un parking ?"
+            },
+            {
+              "native": "Il y a un restaurant près d'ici ?",
+              "target": "¿Hay un restaurante cerca?",
+              "phonetic": "",
+              "en": "¿Hay un restaurante cerca?",
+              "es": "Il y a un restaurant près d'ici ?"
+            },
+            {
+              "native": "Je peux avoir une chambre plus calme ?",
+              "target": "¿Me pueden dar una habitación más tranquila?",
+              "phonetic": "",
+              "en": "¿Me pueden dar una habitación más tranquila?",
+              "es": "Je peux avoir une chambre plus calme ?"
+            },
+            {
+              "native": "La piscine ouvre à quelle heure ?",
+              "target": "¿A qué hora abre la pileta?",
+              "phonetic": "",
+              "en": "¿A qué hora abre la pileta?",
+              "es": "La piscine ouvre à quelle heure ?"
+            },
+            {
+              "native": "Vous pouvez me réveiller à sept heures ?",
+              "target": "¿Me pueden despertar a las siete?",
+              "phonetic": "",
+              "en": "¿Me pueden despertar a las siete?",
+              "es": "Vous pouvez me réveiller à sept heures ?"
+            },
+            {
+              "native": "Parfait, merci beaucoup",
+              "target": "Perfecto, muchas gracias",
+              "phonetic": "",
+              "en": "Perfecto, muchas gracias",
+              "es": "Parfait, merci beaucoup"
+            },
+            {
+              "native": "Bonne nuit",
+              "target": "Que tenga buena noche",
+              "phonetic": "",
+              "en": "Que tenga buena noche",
+              "es": "Bonne nuit"
+            }
+          ]
+        },
+        {
+          "id": "recepcionista",
+          "name": "Réceptionniste",
+          "emoji": "🧑‍💼",
+          "mission": [
+            "Accueillir le client",
+            "Demander les informations",
+            "Expliquer les services",
+            "Répondre aux demandes"
+          ],
+          "lines": [
+            {
+              "native": "Bonsoir, bienvenue",
+              "target": "Buenas noches, bienvenido",
+              "phonetic": "",
+              "en": "Buenas noches, bienvenido",
+              "es": "Bonsoir, bienvenue"
+            },
+            {
+              "native": "À quel nom ?",
+              "target": "¿A nombre de quién?",
+              "phonetic": "",
+              "en": "¿A nombre de quién?",
+              "es": "À quel nom ?"
+            },
+            {
+              "native": "Parfait, je l'ai trouvée",
+              "target": "Perfecto, lo encontré",
+              "phonetic": "",
+              "en": "Perfecto, lo encontré",
+              "es": "Parfait, je l'ai trouvée"
+            },
+            {
+              "native": "Oui, de sept à dix heures",
+              "target": "Sí, de siete a diez",
+              "phonetic": "",
+              "en": "Sí, de siete a diez",
+              "es": "Oui, de sept à dix heures"
+            },
+            {
+              "native": "Il faut libérer la chambre à onze heures",
+              "target": "El check-out es a las once",
+              "phonetic": "",
+              "en": "El check-out es a las once",
+              "es": "Il faut libérer la chambre à onze heures"
+            },
+            {
+              "native": "Oui, le mot de passe est sur la porte",
+              "target": "Sí, la clave está en la puerta",
+              "phonetic": "",
+              "en": "Sí, la clave está en la puerta",
+              "es": "Oui, le mot de passe est sur la porte"
+            },
+            {
+              "native": "Je vous fais monter des serviettes tout de suite",
+              "target": "Ya le mando toallas",
+              "phonetic": "",
+              "en": "Ya le mando toallas",
+              "es": "Je vous fais monter des serviettes tout de suite"
+            },
+            {
+              "native": "Oui, pas de problème",
+              "target": "Sí, no hay problema",
+              "phonetic": "",
+              "en": "Sí, no hay problema",
+              "es": "Oui, pas de problème"
+            },
+            {
+              "native": "Oui, au sous-sol",
+              "target": "Sí, tenemos, en el subsuelo",
+              "phonetic": "",
+              "en": "Sí, tenemos, en el subsuelo",
+              "es": "Oui, au sous-sol"
+            },
+            {
+              "native": "Oui, il y en a un à une rue d'ici",
+              "target": "Sí, hay uno a una cuadra",
+              "phonetic": "",
+              "en": "Sí, hay uno a una cuadra",
+              "es": "Oui, il y en a un à une rue d'ici"
+            },
+            {
+              "native": "Bien sûr, je vous change de chambre",
+              "target": "Claro, le cambio la habitación",
+              "phonetic": "",
+              "en": "Claro, le cambio la habitación",
+              "es": "Bien sûr, je vous change de chambre"
+            },
+            {
+              "native": "La piscine ouvre à huit heures",
+              "target": "La pileta abre a las ocho",
+              "phonetic": "",
+              "en": "La pileta abre a las ocho",
+              "es": "La piscine ouvre à huit heures"
+            },
+            {
+              "native": "Oui, je programme le réveil",
+              "target": "Sí, le dejo el aviso",
+              "phonetic": "",
+              "en": "Sí, le dejo el aviso",
+              "es": "Oui, je programme le réveil"
+            },
+            {
+              "native": "Voici votre clé",
+              "target": "Acá tiene su llave",
+              "phonetic": "",
+              "en": "Acá tiene su llave",
+              "es": "Voici votre clé"
+            },
+            {
+              "native": "Bon séjour",
+              "target": "Que disfrute su estadía",
+              "phonetic": "",
+              "en": "Que disfrute su estadía",
+              "es": "Bon séjour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aeropuerto",
+      "title": "Contrôle des passeports à l'aéroport",
+      "emoji": "✈️",
+      "band": 3,
+      "roles": [
+        {
+          "id": "viajero",
+          "name": "Voyageur",
+          "emoji": "🧳",
+          "mission": [
+            "Dire bonjour",
+            "Donner tes papiers",
+            "Expliquer le motif du voyage",
+            "Dire au revoir"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour",
+              "target": "Buenos días",
+              "phonetic": "",
+              "en": "Buenos días",
+              "es": "Bonjour"
+            },
+            {
+              "native": "Voici mon passeport",
+              "target": "Acá está mi pasaporte",
+              "phonetic": "",
+              "en": "Acá está mi pasaporte",
+              "es": "Voici mon passeport"
+            },
+            {
+              "native": "Je suis en vacances",
+              "target": "Vengo de vacaciones",
+              "phonetic": "",
+              "en": "Vengo de vacaciones",
+              "es": "Je suis en vacances"
+            },
+            {
+              "native": "Je reste une semaine",
+              "target": "Me quedo una semana",
+              "phonetic": "",
+              "en": "Me quedo una semana",
+              "es": "Je reste une semaine"
+            },
+            {
+              "native": "Dans un hôtel du centre",
+              "target": "En un hotel del centro",
+              "phonetic": "",
+              "en": "En un hotel del centro",
+              "es": "Dans un hôtel du centre"
+            },
+            {
+              "native": "C'est la première fois que je viens",
+              "target": "Es mi primera vez acá",
+              "phonetic": "",
+              "en": "Es mi primera vez acá",
+              "es": "C'est la première fois que je viens"
+            },
+            {
+              "native": "Je n'ai qu'un bagage à main",
+              "target": "Solo llevo equipaje de mano",
+              "phonetic": "",
+              "en": "Solo llevo equipaje de mano",
+              "es": "Je n'ai qu'un bagage à main"
+            },
+            {
+              "native": "Non, rien à déclarer",
+              "target": "No, nada para declarar",
+              "phonetic": "",
+              "en": "No, nada para declarar",
+              "es": "Non, rien à déclarer"
+            },
+            {
+              "native": "Bien sûr, voilà",
+              "target": "Claro, acá tiene",
+              "phonetic": "",
+              "en": "Claro, acá tiene",
+              "es": "Bien sûr, voilà"
+            },
+            {
+              "native": "Merci beaucoup",
+              "target": "Muchas gracias",
+              "phonetic": "",
+              "en": "Muchas gracias",
+              "es": "Merci beaucoup"
+            }
+          ]
+        },
+        {
+          "id": "oficial",
+          "name": "Agent",
+          "emoji": "👮",
+          "mission": [
+            "Demander les papiers",
+            "Demander le motif",
+            "Confirmer les informations",
+            "Le laisser passer"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour, votre passeport, s'il vous plaît",
+              "target": "Buenos días, pasaporte por favor",
+              "phonetic": "",
+              "en": "Buenos días, pasaporte por favor",
+              "es": "Bonjour, votre passeport, s'il vous plaît"
+            },
+            {
+              "native": "Merci",
+              "target": "Gracias",
+              "phonetic": "",
+              "en": "Gracias",
+              "es": "Merci"
+            },
+            {
+              "native": "Quel est le motif de votre voyage ?",
+              "target": "¿Cuál es el motivo de su viaje?",
+              "phonetic": "",
+              "en": "¿Cuál es el motivo de su viaje?",
+              "es": "Quel est le motif de votre voyage ?"
+            },
+            {
+              "native": "Vous restez combien de temps ?",
+              "target": "¿Cuánto tiempo se queda?",
+              "phonetic": "",
+              "en": "¿Cuánto tiempo se queda?",
+              "es": "Vous restez combien de temps ?"
+            },
+            {
+              "native": "Où logez-vous ?",
+              "target": "¿Dónde se va a hospedar?",
+              "phonetic": "",
+              "en": "¿Dónde se va a hospedar?",
+              "es": "Où logez-vous ?"
+            },
+            {
+              "native": "Vous êtes déjà venu ?",
+              "target": "¿Había estado antes?",
+              "phonetic": "",
+              "en": "¿Había estado antes?",
+              "es": "Vous êtes déjà venu ?"
+            },
+            {
+              "native": "Combien de bagages avez-vous ?",
+              "target": "¿Cuántas valijas lleva?",
+              "phonetic": "",
+              "en": "¿Cuántas valijas lleva?",
+              "es": "Combien de bagages avez-vous ?"
+            },
+            {
+              "native": "Quelque chose à déclarer ?",
+              "target": "¿Algo para declarar?",
+              "phonetic": "",
+              "en": "¿Algo para declarar?",
+              "es": "Quelque chose à déclarer ?"
+            },
+            {
+              "native": "Regardez la caméra, s'il vous plaît",
+              "target": "Mire la cámara, por favor",
+              "phonetic": "",
+              "en": "Mire la cámara, por favor",
+              "es": "Regardez la caméra, s'il vous plaît"
+            },
+            {
+              "native": "Tout est en ordre, vous pouvez passer",
+              "target": "Todo en orden, puede pasar",
+              "phonetic": "",
+              "en": "Todo en orden, puede pasar",
+              "es": "Tout est en ordre, vous pouvez passer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "farmacia",
+      "title": "À la pharmacie",
+      "emoji": "💊",
+      "band": 3,
+      "roles": [
+        {
+          "id": "cliente",
+          "name": "Client",
+          "emoji": "🧍",
+          "mission": [
+            "Dire bonjour",
+            "Expliquer ton symptôme",
+            "Demander comment le prendre",
+            "Payer"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour",
+              "target": "Hola, buenas",
+              "phonetic": "",
+              "en": "Hola, buenas",
+              "es": "Bonjour"
+            },
+            {
+              "native": "Je ne me sens pas très bien",
+              "target": "No me siento muy bien",
+              "phonetic": "",
+              "en": "No me siento muy bien",
+              "es": "Je ne me sens pas très bien"
+            },
+            {
+              "native": "J'ai mal à la tête depuis deux jours",
+              "target": "Me duele la cabeza hace dos días",
+              "phonetic": "",
+              "en": "Me duele la cabeza hace dos días",
+              "es": "J'ai mal à la tête depuis deux jours"
+            },
+            {
+              "native": "J'ai aussi un peu de fièvre",
+              "target": "También tengo un poco de fiebre",
+              "phonetic": "",
+              "en": "También tengo un poco de fiebre",
+              "es": "J'ai aussi un peu de fièvre"
+            },
+            {
+              "native": "Vous avez quelque chose pour ça ?",
+              "target": "¿Tenés algo para eso?",
+              "phonetic": "",
+              "en": "¿Tenés algo para eso?",
+              "es": "Vous avez quelque chose pour ça ?"
+            },
+            {
+              "native": "Il faut une ordonnance ?",
+              "target": "¿Necesito receta?",
+              "phonetic": "",
+              "en": "¿Necesito receta?",
+              "es": "Il faut une ordonnance ?"
+            },
+            {
+              "native": "Comment je le prends ?",
+              "target": "¿Cómo lo tomo?",
+              "phonetic": "",
+              "en": "¿Cómo lo tomo?",
+              "es": "Comment je le prends ?"
+            },
+            {
+              "native": "Je peux le prendre en mangeant ?",
+              "target": "¿Lo puedo tomar con comida?",
+              "phonetic": "",
+              "en": "¿Lo puedo tomar con comida?",
+              "es": "Je peux le prendre en mangeant ?"
+            },
+            {
+              "native": "C'est combien ?",
+              "target": "¿Cuánto cuesta?",
+              "phonetic": "",
+              "en": "¿Cuánto cuesta?",
+              "es": "C'est combien ?"
+            },
+            {
+              "native": "Parfait, je le prends, merci",
+              "target": "Perfecto, me lo llevo, gracias",
+              "phonetic": "",
+              "en": "Perfecto, me lo llevo, gracias",
+              "es": "Parfait, je le prends, merci"
+            }
+          ]
+        },
+        {
+          "id": "farmaceutico",
+          "name": "Pharmacien",
+          "emoji": "🧑‍⚕️",
+          "mission": [
+            "Demander ce qui ne va pas",
+            "Conseiller quelque chose",
+            "Expliquer comment le prendre",
+            "Encaisser"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour, je peux vous aider ?",
+              "target": "Hola, ¿en qué te ayudo?",
+              "phonetic": "",
+              "en": "Hola, ¿en qué te ayudo?",
+              "es": "Bonjour, je peux vous aider ?"
+            },
+            {
+              "native": "Qu'est-ce qui ne va pas ?",
+              "target": "¿Qué te pasa?",
+              "phonetic": "",
+              "en": "¿Qué te pasa?",
+              "es": "Qu'est-ce qui ne va pas ?"
+            },
+            {
+              "native": "Je vois, depuis quand ?",
+              "target": "Entiendo, ¿desde cuándo?",
+              "phonetic": "",
+              "en": "Entiendo, ¿desde cuándo?",
+              "es": "Je vois, depuis quand ?"
+            },
+            {
+              "native": "Vous avez déjà pris quelque chose ?",
+              "target": "¿Tomaste algo ya?",
+              "phonetic": "",
+              "en": "¿Tomaste algo ya?",
+              "es": "Vous avez déjà pris quelque chose ?"
+            },
+            {
+              "native": "Oui, ceci va vous soulager",
+              "target": "Sí, esto te va a servir",
+              "phonetic": "",
+              "en": "Sí, esto te va a servir",
+              "es": "Oui, ceci va vous soulager"
+            },
+            {
+              "native": "Non, pas besoin d'ordonnance",
+              "target": "No, sin receta",
+              "phonetic": "",
+              "en": "No, sin receta",
+              "es": "Non, pas besoin d'ordonnance"
+            },
+            {
+              "native": "Un toutes les huit heures",
+              "target": "Uno cada ocho horas",
+              "phonetic": "",
+              "en": "Uno cada ocho horas",
+              "es": "Un toutes les huit heures"
+            },
+            {
+              "native": "Oui, mieux vaut en mangeant",
+              "target": "Sí, mejor con comida",
+              "phonetic": "",
+              "en": "Sí, mejor con comida",
+              "es": "Oui, mieux vaut en mangeant"
+            },
+            {
+              "native": "Ça fait cinq dollars",
+              "target": "Son cinco dólares",
+              "phonetic": "",
+              "en": "Son cinco dólares",
+              "es": "Ça fait cinq dollars"
+            },
+            {
+              "native": "Bon rétablissement !",
+              "target": "¡Que te mejores!",
+              "phonetic": "",
+              "en": "¡Que te mejores!",
+              "es": "Bon rétablissement !"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aula",
+      "title": "Rendre un devoir",
+      "emoji": "🏫",
+      "band": 3,
+      "roles": [
+        {
+          "id": "alumno",
+          "name": "Élève",
+          "emoji": "🧑‍🎓",
+          "mission": [
+            "Saluer le professeur",
+            "Le rendre et expliquer",
+            "Poser tes questions",
+            "Dire au revoir"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour, madame",
+              "target": "Hola profe, buenos días",
+              "phonetic": "",
+              "en": "Hola profe, buenos días",
+              "es": "Bonjour, madame"
+            },
+            {
+              "native": "Voici mon devoir",
+              "target": "Acá está mi tarea",
+              "phonetic": "",
+              "en": "Acá está mi tarea",
+              "es": "Voici mon devoir"
+            },
+            {
+              "native": "Pardon de le rendre en retard",
+              "target": "Perdón por entregarla tarde",
+              "phonetic": "",
+              "en": "Perdón por entregarla tarde",
+              "es": "Pardon de le rendre en retard"
+            },
+            {
+              "native": "J'ai eu un problème à la maison",
+              "target": "Tuve un problema en casa",
+              "phonetic": "",
+              "en": "Tuve un problema en casa",
+              "es": "J'ai eu un problème à la maison"
+            },
+            {
+              "native": "J'ai bien compris la consigne ?",
+              "target": "¿Entendí bien la consigna?",
+              "phonetic": "",
+              "en": "¿Entendí bien la consigna?",
+              "es": "J'ai bien compris la consigne ?"
+            },
+            {
+              "native": "Je n'étais pas sûr de la dernière partie",
+              "target": "No estaba seguro de la última parte",
+              "phonetic": "",
+              "en": "No estaba seguro de la última parte",
+              "es": "Je n'étais pas sûr de la dernière partie"
+            },
+            {
+              "native": "Pour quand est le prochain ?",
+              "target": "¿Para cuándo es la próxima?",
+              "phonetic": "",
+              "en": "¿Para cuándo es la próxima?",
+              "es": "Pour quand est le prochain ?"
+            },
+            {
+              "native": "Je peux l'envoyer par courriel ?",
+              "target": "¿La puedo mandar por mail?",
+              "phonetic": "",
+              "en": "¿La puedo mandar por mail?",
+              "es": "Je peux l'envoyer par courriel ?"
+            },
+            {
+              "native": "Merci pour votre aide",
+              "target": "Gracias por la ayuda",
+              "phonetic": "",
+              "en": "Gracias por la ayuda",
+              "es": "Merci pour votre aide"
+            },
+            {
+              "native": "À la prochaine fois",
+              "target": "Nos vemos la clase que viene",
+              "phonetic": "",
+              "en": "Nos vemos la clase que viene",
+              "es": "À la prochaine fois"
+            }
+          ]
+        },
+        {
+          "id": "profe",
+          "name": "Professeur",
+          "emoji": "🧑‍🏫",
+          "mission": [
+            "Le recevoir",
+            "Demander pourquoi il est en retard",
+            "Faire un retour",
+            "Dire au revoir"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour !",
+              "target": "¡Hola! Buenos días",
+              "phonetic": "",
+              "en": "¡Hola! Buenos días",
+              "es": "Bonjour !"
+            },
+            {
+              "native": "Merci, je le prends",
+              "target": "Gracias, la recibo",
+              "phonetic": "",
+              "en": "Gracias, la recibo",
+              "es": "Merci, je le prends"
+            },
+            {
+              "native": "Pourquoi tu le rends en retard ?",
+              "target": "¿Por qué la entregás tarde?",
+              "phonetic": "",
+              "en": "¿Por qué la entregás tarde?",
+              "es": "Pourquoi tu le rends en retard ?"
+            },
+            {
+              "native": "Ce n'est pas grave, mais préviens-moi la prochaine fois",
+              "target": "Está bien, pero avisá la próxima",
+              "phonetic": "",
+              "en": "Está bien, pero avisá la próxima",
+              "es": "Ce n'est pas grave, mais préviens-moi la prochaine fois"
+            },
+            {
+              "native": "Oui, tu as bien compris",
+              "target": "Sí, lo entendiste bien",
+              "phonetic": "",
+              "en": "Sí, lo entendiste bien",
+              "es": "Oui, tu as bien compris"
+            },
+            {
+              "native": "La dernière partie était difficile",
+              "target": "La última parte estaba complicada",
+              "phonetic": "",
+              "en": "La última parte estaba complicada",
+              "es": "La dernière partie était difficile"
+            },
+            {
+              "native": "Le prochain est pour lundi",
+              "target": "La próxima es para el lunes",
+              "phonetic": "",
+              "en": "La próxima es para el lunes",
+              "es": "Le prochain est pour lundi"
+            },
+            {
+              "native": "Oui, envoie-le-moi par courriel",
+              "target": "Sí, mandámela por mail",
+              "phonetic": "",
+              "en": "Sí, mandámela por mail",
+              "es": "Oui, envoie-le-moi par courriel"
+            },
+            {
+              "native": "Très bon travail",
+              "target": "Muy buen trabajo",
+              "phonetic": "",
+              "en": "Muy buen trabajo",
+              "es": "Très bon travail"
+            },
+            {
+              "native": "À bientôt, prends soin de toi",
+              "target": "Nos vemos, que descanses",
+              "phonetic": "",
+              "en": "Nos vemos, que descanses",
+              "es": "À bientôt, prends soin de toi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restaurante",
+      "title": "Au restaurant",
+      "emoji": "🍽️",
+      "band": 3,
+      "roles": [
+        {
+          "id": "cliente",
+          "name": "Client",
+          "emoji": "🧍",
+          "mission": [
+            "Demander une table",
+            "Commander à manger",
+            "Faire un commentaire",
+            "Demander l'addition"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour, une table pour deux ?",
+              "target": "Hola, ¿mesa para dos?",
+              "phonetic": "",
+              "en": "Hola, ¿mesa para dos?",
+              "es": "Bonjour, une table pour deux ?"
+            },
+            {
+              "native": "Vous pouvez apporter la carte ?",
+              "target": "¿Nos traés la carta?",
+              "phonetic": "",
+              "en": "¿Nos traés la carta?",
+              "es": "Vous pouvez apporter la carte ?"
+            },
+            {
+              "native": "Qu'est-ce que vous me conseillez ?",
+              "target": "¿Qué nos recomendás?",
+              "phonetic": "",
+              "en": "¿Qué nos recomendás?",
+              "es": "Qu'est-ce que vous me conseillez ?"
+            },
+            {
+              "native": "Pour moi, le poulet",
+              "target": "Para mí, el pollo",
+              "phonetic": "",
+              "en": "Para mí, el pollo",
+              "es": "Pour moi, le poulet"
+            },
+            {
+              "native": "Et une salade à partager",
+              "target": "Y una ensalada para compartir",
+              "phonetic": "",
+              "en": "Y una ensalada para compartir",
+              "es": "Et une salade à partager"
+            },
+            {
+              "native": "À boire, de l'eau plate",
+              "target": "De tomar, agua sin gas",
+              "phonetic": "",
+              "en": "De tomar, agua sin gas",
+              "es": "À boire, de l'eau plate"
+            },
+            {
+              "native": "Vous avez un plat du jour ?",
+              "target": "¿Tienen menú del día?",
+              "phonetic": "",
+              "en": "¿Tienen menú del día?",
+              "es": "Vous avez un plat du jour ?"
+            },
+            {
+              "native": "Le poulet est servi avec un accompagnement ?",
+              "target": "¿El pollo viene con guarnición?",
+              "phonetic": "",
+              "en": "¿El pollo viene con guarnición?",
+              "es": "Le poulet est servi avec un accompagnement ?"
+            },
+            {
+              "native": "Vous pouvez le faire sans sel ?",
+              "target": "¿Me lo pueden hacer sin sal?",
+              "phonetic": "",
+              "en": "¿Me lo pueden hacer sin sal?",
+              "es": "Vous pouvez le faire sans sel ?"
+            },
+            {
+              "native": "Vous pouvez apporter un peu plus de pain ?",
+              "target": "¿Nos traés un poco más de pan?",
+              "phonetic": "",
+              "en": "¿Nos traés un poco más de pan?",
+              "es": "Vous pouvez apporter un peu plus de pain ?"
+            },
+            {
+              "native": "En dessert, un flan",
+              "target": "De postre, un flan",
+              "phonetic": "",
+              "en": "De postre, un flan",
+              "es": "En dessert, un flan"
+            },
+            {
+              "native": "Pardon, ce n'est pas ce que j'ai commandé",
+              "target": "Perdón, esto no es lo que pedí",
+              "phonetic": "",
+              "en": "Perdón, esto no es lo que pedí",
+              "es": "Pardon, ce n'est pas ce que j'ai commandé"
+            },
+            {
+              "native": "Tout était délicieux",
+              "target": "Estaba todo muy rico",
+              "phonetic": "",
+              "en": "Estaba todo muy rico",
+              "es": "Tout était délicieux"
+            },
+            {
+              "native": "Vous pouvez apporter l'addition ?",
+              "target": "¿Nos traés la cuenta?",
+              "phonetic": "",
+              "en": "¿Nos traés la cuenta?",
+              "es": "Vous pouvez apporter l'addition ?"
+            },
+            {
+              "native": "Le pourboire est compris ?",
+              "target": "¿Está incluida la propina?",
+              "phonetic": "",
+              "en": "¿Está incluida la propina?",
+              "es": "Le pourboire est compris ?"
+            }
+          ]
+        },
+        {
+          "id": "mozo",
+          "name": "Serveur",
+          "emoji": "🧑‍🍳",
+          "mission": [
+            "Installer les clients",
+            "Prendre la commande",
+            "Régler un problème",
+            "Apporter l'addition"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour ! Oui, par ici",
+              "target": "¡Hola! Sí, por acá",
+              "phonetic": "",
+              "en": "¡Hola! Sí, por acá",
+              "es": "Bonjour ! Oui, par ici"
+            },
+            {
+              "native": "Voici la carte",
+              "target": "Acá tienen la carta",
+              "phonetic": "",
+              "en": "Acá tienen la carta",
+              "es": "Voici la carte"
+            },
+            {
+              "native": "Le poulet est très bon aujourd'hui",
+              "target": "El pollo está muy bueno hoy",
+              "phonetic": "",
+              "en": "El pollo está muy bueno hoy",
+              "es": "Le poulet est très bon aujourd'hui"
+            },
+            {
+              "native": "Excellent choix",
+              "target": "Excelente elección",
+              "phonetic": "",
+              "en": "Excelente elección",
+              "es": "Excellent choix"
+            },
+            {
+              "native": "Parfait, une salade",
+              "target": "Perfecto, una ensalada",
+              "phonetic": "",
+              "en": "Perfecto, una ensalada",
+              "es": "Parfait, une salade"
+            },
+            {
+              "native": "Tout de suite",
+              "target": "Enseguida",
+              "phonetic": "",
+              "en": "Enseguida",
+              "es": "Tout de suite"
+            },
+            {
+              "native": "Oui, il est sur l'ardoise",
+              "target": "Sí, está en la pizarra",
+              "phonetic": "",
+              "en": "Sí, está en la pizarra",
+              "es": "Oui, il est sur l'ardoise"
+            },
+            {
+              "native": "Oui, avec de la purée ou de la salade",
+              "target": "Sí, con puré o ensalada",
+              "phonetic": "",
+              "en": "Sí, con puré o ensalada",
+              "es": "Oui, avec de la purée ou de la salade"
+            },
+            {
+              "native": "Bien sûr, sans sel",
+              "target": "Claro, sin sal",
+              "phonetic": "",
+              "en": "Claro, sin sal",
+              "es": "Bien sûr, sans sel"
+            },
+            {
+              "native": "Je vous en apporte tout de suite",
+              "target": "Enseguida les traigo",
+              "phonetic": "",
+              "en": "Enseguida les traigo",
+              "es": "Je vous en apporte tout de suite"
+            },
+            {
+              "native": "Excellent, un flan",
+              "target": "Excelente, un flan",
+              "phonetic": "",
+              "en": "Excelente, un flan",
+              "es": "Excellent, un flan"
+            },
+            {
+              "native": "Oh, pardon, je le change tout de suite",
+              "target": "Uy, perdón, ya lo cambio",
+              "phonetic": "",
+              "en": "Uy, perdón, ya lo cambio",
+              "es": "Oh, pardon, je le change tout de suite"
+            },
+            {
+              "native": "Super ! Ça me fait plaisir",
+              "target": "¡Qué bueno! Me alegro",
+              "phonetic": "",
+              "en": "¡Qué bueno! Me alegro",
+              "es": "Super ! Ça me fait plaisir"
+            },
+            {
+              "native": "Oui, la voici",
+              "target": "Sí, acá la tienen",
+              "phonetic": "",
+              "en": "Sí, acá la tienen",
+              "es": "Oui, la voici"
+            },
+            {
+              "native": "Non, le pourboire est à part",
+              "target": "No, la propina va aparte",
+              "phonetic": "",
+              "en": "No, la propina va aparte",
+              "es": "Non, le pourboire est à part"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devolver",
+      "title": "Rapporter un article",
+      "emoji": "🛍️",
+      "band": 3,
+      "roles": [
+        {
+          "id": "cliente",
+          "name": "Client",
+          "emoji": "🧍",
+          "mission": [
+            "Expliquer ce que tu veux",
+            "Dire la raison",
+            "Montrer le ticket",
+            "Demander une solution"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour",
+              "target": "Hola, buenas",
+              "phonetic": "",
+              "en": "Hola, buenas",
+              "es": "Bonjour"
+            },
+            {
+              "native": "Je voudrais rendre ceci",
+              "target": "Quería devolver esto",
+              "phonetic": "",
+              "en": "Quería devolver esto",
+              "es": "Je voudrais rendre ceci"
+            },
+            {
+              "native": "Je l'ai acheté hier",
+              "target": "Lo compré ayer",
+              "phonetic": "",
+              "en": "Lo compré ayer",
+              "es": "Je l'ai acheté hier"
+            },
+            {
+              "native": "Ça ne me va pas",
+              "target": "No me quedó bien el talle",
+              "phonetic": "",
+              "en": "No me quedó bien el talle",
+              "es": "Ça ne me va pas"
+            },
+            {
+              "native": "Il n'a pas été porté, il a l'étiquette",
+              "target": "Está sin usar, con la etiqueta",
+              "phonetic": "",
+              "en": "Está sin usar, con la etiqueta",
+              "es": "Il n'a pas été porté, il a l'étiquette"
+            },
+            {
+              "native": "Voici le ticket",
+              "target": "Acá está el ticket",
+              "phonetic": "",
+              "en": "Acá está el ticket",
+              "es": "Voici le ticket"
+            },
+            {
+              "native": "Je peux l'échanger contre un autre ?",
+              "target": "¿Lo puedo cambiar por otro?",
+              "phonetic": "",
+              "en": "¿Lo puedo cambiar por otro?",
+              "es": "Je peux l'échanger contre un autre ?"
+            },
+            {
+              "native": "Et si ma taille n'est pas disponible ?",
+              "target": "¿Y si no hay mi talle?",
+              "phonetic": "",
+              "en": "¿Y si no hay mi talle?",
+              "es": "Et si ma taille n'est pas disponible ?"
+            },
+            {
+              "native": "Je préfère être remboursé",
+              "target": "Prefiero que me devuelvan la plata",
+              "phonetic": "",
+              "en": "Prefiero que me devuelvan la plata",
+              "es": "Je préfère être remboursé"
+            },
+            {
+              "native": "Parfait, merci beaucoup",
+              "target": "Perfecto, muchas gracias",
+              "phonetic": "",
+              "en": "Perfecto, muchas gracias",
+              "es": "Parfait, merci beaucoup"
+            }
+          ]
+        },
+        {
+          "id": "vendedor",
+          "name": "Vendeur",
+          "emoji": "🧑‍💼",
+          "mission": [
+            "Demander ce qui ne va pas",
+            "Demander le ticket",
+            "Proposer des options",
+            "Régler le problème"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour, je peux vous aider ?",
+              "target": "Hola, ¿en qué te ayudo?",
+              "phonetic": "",
+              "en": "Hola, ¿en qué te ayudo?",
+              "es": "Bonjour, je peux vous aider ?"
+            },
+            {
+              "native": "Bien sûr, quel était le problème ?",
+              "target": "Claro, ¿qué problema tuvo?",
+              "phonetic": "",
+              "en": "Claro, ¿qué problema tuvo?",
+              "es": "Bien sûr, quel était le problème ?"
+            },
+            {
+              "native": "Vous avez le ticket ?",
+              "target": "¿Tiene el ticket?",
+              "phonetic": "",
+              "en": "¿Tiene el ticket?",
+              "es": "Vous avez le ticket ?"
+            },
+            {
+              "native": "Je vois",
+              "target": "Entiendo",
+              "phonetic": "",
+              "en": "Entiendo",
+              "es": "Je vois"
+            },
+            {
+              "native": "Parfait, tout est en ordre",
+              "target": "Perfecto, está todo bien",
+              "phonetic": "",
+              "en": "Perfecto, está todo bien",
+              "es": "Parfait, tout est en ordre"
+            },
+            {
+              "native": "Je vérifie",
+              "target": "Dejame ver",
+              "phonetic": "",
+              "en": "Dejame ver",
+              "es": "Je vérifie"
+            },
+            {
+              "native": "Oui, on peut l'échanger",
+              "target": "Sí, lo cambiamos",
+              "phonetic": "",
+              "en": "Sí, lo cambiamos",
+              "es": "Oui, on peut l'échanger"
+            },
+            {
+              "native": "Alors je vous rembourse",
+              "target": "Entonces le devuelvo la plata",
+              "phonetic": "",
+              "en": "Entonces le devuelvo la plata",
+              "es": "Alors je vous rembourse"
+            },
+            {
+              "native": "Par carte ou en espèces ?",
+              "target": "¿Con tarjeta o efectivo?",
+              "phonetic": "",
+              "en": "¿Con tarjeta o efectivo?",
+              "es": "Par carte ou en espèces ?"
+            },
+            {
+              "native": "C'est fait",
+              "target": "Listo, ya está",
+              "phonetic": "",
+              "en": "Listo, ya está",
+              "es": "C'est fait"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "banco",
+      "title": "À la banque",
+      "emoji": "🏦",
+      "band": 3,
+      "roles": [
+        {
+          "id": "cliente",
+          "name": "Client",
+          "emoji": "🧍",
+          "mission": [
+            "Dire bonjour",
+            "Dire ce dont tu as besoin",
+            "Montrer ta pièce d'identité",
+            "Demander les frais"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour",
+              "target": "Hola, buenos días",
+              "phonetic": "",
+              "en": "Hola, buenos días",
+              "es": "Bonjour"
+            },
+            {
+              "native": "Je voudrais changer des dollars",
+              "target": "Quería cambiar dólares",
+              "phonetic": "",
+              "en": "Quería cambiar dólares",
+              "es": "Je voudrais changer des dollars"
+            },
+            {
+              "native": "Quel est le taux aujourd'hui ?",
+              "target": "¿A cuánto está hoy?",
+              "phonetic": "",
+              "en": "¿A cuánto está hoy?",
+              "es": "Quel est le taux aujourd'hui ?"
+            },
+            {
+              "native": "Je veux changer cent",
+              "target": "Quiero cambiar cien",
+              "phonetic": "",
+              "en": "Quiero cambiar cien",
+              "es": "Je veux changer cent"
+            },
+            {
+              "native": "Voici ma pièce d'identité",
+              "target": "Acá está mi documento",
+              "phonetic": "",
+              "en": "Acá está mi documento",
+              "es": "Voici ma pièce d'identité"
+            },
+            {
+              "native": "Il y a des frais ?",
+              "target": "¿Hay comisión?",
+              "phonetic": "",
+              "en": "¿Hay comisión?",
+              "es": "Il y a des frais ?"
+            },
+            {
+              "native": "Je peux ouvrir un compte ?",
+              "target": "¿Puedo abrir una cuenta?",
+              "phonetic": "",
+              "en": "¿Puedo abrir una cuenta?",
+              "es": "Je peux ouvrir un compte ?"
+            },
+            {
+              "native": "Qu'est-ce qu'il faut pour ça ?",
+              "target": "¿Qué necesito para eso?",
+              "phonetic": "",
+              "en": "¿Qué necesito para eso?",
+              "es": "Qu'est-ce qu'il faut pour ça ?"
+            },
+            {
+              "native": "Parfait, je vais y réfléchir",
+              "target": "Perfecto, lo pienso",
+              "phonetic": "",
+              "en": "Perfecto, lo pienso",
+              "es": "Parfait, je vais y réfléchir"
+            },
+            {
+              "native": "Merci beaucoup pour tout",
+              "target": "Muchas gracias por todo",
+              "phonetic": "",
+              "en": "Muchas gracias por todo",
+              "es": "Merci beaucoup pour tout"
+            }
+          ]
+        },
+        {
+          "id": "cajero",
+          "name": "Guichetier",
+          "emoji": "🧑‍💼",
+          "mission": [
+            "Dire bonjour",
+            "Donner le taux de change",
+            "Demander une pièce d'identité",
+            "Expliquer les conditions"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour, je peux vous aider ?",
+              "target": "Buenos días, ¿en qué lo ayudo?",
+              "phonetic": "",
+              "en": "Buenos días, ¿en qué lo ayudo?",
+              "es": "Bonjour, je peux vous aider ?"
+            },
+            {
+              "native": "Bien sûr, pas de problème",
+              "target": "Claro, sin problema",
+              "phonetic": "",
+              "en": "Claro, sin problema",
+              "es": "Bien sûr, pas de problème"
+            },
+            {
+              "native": "Le taux est de mille",
+              "target": "El cambio está a mil",
+              "phonetic": "",
+              "en": "El cambio está a mil",
+              "es": "Le taux est de mille"
+            },
+            {
+              "native": "Parfait, cent dollars",
+              "target": "Perfecto, cien dólares",
+              "phonetic": "",
+              "en": "Perfecto, cien dólares",
+              "es": "Parfait, cent dollars"
+            },
+            {
+              "native": "Merci, un instant",
+              "target": "Gracias, un momento",
+              "phonetic": "",
+              "en": "Gracias, un momento",
+              "es": "Merci, un instant"
+            },
+            {
+              "native": "Oui, de petits frais",
+              "target": "Sí, una pequeña comisión",
+              "phonetic": "",
+              "en": "Sí, una pequeña comisión",
+              "es": "Oui, de petits frais"
+            },
+            {
+              "native": "Oui, bien sûr",
+              "target": "Sí, claro que puede",
+              "phonetic": "",
+              "en": "Sí, claro que puede",
+              "es": "Oui, bien sûr"
+            },
+            {
+              "native": "Une pièce d'identité et un justificatif de domicile",
+              "target": "Documento y un comprobante de domicilio",
+              "phonetic": "",
+              "en": "Documento y un comprobante de domicilio",
+              "es": "Une pièce d'identité et un justificatif de domicile"
+            },
+            {
+              "native": "Quand vous voulez, nous sommes là",
+              "target": "Cuando quiera, lo esperamos",
+              "phonetic": "",
+              "en": "Cuando quiera, lo esperamos",
+              "es": "Quand vous voulez, nous sommes là"
+            },
+            {
+              "native": "Merci, bonne journée",
+              "target": "A usted, que tenga buen día",
+              "phonetic": "",
+              "en": "A usted, que tenga buen día",
+              "es": "Merci, bonne journée"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entrevista",
+      "title": "Entretien d'embauche",
+      "emoji": "💼",
+      "band": 4,
+      "roles": [
+        {
+          "id": "candidato",
+          "name": "Candidat",
+          "emoji": "🧑‍💼",
+          "mission": [
+            "Te présenter",
+            "Parler de ton expérience",
+            "Répondre honnêtement",
+            "Poser des questions sur le poste",
+            "Bien conclure"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour, enchanté",
+              "target": "Buenos días, mucho gusto",
+              "phonetic": "",
+              "en": "Buenos días, mucho gusto",
+              "es": "Bonjour, enchanté"
+            },
+            {
+              "native": "Merci de me recevoir",
+              "target": "Gracias por recibirme",
+              "phonetic": "",
+              "en": "Gracias por recibirme",
+              "es": "Merci de me recevoir"
+            },
+            {
+              "native": "Oui, j'ai trouvé le bureau facilement",
+              "target": "Sí, encontré la oficina sin problema",
+              "phonetic": "",
+              "en": "Sí, encontré la oficina sin problema",
+              "es": "Oui, j'ai trouvé le bureau facilement"
+            },
+            {
+              "native": "Je me présente : je suis designer",
+              "target": "Me presento: soy diseñador",
+              "phonetic": "",
+              "en": "Me presento: soy diseñador",
+              "es": "Je me présente : je suis designer"
+            },
+            {
+              "native": "J'ai trois ans d'expérience",
+              "target": "Tengo tres años de experiencia",
+              "phonetic": "",
+              "en": "Tengo tres años de experiencia",
+              "es": "J'ai trois ans d'expérience"
+            },
+            {
+              "native": "J'ai travaillé au service client",
+              "target": "Trabajé en atención al cliente",
+              "phonetic": "",
+              "en": "Trabajé en atención al cliente",
+              "es": "J'ai travaillé au service client"
+            },
+            {
+              "native": "Mon dernier poste était dans une agence",
+              "target": "Mi último trabajo fue en una agencia",
+              "phonetic": "",
+              "en": "Mi último trabajo fue en una agencia",
+              "es": "Mon dernier poste était dans une agence"
+            },
+            {
+              "native": "Je suis parti pour relever un nouveau défi",
+              "target": "Me fui para buscar un nuevo desafío",
+              "phonetic": "",
+              "en": "Me fui para buscar un nuevo desafío",
+              "es": "Je suis parti pour relever un nouveau défi"
+            },
+            {
+              "native": "J'aime travailler en équipe",
+              "target": "Me gusta trabajar en equipo",
+              "phonetic": "",
+              "en": "Me gusta trabajar en equipo",
+              "es": "J'aime travailler en équipe"
+            },
+            {
+              "native": "Mon point fort, c'est l'organisation",
+              "target": "Mi fortaleza es la organización",
+              "phonetic": "",
+              "en": "Mi fortaleza es la organización",
+              "es": "Mon point fort, c'est l'organisation"
+            },
+            {
+              "native": "Mon point faible, c'est que je suis perfectionniste",
+              "target": "Mi debilidad es que soy perfeccionista",
+              "phonetic": "",
+              "en": "Mi debilidad es que soy perfeccionista",
+              "es": "Mon point faible, c'est que je suis perfectionniste"
+            },
+            {
+              "native": "Je parle anglais et un peu portugais",
+              "target": "Hablo inglés y un poco de portugués",
+              "phonetic": "",
+              "en": "Hablo inglés y un poco de portugués",
+              "es": "Je parle anglais et un peu portugais"
+            },
+            {
+              "native": "Je cherche à évoluer professionnellement",
+              "target": "Busco crecer profesionalmente",
+              "phonetic": "",
+              "en": "Busco crecer profesionalmente",
+              "es": "Je cherche à évoluer professionnellement"
+            },
+            {
+              "native": "En quoi consiste le poste ?",
+              "target": "¿En qué consiste el puesto?",
+              "phonetic": "",
+              "en": "¿En qué consiste el puesto?",
+              "es": "En quoi consiste le poste ?"
+            },
+            {
+              "native": "Quels seraient les horaires ?",
+              "target": "¿Cuál sería el horario?",
+              "phonetic": "",
+              "en": "¿Cuál sería el horario?",
+              "es": "Quels seraient les horaires ?"
+            },
+            {
+              "native": "Le télétravail est possible ?",
+              "target": "¿Se puede trabajar desde casa?",
+              "phonetic": "",
+              "en": "¿Se puede trabajar desde casa?",
+              "es": "Le télétravail est possible ?"
+            },
+            {
+              "native": "Comment est l'équipe ?",
+              "target": "¿Cómo es el equipo?",
+              "phonetic": "",
+              "en": "¿Cómo es el equipo?",
+              "es": "Comment est l'équipe ?"
+            },
+            {
+              "native": "Quand saurai-je si j'ai le poste ?",
+              "target": "¿Cuándo sabría si quedé?",
+              "phonetic": "",
+              "en": "¿Cuándo sabría si quedé?",
+              "es": "Quand saurai-je si j'ai le poste ?"
+            },
+            {
+              "native": "L'opportunité m'intéresse beaucoup",
+              "target": "Me interesa mucho la oportunidad",
+              "phonetic": "",
+              "en": "Me interesa mucho la oportunidad",
+              "es": "L'opportunité m'intéresse beaucoup"
+            },
+            {
+              "native": "Je reste disponible si besoin, merci",
+              "target": "Quedo a disposición, muchas gracias",
+              "phonetic": "",
+              "en": "Quedo a disposición, muchas gracias",
+              "es": "Je reste disponible si besoin, merci"
+            }
+          ]
+        },
+        {
+          "id": "entrevistador",
+          "name": "Recruteur",
+          "emoji": "🧑‍💼",
+          "mission": [
+            "Accueillir le candidat",
+            "Poser des questions sur son expérience",
+            "Explorer les points forts et les points faibles",
+            "Expliquer le poste",
+            "Conclure"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour, bienvenue",
+              "target": "Buenos días, bienvenido",
+              "phonetic": "",
+              "en": "Buenos días, bienvenido",
+              "es": "Bonjour, bienvenue"
+            },
+            {
+              "native": "Asseyez-vous, je vous en prie",
+              "target": "Tome asiento, por favor",
+              "phonetic": "",
+              "en": "Tome asiento, por favor",
+              "es": "Asseyez-vous, je vous en prie"
+            },
+            {
+              "native": "Vous avez trouvé le bureau sans problème ?",
+              "target": "¿Encontró la oficina bien?",
+              "phonetic": "",
+              "en": "¿Encontró la oficina bien?",
+              "es": "Vous avez trouvé le bureau sans problème ?"
+            },
+            {
+              "native": "Parlez-moi un peu de vous",
+              "target": "Cuénteme un poco sobre usted",
+              "phonetic": "",
+              "en": "Cuénteme un poco sobre usted",
+              "es": "Parlez-moi un peu de vous"
+            },
+            {
+              "native": "Parlez-moi de votre expérience",
+              "target": "Cuénteme sobre su experiencia",
+              "phonetic": "",
+              "en": "Cuénteme sobre su experiencia",
+              "es": "Parlez-moi de votre expérience"
+            },
+            {
+              "native": "Dans quelle entreprise avez-vous travaillé ?",
+              "target": "¿En qué empresa trabajó?",
+              "phonetic": "",
+              "en": "¿En qué empresa trabajó?",
+              "es": "Dans quelle entreprise avez-vous travaillé ?"
+            },
+            {
+              "native": "Quelles étaient vos tâches ?",
+              "target": "¿Qué tareas tenía allí?",
+              "phonetic": "",
+              "en": "¿Qué tareas tenía allí?",
+              "es": "Quelles étaient vos tâches ?"
+            },
+            {
+              "native": "Pourquoi avez-vous quitté ce poste ?",
+              "target": "¿Por qué dejó ese trabajo?",
+              "phonetic": "",
+              "en": "¿Por qué dejó ese trabajo?",
+              "es": "Pourquoi avez-vous quitté ce poste ?"
+            },
+            {
+              "native": "Comment travaillez-vous en équipe ?",
+              "target": "¿Cómo trabaja en equipo?",
+              "phonetic": "",
+              "en": "¿Cómo trabaja en equipo?",
+              "es": "Comment travaillez-vous en équipe ?"
+            },
+            {
+              "native": "Quels sont vos points forts ?",
+              "target": "¿Cuáles son sus fortalezas?",
+              "phonetic": "",
+              "en": "¿Cuáles son sus fortalezas?",
+              "es": "Quels sont vos points forts ?"
+            },
+            {
+              "native": "Et vos points faibles ?",
+              "target": "¿Y sus debilidades?",
+              "phonetic": "",
+              "en": "¿Y sus debilidades?",
+              "es": "Et vos points faibles ?"
+            },
+            {
+              "native": "Vous parlez des langues ?",
+              "target": "¿Maneja algún idioma?",
+              "phonetic": "",
+              "en": "¿Maneja algún idioma?",
+              "es": "Vous parlez des langues ?"
+            },
+            {
+              "native": "Où vous voyez-vous dans cinq ans ?",
+              "target": "¿Dónde se ve en cinco años?",
+              "phonetic": "",
+              "en": "¿Dónde se ve en cinco años?",
+              "es": "Où vous voyez-vous dans cinq ans ?"
+            },
+            {
+              "native": "Je vous explique le poste",
+              "target": "Le explico el puesto",
+              "phonetic": "",
+              "en": "Le explico el puesto",
+              "es": "Je vous explique le poste"
+            },
+            {
+              "native": "C'est un poste à temps plein",
+              "target": "Es de tiempo completo",
+              "phonetic": "",
+              "en": "Es de tiempo completo",
+              "es": "C'est un poste à temps plein"
+            },
+            {
+              "native": "Les horaires sont de neuf à dix-huit heures",
+              "target": "El horario es de nueve a seis",
+              "phonetic": "",
+              "en": "El horario es de nueve a seis",
+              "es": "Les horaires sont de neuf à dix-huit heures"
+            },
+            {
+              "native": "Oui, deux jours de télétravail",
+              "target": "Sí, dos días desde casa",
+              "phonetic": "",
+              "en": "Sí, dos días desde casa",
+              "es": "Oui, deux jours de télétravail"
+            },
+            {
+              "native": "L'équipe compte cinq personnes",
+              "target": "El equipo es de cinco personas",
+              "phonetic": "",
+              "en": "El equipo es de cinco personas",
+              "es": "L'équipe compte cinq personnes"
+            },
+            {
+              "native": "Nous vous répondrons la semaine prochaine",
+              "target": "Le avisamos la semana que viene",
+              "phonetic": "",
+              "en": "Le avisamos la semana que viene",
+              "es": "Nous vous répondrons la semaine prochaine"
+            },
+            {
+              "native": "Merci d'être venu, nous vous recontacterons",
+              "target": "Gracias por venir, lo contactaremos",
+              "phonetic": "",
+              "en": "Gracias por venir, lo contactaremos",
+              "es": "Merci d'être venu, nous vous recontacterons"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reclamo",
+      "title": "Réclamation par téléphone",
+      "emoji": "📱",
+      "band": 4,
+      "roles": [
+        {
+          "id": "cliente",
+          "name": "Client",
+          "emoji": "🧍",
+          "mission": [
+            "Expliquer le problème",
+            "Donner les détails",
+            "Insister calmement",
+            "Confirmer la solution"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour",
+              "target": "Hola, buenas tardes",
+              "phonetic": "",
+              "en": "Hola, buenas tardes",
+              "es": "Bonjour"
+            },
+            {
+              "native": "J'ai un problème avec ma commande",
+              "target": "Tengo un problema con mi pedido",
+              "phonetic": "",
+              "en": "Tengo un problema con mi pedido",
+              "es": "J'ai un problème avec ma commande"
+            },
+            {
+              "native": "Ce que j'ai acheté n'est jamais arrivé",
+              "target": "Nunca llegó lo que compré",
+              "phonetic": "",
+              "en": "Nunca llegó lo que compré",
+              "es": "Ce que j'ai acheté n'est jamais arrivé"
+            },
+            {
+              "native": "Je l'ai commandé il y a deux semaines",
+              "target": "Lo pedí hace dos semanas",
+              "phonetic": "",
+              "en": "Lo pedí hace dos semanas",
+              "es": "Je l'ai commandé il y a deux semaines"
+            },
+            {
+              "native": "Mon numéro de commande est 1234",
+              "target": "Mi número de pedido es 1234",
+              "phonetic": "",
+              "en": "Mi número de pedido es 1234",
+              "es": "Mon numéro de commande est 1234"
+            },
+            {
+              "native": "J'ai déjà écrit et personne n'a répondu",
+              "target": "Ya escribí y nadie me respondió",
+              "phonetic": "",
+              "en": "Ya escribí y nadie me respondió",
+              "es": "J'ai déjà écrit et personne n'a répondu"
+            },
+            {
+              "native": "Je comprends, mais j'ai besoin d'une solution",
+              "target": "Entiendo, pero necesito una solución",
+              "phonetic": "",
+              "en": "Entiendo, pero necesito una solución",
+              "es": "Je comprends, mais j'ai besoin d'une solution"
+            },
+            {
+              "native": "Je préfère être remboursé",
+              "target": "Prefiero que me devuelvan la plata",
+              "phonetic": "",
+              "en": "Prefiero que me devuelvan la plata",
+              "es": "Je préfère être remboursé"
+            },
+            {
+              "native": "Le remboursement prend combien de temps ?",
+              "target": "¿Cuánto tarda el reembolso?",
+              "phonetic": "",
+              "en": "¿Cuánto tarda el reembolso?",
+              "es": "Le remboursement prend combien de temps ?"
+            },
+            {
+              "native": "D'accord, merci de l'avoir réglé",
+              "target": "Bueno, gracias por resolverlo",
+              "phonetic": "",
+              "en": "Bueno, gracias por resolverlo",
+              "es": "D'accord, merci de l'avoir réglé"
+            }
+          ]
+        },
+        {
+          "id": "soporte",
+          "name": "Service client",
+          "emoji": "🧑‍💻",
+          "mission": [
+            "S'excuser",
+            "Demander les informations",
+            "Proposer une solution",
+            "Conclure"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour",
+              "target": "Hola, buenas tardes",
+              "phonetic": "",
+              "en": "Hola, buenas tardes",
+              "es": "Bonjour"
+            },
+            {
+              "native": "Je suis désolé pour ce désagrément",
+              "target": "Lamento el inconveniente",
+              "phonetic": "",
+              "en": "Lamento el inconveniente",
+              "es": "Je suis désolé pour ce désagrément"
+            },
+            {
+              "native": "Vous pouvez me dire ce qui s'est passé ?",
+              "target": "¿Me cuenta qué pasó?",
+              "phonetic": "",
+              "en": "¿Me cuenta qué pasó?",
+              "es": "Vous pouvez me dire ce qui s'est passé ?"
+            },
+            {
+              "native": "Vous pouvez me donner votre numéro de commande ?",
+              "target": "¿Me da su número de pedido?",
+              "phonetic": "",
+              "en": "¿Me da su número de pedido?",
+              "es": "Vous pouvez me donner votre numéro de commande ?"
+            },
+            {
+              "native": "Un instant, je le cherche",
+              "target": "Un momento, lo busco",
+              "phonetic": "",
+              "en": "Un momento, lo busco",
+              "es": "Un instant, je le cherche"
+            },
+            {
+              "native": "Vous avez raison, je vous présente mes excuses",
+              "target": "Tiene razón, me disculpo",
+              "phonetic": "",
+              "en": "Tiene razón, me disculpo",
+              "es": "Vous avez raison, je vous présente mes excuses"
+            },
+            {
+              "native": "Je peux vous proposer un remboursement ou un nouvel envoi",
+              "target": "Le ofrezco un reembolso o un reenvío",
+              "phonetic": "",
+              "en": "Le ofrezco un reembolso o un reenvío",
+              "es": "Je peux vous proposer un remboursement ou un nouvel envoi"
+            },
+            {
+              "native": "Parfait, je lance le remboursement",
+              "target": "Perfecto, proceso el reembolso",
+              "phonetic": "",
+              "en": "Perfecto, proceso el reembolso",
+              "es": "Parfait, je lance le remboursement"
+            },
+            {
+              "native": "Entre cinq et sept jours",
+              "target": "Entre cinco y siete días",
+              "phonetic": "",
+              "en": "Entre cinco y siete días",
+              "es": "Entre cinq et sept jours"
+            },
+            {
+              "native": "Merci de votre patience",
+              "target": "Gracias por su paciencia",
+              "phonetic": "",
+              "en": "Gracias por su paciencia",
+              "es": "Merci de votre patience"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medico",
+      "title": "Chez le médecin",
+      "emoji": "🏥",
+      "band": 4,
+      "roles": [
+        {
+          "id": "paciente",
+          "name": "Patient",
+          "emoji": "🧍",
+          "mission": [
+            "Dire bonjour",
+            "Décrire tes symptômes",
+            "Répondre aux questions",
+            "Poser des questions sur le traitement"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour, docteur",
+              "target": "Hola doctor, buenos días",
+              "phonetic": "",
+              "en": "Hola doctor, buenos días",
+              "es": "Bonjour, docteur"
+            },
+            {
+              "native": "Je ne me sens pas bien",
+              "target": "No me siento bien",
+              "phonetic": "",
+              "en": "No me siento bien",
+              "es": "Je ne me sens pas bien"
+            },
+            {
+              "native": "J'ai mal à la gorge",
+              "target": "Me duele la garganta",
+              "phonetic": "",
+              "en": "Me duele la garganta",
+              "es": "J'ai mal à la gorge"
+            },
+            {
+              "native": "Ça a commencé il y a trois jours",
+              "target": "Empezó hace tres días",
+              "phonetic": "",
+              "en": "Empezó hace tres días",
+              "es": "Ça a commencé il y a trois jours"
+            },
+            {
+              "native": "Je tousse aussi",
+              "target": "También tengo tos",
+              "phonetic": "",
+              "en": "También tengo tos",
+              "es": "Je tousse aussi"
+            },
+            {
+              "native": "Oui, un peu de fièvre",
+              "target": "Sí, un poco de fiebre",
+              "phonetic": "",
+              "en": "Sí, un poco de fiebre",
+              "es": "Oui, un peu de fièvre"
+            },
+            {
+              "native": "Non, je ne suis allergique à rien",
+              "target": "No, no soy alérgico a nada",
+              "phonetic": "",
+              "en": "No, no soy alérgico a nada",
+              "es": "Non, je ne suis allergique à rien"
+            },
+            {
+              "native": "C'est grave ?",
+              "target": "¿Es algo grave?",
+              "phonetic": "",
+              "en": "¿Es algo grave?",
+              "es": "C'est grave ?"
+            },
+            {
+              "native": "Qu'est-ce que je dois prendre ?",
+              "target": "¿Qué tengo que tomar?",
+              "phonetic": "",
+              "en": "¿Qué tengo que tomar?",
+              "es": "Qu'est-ce que je dois prendre ?"
+            },
+            {
+              "native": "Parfait, merci beaucoup",
+              "target": "Perfecto, muchas gracias",
+              "phonetic": "",
+              "en": "Perfecto, muchas gracias",
+              "es": "Parfait, merci beaucoup"
+            }
+          ]
+        },
+        {
+          "id": "medico",
+          "name": "Médecin",
+          "emoji": "🧑‍⚕️",
+          "mission": [
+            "Dire bonjour",
+            "Poser des questions sur les symptômes",
+            "Examiner",
+            "Donner le traitement"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour, entrez",
+              "target": "Buenos días, pase",
+              "phonetic": "",
+              "en": "Buenos días, pase",
+              "es": "Bonjour, entrez"
+            },
+            {
+              "native": "Qu'est-ce qui vous amène ?",
+              "target": "¿Qué lo trae por acá?",
+              "phonetic": "",
+              "en": "¿Qué lo trae por acá?",
+              "es": "Qu'est-ce qui vous amène ?"
+            },
+            {
+              "native": "Depuis quand avez-vous mal ?",
+              "target": "¿Desde cuándo le duele?",
+              "phonetic": "",
+              "en": "¿Desde cuándo le duele?",
+              "es": "Depuis quand avez-vous mal ?"
+            },
+            {
+              "native": "Vous avez de la fièvre ?",
+              "target": "¿Tiene fiebre?",
+              "phonetic": "",
+              "en": "¿Tiene fiebre?",
+              "es": "Vous avez de la fièvre ?"
+            },
+            {
+              "native": "Vous êtes allergique à un médicament ?",
+              "target": "¿Es alérgico a algún medicamento?",
+              "phonetic": "",
+              "en": "¿Es alérgico a algún medicamento?",
+              "es": "Vous êtes allergique à un médicament ?"
+            },
+            {
+              "native": "Voyons ça",
+              "target": "Vamos a revisarlo",
+              "phonetic": "",
+              "en": "Vamos a revisarlo",
+              "es": "Voyons ça"
+            },
+            {
+              "native": "Ouvrez la bouche, s'il vous plaît",
+              "target": "Abra la boca, por favor",
+              "phonetic": "",
+              "en": "Abra la boca, por favor",
+              "es": "Ouvrez la bouche, s'il vous plaît"
+            },
+            {
+              "native": "C'est une infection légère",
+              "target": "Es una infección leve",
+              "phonetic": "",
+              "en": "Es una infección leve",
+              "es": "C'est une infection légère"
+            },
+            {
+              "native": "Prenez ceci deux fois par jour",
+              "target": "Tome esto dos veces al día",
+              "phonetic": "",
+              "en": "Tome esto dos veces al día",
+              "es": "Prenez ceci deux fois par jour"
+            },
+            {
+              "native": "Si ça ne va pas mieux, revenez",
+              "target": "Si no mejora, vuelva",
+              "phonetic": "",
+              "en": "Si no mejora, vuelva",
+              "es": "Si ça ne va pas mieux, revenez"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reunion",
+      "title": "Proposer une idée",
+      "emoji": "💡",
+      "band": 4,
+      "roles": [
+        {
+          "id": "a",
+          "name": "Toi",
+          "emoji": "🧍",
+          "mission": [
+            "Présenter le sujet",
+            "Expliquer l'idée",
+            "Répondre aux questions",
+            "Conclure par un accord"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour, merci d'être venu",
+              "target": "Hola, gracias por venir",
+              "phonetic": "",
+              "en": "Hola, gracias por venir",
+              "es": "Bonjour, merci d'être venu"
+            },
+            {
+              "native": "Je voulais partager une idée",
+              "target": "Quería compartir una idea",
+              "phonetic": "",
+              "en": "Quería compartir una idea",
+              "es": "Je voulais partager une idée"
+            },
+            {
+              "native": "Je pense que ça nous ferait gagner du temps",
+              "target": "Creo que nos ahorraría tiempo",
+              "phonetic": "",
+              "en": "Creo que nos ahorraría tiempo",
+              "es": "Je pense que ça nous ferait gagner du temps"
+            },
+            {
+              "native": "L'idée, c'est d'automatiser le processus",
+              "target": "La idea es automatizar el proceso",
+              "phonetic": "",
+              "en": "La idea es automatizar el proceso",
+              "es": "L'idée, c'est d'automatiser le processus"
+            },
+            {
+              "native": "Ça réduirait les erreurs",
+              "target": "Reduciría los errores",
+              "phonetic": "",
+              "en": "Reduciría los errores",
+              "es": "Ça réduirait les erreurs"
+            },
+            {
+              "native": "Qu'est-ce que tu en penses ?",
+              "target": "¿Qué opinás?",
+              "phonetic": "",
+              "en": "¿Qué opinás?",
+              "es": "Qu'est-ce que tu en penses ?"
+            },
+            {
+              "native": "Je comprends ton point de vue",
+              "target": "Entiendo tu punto",
+              "phonetic": "",
+              "en": "Entiendo tu punto",
+              "es": "Je comprends ton point de vue"
+            },
+            {
+              "native": "On pourrait essayer pendant un mois",
+              "target": "Podríamos probarlo un mes",
+              "phonetic": "",
+              "en": "Podríamos probarlo un mes",
+              "es": "On pourrait essayer pendant un mois"
+            },
+            {
+              "native": "Si ça ne marche pas, on revient en arrière",
+              "target": "Si no funciona, volvemos atrás",
+              "phonetic": "",
+              "en": "Si no funciona, volvemos atrás",
+              "es": "Si ça ne marche pas, on revient en arrière"
+            },
+            {
+              "native": "Merci de m'avoir écouté",
+              "target": "Gracias por escucharme",
+              "phonetic": "",
+              "en": "Gracias por escucharme",
+              "es": "Merci de m'avoir écouté"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "name": "Collègue",
+          "emoji": "🧑‍💼",
+          "mission": [
+            "Écouter",
+            "Poser des questions",
+            "Objecter avec respect",
+            "Être d'accord"
+          ],
+          "lines": [
+            {
+              "native": "Salut, avec plaisir",
+              "target": "Hola, de nada",
+              "phonetic": "",
+              "en": "Hola, de nada",
+              "es": "Salut, avec plaisir"
+            },
+            {
+              "native": "Bien sûr, dis-moi",
+              "target": "Dale, contame",
+              "phonetic": "",
+              "en": "Dale, contame",
+              "es": "Bien sûr, dis-moi"
+            },
+            {
+              "native": "Ah, intéressant",
+              "target": "Ah, interesante",
+              "phonetic": "",
+              "en": "Ah, interesante",
+              "es": "Ah, intéressant"
+            },
+            {
+              "native": "Comment on le mettrait en place ?",
+              "target": "¿Cómo lo implementaríamos?",
+              "phonetic": "",
+              "en": "¿Cómo lo implementaríamos?",
+              "es": "Comment on le mettrait en place ?"
+            },
+            {
+              "native": "Et combien ça coûterait ?",
+              "target": "¿Y cuánto costaría?",
+              "phonetic": "",
+              "en": "¿Y cuánto costaría?",
+              "es": "Et combien ça coûterait ?"
+            },
+            {
+              "native": "Je pense que c'est une bonne idée",
+              "target": "Me parece buena idea",
+              "phonetic": "",
+              "en": "Me parece buena idea",
+              "es": "Je pense que c'est une bonne idée"
+            },
+            {
+              "native": "Ma seule inquiétude, c'est le temps",
+              "target": "Mi única duda es el tiempo",
+              "phonetic": "",
+              "en": "Mi única duda es el tiempo",
+              "es": "Ma seule inquiétude, c'est le temps"
+            },
+            {
+              "native": "D'accord, essayons",
+              "target": "Dale, probémoslo",
+              "phonetic": "",
+              "en": "Dale, probémoslo",
+              "es": "D'accord, essayons"
+            },
+            {
+              "native": "Je suis d'accord avec ça",
+              "target": "De acuerdo con eso",
+              "phonetic": "",
+              "en": "De acuerdo con eso",
+              "es": "Je suis d'accord avec ça"
+            },
+            {
+              "native": "Super, préparons le plan",
+              "target": "Buenísimo, armemos el plan",
+              "phonetic": "",
+              "en": "Buenísimo, armemos el plan",
+              "es": "Super, préparons le plan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alquilar",
+      "title": "Louer un appartement",
+      "emoji": "🏠",
+      "band": 5,
+      "roles": [
+        {
+          "id": "interesado",
+          "name": "Personne intéressée",
+          "emoji": "🧍",
+          "mission": [
+            "Dire bonjour",
+            "Poser des questions sur l'appartement",
+            "Poser des questions sur les conditions",
+            "Organiser une visite"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour",
+              "target": "Hola, buenas",
+              "phonetic": "",
+              "en": "Hola, buenas",
+              "es": "Bonjour"
+            },
+            {
+              "native": "J'ai vu l'annonce de l'appartement",
+              "target": "Vi el aviso del departamento",
+              "phonetic": "",
+              "en": "Vi el aviso del departamento",
+              "es": "J'ai vu l'annonce de l'appartement"
+            },
+            {
+              "native": "Il est toujours disponible ?",
+              "target": "¿Sigue disponible?",
+              "phonetic": "",
+              "en": "¿Sigue disponible?",
+              "es": "Il est toujours disponible ?"
+            },
+            {
+              "native": "Combien coûte le loyer ?",
+              "target": "¿Cuánto es el alquiler?",
+              "phonetic": "",
+              "en": "¿Cuánto es el alquiler?",
+              "es": "Combien coûte le loyer ?"
+            },
+            {
+              "native": "Les charges sont comprises ?",
+              "target": "¿Incluye expensas?",
+              "phonetic": "",
+              "en": "¿Incluye expensas?",
+              "es": "Les charges sont comprises ?"
+            },
+            {
+              "native": "Combien de pièces il y a ?",
+              "target": "¿Cuántos ambientes tiene?",
+              "phonetic": "",
+              "en": "¿Cuántos ambientes tiene?",
+              "es": "Combien de pièces il y a ?"
+            },
+            {
+              "native": "Les animaux sont acceptés ?",
+              "target": "¿Se puede con mascotas?",
+              "phonetic": "",
+              "en": "¿Se puede con mascotas?",
+              "es": "Les animaux sont acceptés ?"
+            },
+            {
+              "native": "Quelles conditions demandez-vous ?",
+              "target": "¿Qué requisitos piden?",
+              "phonetic": "",
+              "en": "¿Qué requisitos piden?",
+              "es": "Quelles conditions demandez-vous ?"
+            },
+            {
+              "native": "Ça m'intéresse, je peux le visiter ?",
+              "target": "Me interesa, ¿lo puedo ver?",
+              "phonetic": "",
+              "en": "Me interesa, ¿lo puedo ver?",
+              "es": "Ça m'intéresse, je peux le visiter ?"
+            },
+            {
+              "native": "Parfait, samedi alors",
+              "target": "Perfecto, el sábado entonces",
+              "phonetic": "",
+              "en": "Perfecto, el sábado entonces",
+              "es": "Parfait, samedi alors"
+            }
+          ]
+        },
+        {
+          "id": "dueno",
+          "name": "Propriétaire",
+          "emoji": "🧑‍💼",
+          "mission": [
+            "Dire bonjour",
+            "Décrire le logement",
+            "Expliquer les conditions",
+            "Organiser la visite"
+          ],
+          "lines": [
+            {
+              "native": "Salut, comment ça va ?",
+              "target": "Hola, ¿qué tal?",
+              "phonetic": "",
+              "en": "Hola, ¿qué tal?",
+              "es": "Salut, comment ça va ?"
+            },
+            {
+              "native": "Oui, il est toujours disponible",
+              "target": "Sí, todavía está",
+              "phonetic": "",
+              "en": "Sí, todavía está",
+              "es": "Oui, il est toujours disponible"
+            },
+            {
+              "native": "C'est un deux-pièces lumineux",
+              "target": "Es un dos ambientes luminoso",
+              "phonetic": "",
+              "en": "Es un dos ambientes luminoso",
+              "es": "C'est un deux-pièces lumineux"
+            },
+            {
+              "native": "C'est quatre-vingt mille par mois",
+              "target": "Son ochenta mil por mes",
+              "phonetic": "",
+              "en": "Son ochenta mil por mes",
+              "es": "C'est quatre-vingt mille par mois"
+            },
+            {
+              "native": "Les charges sont à part",
+              "target": "Las expensas van aparte",
+              "phonetic": "",
+              "en": "Las expensas van aparte",
+              "es": "Les charges sont à part"
+            },
+            {
+              "native": "Salon, cuisine et une chambre",
+              "target": "Living, cocina y un dormitorio",
+              "phonetic": "",
+              "en": "Living, cocina y un dormitorio",
+              "es": "Salon, cuisine et une chambre"
+            },
+            {
+              "native": "Oui, les petits animaux sont acceptés",
+              "target": "Sí, mascotas chicas sí",
+              "phonetic": "",
+              "en": "Sí, mascotas chicas sí",
+              "es": "Oui, les petits animaux sont acceptés"
+            },
+            {
+              "native": "Un garant et un mois de caution",
+              "target": "Garantía y un mes de depósito",
+              "phonetic": "",
+              "en": "Garantía y un mes de depósito",
+              "es": "Un garant et un mois de caution"
+            },
+            {
+              "native": "Bien sûr, quand vous voulez",
+              "target": "Claro, cuando quiera",
+              "phonetic": "",
+              "en": "Claro, cuando quiera",
+              "es": "Bien sûr, quand vous voulez"
+            },
+            {
+              "native": "Super, à samedi",
+              "target": "Dale, lo espero el sábado",
+              "phonetic": "",
+              "en": "Dale, lo espero el sábado",
+              "es": "Super, à samedi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negociar",
+      "title": "Négocier une augmentation",
+      "emoji": "🤝",
+      "band": 5,
+      "roles": [
+        {
+          "id": "a",
+          "name": "Toi",
+          "emoji": "🧍",
+          "mission": [
+            "Briser la glace",
+            "Aborder le sujet",
+            "S'appuyer sur des faits",
+            "Négocier",
+            "Conclure"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour, merci de me recevoir",
+              "target": "Hola, gracias por recibirme",
+              "phonetic": "",
+              "en": "Hola, gracias por recibirme",
+              "es": "Bonjour, merci de me recevoir"
+            },
+            {
+              "native": "Comment se passe le trimestre ?",
+              "target": "¿Cómo viene el trimestre?",
+              "phonetic": "",
+              "en": "¿Cómo viene el trimestre?",
+              "es": "Comment se passe le trimestre ?"
+            },
+            {
+              "native": "Je voulais parler de mon salaire",
+              "target": "Quería hablar de mi sueldo",
+              "phonetic": "",
+              "en": "Quería hablar de mi sueldo",
+              "es": "Je voulais parler de mon salaire"
+            },
+            {
+              "native": "Je suis à ce poste depuis deux ans",
+              "target": "Llevo dos años en el puesto",
+              "phonetic": "",
+              "en": "Llevo dos años en el puesto",
+              "es": "Je suis à ce poste depuis deux ans"
+            },
+            {
+              "native": "J'ai pris plus de responsabilités",
+              "target": "Asumí más responsabilidades",
+              "phonetic": "",
+              "en": "Asumí más responsabilidades",
+              "es": "J'ai pris plus de responsabilités"
+            },
+            {
+              "native": "Maintenant, je dirige une petite équipe",
+              "target": "Ahora lidero un equipo chico",
+              "phonetic": "",
+              "en": "Ahora lidero un equipo chico",
+              "es": "Maintenant, je dirige une petite équipe"
+            },
+            {
+              "native": "Mes résultats ont été bons",
+              "target": "Mis resultados fueron buenos",
+              "phonetic": "",
+              "en": "Mis resultados fueron buenos",
+              "es": "Mes résultats ont été bons"
+            },
+            {
+              "native": "J'ai mené à bien plusieurs projets clés",
+              "target": "Cerré varios proyectos clave",
+              "phonetic": "",
+              "en": "Cerré varios proyectos clave",
+              "es": "J'ai mené à bien plusieurs projets clés"
+            },
+            {
+              "native": "Je me suis formé sur mon temps libre",
+              "target": "Me capacité por mi cuenta",
+              "phonetic": "",
+              "en": "Me capacité por mi cuenta",
+              "es": "Je me suis formé sur mon temps libre"
+            },
+            {
+              "native": "J'aimerais revoir mon salaire à la hausse",
+              "target": "Me gustaría revisar un aumento",
+              "phonetic": "",
+              "en": "Me gustaría revisar un aumento",
+              "es": "J'aimerais revoir mon salaire à la hausse"
+            },
+            {
+              "native": "Je pensais à dix pour cent",
+              "target": "Estaba pensando en un diez por ciento",
+              "phonetic": "",
+              "en": "Estaba pensando en un diez por ciento",
+              "es": "Je pensais à dix pour cent"
+            },
+            {
+              "native": "Je pense que c'est en ligne avec le marché",
+              "target": "Creo que es acorde al mercado",
+              "phonetic": "",
+              "en": "Creo que es acorde al mercado",
+              "es": "Je pense que c'est en ligne avec le marché"
+            },
+            {
+              "native": "Je comprends que le budget est serré",
+              "target": "Entiendo que el presupuesto es ajustado",
+              "phonetic": "",
+              "en": "Entiendo que el presupuesto es ajustado",
+              "es": "Je comprends que le budget est serré"
+            },
+            {
+              "native": "Et une prime sur objectifs ?",
+              "target": "¿Y un bono por objetivos?",
+              "phonetic": "",
+              "en": "¿Y un bono por objetivos?",
+              "es": "Et une prime sur objectifs ?"
+            },
+            {
+              "native": "On pourrait en reparler dans trois mois ?",
+              "target": "¿Podríamos revisarlo en tres meses?",
+              "phonetic": "",
+              "en": "¿Podríamos revisarlo en tres meses?",
+              "es": "On pourrait en reparler dans trois mois ?"
+            },
+            {
+              "native": "Ce serait bien de le mettre par écrit",
+              "target": "Me sirve si lo dejamos por escrito",
+              "phonetic": "",
+              "en": "Me sirve si lo dejamos por escrito",
+              "es": "Ce serait bien de le mettre par écrit"
+            },
+            {
+              "native": "Une formation supplémentaire m'intéresse aussi",
+              "target": "También me interesa capacitarme más",
+              "phonetic": "",
+              "en": "También me interesa capacitarme más",
+              "es": "Une formation supplémentaire m'intéresse aussi"
+            },
+            {
+              "native": "Merci d'y réfléchir",
+              "target": "Agradezco que lo consideres",
+              "phonetic": "",
+              "en": "Agradezco que lo consideres",
+              "es": "Merci d'y réfléchir"
+            },
+            {
+              "native": "Je pense que c'est un accord juste",
+              "target": "Me parece un acuerdo justo",
+              "phonetic": "",
+              "en": "Me parece un acuerdo justo",
+              "es": "Je pense que c'est un accord juste"
+            },
+            {
+              "native": "Parfait, merci pour votre temps",
+              "target": "Perfecto, gracias por tu tiempo",
+              "phonetic": "",
+              "en": "Perfecto, gracias por tu tiempo",
+              "es": "Parfait, merci pour votre temps"
+            }
+          ]
+        },
+        {
+          "id": "b",
+          "name": "L'autre partie",
+          "emoji": "🧑‍💼",
+          "mission": [
+            "Le recevoir",
+            "Écouter les arguments",
+            "Objecter et faire une contre-proposition",
+            "Être d'accord"
+          ],
+          "lines": [
+            {
+              "native": "Bonjour, entrez, asseyez-vous",
+              "target": "Hola, pase, siéntese",
+              "phonetic": "",
+              "en": "Hola, pase, siéntese",
+              "es": "Bonjour, entrez, asseyez-vous"
+            },
+            {
+              "native": "Bien, beaucoup de travail",
+              "target": "Bien, con mucho trabajo",
+              "phonetic": "",
+              "en": "Bien, con mucho trabajo",
+              "es": "Bien, beaucoup de travail"
+            },
+            {
+              "native": "Bien sûr, je vous écoute",
+              "target": "Claro, te escucho",
+              "phonetic": "",
+              "en": "Claro, te escucho",
+              "es": "Bien sûr, je vous écoute"
+            },
+            {
+              "native": "Oui, j'en suis conscient",
+              "target": "Sí, lo tengo presente",
+              "phonetic": "",
+              "en": "Sí, lo tengo presente",
+              "es": "Oui, j'en suis conscient"
+            },
+            {
+              "native": "C'est vrai, vous avez beaucoup apporté",
+              "target": "Es verdad, aportaste mucho",
+              "phonetic": "",
+              "en": "Es verdad, aportaste mucho",
+              "es": "C'est vrai, vous avez beaucoup apporté"
+            },
+            {
+              "native": "Oui, j'ai vu que vous avez pris les choses en main",
+              "target": "Sí, noté que tomaste el liderazgo",
+              "phonetic": "",
+              "en": "Sí, noté que tomaste el liderazgo",
+              "es": "Oui, j'ai vu que vous avez pris les choses en main"
+            },
+            {
+              "native": "Vos chiffres ont été bons",
+              "target": "Tus números fueron buenos",
+              "phonetic": "",
+              "en": "Tus números fueron buenos",
+              "es": "Vos chiffres ont été bons"
+            },
+            {
+              "native": "Ces projets se sont très bien passés",
+              "target": "Esos proyectos salieron muy bien",
+              "phonetic": "",
+              "en": "Esos proyectos salieron muy bien",
+              "es": "Ces projets se sont très bien passés"
+            },
+            {
+              "native": "J'apprécie beaucoup",
+              "target": "Valoro mucho eso",
+              "phonetic": "",
+              "en": "Valoro mucho eso",
+              "es": "J'apprécie beaucoup"
+            },
+            {
+              "native": "Je comprends votre demande",
+              "target": "Entiendo tu pedido",
+              "phonetic": "",
+              "en": "Entiendo tu pedido",
+              "es": "Je comprends votre demande"
+            },
+            {
+              "native": "Vous pensiez à combien ?",
+              "target": "¿Cuánto tenías en mente?",
+              "phonetic": "",
+              "en": "¿Cuánto tenías en mente?",
+              "es": "Vous pensiez à combien ?"
+            },
+            {
+              "native": "Dix pour cent, c'est difficile en ce moment",
+              "target": "Un diez es difícil ahora",
+              "phonetic": "",
+              "en": "Un diez es difícil ahora",
+              "es": "Dix pour cent, c'est difficile en ce moment"
+            },
+            {
+              "native": "Le budget est serré, oui",
+              "target": "El presupuesto está ajustado, sí",
+              "phonetic": "",
+              "en": "El presupuesto está ajustado, sí",
+              "es": "Le budget est serré, oui"
+            },
+            {
+              "native": "Je peux étudier la prime",
+              "target": "El bono lo puedo evaluar",
+              "phonetic": "",
+              "en": "El bono lo puedo evaluar",
+              "es": "Je peux étudier la prime"
+            },
+            {
+              "native": "Je peux vous proposer cinq",
+              "target": "Puedo ofrecerte un cinco",
+              "phonetic": "",
+              "en": "Puedo ofrecerte un cinco",
+              "es": "Je peux vous proposer cinq"
+            },
+            {
+              "native": "Bien sûr, on le mettra par écrit",
+              "target": "Dale, lo dejamos por escrito",
+              "phonetic": "",
+              "en": "Dale, lo dejamos por escrito",
+              "es": "Bien sûr, on le mettra par écrit"
+            },
+            {
+              "native": "Et j'ajoute une formation payée",
+              "target": "Y te sumo un curso pago",
+              "phonetic": "",
+              "en": "Y te sumo un curso pago",
+              "es": "Et j'ajoute une formation payée"
+            },
+            {
+              "native": "Ça me semble raisonnable",
+              "target": "Me parece razonable",
+              "phonetic": "",
+              "en": "Me parece razonable",
+              "es": "Ça me semble raisonnable"
+            },
+            {
+              "native": "Restons-en là, alors",
+              "target": "Cerremos en eso, entonces",
+              "phonetic": "",
+              "en": "Cerremos en eso, entonces",
+              "es": "Restons-en là, alors"
+            },
+            {
+              "native": "Merci, bon travail",
+              "target": "Gracias a vos, buen trabajo",
+              "phonetic": "",
+              "en": "Gracias a vos, buen trabajo",
+              "es": "Merci, bon travail"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

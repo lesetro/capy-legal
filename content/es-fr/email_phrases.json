@@ -1,0 +1,1528 @@
+{
+  "phrases": [
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Je vous écris afin de me renseigner sur le poste.",
+      "explanation": "Formal: «je vous écris afin de» + infinitivo presenta el propósito."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Veuillez trouver ci-joint le document demandé.",
+      "explanation": "Formal: «veuillez trouver ci-joint» es la fórmula estándar para adjuntos."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Je vous serais reconnaissant de bien vouloir me répondre dans les meilleurs délais.",
+      "explanation": "Formal: «je vous serais reconnaissant de» + «bien vouloir» = cortesía alta."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Dans l'attente de votre réponse, je vous prie d'agréer mes salutations distinguées.",
+      "explanation": "Formal: cierre estándar de una carta o correo profesional."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Suite à votre demande, vous trouverez notre réponse ci-dessous.",
+      "explanation": "Formal: «suite à» introduce el tema de forma profesional."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "N'hésitez pas à me contacter pour toute information complémentaire.",
+      "explanation": "Formal: ofrece ayuda adicional de manera cortés y profesional."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "J'espère que vous allez bien.",
+      "explanation": "Formal/neutral: apertura amable en correspondencia profesional."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Je vous écris au nom de notre société au sujet de votre réclamation.",
+      "explanation": "Formal: «au nom de» indica representación institucional."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Merci de bien vouloir accuser réception de ce message.",
+      "explanation": "Formal: «accuser réception» = confirmar la recepción."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Nous vous prions de nous excuser pour la gêne occasionnée.",
+      "explanation": "Formal: disculpa corporativa con «nous» y vocabulario elevado."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Comme convenu lors de notre entretien téléphonique de ce matin, je vous envoie les fichiers.",
+      "explanation": "Formal: «comme convenu» remite a una conversación previa."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Si vous avez des questions, n'hésitez pas à revenir vers moi.",
+      "explanation": "Formal: «revenir vers moi» es muy común en correos de trabajo."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Par la présente, je confirme les termes de notre accord.",
+      "explanation": "Formal: «par la présente» indica un acto oficial o legal."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Monsieur Dupont, j'espère que ce message vous trouvera en bonne santé.",
+      "explanation": "Formal: tratamiento con «Monsieur» + apellido y deseo de salud."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Je vous remercie par avance de l'attention que vous porterez à ce dossier.",
+      "explanation": "Formal: pide atención de manera indirecta y respetuosa."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Coucou ! Je voulais prendre des nouvelles, ça va ?",
+      "explanation": "Informal: «coucou» y «prendre des nouvelles» son coloquiales."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Tu peux m'envoyer le fichier au plus vite ? Merci !",
+      "explanation": "Informal: «au plus vite» es directo; en formal sería «dans les meilleurs délais»."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Ça me va ! On part là-dessus.",
+      "explanation": "Informal: «ça me va» y «on part là-dessus» son expresiones casuales."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Désolé pour la réponse tardive, j'ai été débordé !",
+      "explanation": "Informal: «débordé» (tapado de trabajo) es coloquial."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Au fait, tu as vu les nouvelles sur le projet ?",
+      "explanation": "Informal: «au fait» (por cierto) introduce un tema nuevo."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Je te réponds plus tard, je file !",
+      "explanation": "Informal: «je file» (me voy volando) es muy coloquial."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "C'est quoi le plan pour la réunion de demain ?",
+      "explanation": "Informal: «c'est quoi» en lugar de «quel est» es oral."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Pas de souci, prends ton temps !",
+      "explanation": "Informal: «pas de souci» es casual; no va en contextos formales."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "J'espère que tu vas bien ! Nos discussions me manquent.",
+      "explanation": "Informal: tono personal y afectivo, no apto para lo profesional."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Salut ! Petite question : tu es libre cette semaine ?",
+      "explanation": "Informal: «petite question» es muy coloquial."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Mdr, j'ai complètement oublié de le joindre. Le voilà !",
+      "explanation": "Informal: «mdr» (mort de rire) equivale a «jaja»."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Dis-moi ce que tu en penses, ok ?",
+      "explanation": "Informal: cerrar con «ok ?» es casual, no formal."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Petit rappel : la date limite est passée à vendredi.",
+      "explanation": "Informal/neutral: «petit rappel» es un aviso amistoso."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Merci mille fois ! Tu m'as bien aidé.",
+      "explanation": "Informal: «merci mille fois» es un agradecimiento efusivo."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Fais-moi signe quand tu as fini, d'accord ?",
+      "explanation": "Informal: «fais-moi signe» (avisame) es coloquial."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "Salut ! Ça va ?",
+      "explanation": "Informal: «salut» es el saludo básico entre amigos."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "Bonjour ! Enchanté.",
+      "explanation": "Neutral: «bonjour» y «enchanté» sirven para presentarse."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "À bientôt !",
+      "explanation": "Informal/neutral: despedida corta y amistosa."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "Salut ! Prends soin de toi !",
+      "explanation": "Informal: cierre muy casual entre amigos."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "À plus !",
+      "explanation": "Informal: «à plus» (o «à +») es un cierre digital muy usado."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "Désolé pour le retard !",
+      "explanation": "Informal: disculpa casual sin estructura formal."
+    },
+    {
+      "unit": 1,
+      "type": "formal",
+      "text": "Merci pour votre message.",
+      "explanation": "Formal/neutral: agradecimiento estándar al responder."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "J'espère que tu vas bien !",
+      "explanation": "Informal/neutral: apertura básica y cordial."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "Réponds-moi vite !",
+      "explanation": "Informal: invita a responder, tono amistoso."
+    },
+    {
+      "unit": 1,
+      "type": "formal",
+      "text": "Bien à vous.",
+      "explanation": "Formal/neutral: cierre educado y breve."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Comment va ta famille ?",
+      "explanation": "Informal: pregunta por la familia entre amigos o conocidos."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Ma famille va bien, merci de demander !",
+      "explanation": "Informal: respuesta amistosa sobre la familia."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Transmets mes amitiés à ta famille.",
+      "explanation": "Neutral: forma educada de mandar saludos a la familia."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Je t'écris parce que j'ai des nouvelles !",
+      "explanation": "Informal: apertura casual para contar novedades."
+    },
+    {
+      "unit": 2,
+      "type": "formal",
+      "text": "Je me permets de vous écrire pour me présenter.",
+      "explanation": "Formal: presentación al inicio de un correo de contacto."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "J'espère que tout se passe bien pour toi !",
+      "explanation": "Informal: saludo cálido, muy frecuente."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Ça m'a fait très plaisir d'avoir de tes nouvelles !",
+      "explanation": "Informal: alegría al recibir un mensaje, tono personal."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Tu nous manques ! Viens nous voir bientôt.",
+      "explanation": "Informal: expresión afectuosa, fuera de lugar en lo formal."
+    },
+    {
+      "unit": 2,
+      "type": "formal",
+      "text": "Je m'appelle Carlos et je viens d'Argentine.",
+      "explanation": "Neutral: presentación clara, sirve en cualquier contexto."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "J'ai hâte de te voir !",
+      "explanation": "Informal: «avoir hâte de» = estar ansioso por, tono entusiasta."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Qu'est-ce que tu deviens ?",
+      "explanation": "Informal: «qu'est-ce que tu deviens ?» = ¿qué es de tu vida?"
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Je suis très occupé au travail en ce moment !",
+      "explanation": "Informal: comentario casual, tono amistoso."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "On prend un café bientôt ?",
+      "explanation": "Informal: propuesta de encuentro, fuera de lugar en correos formales."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Merci de m'avoir répondu si vite.",
+      "explanation": "Neutral: agradecimiento simple y directo."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "À lundi !",
+      "explanation": "Informal: cierre con el día de la semana: à lundi, à demain."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Je serai libre la semaine prochaine si tu veux discuter.",
+      "explanation": "Informal: propuesta casual con futuro simple."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "D'habitude, je lis mes mails le matin.",
+      "explanation": "Neutral: información práctica sobre la rutina."
+    },
+    {
+      "unit": 3,
+      "type": "formal",
+      "text": "Je suis disponible lundi ou mardi si vous souhaitez vous entretenir avec moi.",
+      "explanation": "Formal: ofrece disponibilidad con cortesía para concertar una reunión."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Envoie-moi un message quand tu peux !",
+      "explanation": "Informal: pedido casual de mensaje."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Je voulais juste te dire bonjour !",
+      "explanation": "Informal: apertura sin propósito formal, típica entre amigos."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Je souhaiterais obtenir des informations sur vos services.",
+      "explanation": "Formal: «je souhaiterais» es más cortés que «je veux»."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Pourriez-vous m'indiquer les horaires d'ouverture ?",
+      "explanation": "Formal: «pourriez-vous» + inversión, pedido muy educado."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Je souhaiterais visiter votre musée la semaine prochaine.",
+      "explanation": "Formal: apertura directa sobre el propósito de la visita."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Tu sais si le musée est ouvert le dimanche ?",
+      "explanation": "Informal: pregunta directa sin fórmulas."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Nous serons ravis de vous accueillir dans notre hôtel.",
+      "explanation": "Formal: cierre profesional típico de la hotelería."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Merci de confirmer votre réservation avant vendredi.",
+      "explanation": "Formal: instrucción educada con fecha límite."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Il y a le wifi gratuit à l'hôtel ? Juste pour savoir !",
+      "explanation": "Informal: «juste pour savoir» quita peso a la pregunta."
+    },
+    {
+      "unit": 5,
+      "type": "formal",
+      "text": "Pourriez-vous m'envoyer le rapport d'ici la fin de la journée ?",
+      "explanation": "Formal: pedido con condicional y plazo concreto."
+    },
+    {
+      "unit": 5,
+      "type": "formal",
+      "text": "Je vous transmets le document pour relecture.",
+      "explanation": "Formal: fórmula estándar para enviar un archivo en el trabajo."
+    },
+    {
+      "unit": 5,
+      "type": "formal",
+      "text": "N'hésitez pas à me dire si vous avez besoin d'autre chose.",
+      "explanation": "Formal: ofrecimiento de ayuda, cierre profesional común."
+    },
+    {
+      "unit": 5,
+      "type": "informal",
+      "text": "Tu peux me renvoyer le fichier ? Je crois qu'il s'est perdu.",
+      "explanation": "Informal: pregunta directa sin formalidades."
+    },
+    {
+      "unit": 5,
+      "type": "formal",
+      "text": "Je vous écris pour signaler un problème technique sur le système.",
+      "explanation": "Formal: apertura para reportar un problema."
+    },
+    {
+      "unit": 5,
+      "type": "informal",
+      "text": "Mon ordi a encore planté. Tu peux m'aider ?",
+      "explanation": "Informal: «ordi» y «planter» (colgarse) son coloquiales."
+    },
+    {
+      "unit": 5,
+      "type": "formal",
+      "text": "Nous résoudrons ce problème dans les plus brefs délais.",
+      "explanation": "Formal: compromiso corporativo con «nous» institucional."
+    },
+    {
+      "unit": 6,
+      "type": "formal",
+      "text": "Je suis très satisfait du service reçu.",
+      "explanation": "Formal: elogio educado, apto para encuestas o cartas."
+    },
+    {
+      "unit": 6,
+      "type": "formal",
+      "text": "Malheureusement, le produit ne correspondait pas à la description de votre site.",
+      "explanation": "Formal: «malheureusement» introduce una queja con cortesía."
+    },
+    {
+      "unit": 6,
+      "type": "formal",
+      "text": "Je vous serais reconnaissant de me répondre rapidement.",
+      "explanation": "Formal: pide rapidez con respeto."
+    },
+    {
+      "unit": 6,
+      "type": "formal",
+      "text": "Je souhaiterais obtenir le remboursement intégral de cet achat.",
+      "explanation": "Formal: pedido de reembolso, estándar en reclamos."
+    },
+    {
+      "unit": 6,
+      "type": "informal",
+      "text": "C'était délicieux ! On reviendra, c'est sûr.",
+      "explanation": "Informal: comentario entusiasta con «on»."
+    },
+    {
+      "unit": 6,
+      "type": "informal",
+      "text": "Franchement, le service était un peu lent aujourd'hui.",
+      "explanation": "Informal: queja directa con «franchement»."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "Je m'appelle Carlos et je viens d'Argentine.",
+      "explanation": "Presentación: «je m'appelle» + «je viens de» para presentarse."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "J'ai vingt ans.",
+      "explanation": "Presentación: la edad va con avoir, nunca con être."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "J'habite à Buenos Aires.",
+      "explanation": "Presentación: «j'habite à» + ciudad."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "Enchanté de faire ta connaissance !",
+      "explanation": "Presentación: saludo al conocer a alguien."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "Je suis étudiant à l'université.",
+      "explanation": "Presentación: «je suis» + profesión, sin artículo."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "J'apprends le français parce que je veux voyager.",
+      "explanation": "Presentación: «parce que» + motivo, estructura A1."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "Ma couleur préférée, c'est le bleu.",
+      "explanation": "Presentación: «ma + sustantivo + préféré(e), c'est...»."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "J'ai un chat et un chien.",
+      "explanation": "Presentación: «j'ai» para hablar de mascotas."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "Je viens d'une petite ville du nord.",
+      "explanation": "Presentación: describe el lugar sin nombrarlo."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "Je parle espagnol et un peu français.",
+      "explanation": "Presentación: «je parle» + idioma; «un peu» = nivel básico."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "J'ai une petite famille.",
+      "explanation": "Familia: «j'ai une + adjetivo + famille»."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "J'ai un frère et deux sœurs.",
+      "explanation": "Familia: «j'ai» + número + hermanos."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Ma mère est professeure. Elle travaille dans une école.",
+      "explanation": "Familia: profesión sin artículo después de être."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Mon père a quarante-cinq ans.",
+      "explanation": "Familia: la edad con avoir aplicada a un familiar."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Je suis marié et j'ai deux enfants.",
+      "explanation": "Presentación: estado civil + hijos."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "J'habite avec mes parents et mon petit frère.",
+      "explanation": "Familia: «j'habite avec» + familiares."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Ma sœur est très drôle et sympa.",
+      "explanation": "Familia: adjetivos de personalidad que concuerdan."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Ma famille compte beaucoup pour moi.",
+      "explanation": "Familia: «compter pour» = ser importante para."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Nous avons une maison près du parc.",
+      "explanation": "Hogar: «près de» + le = près du."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Ma grand-mère habite dans un petit village.",
+      "explanation": "Familia: ubicación con «habiter dans»."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Pendant mon temps libre, j'adore écouter de la musique.",
+      "explanation": "Hobbies: «pendant mon temps libre, j'adore» + infinitivo."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "J'aime lire et regarder des films.",
+      "explanation": "Hobbies: aimer + infinitivo para listar actividades."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Je joue au foot avec mes amis le week-end.",
+      "explanation": "Hobbies: «jouer au» + deporte."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Je n'aime pas trop cuisiner.",
+      "explanation": "Preferencias: «ne pas trop aimer» = no gustar mucho."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Mon passe-temps préféré, c'est le dessin.",
+      "explanation": "Hobbies: «mon passe-temps préféré, c'est...»."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "J'aime aussi aller au cinéma.",
+      "explanation": "Hobbies: «aussi» va después del verbo."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Le week-end, je vais souvent nager.",
+      "explanation": "Rutina: adverbio de frecuencia después del verbo."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Je m'intéresse à la photographie et aux voyages.",
+      "explanation": "Hobbies: «s'intéresser à» + sustantivo (aux = à + les)."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Je fais parfois de la randonnée en montagne.",
+      "explanation": "Hobbies: «faire de la randonnée» = hacer senderismo."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "La cuisine, ce n'est pas mon truc, mais j'adore faire des gâteaux !",
+      "explanation": "Hobbies: «ce n'est pas mon truc» = no es lo mío."
+    },
+    {
+      "unit": 7,
+      "type": "formal",
+      "text": "Je vous écris pour confirmer ma réservation aux dates indiquées ci-dessous.",
+      "explanation": "Formal: fórmula para confirmar reservas."
+    },
+    {
+      "unit": 7,
+      "type": "formal",
+      "text": "Pourriez-vous me renseigner sur les navettes depuis l'aéroport ?",
+      "explanation": "Formal: «pourriez-vous me renseigner sur» = ¿podría informarme sobre...?"
+    },
+    {
+      "unit": 7,
+      "type": "formal",
+      "text": "Je souhaiterais être remboursé pour mon vol annulé.",
+      "explanation": "Formal: pedido con «je souhaiterais»."
+    },
+    {
+      "unit": 7,
+      "type": "informal",
+      "text": "Ça y est, j'ai réservé les billets ! J'ai trop hâte !",
+      "explanation": "Informal: «ça y est» = ¡listo!; tono entusiasta."
+    },
+    {
+      "unit": 7,
+      "type": "informal",
+      "text": "Je viens d'atterrir ! L'hôtel est bien mieux que prévu.",
+      "explanation": "Informal: «venir de» + infinitivo = acabar de."
+    },
+    {
+      "unit": 7,
+      "type": "informal",
+      "text": "Tu sais s'il faut un visa pour ce voyage ?",
+      "explanation": "Informal: pregunta indirecta con «si»."
+    },
+    {
+      "unit": 8,
+      "type": "formal",
+      "text": "Je vous écris pour poser ma candidature au poste publié sur votre site.",
+      "explanation": "Formal: «poser sa candidature» = postularse."
+    },
+    {
+      "unit": 8,
+      "type": "formal",
+      "text": "Veuillez trouver ci-joint mon CV et ma lettre de motivation.",
+      "explanation": "Formal: fórmula fija para adjuntar documentos en una postulación."
+    },
+    {
+      "unit": 8,
+      "type": "formal",
+      "text": "On m'a informé que le poste était toujours disponible.",
+      "explanation": "Formal: «on» impersonal + concordancia de tiempos."
+    },
+    {
+      "unit": 8,
+      "type": "informal",
+      "text": "Devine quoi : j'ai eu le poste ! Je suis trop content !",
+      "explanation": "Informal: «devine quoi» abre una noticia."
+    },
+    {
+      "unit": 8,
+      "type": "informal",
+      "text": "Mon chef m'a dit que j'avais fait du bon boulot aujourd'hui.",
+      "explanation": "Informal: estilo indirecto con «m'a dit que» + imparfait."
+    },
+    {
+      "unit": 8,
+      "type": "informal",
+      "text": "Le boulot, c'est la folie en ce moment, pff.",
+      "explanation": "Informal: «boulot» y «c'est la folie» son coloquiales."
+    },
+    {
+      "unit": 9,
+      "type": "formal",
+      "text": "Je vous écris afin d'obtenir un rendez-vous médical dans les meilleurs délais.",
+      "explanation": "Formal: «dans les meilleurs délais» pide rapidez con cortesía."
+    },
+    {
+      "unit": 9,
+      "type": "formal",
+      "text": "Si mes symptômes persistaient, je consulterais à nouveau.",
+      "explanation": "Formal: si + imparfait, condicional: hipótesis cortés."
+    },
+    {
+      "unit": 9,
+      "type": "formal",
+      "text": "Pourriez-vous me confirmer l'heure de mon rendez-vous ?",
+      "explanation": "Formal: pedido estándar para confirmar horarios."
+    },
+    {
+      "unit": 9,
+      "type": "informal",
+      "text": "J'ai dû attraper un rhume, je ne suis pas en forme.",
+      "explanation": "Informal: «devoir» de probabilidad (habré agarrado)."
+    },
+    {
+      "unit": 9,
+      "type": "informal",
+      "text": "Petit, j'étais souvent malade, mais ça va mieux maintenant.",
+      "explanation": "Informal: imparfait para hábitos del pasado."
+    },
+    {
+      "unit": 9,
+      "type": "informal",
+      "text": "Si je ne vais pas mieux demain, j'irai chez le médecin.",
+      "explanation": "Informal: si + presente, futuro."
+    },
+    {
+      "unit": 10,
+      "type": "formal",
+      "text": "Nous vous écrivons afin de sensibiliser le public à l'impact environnemental de ce projet.",
+      "explanation": "Formal: apertura institucional típica de una ONG."
+    },
+    {
+      "unit": 10,
+      "type": "formal",
+      "text": "Les mesures qui protègent la faune locale devraient être prioritaires.",
+      "explanation": "Formal: relativa con «qui» y condicional de recomendación."
+    },
+    {
+      "unit": 10,
+      "type": "formal",
+      "text": "Si l'on allouait davantage de ressources, le recyclage s'améliorerait nettement.",
+      "explanation": "Formal: si + imparfait en una propuesta; «l'on» es cuidado."
+    },
+    {
+      "unit": 10,
+      "type": "informal",
+      "text": "Si j'avais plus de temps, je participerais au nettoyage d'une plage.",
+      "explanation": "Informal: hipótesis con si + imparfait."
+    },
+    {
+      "unit": 10,
+      "type": "informal",
+      "text": "Tu as vu le documentaire sur le plastique dans les océans ?",
+      "explanation": "Informal: pregunta cotidiana."
+    },
+    {
+      "unit": 10,
+      "type": "informal",
+      "text": "On devrait vraiment recycler plus, tu ne crois pas ?",
+      "explanation": "Informal: sugerencia con «tu ne crois pas ?» al final."
+    },
+    {
+      "unit": 11,
+      "type": "formal",
+      "text": "Je vous écris en réponse à l'article paru dans votre magazine.",
+      "explanation": "Formal: apertura de una carta de lectores."
+    },
+    {
+      "unit": 11,
+      "type": "formal",
+      "text": "Selon les organisateurs, l'événement aurait attiré un public record.",
+      "explanation": "Formal: condicional periodístico para un dato no confirmado."
+    },
+    {
+      "unit": 11,
+      "type": "formal",
+      "text": "Je suis avec un grand intérêt votre couverture de ce sujet.",
+      "explanation": "Formal: «suivre avec intérêt» expresa un interés sostenido."
+    },
+    {
+      "unit": 11,
+      "type": "informal",
+      "text": "Tu regardes la nouvelle série dont tout le monde parle ?",
+      "explanation": "Informal: relativo «dont» (parler de)."
+    },
+    {
+      "unit": 11,
+      "type": "informal",
+      "text": "Elle m'a dit que la fin était complètement inattendue !",
+      "explanation": "Informal: estilo indirecto en pasado."
+    },
+    {
+      "unit": 11,
+      "type": "informal",
+      "text": "J'ai enchaîné les épisodes tout le week-end, mdr.",
+      "explanation": "Informal: «enchaîner les épisodes» = maratón de series."
+    },
+    {
+      "unit": 12,
+      "type": "formal",
+      "text": "Je vous écris pour vous présenter nos projets pour le trimestre à venir.",
+      "explanation": "Formal: apertura para presentar planes."
+    },
+    {
+      "unit": 12,
+      "type": "formal",
+      "text": "Sauf instruction contraire, nous procéderons comme prévu.",
+      "explanation": "Formal: «sauf instruction contraire» = salvo indicación en contrario."
+    },
+    {
+      "unit": 12,
+      "type": "formal",
+      "text": "Nous serions ravis d'en discuter plus en détail.",
+      "explanation": "Formal: condicional de cortesía para cerrar."
+    },
+    {
+      "unit": 12,
+      "type": "informal",
+      "text": "Je pars en voyage le mois prochain, trop hâte !",
+      "explanation": "Informal: presente con valor de futuro cercano."
+    },
+    {
+      "unit": 12,
+      "type": "informal",
+      "text": "Je te dis quand j'aurai décidé, à moins que tu me donnes des nouvelles avant !",
+      "explanation": "Informal: futuro anterior + «à moins que» + subjuntivo."
+    },
+    {
+      "unit": 12,
+      "type": "informal",
+      "text": "Je n'arrête pas de penser à démissionner, haha.",
+      "explanation": "Informal: «ne pas arrêter de» = no parar de."
+    },
+    {
+      "unit": 13,
+      "type": "formal",
+      "text": "Je vous écris pour vous faire part de mes inquiétudes concernant les récentes réformes sociales.",
+      "explanation": "Formal: «faire part de» = comunicar."
+    },
+    {
+      "unit": 13,
+      "type": "formal",
+      "text": "Si la proposition avait été appliquée plus tôt, les résultats auraient pu être différents.",
+      "explanation": "Formal: irreal del pasado."
+    },
+    {
+      "unit": 13,
+      "type": "formal",
+      "text": "Nous vous remercions de l'attention que vous voudrez bien porter à ces questions.",
+      "explanation": "Formal: cierre cortés de comunicaciones institucionales."
+    },
+    {
+      "unit": 13,
+      "type": "informal",
+      "text": "Franchement, j'aurais aimé que les choses se passent autrement.",
+      "explanation": "Informal: lamento con condicional pasado + subjuntivo."
+    },
+    {
+      "unit": 13,
+      "type": "informal",
+      "text": "Si on avait su plus tôt, on aurait fait quelque chose.",
+      "explanation": "Informal: irreal del pasado con «on»."
+    },
+    {
+      "unit": 13,
+      "type": "informal",
+      "text": "C'est fou comme les choses ont changé, tu ne trouves pas ?",
+      "explanation": "Informal: comentario con pregunta final."
+    },
+    {
+      "unit": 14,
+      "type": "formal",
+      "text": "Je vous écris pour vous faire part de quelques observations sur notre nouveau logiciel, lancé le mois dernier.",
+      "explanation": "Formal: participio en lugar de relativa, típico de informes."
+    },
+    {
+      "unit": 14,
+      "type": "formal",
+      "text": "Ce qui nous préoccupe le plus, c'est la vulnérabilité du système aux pannes.",
+      "explanation": "Formal: «ce qui... c'est» destaca el punto principal."
+    },
+    {
+      "unit": 14,
+      "type": "formal",
+      "text": "Rarement avons-nous rencontré des problèmes d'une telle ampleur.",
+      "explanation": "Formal: inversión después de «rarement», registro elevado."
+    },
+    {
+      "unit": 14,
+      "type": "informal",
+      "text": "Mon téléphone, que je viens d'acheter, a déjà l'écran fissuré, mdr.",
+      "explanation": "Informal: relativa explicativa en tono casual."
+    },
+    {
+      "unit": 14,
+      "type": "informal",
+      "text": "Ce qui m'énerve vraiment, c'est que l'appli est devenue super lente.",
+      "explanation": "Informal: «ce qui m'énerve, c'est que» coloquial."
+    },
+    {
+      "unit": 14,
+      "type": "informal",
+      "text": "Jamais vu une mise à jour casser autant de trucs !",
+      "explanation": "Informal: frase sin verbo conjugado, exagerada y humorística."
+    },
+    {
+      "unit": 15,
+      "type": "formal",
+      "text": "Je vous écris pour savoir si l'exposition a été prolongée.",
+      "explanation": "Formal: pregunta indirecta con «si»."
+    },
+    {
+      "unit": 15,
+      "type": "formal",
+      "text": "Les objets ont dû être conservés selon des méthodes traditionnelles.",
+      "explanation": "Formal: «avoir dû» de probabilidad sobre el pasado."
+    },
+    {
+      "unit": 15,
+      "type": "formal",
+      "text": "Par ailleurs, la collection a été conçue par une équipe d'historiens locaux.",
+      "explanation": "Formal: conector «par ailleurs» + voz pasiva."
+    },
+    {
+      "unit": 15,
+      "type": "informal",
+      "text": "Ça a dû être un voyage incroyable, je suis jalouse !",
+      "explanation": "Informal: «ça a dû être» = debe de haber sido."
+    },
+    {
+      "unit": 15,
+      "type": "informal",
+      "text": "Franchement, le musée aurait pu être un peu mieux organisé.",
+      "explanation": "Informal: condicional pasado de crítica suave."
+    },
+    {
+      "unit": 15,
+      "type": "informal",
+      "text": "Bref, merci pour les photos du festival !",
+      "explanation": "Informal: «bref» cambia de tema o cierra."
+    },
+    {
+      "unit": 16,
+      "type": "formal",
+      "text": "Bien que les résultats soient mitigés, nous restons optimistes quant à la croissance future.",
+      "explanation": "Formal: «bien que» + subjuntivo en contexto de negocios."
+    },
+    {
+      "unit": 16,
+      "type": "formal",
+      "text": "Si des financements devenaient disponibles, une expansion serait envisagée.",
+      "explanation": "Formal: hipótesis con si + imparfait y pasiva."
+    },
+    {
+      "unit": 16,
+      "type": "formal",
+      "text": "La mise en œuvre de cette stratégie nécessite une évaluation approfondie.",
+      "explanation": "Formal: nominalización, típica de informes."
+    },
+    {
+      "unit": 16,
+      "type": "informal",
+      "text": "Même si les ventes ont baissé, je pense qu'on s'en sort bien.",
+      "explanation": "Informal: «même si» + indicativo."
+    },
+    {
+      "unit": 16,
+      "type": "informal",
+      "text": "Si c'était moi le chef, je changerais tout le plan marketing.",
+      "explanation": "Informal: hipótesis coloquial."
+    },
+    {
+      "unit": 16,
+      "type": "informal",
+      "text": "Franchement, ce trimestre a été dur, mais on va remonter la pente.",
+      "explanation": "Informal: «remonter la pente» = recuperarse."
+    },
+    {
+      "unit": 17,
+      "type": "formal",
+      "text": "Il est largement reconnu que la coopération internationale est essentielle sur cette question.",
+      "explanation": "Formal: pasiva impersonal que da autoridad."
+    },
+    {
+      "unit": 17,
+      "type": "formal",
+      "text": "Ce n'est que par une action collective qu'un changement réel pourra être obtenu.",
+      "explanation": "Formal: «ce n'est que... que» destaca la condición."
+    },
+    {
+      "unit": 17,
+      "type": "formal",
+      "text": "Nous souhaiterions proposer officiellement une initiative conjointe entre nos organisations.",
+      "explanation": "Formal: registro diplomático con condicional."
+    },
+    {
+      "unit": 17,
+      "type": "informal",
+      "text": "Tout le monde dit qu'il faut travailler davantage ensemble, et franchement, je suis d'accord.",
+      "explanation": "Informal: «tout le monde dit que» en tono casual."
+    },
+    {
+      "unit": 17,
+      "type": "informal",
+      "text": "C'est seulement à ce moment-là que j'ai compris à quel point tout est lié.",
+      "explanation": "Informal: mise en relief en tono reflexivo."
+    },
+    {
+      "unit": 17,
+      "type": "informal",
+      "text": "C'est dingue à quel point tout est devenu mondial, non ?",
+      "explanation": "Informal: «c'est dingue» = es una locura."
+    },
+    {
+      "unit": 18,
+      "type": "formal",
+      "text": "Je vous écris afin de vous soumettre les résultats de nos recherches.",
+      "explanation": "Formal: apertura estándar para envíos académicos."
+    },
+    {
+      "unit": 18,
+      "type": "formal",
+      "text": "D'ici la fin de l'année, l'équipe aura terminé l'étude complète.",
+      "explanation": "Formal: futuro anterior para un cronograma."
+    },
+    {
+      "unit": 18,
+      "type": "formal",
+      "text": "Le chercheur a déclaré que des essais supplémentaires seraient nécessaires.",
+      "explanation": "Formal: estilo indirecto con concordancia de tiempos."
+    },
+    {
+      "unit": 18,
+      "type": "informal",
+      "text": "La semaine prochaine, j'aurai enfin fini d'écrire ma thèse !",
+      "explanation": "Informal: futuro anterior con alivio."
+    },
+    {
+      "unit": 18,
+      "type": "informal",
+      "text": "Elle m'a dit que les résultats étaient bien meilleurs que prévu !",
+      "explanation": "Informal: estilo indirecto, tono entusiasta."
+    },
+    {
+      "unit": 18,
+      "type": "informal",
+      "text": "Franchement, j'ai hâte d'en finir avec cette expérience.",
+      "explanation": "Informal: «en finir avec» = terminar de una vez con."
+    },
+    {
+      "unit": 19,
+      "type": "formal",
+      "text": "Il est impératif que le comité examine cette proposition sans délai.",
+      "explanation": "Formal: «il est impératif que» + subjuntivo."
+    },
+    {
+      "unit": 19,
+      "type": "formal",
+      "text": "Jamais l'opinion publique n'a été aussi divisée sur une seule question.",
+      "explanation": "Formal: «jamais» al principio para dar énfasis."
+    },
+    {
+      "unit": 19,
+      "type": "formal",
+      "text": "Il semblerait qu'un compromis soit peu probable à ce stade.",
+      "explanation": "Formal: lenguaje distanciado con condicional."
+    },
+    {
+      "unit": 19,
+      "type": "informal",
+      "text": "Franchement, je trouve important que tout le monde aille voter cette année.",
+      "explanation": "Informal: subjuntivo en tono conversacional."
+    },
+    {
+      "unit": 19,
+      "type": "informal",
+      "text": "Les gens sont rarement d'accord sur ces trucs, on dirait !",
+      "explanation": "Informal: «on dirait» = parece."
+    },
+    {
+      "unit": 19,
+      "type": "informal",
+      "text": "On dirait que personne ne sait vraiment ce qui va se passer.",
+      "explanation": "Informal: lenguaje distanciado cotidiano."
+    },
+    {
+      "unit": 20,
+      "type": "formal",
+      "text": "Je vous écris afin de proposer une discussion sur la nature de l'identité personnelle.",
+      "explanation": "Formal: invitación a un debate académico."
+    },
+    {
+      "unit": 20,
+      "type": "formal",
+      "text": "Ne jamais avoir remis en question ses croyances serait, à mon sens, une occasion manquée.",
+      "explanation": "Formal: infinitivo pasado negativo, registro reflexivo."
+    },
+    {
+      "unit": 20,
+      "type": "formal",
+      "text": "Je me suis arrêté pour réfléchir aux implications éthiques avant de poursuivre.",
+      "explanation": "Formal: «s'arrêter pour» + infinitivo."
+    },
+    {
+      "unit": 20,
+      "type": "informal",
+      "text": "J'oublie toujours de penser aux grandes questions avant tard le soir, haha.",
+      "explanation": "Informal: «oublier de» + infinitivo, tono ligero."
+    },
+    {
+      "unit": 20,
+      "type": "informal",
+      "text": "Je me souviens d'avoir lu ce livre, il a complètement changé ma façon de penser.",
+      "explanation": "Informal: «se souvenir d'avoir» + participio."
+    },
+    {
+      "unit": 20,
+      "type": "informal",
+      "text": "Franchement, ça m'aurait embêté de rater cette conversation.",
+      "explanation": "Informal: condicional pasado casual."
+    },
+    {
+      "unit": 21,
+      "type": "formal",
+      "text": "Je vous écris pour savoir si l'étude a déjà été évaluée par des pairs.",
+      "explanation": "Formal: pregunta indirecta en contexto académico."
+    },
+    {
+      "unit": 21,
+      "type": "formal",
+      "text": "En outre, l'échantillon était plus important que dans les études précédentes.",
+      "explanation": "Formal: conector «en outre» para agregar."
+    },
+    {
+      "unit": 21,
+      "type": "formal",
+      "text": "Nos résultats n'ont toutefois pas confirmé l'hypothèse initiale.",
+      "explanation": "Formal: «toutefois» en medio de la frase, estilo académico."
+    },
+    {
+      "unit": 21,
+      "type": "informal",
+      "text": "Ton expérience a marché ? La nôtre non, malheureusement.",
+      "explanation": "Informal: elipsis con pronombre posesivo."
+    },
+    {
+      "unit": 21,
+      "type": "informal",
+      "text": "Franchement, moi non plus, je ne m'attendais pas à ces résultats !",
+      "explanation": "Informal: «moi non plus» = yo tampoco."
+    },
+    {
+      "unit": 21,
+      "type": "informal",
+      "text": "Bref, on revoit toute la méthode maintenant.",
+      "explanation": "Informal: «bref» como transición."
+    },
+    {
+      "unit": 22,
+      "type": "formal",
+      "text": "Je vous écris pour me plaindre officiellement des inexactitudes de votre dernier article.",
+      "explanation": "Formal: apertura de un reclamo a un medio."
+    },
+    {
+      "unit": 22,
+      "type": "formal",
+      "text": "Ce n'est que le lendemain que l'erreur a été corrigée.",
+      "explanation": "Formal: «ce n'est que... que» pone el foco en el tiempo."
+    },
+    {
+      "unit": 22,
+      "type": "formal",
+      "text": "Ce que l'article omettait de mentionner, c'était le contexte complet de l'événement.",
+      "explanation": "Formal: «ce que... c'était» señala una omisión."
+    },
+    {
+      "unit": 22,
+      "type": "informal",
+      "text": "C'est seulement plus tard que j'ai compris que c'était une fake news !",
+      "explanation": "Informal: mise en relief para dramatizar."
+    },
+    {
+      "unit": 22,
+      "type": "informal",
+      "text": "Ce qui me rend fou, c'est la vitesse à laquelle les fake news circulent.",
+      "explanation": "Informal: «ce qui me rend fou» coloquial."
+    },
+    {
+      "unit": 22,
+      "type": "informal",
+      "text": "Franchement, je ne crois plus la moitié de ce que je lis en ligne.",
+      "explanation": "Informal: comentario directo sobre los medios."
+    },
+    {
+      "unit": 23,
+      "type": "formal",
+      "text": "Je vous écris pour savoir s'il serait possible de faire traduire ce document.",
+      "explanation": "Formal: causativo «faire traduire» + pregunta indirecta."
+    },
+    {
+      "unit": 23,
+      "type": "formal",
+      "text": "Il est généralement admis que la langue influence l'identité culturelle.",
+      "explanation": "Formal: pasiva impersonal, registro académico."
+    },
+    {
+      "unit": 23,
+      "type": "formal",
+      "text": "Nous avons fait traduire le rapport en trois langues pour le rendre plus accessible.",
+      "explanation": "Formal: causativo «faire + infinitivo»."
+    },
+    {
+      "unit": 23,
+      "type": "informal",
+      "text": "J'ai fait traduire mon CV avant de postuler à l'étranger.",
+      "explanation": "Informal: causativo en tono cotidiano."
+    },
+    {
+      "unit": 23,
+      "type": "informal",
+      "text": "On dit qu'apprendre une langue change ta façon de penser, c'est fou, non ?",
+      "explanation": "Informal: «on dit que» en tono casual."
+    },
+    {
+      "unit": 23,
+      "type": "informal",
+      "text": "En cours, on m'a « corrigé » mon accent, mais maintenant il me manque un peu.",
+      "explanation": "Informal: «on» impersonal + reflexión personal."
+    },
+    {
+      "unit": 24,
+      "type": "formal",
+      "text": "Je vous écris afin d'obtenir des précisions concernant la nouvelle réglementation internationale.",
+      "explanation": "Formal: apertura para consultas legales."
+    },
+    {
+      "unit": 24,
+      "type": "formal",
+      "text": "Pour autant que toutes les parties respectent leurs engagements, l'accord devrait se dérouler sans difficulté.",
+      "explanation": "Formal: condición formal con subjuntivo."
+    },
+    {
+      "unit": 24,
+      "type": "formal",
+      "text": "En dépit des difficultés, le traité représente une avancée significative.",
+      "explanation": "Formal: «en dépit de» = a pesar de, registro jurídico."
+    },
+    {
+      "unit": 24,
+      "type": "informal",
+      "text": "Tant que tout le monde est d'accord, je pense que le plan peut marcher.",
+      "explanation": "Informal: «tant que» = mientras."
+    },
+    {
+      "unit": 24,
+      "type": "informal",
+      "text": "Même si c'est compliqué, je pense que ça vaut le coup d'essayer.",
+      "explanation": "Informal: «ça vaut le coup» = vale la pena."
+    },
+    {
+      "unit": 24,
+      "type": "informal",
+      "text": "À moins que quelque chose change, on est coincés avec les mêmes règles, j'imagine.",
+      "explanation": "Informal: «à moins que» + subjuntivo + matizador."
+    },
+    {
+      "unit": 25,
+      "type": "formal",
+      "text": "Je vous écris afin de commenter les stratégies rhétoriques employées dans votre dernier discours.",
+      "explanation": "Formal: apertura de un análisis retórico."
+    },
+    {
+      "unit": 25,
+      "type": "formal",
+      "text": "L'argument, bien que persuasif, repose davantage sur l'émotion que sur la logique.",
+      "explanation": "Formal: concesión + crítica en registro académico."
+    },
+    {
+      "unit": 25,
+      "type": "formal",
+      "text": "On pourrait soutenir que la présentation de ce problème est délibérément trompeuse.",
+      "explanation": "Formal: atenuación con «on pourrait soutenir que»."
+    },
+    {
+      "unit": 25,
+      "type": "informal",
+      "text": "Ce discours, c'était que du pathos, presque aucun fait !",
+      "explanation": "Informal: crítica casual sobre retórica."
+    },
+    {
+      "unit": 25,
+      "type": "informal",
+      "text": "Franchement, la façon dont ils l'ont présenté faisait un peu manipulation.",
+      "explanation": "Informal: crítica de encuadre en tono conversacional."
+    },
+    {
+      "unit": 25,
+      "type": "informal",
+      "text": "« Il faut manger pour vivre et non vivre pour manger »... un chiasme classique, non ?",
+      "explanation": "Informal: cita de Molière, ejemplo famoso de quiasmo."
+    },
+    {
+      "unit": 26,
+      "type": "formal",
+      "text": "Je vous écris afin de partager mon analyse de la structure narrative du roman.",
+      "explanation": "Formal: apertura de un análisis literario."
+    },
+    {
+      "unit": 26,
+      "type": "formal",
+      "text": "Le narrateur peu fiable sert à ébranler la confiance du lecteur tout au long du texte.",
+      "explanation": "Formal: vocabulario técnico de análisis literario."
+    },
+    {
+      "unit": 26,
+      "type": "formal",
+      "text": "Le motif récurrent de la lumière fonctionne comme une allégorie de l'espoir.",
+      "explanation": "Formal: análisis simbólico en registro literario."
+    },
+    {
+      "unit": 26,
+      "type": "informal",
+      "text": "Je ne suis pas sûr de faire confiance au narrateur, il y a un truc qui cloche.",
+      "explanation": "Informal: «il y a un truc qui cloche» = algo no cierra."
+    },
+    {
+      "unit": 26,
+      "type": "informal",
+      "text": "Cette intrigue secondaire était une super métaphore du deuil.",
+      "explanation": "Informal: interpretación literaria casual."
+    },
+    {
+      "unit": 26,
+      "type": "informal",
+      "text": "La fin était tellement ironique, je ne l'ai pas vue venir !",
+      "explanation": "Informal: «ne pas voir venir» = no esperarlo."
+    },
+    {
+      "unit": 27,
+      "type": "formal",
+      "text": "Je vous écris afin de saluer l'usage remarquable de la satire dans votre dernière publication.",
+      "explanation": "Formal: elogio sobre una técnica humorística."
+    },
+    {
+      "unit": 27,
+      "type": "formal",
+      "text": "Le texte recourt à l'ironie de situation pour critiquer la vie politique actuelle.",
+      "explanation": "Formal: análisis de humor en registro crítico."
+    },
+    {
+      "unit": 27,
+      "type": "formal",
+      "text": "Une telle litote, bien que discrète, s'avère remarquablement efficace.",
+      "explanation": "Formal: análisis de un recurso en tono formal."
+    },
+    {
+      "unit": 27,
+      "type": "informal",
+      "text": "C'était tellement sarcastique que je ne savais pas s'il plaisantait !",
+      "explanation": "Informal: comentario sobre el sarcasmo."
+    },
+    {
+      "unit": 27,
+      "type": "informal",
+      "text": "Franchement, cette parodie était parfaite, trop drôle.",
+      "explanation": "Informal: elogio de una parodia."
+    },
+    {
+      "unit": 27,
+      "type": "informal",
+      "text": "Son humour pince-sans-rire me fait toujours craquer, haha.",
+      "explanation": "Informal: «pince-sans-rire» = humor seco, impasible."
+    },
+    {
+      "unit": 28,
+      "type": "formal",
+      "text": "Je vous écris afin de demander une révision du registre du document pour un public non spécialiste.",
+      "explanation": "Formal: pedido profesional sobre el estilo."
+    },
+    {
+      "unit": 28,
+      "type": "formal",
+      "text": "L'usage excessif de jargon risque de nuire à la compréhension des non-spécialistes.",
+      "explanation": "Formal: crítica de estilo con nominalización."
+    },
+    {
+      "unit": 28,
+      "type": "formal",
+      "text": "Nous vous recommandons d'adopter un ton plus diplomatique dans vos prochains échanges.",
+      "explanation": "Formal: sugerencia profesional sobre el registro."
+    },
+    {
+      "unit": 28,
+      "type": "informal",
+      "text": "Franchement, c'est bourré de jargon, personne ne va rien comprendre.",
+      "explanation": "Informal: «bourré de» = lleno de."
+    },
+    {
+      "unit": 28,
+      "type": "informal",
+      "text": "Tu peux simplifier un peu ? Là, c'est super formel.",
+      "explanation": "Informal: pedido casual de simplificar."
+    },
+    {
+      "unit": 28,
+      "type": "informal",
+      "text": "Ce mail faisait très « entreprise », ça ne te ressemble pas du tout !",
+      "explanation": "Informal: «ça ne te ressemble pas» = no es propio de vos."
+    },
+    {
+      "unit": 29,
+      "type": "formal",
+      "text": "Je vous écris afin de préciser la connotation de l'expression en question.",
+      "explanation": "Formal: aclaración sobre un matiz de significado."
+    },
+    {
+      "unit": 29,
+      "type": "formal",
+      "text": "Le langage figuré employé ici risque de mal passer d'une culture à l'autre.",
+      "explanation": "Formal: análisis de lenguaje figurado."
+    },
+    {
+      "unit": 29,
+      "type": "formal",
+      "text": "Cette expression, bien que courante à l'oral, serait déplacée dans ce rapport officiel.",
+      "explanation": "Formal: comentario sobre registro e idiomatismo."
+    },
+    {
+      "unit": 29,
+      "type": "informal",
+      "text": "Franchement, j'essaie encore de piger cette expression.",
+      "explanation": "Informal: «piger» = entender (familiar)."
+    },
+    {
+      "unit": 29,
+      "type": "informal",
+      "text": "Cette expression a mis le doigt dessus !",
+      "explanation": "Informal: «mettre le doigt dessus» = dar en el clavo."
+    },
+    {
+      "unit": 29,
+      "type": "informal",
+      "text": "Je crois que j'ai enfin pris le coup avec ces expressions !",
+      "explanation": "Informal: «prendre le coup» = agarrarle la mano."
+    },
+    {
+      "unit": 30,
+      "type": "formal",
+      "text": "Je vous écris afin de vous soumettre une synthèse concise des principales conclusions du rapport.",
+      "explanation": "Formal: resumen ejecutivo, registro profesional alto."
+    },
+    {
+      "unit": 30,
+      "type": "formal",
+      "text": "Vous trouverez ci-dessous une synthèse des différents points de vue évoqués.",
+      "explanation": "Formal: síntesis de varias fuentes."
+    },
+    {
+      "unit": 30,
+      "type": "formal",
+      "text": "Je serais heureux de servir de médiateur entre les deux parties.",
+      "explanation": "Formal: ofrecimiento de mediación con condicional."
+    },
+    {
+      "unit": 30,
+      "type": "informal",
+      "text": "En gros, voici la version courte de tout ce qu'on s'est dit.",
+      "explanation": "Informal: «en gros» = en resumen."
+    },
+    {
+      "unit": 30,
+      "type": "informal",
+      "text": "Laisse-moi reformuler pour que ce soit plus clair.",
+      "explanation": "Informal: «pour que» + subjuntivo."
+    },
+    {
+      "unit": 30,
+      "type": "informal",
+      "text": "Je peux te traduire ou t'expliquer si c'est confus, pas de souci !",
+      "explanation": "Informal: ofrecimiento casual de mediación."
+    }
+  ]
+}

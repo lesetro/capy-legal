@@ -1,0 +1,2532 @@
+{
+  "format_version": 1,
+  "groups": [
+    {
+      "id": "saludos",
+      "es": "Salutations",
+      "emoji": "👋"
+    },
+    {
+      "id": "despedidas",
+      "es": "Au revoir",
+      "emoji": "👋"
+    },
+    {
+      "id": "cortesia",
+      "es": "Politesse",
+      "emoji": "🙏"
+    },
+    {
+      "id": "no_entendi",
+      "es": "Je n'ai pas compris",
+      "emoji": "🤔"
+    },
+    {
+      "id": "acuerdo",
+      "es": "Être d'accord ou pas",
+      "emoji": "👍"
+    },
+    {
+      "id": "reacciones",
+      "es": "Réactions",
+      "emoji": "😮"
+    },
+    {
+      "id": "conocerse",
+      "es": "Faire connaissance",
+      "emoji": "🤝"
+    },
+    {
+      "id": "gustos",
+      "es": "Goûts",
+      "emoji": "❤️"
+    },
+    {
+      "id": "rutina",
+      "es": "Au quotidien",
+      "emoji": "☀️"
+    },
+    {
+      "id": "estudiar",
+      "es": "Apprendre la langue",
+      "emoji": "📚"
+    },
+    {
+      "id": "planes",
+      "es": "Projets",
+      "emoji": "📅"
+    },
+    {
+      "id": "sobre_mi",
+      "es": "Parler de soi",
+      "emoji": "🙋"
+    },
+    {
+      "id": "cafe",
+      "es": "Au café",
+      "emoji": "☕"
+    },
+    {
+      "id": "restaurante",
+      "es": "Au restaurant",
+      "emoji": "🍽️"
+    },
+    {
+      "id": "compras",
+      "es": "Achats et paiement",
+      "emoji": "🛒"
+    },
+    {
+      "id": "direcciones",
+      "es": "Demander son chemin",
+      "emoji": "🧭"
+    },
+    {
+      "id": "hotel",
+      "es": "À l'hôtel",
+      "emoji": "🏨"
+    },
+    {
+      "id": "aeropuerto",
+      "es": "Voyage et aéroport",
+      "emoji": "✈️"
+    },
+    {
+      "id": "transporte",
+      "es": "Taxi et transports",
+      "emoji": "🚕"
+    },
+    {
+      "id": "salud",
+      "es": "Pharmacie et santé",
+      "emoji": "💊"
+    },
+    {
+      "id": "a1",
+      "es": "Défis A1",
+      "emoji": "🌱"
+    },
+    {
+      "id": "a2",
+      "es": "Défis A2",
+      "emoji": "🌱"
+    },
+    {
+      "id": "b1",
+      "es": "Défis B1",
+      "emoji": "🌳"
+    },
+    {
+      "id": "b2",
+      "es": "Défis B2",
+      "emoji": "🌳"
+    },
+    {
+      "id": "c1",
+      "es": "Défis C1",
+      "emoji": "🏆"
+    },
+    {
+      "id": "c2",
+      "es": "Défis C2",
+      "emoji": "🏆"
+    }
+  ],
+  "phrases": [
+    {
+      "kind": "expresion",
+      "group": "saludos",
+      "native": "Salut",
+      "target": "Hola",
+      "phonetic": "",
+      "en": "Hola",
+      "es": "Salut"
+    },
+    {
+      "kind": "expresion",
+      "group": "saludos",
+      "native": "Bonjour",
+      "target": "Buen día",
+      "phonetic": "",
+      "en": "Buen día",
+      "es": "Bonjour"
+    },
+    {
+      "kind": "expresion",
+      "group": "saludos",
+      "native": "Bonjour (l'après-midi)",
+      "target": "Buenas tardes",
+      "phonetic": "",
+      "en": "Buenas tardes",
+      "es": "Bonjour (l'après-midi)"
+    },
+    {
+      "kind": "expresion",
+      "group": "saludos",
+      "native": "Bonsoir",
+      "target": "Buenas noches",
+      "phonetic": "",
+      "en": "Buenas noches",
+      "es": "Bonsoir"
+    },
+    {
+      "kind": "expresion",
+      "group": "saludos",
+      "native": "Salut, comment ça va ?",
+      "target": "Hola, ¿cómo estás?",
+      "phonetic": "",
+      "en": "Hola, ¿cómo estás?",
+      "es": "Salut, comment ça va ?"
+    },
+    {
+      "kind": "expresion",
+      "group": "saludos",
+      "native": "Ça va ?",
+      "target": "¿Cómo va todo?",
+      "phonetic": "",
+      "en": "¿Cómo va todo?",
+      "es": "Ça va ?"
+    },
+    {
+      "kind": "expresion",
+      "group": "saludos",
+      "native": "Quoi de neuf ?",
+      "target": "¿Qué tal?",
+      "phonetic": "",
+      "en": "¿Qué tal?",
+      "es": "Quoi de neuf ?"
+    },
+    {
+      "kind": "expresion",
+      "group": "saludos",
+      "native": "Ça fait longtemps !",
+      "target": "¡Tanto tiempo!",
+      "phonetic": "",
+      "en": "¡Tanto tiempo!",
+      "es": "Ça fait longtemps !"
+    },
+    {
+      "kind": "expresion",
+      "group": "saludos",
+      "native": "Ravi de te parler",
+      "target": "Me alegra hablar con vos",
+      "phonetic": "",
+      "en": "Me alegra hablar con vos",
+      "es": "Ravi de te parler"
+    },
+    {
+      "kind": "expresion",
+      "group": "saludos",
+      "native": "Enchanté",
+      "target": "Es un gusto conocerte",
+      "phonetic": "",
+      "en": "Es un gusto conocerte",
+      "es": "Enchanté"
+    },
+    {
+      "kind": "expresion",
+      "group": "despedidas",
+      "native": "Salut",
+      "target": "Chau",
+      "phonetic": "",
+      "en": "Chau",
+      "es": "Salut"
+    },
+    {
+      "kind": "expresion",
+      "group": "despedidas",
+      "native": "À plus",
+      "target": "Nos vemos",
+      "phonetic": "",
+      "en": "Nos vemos",
+      "es": "À plus"
+    },
+    {
+      "kind": "expresion",
+      "group": "despedidas",
+      "native": "À demain",
+      "target": "Hasta mañana",
+      "phonetic": "",
+      "en": "Hasta mañana",
+      "es": "À demain"
+    },
+    {
+      "kind": "expresion",
+      "group": "despedidas",
+      "native": "À plus tard",
+      "target": "Hasta luego",
+      "phonetic": "",
+      "en": "Hasta luego",
+      "es": "À plus tard"
+    },
+    {
+      "kind": "expresion",
+      "group": "despedidas",
+      "native": "Bonne journée",
+      "target": "Que tengas un buen día",
+      "phonetic": "",
+      "en": "Que tengas un buen día",
+      "es": "Bonne journée"
+    },
+    {
+      "kind": "expresion",
+      "group": "despedidas",
+      "native": "Repose-toi bien",
+      "target": "Que descanses",
+      "phonetic": "",
+      "en": "Que descanses",
+      "es": "Repose-toi bien"
+    },
+    {
+      "kind": "expresion",
+      "group": "despedidas",
+      "native": "Je dois y aller",
+      "target": "Me tengo que ir",
+      "phonetic": "",
+      "en": "Me tengo que ir",
+      "es": "Je dois y aller"
+    },
+    {
+      "kind": "expresion",
+      "group": "despedidas",
+      "native": "On se parle plus tard",
+      "target": "Hablamos después",
+      "phonetic": "",
+      "en": "Hablamos después",
+      "es": "On se parle plus tard"
+    },
+    {
+      "kind": "expresion",
+      "group": "despedidas",
+      "native": "Prends soin de toi",
+      "target": "Cuidate",
+      "phonetic": "",
+      "en": "Cuidate",
+      "es": "Prends soin de toi"
+    },
+    {
+      "kind": "expresion",
+      "group": "despedidas",
+      "native": "C'était sympa",
+      "target": "Fue un gusto",
+      "phonetic": "",
+      "en": "Fue un gusto",
+      "es": "C'était sympa"
+    },
+    {
+      "kind": "expresion",
+      "group": "cortesia",
+      "native": "S'il te plaît",
+      "target": "Por favor",
+      "phonetic": "",
+      "en": "Por favor",
+      "es": "S'il te plaît"
+    },
+    {
+      "kind": "expresion",
+      "group": "cortesia",
+      "native": "Merci",
+      "target": "Gracias",
+      "phonetic": "",
+      "en": "Gracias",
+      "es": "Merci"
+    },
+    {
+      "kind": "expresion",
+      "group": "cortesia",
+      "native": "Merci beaucoup",
+      "target": "Muchas gracias",
+      "phonetic": "",
+      "en": "Muchas gracias",
+      "es": "Merci beaucoup"
+    },
+    {
+      "kind": "expresion",
+      "group": "cortesia",
+      "native": "De rien",
+      "target": "De nada",
+      "phonetic": "",
+      "en": "De nada",
+      "es": "De rien"
+    },
+    {
+      "kind": "expresion",
+      "group": "cortesia",
+      "native": "Pardon",
+      "target": "Perdón",
+      "phonetic": "",
+      "en": "Perdón",
+      "es": "Pardon"
+    },
+    {
+      "kind": "expresion",
+      "group": "cortesia",
+      "native": "Désolé pour le retard",
+      "target": "Perdón por la demora",
+      "phonetic": "",
+      "en": "Perdón por la demora",
+      "es": "Désolé pour le retard"
+    },
+    {
+      "kind": "expresion",
+      "group": "cortesia",
+      "native": "Pas de problème",
+      "target": "No hay problema",
+      "phonetic": "",
+      "en": "No hay problema",
+      "es": "Pas de problème"
+    },
+    {
+      "kind": "expresion",
+      "group": "cortesia",
+      "native": "Tout va bien",
+      "target": "Está todo bien",
+      "phonetic": "",
+      "en": "Está todo bien",
+      "es": "Tout va bien"
+    },
+    {
+      "kind": "expresion",
+      "group": "cortesia",
+      "native": "Excuse-moi",
+      "target": "Con permiso",
+      "phonetic": "",
+      "en": "Con permiso",
+      "es": "Excuse-moi"
+    },
+    {
+      "kind": "expresion",
+      "group": "cortesia",
+      "native": "C'est très gentil de ta part",
+      "target": "Sos muy amable",
+      "phonetic": "",
+      "en": "Sos muy amable",
+      "es": "C'est très gentil de ta part"
+    },
+    {
+      "kind": "expresion",
+      "group": "no_entendi",
+      "native": "Je n'ai pas compris",
+      "target": "No entendí",
+      "phonetic": "",
+      "en": "No entendí",
+      "es": "Je n'ai pas compris"
+    },
+    {
+      "kind": "expresion",
+      "group": "no_entendi",
+      "native": "Tu peux répéter ?",
+      "target": "¿Podés repetir?",
+      "phonetic": "",
+      "en": "¿Podés repetir?",
+      "es": "Tu peux répéter ?"
+    },
+    {
+      "kind": "expresion",
+      "group": "no_entendi",
+      "native": "Plus lentement, s'il te plaît",
+      "target": "Más despacio, por favor",
+      "phonetic": "",
+      "en": "Más despacio, por favor",
+      "es": "Plus lentement, s'il te plaît"
+    },
+    {
+      "kind": "expresion",
+      "group": "no_entendi",
+      "native": "Comment on dit ça en espagnol ?",
+      "target": "¿Cómo se dice esto en español?",
+      "phonetic": "",
+      "en": "¿Cómo se dice esto en español?",
+      "es": "Comment on dit ça en espagnol ?"
+    },
+    {
+      "kind": "expresion",
+      "group": "no_entendi",
+      "native": "Ça veut dire quoi ?",
+      "target": "¿Qué significa?",
+      "phonetic": "",
+      "en": "¿Qué significa?",
+      "es": "Ça veut dire quoi ?"
+    },
+    {
+      "kind": "expresion",
+      "group": "no_entendi",
+      "native": "Ça s'écrit comment ?",
+      "target": "¿Cómo se escribe?",
+      "phonetic": "",
+      "en": "¿Cómo se escribe?",
+      "es": "Ça s'écrit comment ?"
+    },
+    {
+      "kind": "expresion",
+      "group": "no_entendi",
+      "native": "Désolé, mon espagnol n'est pas très bon",
+      "target": "Perdón, mi español no es muy bueno",
+      "phonetic": "",
+      "en": "Perdón, mi español no es muy bueno",
+      "es": "Désolé, mon espagnol n'est pas très bon"
+    },
+    {
+      "kind": "expresion",
+      "group": "no_entendi",
+      "native": "J'apprends",
+      "target": "Estoy aprendiendo",
+      "phonetic": "",
+      "en": "Estoy aprendiendo",
+      "es": "J'apprends"
+    },
+    {
+      "kind": "expresion",
+      "group": "no_entendi",
+      "native": "Je l'ai bien dit ?",
+      "target": "¿Lo dije bien?",
+      "phonetic": "",
+      "en": "¿Lo dije bien?",
+      "es": "Je l'ai bien dit ?"
+    },
+    {
+      "kind": "expresion",
+      "group": "no_entendi",
+      "native": "Tu peux l'écrire ?",
+      "target": "¿Podés escribirlo?",
+      "phonetic": "",
+      "en": "¿Podés escribirlo?",
+      "es": "Tu peux l'écrire ?"
+    },
+    {
+      "kind": "expresion",
+      "group": "no_entendi",
+      "native": "Une seconde",
+      "target": "Esperame un segundo",
+      "phonetic": "",
+      "en": "Esperame un segundo",
+      "es": "Une seconde"
+    },
+    {
+      "kind": "expresion",
+      "group": "no_entendi",
+      "native": "Maintenant je comprends",
+      "target": "Ahora entiendo",
+      "phonetic": "",
+      "en": "Ahora entiendo",
+      "es": "Maintenant je comprends"
+    },
+    {
+      "kind": "expresion",
+      "group": "acuerdo",
+      "native": "Oui",
+      "target": "Sí",
+      "phonetic": "",
+      "en": "Sí",
+      "es": "Oui"
+    },
+    {
+      "kind": "expresion",
+      "group": "acuerdo",
+      "native": "Non",
+      "target": "No",
+      "phonetic": "",
+      "en": "No",
+      "es": "Non"
+    },
+    {
+      "kind": "expresion",
+      "group": "acuerdo",
+      "native": "Bien sûr",
+      "target": "Claro",
+      "phonetic": "",
+      "en": "Claro",
+      "es": "Bien sûr"
+    },
+    {
+      "kind": "expresion",
+      "group": "acuerdo",
+      "native": "Je suis d'accord",
+      "target": "Estoy de acuerdo",
+      "phonetic": "",
+      "en": "Estoy de acuerdo",
+      "es": "Je suis d'accord"
+    },
+    {
+      "kind": "expresion",
+      "group": "acuerdo",
+      "native": "Je ne suis pas d'accord",
+      "target": "No estoy de acuerdo",
+      "phonetic": "",
+      "en": "No estoy de acuerdo",
+      "es": "Je ne suis pas d'accord"
+    },
+    {
+      "kind": "expresion",
+      "group": "acuerdo",
+      "native": "Peut-être",
+      "target": "Puede ser",
+      "phonetic": "",
+      "en": "Puede ser",
+      "es": "Peut-être"
+    },
+    {
+      "kind": "expresion",
+      "group": "acuerdo",
+      "native": "Ça dépend",
+      "target": "Depende",
+      "phonetic": "",
+      "en": "Depende",
+      "es": "Ça dépend"
+    },
+    {
+      "kind": "expresion",
+      "group": "acuerdo",
+      "native": "Je ne sais pas",
+      "target": "No sé",
+      "phonetic": "",
+      "en": "No sé",
+      "es": "Je ne sais pas"
+    },
+    {
+      "kind": "expresion",
+      "group": "acuerdo",
+      "native": "Tu as raison",
+      "target": "Tenés razón",
+      "phonetic": "",
+      "en": "Tenés razón",
+      "es": "Tu as raison"
+    },
+    {
+      "kind": "expresion",
+      "group": "acuerdo",
+      "native": "Je pense pareil",
+      "target": "Yo pienso lo mismo",
+      "phonetic": "",
+      "en": "Yo pienso lo mismo",
+      "es": "Je pense pareil"
+    },
+    {
+      "kind": "expresion",
+      "group": "acuerdo",
+      "native": "Je préfère pas",
+      "target": "Prefiero que no",
+      "phonetic": "",
+      "en": "Prefiero que no",
+      "es": "Je préfère pas"
+    },
+    {
+      "kind": "expresion",
+      "group": "reacciones",
+      "native": "C'est génial !",
+      "target": "¡Qué bueno!",
+      "phonetic": "",
+      "en": "¡Qué bueno!",
+      "es": "C'est génial !"
+    },
+    {
+      "kind": "expresion",
+      "group": "reacciones",
+      "native": "C'est dommage",
+      "target": "¡Qué lástima!",
+      "phonetic": "",
+      "en": "¡Qué lástima!",
+      "es": "C'est dommage"
+    },
+    {
+      "kind": "expresion",
+      "group": "reacciones",
+      "native": "Je n'y crois pas",
+      "target": "No puedo creerlo",
+      "phonetic": "",
+      "en": "No puedo creerlo",
+      "es": "Je n'y crois pas"
+    },
+    {
+      "kind": "expresion",
+      "group": "reacciones",
+      "native": "Ça me plaît",
+      "target": "Me gusta",
+      "phonetic": "",
+      "en": "Me gusta",
+      "es": "Ça me plaît"
+    },
+    {
+      "kind": "expresion",
+      "group": "reacciones",
+      "native": "Ça ne me plaît pas",
+      "target": "No me gusta",
+      "phonetic": "",
+      "en": "No me gusta",
+      "es": "Ça ne me plaît pas"
+    },
+    {
+      "kind": "expresion",
+      "group": "reacciones",
+      "native": "C'est bizarre",
+      "target": "¡Qué raro!",
+      "phonetic": "",
+      "en": "¡Qué raro!",
+      "es": "C'est bizarre"
+    },
+    {
+      "kind": "expresion",
+      "group": "reacciones",
+      "native": "C'est drôle",
+      "target": "¡Qué divertido!",
+      "phonetic": "",
+      "en": "¡Qué divertido!",
+      "es": "C'est drôle"
+    },
+    {
+      "kind": "expresion",
+      "group": "reacciones",
+      "native": "Je suis fatigué",
+      "target": "Estoy cansado",
+      "phonetic": "",
+      "en": "Estoy cansado",
+      "es": "Je suis fatigué"
+    },
+    {
+      "kind": "expresion",
+      "group": "reacciones",
+      "native": "Je suis content",
+      "target": "Estoy contento",
+      "phonetic": "",
+      "en": "Estoy contento",
+      "es": "Je suis content"
+    },
+    {
+      "kind": "expresion",
+      "group": "reacciones",
+      "native": "Trop bien",
+      "target": "Buenísimo",
+      "phonetic": "",
+      "en": "Buenísimo",
+      "es": "Trop bien"
+    },
+    {
+      "kind": "expresion",
+      "group": "cafe",
+      "native": "Un café, s'il vous plaît",
+      "target": "Un café, por favor",
+      "phonetic": "",
+      "en": "Un café, por favor",
+      "es": "Un café, s'il vous plaît"
+    },
+    {
+      "kind": "expresion",
+      "group": "cafe",
+      "native": "Un grand café au lait",
+      "target": "Un café con leche grande",
+      "phonetic": "",
+      "en": "Un café con leche grande",
+      "es": "Un grand café au lait"
+    },
+    {
+      "kind": "expresion",
+      "group": "cafe",
+      "native": "À emporter",
+      "target": "Para llevar",
+      "phonetic": "",
+      "en": "Para llevar",
+      "es": "À emporter"
+    },
+    {
+      "kind": "expresion",
+      "group": "cafe",
+      "native": "Sur place",
+      "target": "Para tomar acá",
+      "phonetic": "",
+      "en": "Para tomar acá",
+      "es": "Sur place"
+    },
+    {
+      "kind": "expresion",
+      "group": "cafe",
+      "native": "Sans sucre, merci",
+      "target": "Sin azúcar, gracias",
+      "phonetic": "",
+      "en": "Sin azúcar, gracias",
+      "es": "Sans sucre, merci"
+    },
+    {
+      "kind": "expresion",
+      "group": "cafe",
+      "native": "L'addition, s'il vous plaît",
+      "target": "La cuenta, por favor",
+      "phonetic": "",
+      "en": "La cuenta, por favor",
+      "es": "L'addition, s'il vous plaît"
+    },
+    {
+      "kind": "expresion",
+      "group": "cafe",
+      "native": "Gardez la monnaie",
+      "target": "Quedate con el vuelto",
+      "phonetic": "",
+      "en": "Quedate con el vuelto",
+      "es": "Gardez la monnaie"
+    },
+    {
+      "kind": "expresion",
+      "group": "restaurante",
+      "native": "Une table pour deux, s'il vous plaît",
+      "target": "Una mesa para dos, por favor",
+      "phonetic": "",
+      "en": "Una mesa para dos, por favor",
+      "es": "Une table pour deux, s'il vous plaît"
+    },
+    {
+      "kind": "expresion",
+      "group": "restaurante",
+      "native": "La carte, s'il vous plaît",
+      "target": "La carta, por favor",
+      "phonetic": "",
+      "en": "La carta, por favor",
+      "es": "La carte, s'il vous plaît"
+    },
+    {
+      "kind": "expresion",
+      "group": "restaurante",
+      "native": "Je voudrais commander",
+      "target": "Quiero pedir",
+      "phonetic": "",
+      "en": "Quiero pedir",
+      "es": "Je voudrais commander"
+    },
+    {
+      "kind": "expresion",
+      "group": "restaurante",
+      "native": "Pour moi, la pizza",
+      "target": "Para mí, la pizza",
+      "phonetic": "",
+      "en": "Para mí, la pizza",
+      "es": "Pour moi, la pizza"
+    },
+    {
+      "kind": "expresion",
+      "group": "restaurante",
+      "native": "Je suis allergique à l'arachide",
+      "target": "Soy alérgico al maní",
+      "phonetic": "",
+      "en": "Soy alérgico al maní",
+      "es": "Je suis allergique à l'arachide"
+    },
+    {
+      "kind": "expresion",
+      "group": "restaurante",
+      "native": "Tout était délicieux",
+      "target": "Estaba todo muy rico",
+      "phonetic": "",
+      "en": "Estaba todo muy rico",
+      "es": "Tout était délicieux"
+    },
+    {
+      "kind": "expresion",
+      "group": "restaurante",
+      "native": "L'addition, s'il vous plaît",
+      "target": "La cuenta, por favor",
+      "phonetic": "",
+      "en": "La cuenta, por favor",
+      "es": "L'addition, s'il vous plaît"
+    },
+    {
+      "kind": "expresion",
+      "group": "compras",
+      "native": "Je regarde seulement, merci",
+      "target": "Solo estoy mirando, gracias",
+      "phonetic": "",
+      "en": "Solo estoy mirando, gracias",
+      "es": "Je regarde seulement, merci"
+    },
+    {
+      "kind": "expresion",
+      "group": "compras",
+      "native": "Je prends celui-ci",
+      "target": "Me llevo este",
+      "phonetic": "",
+      "en": "Me llevo este",
+      "es": "Je prends celui-ci"
+    },
+    {
+      "kind": "expresion",
+      "group": "compras",
+      "native": "Je paie par carte",
+      "target": "Pago con tarjeta",
+      "phonetic": "",
+      "en": "Pago con tarjeta",
+      "es": "Je paie par carte"
+    },
+    {
+      "kind": "expresion",
+      "group": "compras",
+      "native": "Je paie en espèces",
+      "target": "Pago en efectivo",
+      "phonetic": "",
+      "en": "Pago en efectivo",
+      "es": "Je paie en espèces"
+    },
+    {
+      "kind": "expresion",
+      "group": "compras",
+      "native": "C'est pour offrir",
+      "target": "Es para regalo",
+      "phonetic": "",
+      "en": "Es para regalo",
+      "es": "C'est pour offrir"
+    },
+    {
+      "kind": "expresion",
+      "group": "compras",
+      "native": "C'est trop grand pour moi",
+      "target": "Me queda grande",
+      "phonetic": "",
+      "en": "Me queda grande",
+      "es": "C'est trop grand pour moi"
+    },
+    {
+      "kind": "expresion",
+      "group": "direcciones",
+      "native": "Je suis perdu",
+      "target": "Estoy perdido",
+      "phonetic": "",
+      "en": "Estoy perdido",
+      "es": "Je suis perdu"
+    },
+    {
+      "kind": "expresion",
+      "group": "direcciones",
+      "native": "Je cherche cette adresse",
+      "target": "Estoy buscando esta dirección",
+      "phonetic": "",
+      "en": "Estoy buscando esta dirección",
+      "es": "Je cherche cette adresse"
+    },
+    {
+      "kind": "expresion",
+      "group": "direcciones",
+      "native": "Excusez-moi, une petite question",
+      "target": "Perdón, una consulta",
+      "phonetic": "",
+      "en": "Perdón, una consulta",
+      "es": "Excusez-moi, une petite question"
+    },
+    {
+      "kind": "expresion",
+      "group": "direcciones",
+      "native": "Merci pour votre aide",
+      "target": "Gracias por la ayuda",
+      "phonetic": "",
+      "en": "Gracias por la ayuda",
+      "es": "Merci pour votre aide"
+    },
+    {
+      "kind": "expresion",
+      "group": "hotel",
+      "native": "J'ai une réservation",
+      "target": "Tengo una reserva",
+      "phonetic": "",
+      "en": "Tengo una reserva",
+      "es": "J'ai une réservation"
+    },
+    {
+      "kind": "expresion",
+      "group": "hotel",
+      "native": "Je voudrais m'enregistrer",
+      "target": "Quiero hacer el check-in",
+      "phonetic": "",
+      "en": "Quiero hacer el check-in",
+      "es": "Je voudrais m'enregistrer"
+    },
+    {
+      "kind": "expresion",
+      "group": "hotel",
+      "native": "Je voudrais libérer la chambre",
+      "target": "Quiero dejar la habitación",
+      "phonetic": "",
+      "en": "Quiero dejar la habitación",
+      "es": "Je voudrais libérer la chambre"
+    },
+    {
+      "kind": "expresion",
+      "group": "hotel",
+      "native": "La climatisation ne marche pas",
+      "target": "El aire no funciona",
+      "phonetic": "",
+      "en": "El aire no funciona",
+      "es": "La climatisation ne marche pas"
+    },
+    {
+      "kind": "expresion",
+      "group": "hotel",
+      "native": "J'ai besoin de plus de serviettes",
+      "target": "Necesito más toallas",
+      "phonetic": "",
+      "en": "Necesito más toallas",
+      "es": "J'ai besoin de plus de serviettes"
+    },
+    {
+      "kind": "expresion",
+      "group": "aeropuerto",
+      "native": "Voici mon passeport",
+      "target": "Acá está mi pasaporte",
+      "phonetic": "",
+      "en": "Acá está mi pasaporte",
+      "es": "Voici mon passeport"
+    },
+    {
+      "kind": "expresion",
+      "group": "aeropuerto",
+      "native": "Je n'ai qu'un bagage à main",
+      "target": "Solo llevo equipaje de mano",
+      "phonetic": "",
+      "en": "Solo llevo equipaje de mano",
+      "es": "Je n'ai qu'un bagage à main"
+    },
+    {
+      "kind": "expresion",
+      "group": "aeropuerto",
+      "native": "Je suis en vacances",
+      "target": "Vengo de vacaciones",
+      "phonetic": "",
+      "en": "Vengo de vacaciones",
+      "es": "Je suis en vacances"
+    },
+    {
+      "kind": "expresion",
+      "group": "aeropuerto",
+      "native": "J'ai raté mon vol",
+      "target": "Perdí mi vuelo",
+      "phonetic": "",
+      "en": "Perdí mi vuelo",
+      "es": "J'ai raté mon vol"
+    },
+    {
+      "kind": "expresion",
+      "group": "transporte",
+      "native": "Au centre-ville, s'il vous plaît",
+      "target": "Al centro, por favor",
+      "phonetic": "",
+      "en": "Al centro, por favor",
+      "es": "Au centre-ville, s'il vous plaît"
+    },
+    {
+      "kind": "expresion",
+      "group": "transporte",
+      "native": "À cette adresse, s'il vous plaît",
+      "target": "A esta dirección, por favor",
+      "phonetic": "",
+      "en": "A esta dirección, por favor",
+      "es": "À cette adresse, s'il vous plaît"
+    },
+    {
+      "kind": "expresion",
+      "group": "transporte",
+      "native": "Arrêtez-vous ici, s'il vous plaît",
+      "target": "Pare acá, por favor",
+      "phonetic": "",
+      "en": "Pare acá, por favor",
+      "es": "Arrêtez-vous ici, s'il vous plaît"
+    },
+    {
+      "kind": "expresion",
+      "group": "transporte",
+      "native": "Je suis un peu pressé",
+      "target": "Estoy un poco apurado",
+      "phonetic": "",
+      "en": "Estoy un poco apurado",
+      "es": "Je suis un peu pressé"
+    },
+    {
+      "kind": "expresion",
+      "group": "salud",
+      "native": "J'ai mal à la tête",
+      "target": "Me duele la cabeza",
+      "phonetic": "",
+      "en": "Me duele la cabeza",
+      "es": "J'ai mal à la tête"
+    },
+    {
+      "kind": "expresion",
+      "group": "salud",
+      "native": "Je ne me sens pas bien",
+      "target": "No me siento bien",
+      "phonetic": "",
+      "en": "No me siento bien",
+      "es": "Je ne me sens pas bien"
+    },
+    {
+      "kind": "expresion",
+      "group": "salud",
+      "native": "J'ai besoin de quelque chose contre la douleur",
+      "target": "Necesito algo para el dolor",
+      "phonetic": "",
+      "en": "Necesito algo para el dolor",
+      "es": "J'ai besoin de quelque chose contre la douleur"
+    },
+    {
+      "kind": "expresion",
+      "group": "salud",
+      "native": "Je suis allergique à la pénicilline",
+      "target": "Soy alérgico a la penicilina",
+      "phonetic": "",
+      "en": "Soy alérgico a la penicilina",
+      "es": "Je suis allergique à la pénicilline"
+    },
+    {
+      "kind": "pregunta",
+      "group": "conocerse",
+      "native": "Tu viens d'où ?",
+      "target": "¿De dónde sos?",
+      "phonetic": "",
+      "en": "¿De dónde sos?",
+      "es": "Tu viens d'où ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "conocerse",
+      "native": "Tu habites dans quelle ville ?",
+      "target": "¿En qué ciudad vivís?",
+      "phonetic": "",
+      "en": "¿En qué ciudad vivís?",
+      "es": "Tu habites dans quelle ville ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "conocerse",
+      "native": "Tu as quel âge ?",
+      "target": "¿Cuántos años tenés?",
+      "phonetic": "",
+      "en": "¿Cuántos años tenés?",
+      "es": "Tu as quel âge ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "conocerse",
+      "native": "Tu fais quoi dans la vie ?",
+      "target": "¿A qué te dedicás?",
+      "phonetic": "",
+      "en": "¿A qué te dedicás?",
+      "es": "Tu fais quoi dans la vie ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "conocerse",
+      "native": "Comment est ta famille ?",
+      "target": "¿Cómo es tu familia?",
+      "phonetic": "",
+      "en": "¿Cómo es tu familia?",
+      "es": "Comment est ta famille ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "conocerse",
+      "native": "Tu as des frères et sœurs ?",
+      "target": "¿Tenés hermanos?",
+      "phonetic": "",
+      "en": "¿Tenés hermanos?",
+      "es": "Tu as des frères et sœurs ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "conocerse",
+      "native": "Tu t'appelles comment ?",
+      "target": "¿Cómo te llamás?",
+      "phonetic": "",
+      "en": "¿Cómo te llamás?",
+      "es": "Tu t'appelles comment ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "conocerse",
+      "native": "Raconte-moi quelque chose sur toi",
+      "target": "Contame algo de vos",
+      "phonetic": "",
+      "en": "Contame algo de vos",
+      "es": "Raconte-moi quelque chose sur toi"
+    },
+    {
+      "kind": "pregunta",
+      "group": "gustos",
+      "native": "Tu aimes quelle musique ?",
+      "target": "¿Qué música te gusta?",
+      "phonetic": "",
+      "en": "¿Qué música te gusta?",
+      "es": "Tu aimes quelle musique ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "gustos",
+      "native": "Quel est ton film préféré ?",
+      "target": "¿Cuál es tu película favorita?",
+      "phonetic": "",
+      "en": "¿Cuál es tu película favorita?",
+      "es": "Quel est ton film préféré ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "gustos",
+      "native": "Qu'est-ce que tu aimes le plus manger ?",
+      "target": "¿Qué comida te gusta más?",
+      "phonetic": "",
+      "en": "¿Qué comida te gusta más?",
+      "es": "Qu'est-ce que tu aimes le plus manger ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "gustos",
+      "native": "Tu aimes lire ?",
+      "target": "¿Te gusta leer?",
+      "phonetic": "",
+      "en": "¿Te gusta leer?",
+      "es": "Tu aimes lire ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "gustos",
+      "native": "Tu fais quoi pendant ton temps libre ?",
+      "target": "¿Qué hacés en tu tiempo libre?",
+      "phonetic": "",
+      "en": "¿Qué hacés en tu tiempo libre?",
+      "es": "Tu fais quoi pendant ton temps libre ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "gustos",
+      "native": "Tu préfères la mer ou la montagne ?",
+      "target": "¿Preferís el mar o la montaña?",
+      "phonetic": "",
+      "en": "¿Preferís el mar o la montaña?",
+      "es": "Tu préfères la mer ou la montagne ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "gustos",
+      "native": "Tu aimes quel sport ?",
+      "target": "¿Qué deporte te gusta?",
+      "phonetic": "",
+      "en": "¿Qué deporte te gusta?",
+      "es": "Tu aimes quel sport ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "rutina",
+      "native": "Ta journée s'est bien passée ?",
+      "target": "¿Cómo estuvo tu día?",
+      "phonetic": "",
+      "en": "¿Cómo estuvo tu día?",
+      "es": "Ta journée s'est bien passée ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "rutina",
+      "native": "Tu as fait quoi aujourd'hui ?",
+      "target": "¿Qué hiciste hoy?",
+      "phonetic": "",
+      "en": "¿Qué hiciste hoy?",
+      "es": "Tu as fait quoi aujourd'hui ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "rutina",
+      "native": "Tu te lèves à quelle heure ?",
+      "target": "¿A qué hora te levantás?",
+      "phonetic": "",
+      "en": "¿A qué hora te levantás?",
+      "es": "Tu te lèves à quelle heure ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "rutina",
+      "native": "Comment se passe une journée normale pour toi ?",
+      "target": "¿Cómo es un día normal para vos?",
+      "phonetic": "",
+      "en": "¿Cómo es un día normal para vos?",
+      "es": "Comment se passe une journée normale pour toi ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "rutina",
+      "native": "Tu es occupé cette semaine ?",
+      "target": "¿Estás ocupado esta semana?",
+      "phonetic": "",
+      "en": "¿Estás ocupado esta semana?",
+      "es": "Tu es occupé cette semaine ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "rutina",
+      "native": "Il fait quel temps chez toi ?",
+      "target": "¿Cómo está el clima allá?",
+      "phonetic": "",
+      "en": "¿Cómo está el clima allá?",
+      "es": "Il fait quel temps chez toi ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "estudiar",
+      "native": "Tu étudies l'espagnol depuis combien de temps ?",
+      "target": "¿Hace cuánto estudiás español?",
+      "phonetic": "",
+      "en": "¿Hace cuánto estudiás español?",
+      "es": "Tu étudies l'espagnol depuis combien de temps ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "estudiar",
+      "native": "Pourquoi tu étudies l'espagnol ?",
+      "target": "¿Por qué estudiás español?",
+      "phonetic": "",
+      "en": "¿Por qué estudiás español?",
+      "es": "Pourquoi tu étudies l'espagnol ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "estudiar",
+      "native": "Qu'est-ce qui est le plus difficile pour toi ?",
+      "target": "¿Qué es lo más difícil para vos?",
+      "phonetic": "",
+      "en": "¿Qué es lo más difícil para vos?",
+      "es": "Qu'est-ce qui est le plus difficile pour toi ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "estudiar",
+      "native": "Tu pratiques comment ?",
+      "target": "¿Cómo practicás?",
+      "phonetic": "",
+      "en": "¿Cómo practicás?",
+      "es": "Tu pratiques comment ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "estudiar",
+      "native": "Comment on dit ça en espagnol ?",
+      "target": "¿Cómo se dice esto en español?",
+      "phonetic": "",
+      "en": "¿Cómo se dice esto en español?",
+      "es": "Comment on dit ça en espagnol ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "estudiar",
+      "native": "Tu peux me corriger si je me trompe ?",
+      "target": "¿Me corregís si me equivoco?",
+      "phonetic": "",
+      "en": "¿Me corregís si me equivoco?",
+      "es": "Tu peux me corriger si je me trompe ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "estudiar",
+      "native": "J'ai bien dit ça ?",
+      "target": "¿Estuvo bien dicho?",
+      "phonetic": "",
+      "en": "¿Estuvo bien dicho?",
+      "es": "J'ai bien dit ça ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "planes",
+      "native": "Tu fais quoi ce week-end ?",
+      "target": "¿Qué vas a hacer el fin de semana?",
+      "phonetic": "",
+      "en": "¿Qué vas a hacer el fin de semana?",
+      "es": "Tu fais quoi ce week-end ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "planes",
+      "native": "Tu as des projets pour aujourd'hui ?",
+      "target": "¿Tenés planes para hoy?",
+      "phonetic": "",
+      "en": "¿Tenés planes para hoy?",
+      "es": "Tu as des projets pour aujourd'hui ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "planes",
+      "native": "Tu aimerais voyager ?",
+      "target": "¿Te gustaría viajar?",
+      "phonetic": "",
+      "en": "¿Te gustaría viajar?",
+      "es": "Tu aimerais voyager ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "planes",
+      "native": "Où tu aimerais aller ?",
+      "target": "¿A dónde te gustaría ir?",
+      "phonetic": "",
+      "en": "¿A dónde te gustaría ir?",
+      "es": "Où tu aimerais aller ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "planes",
+      "native": "On se parle demain ?",
+      "target": "¿Hablamos mañana?",
+      "phonetic": "",
+      "en": "¿Hablamos mañana?",
+      "es": "On se parle demain ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "planes",
+      "native": "Quand est-ce que ça t'arrange ?",
+      "target": "¿Cuándo te queda cómodo?",
+      "phonetic": "",
+      "en": "¿Cuándo te queda cómodo?",
+      "es": "Quand est-ce que ça t'arrange ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "cafe",
+      "native": "C'est combien ?",
+      "target": "¿Cuánto cuesta?",
+      "phonetic": "",
+      "en": "¿Cuánto cuesta?",
+      "es": "C'est combien ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "cafe",
+      "native": "Vous avez le wifi ?",
+      "target": "¿Tienen wifi?",
+      "phonetic": "",
+      "en": "¿Tienen wifi?",
+      "es": "Vous avez le wifi ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "cafe",
+      "native": "Je peux payer par carte ?",
+      "target": "¿Puedo pagar con tarjeta?",
+      "phonetic": "",
+      "en": "¿Puedo pagar con tarjeta?",
+      "es": "Je peux payer par carte ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "cafe",
+      "native": "Où sont les toilettes ?",
+      "target": "¿Dónde está el baño?",
+      "phonetic": "",
+      "en": "¿Dónde está el baño?",
+      "es": "Où sont les toilettes ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "restaurante",
+      "native": "Qu'est-ce que vous me conseillez ?",
+      "target": "¿Qué me recomendás?",
+      "phonetic": "",
+      "en": "¿Qué me recomendás?",
+      "es": "Qu'est-ce que vous me conseillez ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "restaurante",
+      "native": "Vous avez des plats sans gluten ?",
+      "target": "¿Tienen opciones sin gluten?",
+      "phonetic": "",
+      "en": "¿Tienen opciones sin gluten?",
+      "es": "Vous avez des plats sans gluten ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "restaurante",
+      "native": "Le pourboire est compris ?",
+      "target": "¿Está incluida la propina?",
+      "phonetic": "",
+      "en": "¿Está incluida la propina?",
+      "es": "Le pourboire est compris ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "restaurante",
+      "native": "Je peux avoir la carte ?",
+      "target": "¿Me pasás la carta?",
+      "phonetic": "",
+      "en": "¿Me pasás la carta?",
+      "es": "Je peux avoir la carte ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "compras",
+      "native": "C'est combien ?",
+      "target": "¿Cuánto cuesta?",
+      "phonetic": "",
+      "en": "¿Cuánto cuesta?",
+      "es": "C'est combien ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "compras",
+      "native": "Vous avez une autre taille ?",
+      "target": "¿Tienen otro talle?",
+      "phonetic": "",
+      "en": "¿Tienen otro talle?",
+      "es": "Vous avez une autre taille ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "compras",
+      "native": "Je peux avoir ma monnaie ?",
+      "target": "¿Me das el vuelto?",
+      "phonetic": "",
+      "en": "¿Me das el vuelto?",
+      "es": "Je peux avoir ma monnaie ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "compras",
+      "native": "Il y a une réduction ?",
+      "target": "¿Hay algún descuento?",
+      "phonetic": "",
+      "en": "¿Hay algún descuento?",
+      "es": "Il y a une réduction ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "compras",
+      "native": "Je peux essayer ?",
+      "target": "¿Puedo probármelo?",
+      "phonetic": "",
+      "en": "¿Puedo probármelo?",
+      "es": "Je peux essayer ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "direcciones",
+      "native": "Comment on va à la gare ?",
+      "target": "¿Cómo llego a la estación?",
+      "phonetic": "",
+      "en": "¿Cómo llego a la estación?",
+      "es": "Comment on va à la gare ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "direcciones",
+      "native": "C'est loin d'ici ?",
+      "target": "¿Está lejos de acá?",
+      "phonetic": "",
+      "en": "¿Está lejos de acá?",
+      "es": "C'est loin d'ici ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "direcciones",
+      "native": "C'est par ici ?",
+      "target": "¿Es por acá?",
+      "phonetic": "",
+      "en": "¿Es por acá?",
+      "es": "C'est par ici ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "direcciones",
+      "native": "Vous pouvez me montrer sur le plan ?",
+      "target": "¿Me lo mostrás en el mapa?",
+      "phonetic": "",
+      "en": "¿Me lo mostrás en el mapa?",
+      "es": "Vous pouvez me montrer sur le plan ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "hotel",
+      "native": "Il faut libérer la chambre à quelle heure ?",
+      "target": "¿A qué hora es el check-out?",
+      "phonetic": "",
+      "en": "¿A qué hora es el check-out?",
+      "es": "Il faut libérer la chambre à quelle heure ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "hotel",
+      "native": "Le petit-déjeuner est compris ?",
+      "target": "¿Está incluido el desayuno?",
+      "phonetic": "",
+      "en": "¿Está incluido el desayuno?",
+      "es": "Le petit-déjeuner est compris ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "hotel",
+      "native": "Il y a le wifi dans la chambre ?",
+      "target": "¿Hay wifi en la habitación?",
+      "phonetic": "",
+      "en": "¿Hay wifi en la habitación?",
+      "es": "Il y a le wifi dans la chambre ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "hotel",
+      "native": "Vous pouvez garder mes bagages ?",
+      "target": "¿Me guardan las valijas?",
+      "phonetic": "",
+      "en": "¿Me guardan las valijas?",
+      "es": "Vous pouvez garder mes bagages ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "aeropuerto",
+      "native": "Où est la porte d'embarquement ?",
+      "target": "¿Dónde es el embarque?",
+      "phonetic": "",
+      "en": "¿Dónde es el embarque?",
+      "es": "Où est la porte d'embarquement ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "aeropuerto",
+      "native": "On embarque à quelle heure ?",
+      "target": "¿A qué hora embarcamos?",
+      "phonetic": "",
+      "en": "¿A qué hora embarcamos?",
+      "es": "On embarque à quelle heure ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "aeropuerto",
+      "native": "Où est-ce que je récupère mes bagages ?",
+      "target": "¿Dónde retiro el equipaje?",
+      "phonetic": "",
+      "en": "¿Dónde retiro el equipaje?",
+      "es": "Où est-ce que je récupère mes bagages ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "aeropuerto",
+      "native": "Le vol est en retard ?",
+      "target": "¿El vuelo está demorado?",
+      "phonetic": "",
+      "en": "¿El vuelo está demorado?",
+      "es": "Le vol est en retard ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "transporte",
+      "native": "C'est combien jusqu'au centre ?",
+      "target": "¿Cuánto sale hasta el centro?",
+      "phonetic": "",
+      "en": "¿Cuánto sale hasta el centro?",
+      "es": "C'est combien jusqu'au centre ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "transporte",
+      "native": "Ça prend combien de temps ?",
+      "target": "¿Cuánto tarda?",
+      "phonetic": "",
+      "en": "¿Cuánto tarda?",
+      "es": "Ça prend combien de temps ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "transporte",
+      "native": "Il s'arrête à la gare ?",
+      "target": "¿Para en la estación?",
+      "phonetic": "",
+      "en": "¿Para en la estación?",
+      "es": "Il s'arrête à la gare ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "transporte",
+      "native": "Où est-ce que je descends ?",
+      "target": "¿Dónde me bajo?",
+      "phonetic": "",
+      "en": "¿Dónde me bajo?",
+      "es": "Où est-ce que je descends ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "salud",
+      "native": "Vous avez quelque chose contre le mal de tête ?",
+      "target": "¿Tenés algo para el dolor de cabeza?",
+      "phonetic": "",
+      "en": "¿Tenés algo para el dolor de cabeza?",
+      "es": "Vous avez quelque chose contre le mal de tête ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "salud",
+      "native": "Il faut une ordonnance ?",
+      "target": "¿Necesito receta?",
+      "phonetic": "",
+      "en": "¿Necesito receta?",
+      "es": "Il faut une ordonnance ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "salud",
+      "native": "Comment je le prends ?",
+      "target": "¿Cómo lo tomo?",
+      "phonetic": "",
+      "en": "¿Cómo lo tomo?",
+      "es": "Comment je le prends ?"
+    },
+    {
+      "kind": "pregunta",
+      "group": "salud",
+      "native": "Où est la pharmacie ?",
+      "target": "¿Dónde hay una farmacia?",
+      "phonetic": "",
+      "en": "¿Dónde hay una farmacia?",
+      "es": "Où est la pharmacie ?"
+    },
+    {
+      "kind": "respuesta",
+      "group": "sobre_mi",
+      "native": "Je viens des États-Unis",
+      "target": "Soy de Estados Unidos",
+      "phonetic": "",
+      "en": "Soy de Estados Unidos",
+      "es": "Je viens des États-Unis"
+    },
+    {
+      "kind": "respuesta",
+      "group": "sobre_mi",
+      "native": "J'habite à Chicago",
+      "target": "Vivo en Chicago",
+      "phonetic": "",
+      "en": "Vivo en Chicago",
+      "es": "J'habite à Chicago"
+    },
+    {
+      "kind": "respuesta",
+      "group": "sobre_mi",
+      "native": "J'ai vingt ans",
+      "target": "Tengo veinte años",
+      "phonetic": "",
+      "en": "Tengo veinte años",
+      "es": "J'ai vingt ans"
+    },
+    {
+      "kind": "respuesta",
+      "group": "sobre_mi",
+      "native": "Je suis étudiant",
+      "target": "Soy estudiante",
+      "phonetic": "",
+      "en": "Soy estudiante",
+      "es": "Je suis étudiant"
+    },
+    {
+      "kind": "respuesta",
+      "group": "sobre_mi",
+      "native": "Je travaille dans un bureau",
+      "target": "Trabajo en una oficina",
+      "phonetic": "",
+      "en": "Trabajo en una oficina",
+      "es": "Je travaille dans un bureau"
+    },
+    {
+      "kind": "respuesta",
+      "group": "sobre_mi",
+      "native": "J'habite avec ma famille",
+      "target": "Vivo con mi familia",
+      "phonetic": "",
+      "en": "Vivo con mi familia",
+      "es": "J'habite avec ma famille"
+    },
+    {
+      "kind": "respuesta",
+      "group": "sobre_mi",
+      "native": "J'ai un frère",
+      "target": "Tengo un hermano",
+      "phonetic": "",
+      "en": "Tengo un hermano",
+      "es": "J'ai un frère"
+    },
+    {
+      "kind": "respuesta",
+      "group": "sobre_mi",
+      "native": "Enchanté",
+      "target": "Encantado de conocerte",
+      "phonetic": "",
+      "en": "Encantado de conocerte",
+      "es": "Enchanté"
+    },
+    {
+      "kind": "respuesta",
+      "group": "gustos",
+      "native": "J'adore",
+      "target": "Me encanta",
+      "phonetic": "",
+      "en": "Me encanta",
+      "es": "J'adore"
+    },
+    {
+      "kind": "respuesta",
+      "group": "gustos",
+      "native": "Ça me plaît beaucoup",
+      "target": "Me gusta mucho",
+      "phonetic": "",
+      "en": "Me gusta mucho",
+      "es": "Ça me plaît beaucoup"
+    },
+    {
+      "kind": "respuesta",
+      "group": "gustos",
+      "native": "Ça ne me plaît pas tant que ça",
+      "target": "No me gusta tanto",
+      "phonetic": "",
+      "en": "No me gusta tanto",
+      "es": "Ça ne me plaît pas tant que ça"
+    },
+    {
+      "kind": "respuesta",
+      "group": "gustos",
+      "native": "Je préfère l'autre",
+      "target": "Prefiero el otro",
+      "phonetic": "",
+      "en": "Prefiero el otro",
+      "es": "Je préfère l'autre"
+    },
+    {
+      "kind": "respuesta",
+      "group": "gustos",
+      "native": "Ça dépend du jour",
+      "target": "Depende del día",
+      "phonetic": "",
+      "en": "Depende del día",
+      "es": "Ça dépend du jour"
+    },
+    {
+      "kind": "respuesta",
+      "group": "gustos",
+      "native": "Je n'ai jamais goûté",
+      "target": "Nunca lo probé",
+      "phonetic": "",
+      "en": "Nunca lo probé",
+      "es": "Je n'ai jamais goûté"
+    },
+    {
+      "kind": "respuesta",
+      "group": "gustos",
+      "native": "C'est mon préféré",
+      "target": "Es mi favorito",
+      "phonetic": "",
+      "en": "Es mi favorito",
+      "es": "C'est mon préféré"
+    },
+    {
+      "kind": "respuesta",
+      "group": "rutina",
+      "native": "C'était bien, merci",
+      "target": "Estuvo bien, gracias",
+      "phonetic": "",
+      "en": "Estuvo bien, gracias",
+      "es": "C'était bien, merci"
+    },
+    {
+      "kind": "respuesta",
+      "group": "rutina",
+      "native": "C'était une longue journée",
+      "target": "Fue un día largo",
+      "phonetic": "",
+      "en": "Fue un día largo",
+      "es": "C'était une longue journée"
+    },
+    {
+      "kind": "respuesta",
+      "group": "rutina",
+      "native": "Je suis assez occupé",
+      "target": "Estoy bastante ocupado",
+      "phonetic": "",
+      "en": "Estoy bastante ocupado",
+      "es": "Je suis assez occupé"
+    },
+    {
+      "kind": "respuesta",
+      "group": "rutina",
+      "native": "Je n'ai pas fait grand-chose aujourd'hui",
+      "target": "Hoy no hice mucho",
+      "phonetic": "",
+      "en": "Hoy no hice mucho",
+      "es": "Je n'ai pas fait grand-chose aujourd'hui"
+    },
+    {
+      "kind": "respuesta",
+      "group": "rutina",
+      "native": "Il fait beau ici",
+      "target": "Acá está lindo",
+      "phonetic": "",
+      "en": "Acá está lindo",
+      "es": "Il fait beau ici"
+    },
+    {
+      "kind": "respuesta",
+      "group": "rutina",
+      "native": "Je me lève tôt",
+      "target": "Me levanto temprano",
+      "phonetic": "",
+      "en": "Me levanto temprano",
+      "es": "Je me lève tôt"
+    },
+    {
+      "kind": "respuesta",
+      "group": "estudiar",
+      "native": "J'étudie depuis un an",
+      "target": "Hace un año que estudio",
+      "phonetic": "",
+      "en": "Hace un año que estudio",
+      "es": "J'étudie depuis un an"
+    },
+    {
+      "kind": "respuesta",
+      "group": "estudiar",
+      "native": "Je l'étudie pour le travail",
+      "target": "Lo estudio por trabajo",
+      "phonetic": "",
+      "en": "Lo estudio por trabajo",
+      "es": "Je l'étudie pour le travail"
+    },
+    {
+      "kind": "respuesta",
+      "group": "estudiar",
+      "native": "Le plus difficile, c'est la compréhension orale",
+      "target": "Lo más difícil es escuchar",
+      "phonetic": "",
+      "en": "Lo más difícil es escuchar",
+      "es": "Le plus difficile, c'est la compréhension orale"
+    },
+    {
+      "kind": "respuesta",
+      "group": "estudiar",
+      "native": "Je pratique tous les jours",
+      "target": "Practico todos los días",
+      "phonetic": "",
+      "en": "Practico todos los días",
+      "es": "Je pratique tous les jours"
+    },
+    {
+      "kind": "respuesta",
+      "group": "estudiar",
+      "native": "C'est encore difficile pour moi",
+      "target": "Todavía me cuesta",
+      "phonetic": "",
+      "en": "Todavía me cuesta",
+      "es": "C'est encore difficile pour moi"
+    },
+    {
+      "kind": "respuesta",
+      "group": "estudiar",
+      "native": "Merci de me corriger",
+      "target": "Gracias por corregirme",
+      "phonetic": "",
+      "en": "Gracias por corregirme",
+      "es": "Merci de me corriger"
+    },
+    {
+      "kind": "respuesta",
+      "group": "estudiar",
+      "native": "Je débute",
+      "target": "Recién empiezo",
+      "phonetic": "",
+      "en": "Recién empiezo",
+      "es": "Je débute"
+    },
+    {
+      "kind": "respuesta",
+      "group": "planes",
+      "native": "Je ne sais pas encore",
+      "target": "Todavía no sé",
+      "phonetic": "",
+      "en": "Todavía no sé",
+      "es": "Je ne sais pas encore"
+    },
+    {
+      "kind": "respuesta",
+      "group": "planes",
+      "native": "Avec plaisir",
+      "target": "Me encantaría",
+      "phonetic": "",
+      "en": "Me encantaría",
+      "es": "Avec plaisir"
+    },
+    {
+      "kind": "respuesta",
+      "group": "planes",
+      "native": "Je ne peux pas aujourd'hui",
+      "target": "Hoy no puedo",
+      "phonetic": "",
+      "en": "Hoy no puedo",
+      "es": "Je ne peux pas aujourd'hui"
+    },
+    {
+      "kind": "respuesta",
+      "group": "planes",
+      "native": "Demain, ça m'arrange mieux",
+      "target": "Mañana me queda mejor",
+      "phonetic": "",
+      "en": "Mañana me queda mejor",
+      "es": "Demain, ça m'arrange mieux"
+    },
+    {
+      "kind": "respuesta",
+      "group": "planes",
+      "native": "Bien sûr, parlons",
+      "target": "Dale, hablamos",
+      "phonetic": "",
+      "en": "Dale, hablamos",
+      "es": "Bien sûr, parlons"
+    },
+    {
+      "kind": "respuesta",
+      "group": "planes",
+      "native": "Quand tu veux",
+      "target": "Cuando quieras",
+      "phonetic": "",
+      "en": "Cuando quieras",
+      "es": "Quand tu veux"
+    },
+    {
+      "kind": "desafio",
+      "group": "a1",
+      "native": "Envoie une salutation du #",
+      "target": "Hola, ¿cómo estás?",
+      "phonetic": "",
+      "check": "frase:expresion",
+      "en": "Hola, ¿cómo estás?",
+      "es": "Envoie une salutation du #"
+    },
+    {
+      "kind": "desafio",
+      "group": "a1",
+      "native": "Pose-lui une question du ?",
+      "target": "¿De dónde sos?",
+      "phonetic": "",
+      "check": "frase:pregunta",
+      "en": "¿De dónde sos?",
+      "es": "Pose-lui une question du ?"
+    },
+    {
+      "kind": "desafio",
+      "group": "a1",
+      "native": "Réponds avec quelque chose du !",
+      "target": "Soy de Estados Unidos",
+      "phonetic": "",
+      "check": "frase:respuesta",
+      "en": "Soy de Estados Unidos",
+      "es": "Réponds avec quelque chose du !"
+    },
+    {
+      "kind": "desafio",
+      "group": "a1",
+      "native": "Dis bonjour avec le mot « hola »",
+      "target": "¡Hola! ¿Cómo estás?",
+      "phonetic": "",
+      "check": "contiene:hola|buenas",
+      "en": "¡Hola! ¿Cómo estás?",
+      "es": "Dis bonjour avec le mot « hola »"
+    },
+    {
+      "kind": "desafio",
+      "group": "a1",
+      "native": "Épelle ton prénom, lettre par lettre",
+      "target": "A-N-A",
+      "phonetic": "",
+      "check": "deletreo",
+      "en": "A-N-A",
+      "es": "Épelle ton prénom, lettre par lettre"
+    },
+    {
+      "kind": "desafio",
+      "group": "a1",
+      "native": "Écris un nombre en espagnol",
+      "target": "siete",
+      "phonetic": "",
+      "check": "numero",
+      "en": "siete",
+      "es": "Écris un nombre en espagnol"
+    },
+    {
+      "kind": "desafio",
+      "group": "a1",
+      "native": "Dis d'où tu viens",
+      "target": "Soy de Estados Unidos",
+      "phonetic": "",
+      "check": "contiene:soy|de",
+      "en": "Soy de Estados Unidos",
+      "es": "Dis d'où tu viens"
+    },
+    {
+      "kind": "desafio",
+      "group": "a1",
+      "native": "Dis quelque chose que tu aimes",
+      "target": "Me gusta la música",
+      "phonetic": "",
+      "check": "contiene:gusta|encanta",
+      "en": "Me gusta la música",
+      "es": "Dis quelque chose que tu aimes"
+    },
+    {
+      "kind": "desafio",
+      "group": "a1",
+      "native": "Pose-lui n'importe quelle question",
+      "target": "¿Cómo estás?",
+      "phonetic": "",
+      "check": "contiene:?",
+      "en": "¿Cómo estás?",
+      "es": "Pose-lui n'importe quelle question"
+    },
+    {
+      "kind": "desafio",
+      "group": "a1",
+      "native": "Envoie un audio qui dit « hola »",
+      "target": "¡Hola!",
+      "phonetic": "",
+      "check": "audio",
+      "en": "¡Hola!",
+      "es": "Envoie un audio qui dit « hola »"
+    },
+    {
+      "kind": "desafio",
+      "group": "a1",
+      "native": "Dis une couleur que tu aimes",
+      "target": "Me gusta el azul",
+      "phonetic": "",
+      "check": "contiene:azul|rojo|verde|negro|blanco|amarillo",
+      "en": "Me gusta el azul",
+      "es": "Dis une couleur que tu aimes"
+    },
+    {
+      "kind": "desafio",
+      "group": "a1",
+      "native": "Écris trois mots en espagnol",
+      "target": "gato perro sol",
+      "phonetic": "",
+      "check": "texto:9",
+      "en": "gato perro sol",
+      "es": "Écris trois mots en espagnol"
+    },
+    {
+      "kind": "desafio",
+      "group": "a1",
+      "native": "Dis comment tu te sens aujourd'hui",
+      "target": "Hoy estoy contento",
+      "phonetic": "",
+      "check": "contiene:estoy",
+      "en": "Hoy estoy contento",
+      "es": "Dis comment tu te sens aujourd'hui"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Utilise une expression du # dans un chat",
+      "target": "¡Tanto tiempo!",
+      "phonetic": "",
+      "check": "frase:expresion",
+      "en": "¡Tanto tiempo!",
+      "es": "Utilise une expression du # dans un chat"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Pose une question du ? et attends la réponse",
+      "target": "¿Qué música te gusta?",
+      "phonetic": "",
+      "check": "frase:pregunta",
+      "en": "¿Qué música te gusta?",
+      "es": "Pose une question du ? et attends la réponse"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Réponds avec une du !",
+      "target": "Me gusta mucho",
+      "phonetic": "",
+      "check": "frase:respuesta",
+      "en": "Me gusta mucho",
+      "es": "Réponds avec une du !"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Dis ce que tu as fait hier",
+      "target": "Ayer fui al parque",
+      "phonetic": "",
+      "check": "texto:15",
+      "en": "Ayer fui al parque",
+      "es": "Dis ce que tu as fait hier"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Décris quelqu'un de ta famille",
+      "target": "Mi hermana es alta y divertida",
+      "phonetic": "",
+      "check": "texto:25",
+      "en": "Mi hermana es alta y divertida",
+      "es": "Décris quelqu'un de ta famille"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Dis ce que tu vas faire demain",
+      "target": "Mañana voy a trabajar",
+      "phonetic": "",
+      "check": "contiene:mañana|manana|voy",
+      "en": "Mañana voy a trabajar",
+      "es": "Dis ce que tu vas faire demain"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Dis un aliment que tu n'aimes PAS, et pourquoi",
+      "target": "No me gusta el pescado porque huele fuerte",
+      "phonetic": "",
+      "check": "contiene:porque",
+      "en": "No me gusta el pescado porque huele fuerte",
+      "es": "Dis un aliment que tu n'aimes PAS, et pourquoi"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Demande quelque chose poliment",
+      "target": "¿Me ayudás, por favor?",
+      "phonetic": "",
+      "check": "contiene:por favor|podrías|podrias",
+      "en": "¿Me ayudás, por favor?",
+      "es": "Demande quelque chose poliment"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Envoie un audio sur ta journée",
+      "target": "Mi día estuvo bien",
+      "phonetic": "",
+      "check": "audio",
+      "en": "Mi día estuvo bien",
+      "es": "Envoie un audio sur ta journée"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Décris ta maison",
+      "target": "Mi casa es chica pero cómoda",
+      "phonetic": "",
+      "check": "texto:25",
+      "en": "Mi casa es chica pero cómoda",
+      "es": "Décris ta maison"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Dis le temps qu'il fait aujourd'hui",
+      "target": "Está lloviendo y hace frío",
+      "phonetic": "",
+      "check": "texto:15",
+      "en": "Está lloviendo y hace frío",
+      "es": "Dis le temps qu'il fait aujourd'hui"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Écris quelque chose de gentil à l'autre",
+      "target": "¡Lo estás haciendo muy bien!",
+      "phonetic": "",
+      "check": "texto:12",
+      "en": "¡Lo estás haciendo muy bien!",
+      "es": "Écris quelque chose de gentil à l'autre"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Utilise le mot « pero » dans une phrase",
+      "target": "Estoy cansado pero contento",
+      "phonetic": "",
+      "check": "contiene:pero",
+      "en": "Estoy cansado pero contento",
+      "es": "Utilise le mot « pero » dans une phrase"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Dis ce que tu fais le week-end",
+      "target": "Los fines de semana visito a mis amigos",
+      "phonetic": "",
+      "check": "texto:25",
+      "en": "Los fines de semana visito a mis amigos",
+      "es": "Dis ce que tu fais le week-end"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Écris deux nombres à la suite",
+      "target": "doce y treinta",
+      "phonetic": "",
+      "check": "numero",
+      "en": "doce y treinta",
+      "es": "Écris deux nombres à la suite"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Épelle le nom de ta ville",
+      "target": "C-H-I-C-A-G-O",
+      "phonetic": "",
+      "check": "deletreo",
+      "en": "C-H-I-C-A-G-O",
+      "es": "Épelle le nom de ta ville"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Pose-lui deux questions dans le même message",
+      "target": "¿De dónde sos? ¿A qué te dedicás?",
+      "phonetic": "",
+      "check": "contiene:?",
+      "en": "¿De dónde sos? ¿A qué te dedicás?",
+      "es": "Pose-lui deux questions dans le même message"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Raconte quelque chose qui t'est arrivé cette semaine",
+      "target": "Esta semana perdí las llaves",
+      "phonetic": "",
+      "check": "texto:25",
+      "en": "Esta semana perdí las llaves",
+      "es": "Raconte quelque chose qui t'est arrivé cette semaine"
+    },
+    {
+      "kind": "desafio",
+      "group": "a2",
+      "native": "Dis ton jour préféré et pourquoi",
+      "target": "El viernes, porque termina el trabajo",
+      "phonetic": "",
+      "check": "contiene:porque",
+      "en": "El viernes, porque termina el trabajo",
+      "es": "Dis ton jour préféré et pourquoi"
+    },
+    {
+      "kind": "desafio",
+      "group": "b1",
+      "native": "Parle-lui d'un film que tu as vu",
+      "target": "Vi una película sobre un perro perdido",
+      "phonetic": "",
+      "check": "texto:30",
+      "en": "Vi una película sobre un perro perdido",
+      "es": "Parle-lui d'un film que tu as vu"
+    },
+    {
+      "kind": "desafio",
+      "group": "b1",
+      "native": "Explique pourquoi tu étudies l'espagnol",
+      "target": "Estudio español para conseguir un trabajo mejor",
+      "phonetic": "",
+      "check": "contiene:porque|para",
+      "en": "Estudio español para conseguir un trabajo mejor",
+      "es": "Explique pourquoi tu étudies l'espagnol"
+    },
+    {
+      "kind": "desafio",
+      "group": "b1",
+      "native": "Raconte un problème et comment tu l'as résolu",
+      "target": "Se me rompió el teléfono y lo llevé a arreglar",
+      "phonetic": "",
+      "check": "texto:35",
+      "en": "Se me rompió el teléfono y lo llevé a arreglar",
+      "es": "Raconte un problème et comment tu l'as résolu"
+    },
+    {
+      "kind": "desafio",
+      "group": "b1",
+      "native": "Dis ce que tu ferais avec plus de temps libre",
+      "target": "Si tuviera más tiempo libre, viajaría",
+      "phonetic": "",
+      "check": "contiene:ría|ria",
+      "en": "Si tuviera más tiempo libre, viajaría",
+      "es": "Dis ce que tu ferais avec plus de temps libre"
+    },
+    {
+      "kind": "desafio",
+      "group": "b1",
+      "native": "Compare deux villes",
+      "target": "Chicago es más grande que Boston",
+      "phonetic": "",
+      "check": "contiene:que",
+      "en": "Chicago es más grande que Boston",
+      "es": "Compare deux villes"
+    },
+    {
+      "kind": "desafio",
+      "group": "b1",
+      "native": "Envoie un audio d'au moins dix secondes",
+      "target": "Contale cómo fue tu semana",
+      "phonetic": "",
+      "check": "audio",
+      "en": "Contale cómo fue tu semana",
+      "es": "Envoie un audio d'au moins dix secondes"
+    },
+    {
+      "kind": "desafio",
+      "group": "b1",
+      "native": "Raconte un souvenir d'enfance",
+      "target": "Cuando era chico, jugaba en la calle",
+      "phonetic": "",
+      "check": "contiene:cuando|era",
+      "en": "Cuando era chico, jugaba en la calle",
+      "es": "Raconte un souvenir d'enfance"
+    },
+    {
+      "kind": "desafio",
+      "group": "b1",
+      "native": "Dis quelque chose que tu n'as JAMAIS fait",
+      "target": "Nunca viajé en avión",
+      "phonetic": "",
+      "check": "contiene:nunca",
+      "en": "Nunca viajé en avión",
+      "es": "Dis quelque chose que tu n'as JAMAIS fait"
+    },
+    {
+      "kind": "desafio",
+      "group": "b2",
+      "native": "Donne ton avis sur les réseaux sociaux",
+      "target": "Las redes sociales nos conectan, pero también nos aíslan",
+      "phonetic": "",
+      "check": "texto:40",
+      "en": "Las redes sociales nos conectan, pero también nos aíslan",
+      "es": "Donne ton avis sur les réseaux sociaux"
+    },
+    {
+      "kind": "desafio",
+      "group": "b2",
+      "native": "Explique un avantage et un inconvénient du télétravail",
+      "target": "Trabajar desde casa ahorra tiempo, aunque borra el límite con el descanso",
+      "phonetic": "",
+      "check": "contiene:aunque|sin embargo|pero",
+      "en": "Trabajar desde casa ahorra tiempo, aunque borra el límite con el descanso",
+      "es": "Explique un avantage et un inconvénient du télétravail"
+    },
+    {
+      "kind": "desafio",
+      "group": "b2",
+      "native": "Dis ce que tu changerais dans ta ville",
+      "target": "Primero mejoraría el transporte público",
+      "phonetic": "",
+      "check": "contiene:ría|ria",
+      "en": "Primero mejoraría el transporte público",
+      "es": "Dis ce que tu changerais dans ta ville"
+    },
+    {
+      "kind": "desafio",
+      "group": "b2",
+      "native": "Explique pourquoi quelque chose t'a surpris",
+      "target": "Me sorprendió lo rápido que se adaptó la gente",
+      "phonetic": "",
+      "check": "texto:40",
+      "en": "Me sorprendió lo rápido que se adaptó la gente",
+      "es": "Explique pourquoi quelque chose t'a surpris"
+    },
+    {
+      "kind": "desafio",
+      "group": "b2",
+      "native": "Défends une idée avec laquelle tu n'es pas d'accord",
+      "target": "Aunque no estoy de acuerdo, entiendo el argumento",
+      "phonetic": "",
+      "check": "texto:40",
+      "en": "Aunque no estoy de acuerdo, entiendo el argumento",
+      "es": "Défends une idée avec laquelle tu n'es pas d'accord"
+    },
+    {
+      "kind": "desafio",
+      "group": "b2",
+      "native": "Envoie un audio qui explique une de tes opinions",
+      "target": "Decí qué pensás y por qué",
+      "phonetic": "",
+      "check": "audio",
+      "en": "Decí qué pensás y por qué",
+      "es": "Envoie un audio qui explique une de tes opinions"
+    },
+    {
+      "kind": "desafio",
+      "group": "c1",
+      "native": "Explique une idée compliquée avec des mots simples",
+      "target": "La inflación significa que tu plata compra menos que antes",
+      "phonetic": "",
+      "check": "texto:45",
+      "en": "La inflación significa que tu plata compra menos que antes",
+      "es": "Explique une idée compliquée avec des mots simples"
+    },
+    {
+      "kind": "desafio",
+      "group": "c1",
+      "native": "Raconte comment ta façon de voir une chose a changé",
+      "target": "Antes creía que el talento era lo más importante, pero la práctica importa más",
+      "phonetic": "",
+      "check": "contiene:antes|solía|solia",
+      "en": "Antes creía que el talento era lo más importante, pero la práctica importa más",
+      "es": "Raconte comment ta façon de voir une chose a changé"
+    },
+    {
+      "kind": "desafio",
+      "group": "c1",
+      "native": "Défends quelque chose d'impopulaire",
+      "target": "El aburrimiento está subestimado: ahí nacen las buenas ideas",
+      "phonetic": "",
+      "check": "texto:45",
+      "en": "El aburrimiento está subestimado: ahí nacen las buenas ideas",
+      "es": "Défends quelque chose d'impopulaire"
+    },
+    {
+      "kind": "desafio",
+      "group": "c1",
+      "native": "Dis quel conseil tu donnerais à un débutant",
+      "target": "No esperes a sentirte listo, porque nunca vas a estarlo",
+      "phonetic": "",
+      "check": "texto:40",
+      "en": "No esperes a sentirte listo, porque nunca vas a estarlo",
+      "es": "Dis quel conseil tu donnerais à un débutant"
+    },
+    {
+      "kind": "desafio",
+      "group": "c1",
+      "native": "Envoie un audio d'une minute sur ce que tu veux",
+      "target": "Hablá de lo que quieras",
+      "phonetic": "",
+      "check": "audio",
+      "en": "Hablá de lo que quieras",
+      "es": "Envoie un audio d'une minute sur ce que tu veux"
+    },
+    {
+      "kind": "desafio",
+      "group": "c2",
+      "native": "Explique une contradiction que tu vois dans ton pays",
+      "target": "Exigimos mejores servicios y al mismo tiempo rechazamos los impuestos que los pagan",
+      "phonetic": "",
+      "check": "texto:50",
+      "en": "Exigimos mejores servicios y al mismo tiempo rechazamos los impuestos que los pagan",
+      "es": "Explique une contradiction que tu vois dans ton pays"
+    },
+    {
+      "kind": "desafio",
+      "group": "c2",
+      "native": "Défends une position, puis réfute-la toi-même",
+      "target": "El trabajo remoto nos libera, pero esa misma libertad borra el límite que prometía",
+      "phonetic": "",
+      "check": "texto:50",
+      "en": "El trabajo remoto nos libera, pero esa misma libertad borra el límite que prometía",
+      "es": "Défends une position, puis réfute-la toi-même"
+    },
+    {
+      "kind": "desafio",
+      "group": "c2",
+      "native": "Raconte quelque chose que tu as appris en te trompant",
+      "target": "Aprendí que tener razón antes de tiempo no sirve si nadie te sigue",
+      "phonetic": "",
+      "check": "texto:50",
+      "en": "Aprendí que tener razón antes de tiempo no sirve si nadie te sigue",
+      "es": "Raconte quelque chose que tu as appris en te trompant"
+    },
+    {
+      "kind": "desafio",
+      "group": "c2",
+      "native": "Écris quelque chose avec une métaphore",
+      "target": "Los plazos son una marea, no un muro",
+      "phonetic": "",
+      "check": "texto:30",
+      "en": "Los plazos son una marea, no un muro",
+      "es": "Écris quelque chose avec une métaphore"
+    }
+  ]
+}

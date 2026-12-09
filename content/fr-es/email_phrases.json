@@ -1,0 +1,1084 @@
+{
+  "phrases": [
+    {
+      "unit": 1,
+      "type": "formal",
+      "text": "Estimado señor, le escribo para consultar sobre el curso.",
+      "explanation": "Formel : « estimado señor » est la formule d'appel formelle habituelle."
+    },
+    {
+      "unit": 1,
+      "type": "formal",
+      "text": "Muchas gracias por su atención.",
+      "explanation": "Formel : une formule de fin polie et habituelle."
+    },
+    {
+      "unit": 1,
+      "type": "formal",
+      "text": "Quedo a la espera de su respuesta.",
+      "explanation": "Formel : formule de fin qui veut dire « dans l'attente de votre réponse »."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "¡Hola! ¿Cómo andás?",
+      "explanation": "Familier : salutation décontractée avec le voseo, courant en Argentine."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "Nos vemos, ¡cuidate!",
+      "explanation": "Familier : au revoir décontracté entre amis."
+    },
+    {
+      "unit": 1,
+      "type": "informal",
+      "text": "Che, ¿todo bien?",
+      "explanation": "Familier : « che » est un mot très familier pour interpeller quelqu'un."
+    },
+    {
+      "unit": 2,
+      "type": "formal",
+      "text": "Le presento a mi colega, el señor García.",
+      "explanation": "Formel : présenter quelqu'un avec son titre et son nom."
+    },
+    {
+      "unit": 2,
+      "type": "formal",
+      "text": "Es un placer conocerlo.",
+      "explanation": "Formel : expression figée et polie pour « enchanté »."
+    },
+    {
+      "unit": 2,
+      "type": "formal",
+      "text": "Mi familia y yo le agradecemos su hospitalidad.",
+      "explanation": "Formel : « agradecer » + complément direct est une façon soignée de remercier."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Te presento a mi hermano.",
+      "explanation": "Familier : présentation décontractée avec « tú/vos »."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Mucho gusto, ¡qué bueno conocerte!",
+      "explanation": "Familier : salutation enthousiaste quand on rencontre quelqu'un."
+    },
+    {
+      "unit": 2,
+      "type": "informal",
+      "text": "Mi vieja te manda saludos.",
+      "explanation": "Familier : « mi vieja » veut dire « ma mère », très populaire."
+    },
+    {
+      "unit": 3,
+      "type": "formal",
+      "text": "¿Podría indicarme dónde se encuentra la oficina?",
+      "explanation": "Formel : « podría » + infinitif adoucit poliment la demande."
+    },
+    {
+      "unit": 3,
+      "type": "formal",
+      "text": "Disculpe, ¿a qué hora abre el establecimiento?",
+      "explanation": "Formel : « disculpe » (forme de usted) est une façon polie d'attirer l'attention."
+    },
+    {
+      "unit": 3,
+      "type": "formal",
+      "text": "Le agradecería que me indicara el horario.",
+      "explanation": "Formel : conditionnel + subjonctif, une structure de demande très polie."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Che, ¿sabés a qué hora abre esto?",
+      "explanation": "Familier : question décontractée avec « che » et le voseo."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "¿Dónde queda la parada del bondi?",
+      "explanation": "Familier : « bondi » veut dire « bus » en argot argentin."
+    },
+    {
+      "unit": 3,
+      "type": "informal",
+      "text": "Cualquier cosa, avisame.",
+      "explanation": "Familier : façon décontractée de dire « préviens-moi s'il y a du nouveau »."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "¿Podría decirme el precio de este artículo, por favor?",
+      "explanation": "Formel : formule polie pour demander un prix."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Quisiera realizar una consulta antes de comprar.",
+      "explanation": "Formel : « quisiera » (de « querer ») est une forme adoucie et polie."
+    },
+    {
+      "unit": 4,
+      "type": "formal",
+      "text": "Le agradezco de antemano su ayuda.",
+      "explanation": "Formel : « de antemano » veut dire « d'avance » et ajoute de la formalité."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "¿Cuánto sale esto?",
+      "explanation": "Familier : « salir » employé au sens de « coûter »."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Está carísimo, ¡ni loco lo compro!",
+      "explanation": "Familier : plainte exagérée sur le prix."
+    },
+    {
+      "unit": 4,
+      "type": "informal",
+      "text": "Dale, te lo dejo más barato.",
+      "explanation": "Familier : « dale » est très courant et veut dire « d'accord »."
+    },
+    {
+      "unit": 5,
+      "type": "formal",
+      "text": "Me complace informarle que su solicitud fue aprobada.",
+      "explanation": "Formel : « me complace » est une façon soignée de dire « j'ai le plaisir de »."
+    },
+    {
+      "unit": 5,
+      "type": "formal",
+      "text": "¿Sería tan amable de confirmar su asistencia?",
+      "explanation": "Formel : « sería tan amable de » est une demande élégante et indirecte."
+    },
+    {
+      "unit": 5,
+      "type": "formal",
+      "text": "Le comunico que la reunión ha sido reprogramada.",
+      "explanation": "Formel : « le comunico que » est une ouverture d'annonce formelle habituelle."
+    },
+    {
+      "unit": 5,
+      "type": "informal",
+      "text": "Me re gusta este lugar.",
+      "explanation": "Familier : le préfixe « re » pour intensifier est très populaire."
+    },
+    {
+      "unit": 5,
+      "type": "informal",
+      "text": "¿Te copa venir con nosotros?",
+      "explanation": "Familier : « copar » (argot) veut dire « adorer, kiffer »."
+    },
+    {
+      "unit": 5,
+      "type": "informal",
+      "text": "Ni idea, preguntale a él.",
+      "explanation": "Familier : « ni idea » veut dire « aucune idée »."
+    },
+    {
+      "unit": 6,
+      "type": "formal",
+      "text": "El producto es de excelente calidad y muy recomendable.",
+      "explanation": "Formel : registre descriptif neutre et soigné."
+    },
+    {
+      "unit": 6,
+      "type": "formal",
+      "text": "Comparado con el anterior, este modelo es superior.",
+      "explanation": "Formel : structure comparative de l'écrit professionnel."
+    },
+    {
+      "unit": 6,
+      "type": "formal",
+      "text": "Siempre procuramos ofrecer el mejor servicio.",
+      "explanation": "Formel : « procurar » est un synonyme plus soutenu de « tratar de »."
+    },
+    {
+      "unit": 6,
+      "type": "informal",
+      "text": "Este es mil veces mejor que el otro.",
+      "explanation": "Familier : « mil veces mejor » est une comparaison exagérée."
+    },
+    {
+      "unit": 6,
+      "type": "informal",
+      "text": "Nunca falla, siempre re bueno.",
+      "explanation": "Familier : tournure répétitive et insistante."
+    },
+    {
+      "unit": 6,
+      "type": "informal",
+      "text": "Es un embole, la verdad.",
+      "explanation": "Familier : « embole » (argot argentin) veut dire « ennui, galère »."
+    },
+    {
+      "unit": 7,
+      "type": "formal",
+      "text": "Le escribo para confirmar los detalles de mi reserva.",
+      "explanation": "Formel : ouverture habituelle d'un courriel de réservation."
+    },
+    {
+      "unit": 7,
+      "type": "formal",
+      "text": "Adjunto encontrará el itinerario del viaje.",
+      "explanation": "Formel : « adjunto encontrará » est la façon habituelle de signaler une pièce jointe."
+    },
+    {
+      "unit": 7,
+      "type": "formal",
+      "text": "Le rogamos confirmar su vuelo con anticipación.",
+      "explanation": "Formel : « rogar » est une façon polie et soutenue de demander."
+    },
+    {
+      "unit": 7,
+      "type": "informal",
+      "text": "¡Ya estoy armando las valijas!",
+      "explanation": "Familier : façon enthousiaste de dire « je fais mes valises »."
+    },
+    {
+      "unit": 7,
+      "type": "informal",
+      "text": "El vuelo salió recontra tarde.",
+      "explanation": "Familier : « recontra » est un intensif qui veut dire « super, trop »."
+    },
+    {
+      "unit": 7,
+      "type": "informal",
+      "text": "Nos vamos de mochileros este verano.",
+      "explanation": "Familier : « irse de mochileros » veut dire « partir sac au dos »."
+    },
+    {
+      "unit": 8,
+      "type": "formal",
+      "text": "Adjunto le remito el informe solicitado.",
+      "explanation": "Formel : « remitir » est un synonyme soutenu de « enviar » (envoyer)."
+    },
+    {
+      "unit": 8,
+      "type": "formal",
+      "text": "Quedo atento a sus comentarios al respecto.",
+      "explanation": "Formel : formule de fin professionnelle dans l'attente d'un retour."
+    },
+    {
+      "unit": 8,
+      "type": "formal",
+      "text": "Le solicito una prórroga para la entrega del proyecto.",
+      "explanation": "Formel : « solicitar » est plus soutenu que « pedir »."
+    },
+    {
+      "unit": 8,
+      "type": "informal",
+      "text": "Te mando el informe en un ratito.",
+      "explanation": "Familier : « en un ratito » veut dire « dans un petit moment »."
+    },
+    {
+      "unit": 8,
+      "type": "informal",
+      "text": "Estoy hasta las manos con el laburo.",
+      "explanation": "Familier : « laburo » (argot) veut dire « boulot », très argentin."
+    },
+    {
+      "unit": 8,
+      "type": "informal",
+      "text": "¿Me tirás una mano con esto?",
+      "explanation": "Familier : « tirar una mano » veut dire « donner un coup de main »."
+    },
+    {
+      "unit": 9,
+      "type": "formal",
+      "text": "Le recomiendo que consulte a un especialista.",
+      "explanation": "Formel : recommandation polie au subjonctif."
+    },
+    {
+      "unit": 9,
+      "type": "formal",
+      "text": "Es fundamental seguir las indicaciones médicas.",
+      "explanation": "Formel : structure impersonnelle qui convient aux consignes."
+    },
+    {
+      "unit": 9,
+      "type": "formal",
+      "text": "Le deseamos una pronta recuperación.",
+      "explanation": "Formel : formule de vœux habituelle."
+    },
+    {
+      "unit": 9,
+      "type": "informal",
+      "text": "Andá al médico, no seas terco.",
+      "explanation": "Familier : impératif direct avec le voseo, brusque mais bienveillant."
+    },
+    {
+      "unit": 9,
+      "type": "informal",
+      "text": "Me siento fatal, no doy más.",
+      "explanation": "Familier : « no doy más » veut dire « je n'en peux plus »."
+    },
+    {
+      "unit": 9,
+      "type": "informal",
+      "text": "Cuidate mucho, ¡mandate a cambiar del laburo si estás mal!",
+      "explanation": "Familier : conseil bienveillant avec l'expression « mandate a cambiar » (va te changer)."
+    },
+    {
+      "unit": 10,
+      "type": "formal",
+      "text": "Resulta imprescindible reducir nuestra huella ambiental.",
+      "explanation": "Formel : « resulta imprescindible » est une façon soutenue de dire « c'est indispensable »."
+    },
+    {
+      "unit": 10,
+      "type": "formal",
+      "text": "Instamos a la comunidad a reciclar de manera responsable.",
+      "explanation": "Formel : « instar » est un verbe soutenu pour exhorter à agir."
+    },
+    {
+      "unit": 10,
+      "type": "formal",
+      "text": "Se recomienda encarecidamente reducir el uso de plásticos.",
+      "explanation": "Formel : « encarecidamente » renforce une recommandation formelle."
+    },
+    {
+      "unit": 10,
+      "type": "informal",
+      "text": "Che, dejá de tirar basura por ahí.",
+      "explanation": "Familier : impératif direct avec le voseo."
+    },
+    {
+      "unit": 10,
+      "type": "informal",
+      "text": "Hay que cuidar el planeta, ¡no es joda!",
+      "explanation": "Familier : « no es joda » veut dire « c'est pas une blague », très populaire."
+    },
+    {
+      "unit": 10,
+      "type": "informal",
+      "text": "Reciclo todo lo que puedo, posta.",
+      "explanation": "Familier : « posta » (argot) veut dire « sérieux, pour de vrai »."
+    },
+    {
+      "unit": 11,
+      "type": "formal",
+      "text": "Según lo informado por la agencia de noticias, la situación es estable.",
+      "explanation": "Formel : « según lo informado por » introduit une citation formelle."
+    },
+    {
+      "unit": 11,
+      "type": "formal",
+      "text": "Cabe destacar que la fuente no ha sido confirmada.",
+      "explanation": "Formel : « cabe destacar » est une façon formelle de souligner un point."
+    },
+    {
+      "unit": 11,
+      "type": "formal",
+      "text": "Se ruega verificar la información antes de compartirla.",
+      "explanation": "Formel : tournure impersonnelle avec « rogar » pour une consigne polie."
+    },
+    {
+      "unit": 11,
+      "type": "informal",
+      "text": "¿Viste la noticia? Está por todos lados.",
+      "explanation": "Familier : façon décontractée de demander si quelqu'un a vu les infos."
+    },
+    {
+      "unit": 11,
+      "type": "informal",
+      "text": "Ni loco creo eso, es puro chamuyo.",
+      "explanation": "Familier : « chamuyo » (argot) veut dire « baratin »."
+    },
+    {
+      "unit": 11,
+      "type": "informal",
+      "text": "Mandame el link del artículo.",
+      "explanation": "Familier : demande décontractée avec impératif + « me »."
+    },
+    {
+      "unit": 12,
+      "type": "formal",
+      "text": "Le informamos que nuestros planes han cambiado.",
+      "explanation": "Formel : structure d'annonce formelle habituelle."
+    },
+    {
+      "unit": 12,
+      "type": "formal",
+      "text": "Esperamos contar con su presencia en el evento.",
+      "explanation": "Formel : façon polie d'inviter quelqu'un à un événement."
+    },
+    {
+      "unit": 12,
+      "type": "formal",
+      "text": "Le mantendremos informado sobre cualquier novedad.",
+      "explanation": "Formel : formule de fin qui promet des nouvelles."
+    },
+    {
+      "unit": 12,
+      "type": "informal",
+      "text": "Todavía no sé qué voy a hacer, ¡se me complica todo!",
+      "explanation": "Familier : on se plaint de projets incertains."
+    },
+    {
+      "unit": 12,
+      "type": "informal",
+      "text": "Dale que sí, ¡nos vemos ahí!",
+      "explanation": "Familier : confirmation enthousiaste."
+    },
+    {
+      "unit": 12,
+      "type": "informal",
+      "text": "Ya te aviso cualquier cambio.",
+      "explanation": "Familier : promesse de tenir quelqu'un au courant."
+    },
+    {
+      "unit": 13,
+      "type": "formal",
+      "text": "La comunidad enfrenta desafíos que requieren atención urgente.",
+      "explanation": "Formel : vocabulaire soutenu pour parler de société."
+    },
+    {
+      "unit": 13,
+      "type": "formal",
+      "text": "Resulta preocupante el aumento de la desigualdad social.",
+      "explanation": "Formel : « resulta preocupante » est une façon formelle d'exprimer une inquiétude."
+    },
+    {
+      "unit": 13,
+      "type": "formal",
+      "text": "Es necesario que las autoridades actúen con prontitud.",
+      "explanation": "Formel : subjonctif après « es necesario que » pour exhorter formellement."
+    },
+    {
+      "unit": 13,
+      "type": "informal",
+      "text": "Está todo re difícil para la gente ahora.",
+      "explanation": "Familier : « está todo re difícil » est une tournure insistante."
+    },
+    {
+      "unit": 13,
+      "type": "informal",
+      "text": "El gobierno no hace ni un pomo.",
+      "explanation": "Familier : « no hacer ni un pomo » veut dire « ne rien faire du tout »."
+    },
+    {
+      "unit": 13,
+      "type": "informal",
+      "text": "Hay que bancarse esta situación como se pueda.",
+      "explanation": "Familier : « bancarse » (argot) veut dire « supporter »."
+    },
+    {
+      "unit": 14,
+      "type": "formal",
+      "text": "La empresa ha implementado nuevas tecnologías de vanguardia.",
+      "explanation": "Formel : « de vanguardia » veut dire « de pointe », registre soutenu."
+    },
+    {
+      "unit": 14,
+      "type": "formal",
+      "text": "Le informamos que el sistema se actualizará próximamente.",
+      "explanation": "Formel : style habituel de notification."
+    },
+    {
+      "unit": 14,
+      "type": "formal",
+      "text": "Rogamos disculpe las molestias ocasionadas por el mantenimiento.",
+      "explanation": "Formel : excuse polie courante dans les notifications techniques."
+    },
+    {
+      "unit": 14,
+      "type": "informal",
+      "text": "Se colgó la app de nuevo, ¡qué bronca!",
+      "explanation": "Familier : « colgarse » (argot) veut dire « planter » (pour un logiciel)."
+    },
+    {
+      "unit": 14,
+      "type": "informal",
+      "text": "Bajate la actualización, está buenísima.",
+      "explanation": "Familier : impératif décontracté qui conseille de mettre à jour l'appli."
+    },
+    {
+      "unit": 14,
+      "type": "informal",
+      "text": "Ando re enganchado con esta tecnología nueva.",
+      "explanation": "Familier : « estar enganchado » veut dire « être accro »."
+    },
+    {
+      "unit": 15,
+      "type": "formal",
+      "text": "Esta tradición forma parte integral de nuestra identidad cultural.",
+      "explanation": "Formel : vocabulaire soutenu pour les sujets culturels."
+    },
+    {
+      "unit": 15,
+      "type": "formal",
+      "text": "El festival atrae a visitantes de todo el mundo.",
+      "explanation": "Formel : registre neutre et descriptif."
+    },
+    {
+      "unit": 15,
+      "type": "formal",
+      "text": "Le invitamos cordialmente a disfrutar de nuestra exposición.",
+      "explanation": "Formel : « cordialmente » ajoute une formalité soignée et chaleureuse."
+    },
+    {
+      "unit": 15,
+      "type": "informal",
+      "text": "Este festival es una locura, ¡tenés que ir!",
+      "explanation": "Familier : « una locura » veut dire « dingue, incroyable »."
+    },
+    {
+      "unit": 15,
+      "type": "informal",
+      "text": "Me encantó el museo, ¡una genialidad!",
+      "explanation": "Familier : éloge enthousiaste."
+    },
+    {
+      "unit": 15,
+      "type": "informal",
+      "text": "Fuimos a la muestra y estuvo re copado.",
+      "explanation": "Familier : « copado » (argot) veut dire « génial, cool »."
+    },
+    {
+      "unit": 16,
+      "type": "formal",
+      "text": "Le remitimos la propuesta comercial para su consideración.",
+      "explanation": "Formel : ouverture habituelle d'un courriel professionnel."
+    },
+    {
+      "unit": 16,
+      "type": "formal",
+      "text": "Estamos a su disposición para cualquier consulta adicional.",
+      "explanation": "Formel : formule de fin qui propose son aide."
+    },
+    {
+      "unit": 16,
+      "type": "formal",
+      "text": "Le agradecemos la confianza depositada en nuestra empresa.",
+      "explanation": "Formel : remerciement soigné du monde de l'entreprise."
+    },
+    {
+      "unit": 16,
+      "type": "informal",
+      "text": "El negocio va viento en popa.",
+      "explanation": "Familier : « ir viento en popa » veut dire « avoir le vent en poupe »."
+    },
+    {
+      "unit": 16,
+      "type": "informal",
+      "text": "Estamos remando para juntar la plata.",
+      "explanation": "Familier : « remar » (argot) veut dire « ramer »."
+    },
+    {
+      "unit": 16,
+      "type": "informal",
+      "text": "Che, ¿cerramos el trato o no?",
+      "explanation": "Familier : façon directe de demander si l'affaire est conclue."
+    },
+    {
+      "unit": 17,
+      "type": "formal",
+      "text": "Los países miembros deben cooperar para alcanzar el acuerdo.",
+      "explanation": "Formel : registre neutre des relations internationales."
+    },
+    {
+      "unit": 17,
+      "type": "formal",
+      "text": "Se han manifestado diversas posturas frente al tratado.",
+      "explanation": "Formel : tournure passive ou impersonnelle courante en diplomatie."
+    },
+    {
+      "unit": 17,
+      "type": "formal",
+      "text": "Instamos a todas las partes a mantener el diálogo.",
+      "explanation": "Formel : « instar a » est un verbe soutenu pour appeler à coopérer."
+    },
+    {
+      "unit": 17,
+      "type": "informal",
+      "text": "Los políticos nunca se ponen de acuerdo, ¡es un quilombo!",
+      "explanation": "Familier : « quilombo » (argot argentin) veut dire « un bazar »."
+    },
+    {
+      "unit": 17,
+      "type": "informal",
+      "text": "Al final, ¿qué onda con el tratado?",
+      "explanation": "Familier : « ¿qué onda? » veut dire « quoi de neuf ? »."
+    },
+    {
+      "unit": 17,
+      "type": "informal",
+      "text": "Esto va para largo, te lo digo yo.",
+      "explanation": "Familier : prévision qui veut dire « ça va traîner »."
+    },
+    {
+      "unit": 18,
+      "type": "formal",
+      "text": "Los científicos han logrado avances significativos en la investigación.",
+      "explanation": "Formel : registre scientifique neutre."
+    },
+    {
+      "unit": 18,
+      "type": "formal",
+      "text": "Se recomienda encarecidamente someterse a revisiones periódicas.",
+      "explanation": "Formel : recommandation soutenue qui convient au contexte médical."
+    },
+    {
+      "unit": 18,
+      "type": "formal",
+      "text": "Los resultados serán publicados en una revista especializada.",
+      "explanation": "Formel : voix passive courante dans les annonces scientifiques."
+    },
+    {
+      "unit": 18,
+      "type": "informal",
+      "text": "Dicen que ya casi tienen la cura, ¡ojalá sea verdad!",
+      "explanation": "Familier : réaction pleine d'espoir à une nouvelle scientifique."
+    },
+    {
+      "unit": 18,
+      "type": "informal",
+      "text": "Ese estudio me voló la cabeza.",
+      "explanation": "Familier : « volar la cabeza » veut dire « retourner le cerveau »."
+    },
+    {
+      "unit": 18,
+      "type": "informal",
+      "text": "No entendí ni jota del experimento.",
+      "explanation": "Familier : « no entender ni jota » veut dire « n'y comprendre rien »."
+    },
+    {
+      "unit": 19,
+      "type": "formal",
+      "text": "El candidato expuso su plan de gobierno ante la prensa.",
+      "explanation": "Formel : registre journalistique politique neutre."
+    },
+    {
+      "unit": 19,
+      "type": "formal",
+      "text": "Resulta fundamental que los ciudadanos ejerzan su derecho al voto.",
+      "explanation": "Formel : subjonctif après « resulta fundamental que »."
+    },
+    {
+      "unit": 19,
+      "type": "formal",
+      "text": "Se convocó a una sesión extraordinaria del congreso.",
+      "explanation": "Formel : voix passive typique de l'information politique."
+    },
+    {
+      "unit": 19,
+      "type": "informal",
+      "text": "Ese político promete todo y no cumple nada.",
+      "explanation": "Familier : critique politique directe et populaire."
+    },
+    {
+      "unit": 19,
+      "type": "informal",
+      "text": "Estoy re harto del mismo verso de siempre.",
+      "explanation": "Familier : « verso » (argot) veut dire « du vent, des mensonges »."
+    },
+    {
+      "unit": 19,
+      "type": "informal",
+      "text": "Ni loco voto por ese.",
+      "explanation": "Familier : « ni loco » veut dire « jamais de la vie »."
+    },
+    {
+      "unit": 20,
+      "type": "formal",
+      "text": "El filósofo plantea una reflexión profunda sobre la existencia.",
+      "explanation": "Formel : registre universitaire soutenu pour la philosophie."
+    },
+    {
+      "unit": 20,
+      "type": "formal",
+      "text": "Cabe preguntarse si tal afirmación resulta válida.",
+      "explanation": "Formel : « cabe preguntarse si » introduit un doute formel."
+    },
+    {
+      "unit": 20,
+      "type": "formal",
+      "text": "Dicha teoría carece de fundamento empírico suficiente.",
+      "explanation": "Formel : « carecer de » est une façon soutenue de dire « manquer de »."
+    },
+    {
+      "unit": 20,
+      "type": "informal",
+      "text": "Ese profesor te hace pensar un montón.",
+      "explanation": "Familier : « un montón » veut dire « plein, beaucoup »."
+    },
+    {
+      "unit": 20,
+      "type": "informal",
+      "text": "La verdad, ni idea de qué onda con la vida.",
+      "explanation": "Familier : haussement d'épaules philosophique sur le sens de la vie."
+    },
+    {
+      "unit": 20,
+      "type": "informal",
+      "text": "Es re loco pensar en eso, ¿no?",
+      "explanation": "Familier : question rhétorique en passant."
+    },
+    {
+      "unit": 21,
+      "type": "formal",
+      "text": "El presente estudio tiene como objetivo analizar dicho fenómeno.",
+      "explanation": "Formel : ouverture habituelle d'un article universitaire."
+    },
+    {
+      "unit": 21,
+      "type": "formal",
+      "text": "Los resultados obtenidos coinciden con investigaciones previas.",
+      "explanation": "Formel : registre universitaire neutre pour comparer."
+    },
+    {
+      "unit": 21,
+      "type": "formal",
+      "text": "Se sugiere ampliar la muestra en futuros estudios.",
+      "explanation": "Formel : suggestion au passif, typique des conclusions de recherche."
+    },
+    {
+      "unit": 21,
+      "type": "informal",
+      "text": "Este trabajo me está matando, ¡son mil páginas!",
+      "explanation": "Familier : plainte exagérée sur le travail universitaire."
+    },
+    {
+      "unit": 21,
+      "type": "informal",
+      "text": "No tengo ni idea de cómo armar la tesis.",
+      "explanation": "Familier : on avoue qu'on est perdu."
+    },
+    {
+      "unit": 21,
+      "type": "informal",
+      "text": "Che, ¿me pasás la bibliografía?",
+      "explanation": "Familier : demande entre camarades."
+    },
+    {
+      "unit": 22,
+      "type": "formal",
+      "text": "Según fuentes cercanas al caso, se esperan nuevas declaraciones.",
+      "explanation": "Formel : formule journalistique habituelle pour citer une source."
+    },
+    {
+      "unit": 22,
+      "type": "formal",
+      "text": "El medio se disculpó por la información errónea difundida.",
+      "explanation": "Formel : information neutre sur une correction ou un démenti."
+    },
+    {
+      "unit": 22,
+      "type": "formal",
+      "text": "Cabe señalar que el informe aún no ha sido verificado.",
+      "explanation": "Formel : « cabe señalar que » est une façon formelle d'ajouter une réserve."
+    },
+    {
+      "unit": 22,
+      "type": "informal",
+      "text": "¡Qué quilombo se armó con esa noticia!",
+      "explanation": "Familier : « armarse un quilombo » veut dire « c'est parti en vrille »."
+    },
+    {
+      "unit": 22,
+      "type": "informal",
+      "text": "Ese diario siempre exagera todo.",
+      "explanation": "Familier : critique directe des médias."
+    },
+    {
+      "unit": 22,
+      "type": "informal",
+      "text": "No le creo nada a ese canal.",
+      "explanation": "Familier : on exprime sa méfiance."
+    },
+    {
+      "unit": 23,
+      "type": "formal",
+      "text": "El idioma constituye una parte esencial de la identidad personal.",
+      "explanation": "Formel : registre soutenu pour la langue et l'identité."
+    },
+    {
+      "unit": 23,
+      "type": "formal",
+      "text": "Cada individuo construye su identidad a través de sus vivencias.",
+      "explanation": "Formel : ton universitaire neutre et réfléchi."
+    },
+    {
+      "unit": 23,
+      "type": "formal",
+      "text": "Resulta enriquecedor aprender a expresarse en otra lengua.",
+      "explanation": "Formel : « resulta enriquecedor » est une appréciation positive soutenue."
+    },
+    {
+      "unit": 23,
+      "type": "informal",
+      "text": "Hablar dos idiomas te cambia la cabeza, posta.",
+      "explanation": "Familier : « te cambia la cabeza » veut dire « ça te change la façon de voir »."
+    },
+    {
+      "unit": 23,
+      "type": "informal",
+      "text": "Todavía me cuesta un montón hablar sin pensar en inglés.",
+      "explanation": "Familier : on avoue que la langue est dure à apprendre."
+    },
+    {
+      "unit": 23,
+      "type": "informal",
+      "text": "Ya me siento parte de acá, ¡no doy más de contento!",
+      "explanation": "Familier : on dit avec enthousiasme qu'on se sent chez soi."
+    },
+    {
+      "unit": 24,
+      "type": "formal",
+      "text": "El presente contrato se rige por la legislación vigente.",
+      "explanation": "Formel : formule juridique type."
+    },
+    {
+      "unit": 24,
+      "type": "formal",
+      "text": "Las partes se comprometen a cumplir lo estipulado en este documento.",
+      "explanation": "Formel : clause d'engagement juridique type."
+    },
+    {
+      "unit": 24,
+      "type": "formal",
+      "text": "Cualquier controversia será resuelta mediante arbitraje.",
+      "explanation": "Formel : clause type de règlement des litiges."
+    },
+    {
+      "unit": 24,
+      "type": "informal",
+      "text": "Este contrato tiene una letra chiquita re rara.",
+      "explanation": "Familier : « letra chiquita » veut dire « les petits caractères »."
+    },
+    {
+      "unit": 24,
+      "type": "informal",
+      "text": "Mejor que lo revise un abogado antes de firmar.",
+      "explanation": "Familier : conseil pratique."
+    },
+    {
+      "unit": 24,
+      "type": "informal",
+      "text": "No entendí ni papa de las cláusulas.",
+      "explanation": "Familier : « no entender ni papa » veut dire « n'y comprendre que dalle »."
+    },
+    {
+      "unit": 25,
+      "type": "formal",
+      "text": "El orador cautivó al público con su elocuente discurso.",
+      "explanation": "Formel : vocabulaire soutenu pour parler de rhétorique."
+    },
+    {
+      "unit": 25,
+      "type": "formal",
+      "text": "Sus palabras resonaron profundamente entre los presentes.",
+      "explanation": "Formel : registre soutenu et imagé."
+    },
+    {
+      "unit": 25,
+      "type": "formal",
+      "text": "El argumento, aunque persuasivo, carecía de pruebas sólidas.",
+      "explanation": "Formel : structure concessive courante en analyse rhétorique."
+    },
+    {
+      "unit": 25,
+      "type": "informal",
+      "text": "Ese discurso te dejaba la piel de gallina.",
+      "explanation": "Familier : « piel de gallina » veut dire « chair de poule »."
+    },
+    {
+      "unit": 25,
+      "type": "informal",
+      "text": "Habla re bien, te convence de cualquier cosa.",
+      "explanation": "Familier : admiration pour un orateur convaincant."
+    },
+    {
+      "unit": 25,
+      "type": "informal",
+      "text": "Puro choreo de palabras, nada más.",
+      "explanation": "Familier : « choreo de palabras » (argot) veut dire « du blabla »."
+    },
+    {
+      "unit": 26,
+      "type": "formal",
+      "text": "La novela retrata con maestría la complejidad del alma humana.",
+      "explanation": "Formel : vocabulaire soutenu de la critique littéraire."
+    },
+    {
+      "unit": 26,
+      "type": "formal",
+      "text": "El autor emplea un lenguaje evocador y cargado de simbolismo.",
+      "explanation": "Formel : registre universitaire de l'analyse littéraire."
+    },
+    {
+      "unit": 26,
+      "type": "formal",
+      "text": "La obra ha sido aclamada por la crítica especializada.",
+      "explanation": "Formel : voix passive courante dans la critique littéraire."
+    },
+    {
+      "unit": 26,
+      "type": "informal",
+      "text": "Ese libro te atrapa desde la primera página.",
+      "explanation": "Familier : conseil de lecture enthousiaste."
+    },
+    {
+      "unit": 26,
+      "type": "informal",
+      "text": "Lloré como loco con el final.",
+      "explanation": "Familier : réaction émotionnelle exagérée."
+    },
+    {
+      "unit": 26,
+      "type": "informal",
+      "text": "La verdad, se me hizo re pesado de leer.",
+      "explanation": "Familier : « pesado » veut dire « lourd, difficile à finir »."
+    },
+    {
+      "unit": 27,
+      "type": "formal",
+      "text": "El humorista empleó la ironía como recurso principal.",
+      "explanation": "Formel : vocabulaire critique pour parler d'humour."
+    },
+    {
+      "unit": 27,
+      "type": "formal",
+      "text": "Dicha broma resultó de mal gusto para algunos asistentes.",
+      "explanation": "Formel : façon neutre et mesurée de critiquer l'humour."
+    },
+    {
+      "unit": 27,
+      "type": "formal",
+      "text": "El sarcasmo del orador provocó risas entre el público.",
+      "explanation": "Formel : registre neutre et descriptif."
+    },
+    {
+      "unit": 27,
+      "type": "informal",
+      "text": "¡Qué chiste malísimo, me quiero morir!",
+      "explanation": "Familier : réaction exagérée à une mauvaise blague."
+    },
+    {
+      "unit": 27,
+      "type": "informal",
+      "text": "Sos un capo con los chistes, ¡me mataste de risa!",
+      "explanation": "Familier : « sos un capo » veut dire « t'es trop fort »."
+    },
+    {
+      "unit": 27,
+      "type": "informal",
+      "text": "Estaba re en pedo lo que dijo, ¡qué zarpado!",
+      "explanation": "Familier : « zarpado » (argot) veut dire « abusé, too much »."
+    },
+    {
+      "unit": 28,
+      "type": "formal",
+      "text": "Por medio de la presente, se notifica el cambio de domicilio fiscal.",
+      "explanation": "Formel : ouverture habituelle d'une notification administrative."
+    },
+    {
+      "unit": 28,
+      "type": "formal",
+      "text": "El presente escrito tiene carácter meramente informativo.",
+      "explanation": "Formel : formule juridique ou administrative de réserve."
+    },
+    {
+      "unit": 28,
+      "type": "formal",
+      "text": "Se deja constancia de lo actuado en la presente reunión.",
+      "explanation": "Formel : formule administrative pour consigner une séance."
+    },
+    {
+      "unit": 28,
+      "type": "informal",
+      "text": "Che, esto está redactado re difícil de entender.",
+      "explanation": "Familier : on se plaint d'un registre trop formel."
+    },
+    {
+      "unit": 28,
+      "type": "informal",
+      "text": "Andá directo al grano, dejate de vueltas.",
+      "explanation": "Familier : « ir al grano » veut dire « aller droit au but »."
+    },
+    {
+      "unit": 28,
+      "type": "informal",
+      "text": "Ni idea qué carajo dice este trámite.",
+      "explanation": "Familier : expression de frustration très populaire (un peu vulgaire)."
+    },
+    {
+      "unit": 29,
+      "type": "formal",
+      "text": "Le agradecemos de corazón su generosa colaboración.",
+      "explanation": "Formel : « de corazón » ajoute de la chaleur tout en restant soigné."
+    },
+    {
+      "unit": 29,
+      "type": "formal",
+      "text": "Confiamos en que esta gestión dará sus frutos.",
+      "explanation": "Formel : « dar sus frutos » veut dire « porter ses fruits »."
+    },
+    {
+      "unit": 29,
+      "type": "formal",
+      "text": "No dude en ponerse en contacto ante cualquier inquietud.",
+      "explanation": "Formel : formule de fin polie qui propose de rester en contact."
+    },
+    {
+      "unit": 29,
+      "type": "informal",
+      "text": "Me hiciste re feliz con esa noticia, ¡en serio!",
+      "explanation": "Familier : exclamation sincère."
+    },
+    {
+      "unit": 29,
+      "type": "informal",
+      "text": "Tiro la toalla, ya no doy más con esto.",
+      "explanation": "Familier : « tirar la toalla » veut dire « jeter l'éponge »."
+    },
+    {
+      "unit": 29,
+      "type": "informal",
+      "text": "Me cayó re mal ese comentario, la verdad.",
+      "explanation": "Familier : « caer mal » veut dire « ne pas revenir à quelqu'un »."
+    },
+    {
+      "unit": 30,
+      "type": "formal",
+      "text": "En síntesis, la propuesta contempla ambas posturas por igual.",
+      "explanation": "Formel : « en síntesis » est une façon formelle de résumer."
+    },
+    {
+      "unit": 30,
+      "type": "formal",
+      "text": "El mediador reformuló los puntos clave para facilitar el consenso.",
+      "explanation": "Formel : registre neutre pour décrire une médiation."
+    },
+    {
+      "unit": 30,
+      "type": "formal",
+      "text": "Agradecemos la disposición de ambas partes para llegar a un acuerdo.",
+      "explanation": "Formel : formule de fin habituelle en négociation ou en médiation."
+    },
+    {
+      "unit": 30,
+      "type": "informal",
+      "text": "Al final llegamos a un acuerdo, ¡menos mal!",
+      "explanation": "Familier : réaction soulagée quand on trouve un accord."
+    },
+    {
+      "unit": 30,
+      "type": "informal",
+      "text": "Costó horrores, pero lo resolvimos entre todos.",
+      "explanation": "Familier : « costar horrores » veut dire « galérer »."
+    },
+    {
+      "unit": 30,
+      "type": "informal",
+      "text": "Ya está, quedamos todos conformes.",
+      "explanation": "Familier : conclusion qui veut dire « c'est réglé, tout le monde est content »."
+    }
+  ]
+}

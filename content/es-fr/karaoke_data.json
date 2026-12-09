@@ -1,0 +1,99 @@
+{
+  "format_version": 2,
+  "canciones": [
+    {
+      "id": "frere_jacques",
+      "titulo": "Frère Jacques",
+      "estrofas": [
+        {
+          "texto": "Frère Jacques, frère Jacques,\nDormez-vous ? Dormez-vous ?",
+          "traduccion": "Hermano Jacques, hermano Jacques,\n¿Duerme usted? ¿Duerme usted?",
+          "fonetica": "FRER-ZHAKK-FRER-ZHAKK\ndor-ME-vu-dor-ME-vu"
+        },
+        {
+          "texto": "Sonnez les matines ! Sonnez les matines !\nDing, dang, dong. Ding, dang, dong.",
+          "traduccion": "¡Toque las campanas de maitines! ¡Toque las campanas de maitines!\nDing, dang, dong. Ding, dang, dong.",
+          "fonetica": "so-NE-le-ma-TIN-so-NE-le-ma-TIN\nDẼG-DÃG-DÕG-DẼG-DÃG-DÕG"
+        }
+      ]
+    },
+    {
+      "id": "au_clair_de_la_lune",
+      "titulo": "Au clair de la lune",
+      "estrofas": [
+        {
+          "texto": "Au clair de la lune,\nMon ami Pierrot,\nPrête-moi ta plume\nPour écrire un mot.",
+          "traduccion": "A la luz de la luna,\nmi amigo Pierrot,\npréstame tu pluma\npara escribir una palabra.",
+          "fonetica": "o-KLER-de-la-LÜN\nmõ-na-MI-pye-RO\nPRET-MUA-ta-PLÜM\npu-re-KRI-rẽ-MO"
+        },
+        {
+          "texto": "Ma chandelle est morte,\nJe n'ai plus de feu.\nOuvre-moi ta porte\nPour l'amour de Dieu.",
+          "traduccion": "Mi vela se apagó,\nya no tengo fuego.\nÁbreme tu puerta\npor el amor de Dios.",
+          "fonetica": "ma-shã-DE-LE-MORT\nzhe-NE-PLÜ-de-FÖ\nUVR-MUA-ta-PORT\npur-la-MUR-de-DYÖ"
+        },
+        {
+          "texto": "Au clair de la lune,\nPierrot répondit :\n« Je n'ai pas de plume,\nJe suis dans mon lit. »",
+          "traduccion": "A la luz de la luna,\nPierrot respondió:\n«No tengo pluma,\nestoy en mi cama.»",
+          "fonetica": "o-KLER-de-la-LÜN\npye-RO-re-põ-DI\nzhe-NE-PA-de-PLÜM\nzhe-SÜI-dã-mõ-LI"
+        },
+        {
+          "texto": "« Va chez la voisine,\nJe crois qu'elle y est,\nCar dans sa cuisine\nOn bat le briquet. »",
+          "traduccion": "«Andá a lo de la vecina,\ncreo que está,\nporque en su cocina\nestán prendiendo el fuego.»",
+          "fonetica": "VA-SHE-la-vua-SIN\nzhe-KRUA-ke-li-E\nKAR-dã-sa-küi-SIN\nõ-BA-le-bri-KE"
+        }
+      ]
+    },
+    {
+      "id": "sur_le_pont_d_avignon",
+      "titulo": "Sur le pont d'Avignon",
+      "estrofas": [
+        {
+          "texto": "Sur le pont d'Avignon,\nL'on y danse, l'on y danse,\nSur le pont d'Avignon,\nL'on y danse tous en rond.",
+          "traduccion": "Sobre el puente de Aviñón,\nallí se baila, allí se baila,\nsobre el puente de Aviñón,\nse baila todos en ronda.",
+          "fonetica": "sür-le-PÕ-da-vi-ÑÕ\nlõ-ni-DÃS-lõ-ni-DÃS\nsür-le-PÕ-da-vi-ÑÕ\nlõ-ni-DÃS-TU-sã-RÕ"
+        },
+        {
+          "texto": "Les beaux messieurs font comme ça,\nEt puis encore comme ça.",
+          "traduccion": "Los señores elegantes hacen así,\ny después otra vez así.",
+          "fonetica": "le-BO-me-SYÖR-FÕ-KOM-sa\ne-PÜI-ã-KOR-KOM-sa"
+        },
+        {
+          "texto": "Les belles dames font comme ça,\nEt puis encore comme ça.",
+          "traduccion": "Las damas elegantes hacen así,\ny después otra vez así.",
+          "fonetica": "le-BEL-DAM-FÕ-KOM-sa\ne-PÜI-ã-KOR-KOM-sa"
+        },
+        {
+          "texto": "Les musiciens font comme ça,\nEt puis encore comme ça.",
+          "traduccion": "Los músicos hacen así,\ny después otra vez así.",
+          "fonetica": "le-mü-si-SYẼ-FÕ-KOM-sa\ne-PÜI-ã-KOR-KOM-sa"
+        }
+      ]
+    },
+    {
+      "id": "a_la_claire_fontaine",
+      "titulo": "À la claire fontaine",
+      "estrofas": [
+        {
+          "texto": "À la claire fontaine\nM'en allant promener,\nJ'ai trouvé l'eau si belle\nQue je m'y suis baigné.",
+          "traduccion": "En la fuente clara,\nyendo a pasear,\nencontré el agua tan linda\nque me bañé en ella.",
+          "fonetica": "a-la-KLER-fõ-TEN\nmã-na-LÃ-pro-me-NE\nZHE-tru-VE-LO-SI-BEL\nke-zhe-mi-SÜI-be-ÑE"
+        },
+        {
+          "texto": "Il y a longtemps que je t'aime,\nJamais je ne t'oublierai.",
+          "traduccion": "Hace mucho tiempo que te quiero,\nnunca te olvidaré.",
+          "fonetica": "i-li-A-lõg-TÃ-ke-zhe-TEM\nzha-ME-zhe-ne-tu-blye-RE"
+        },
+        {
+          "texto": "Sous les feuilles d'un chêne,\nJe me suis fait sécher.\nSur la plus haute branche,\nUn rossignol chantait.",
+          "traduccion": "Bajo las hojas de un roble\nme sequé.\nEn la rama más alta\ncantaba un ruiseñor.",
+          "fonetica": "SU-le-FÖY-dẽ-SHEN\nzhe-me-SÜI-FE-se-SHE\nsür-la-PLÜ-OT-BRÃSH\nẽ-ro-si-ÑOL-shã-TE"
+        },
+        {
+          "texto": "Chante, rossignol, chante,\nToi qui as le cœur gai.\nTu as le cœur à rire,\nMoi je l'ai à pleurer.",
+          "traduccion": "Cantá, ruiseñor, cantá,\nvos que tenés el corazón alegre.\nVos tenés el corazón para reír,\nyo lo tengo para llorar.",
+          "fonetica": "SHÃT-ro-si-ÑOL-SHÃT\nTUA-ki-A-le-KÖR-GUE\ntü-A-le-KÖ-ra-RIR\nMUA-zhe-LE-a-plö-RE"
+        }
+      ]
+    }
+  ]
+}

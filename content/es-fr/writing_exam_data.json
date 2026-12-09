@@ -1,0 +1,6739 @@
+{
+  "exercises": [
+    {
+      "unit": 1,
+      "type": "translation_es_to_en",
+      "question": "Me llamo Carlos.",
+      "answer": "Je m'appelle Carlos.",
+      "alternatives": [
+        "Mon nom est Carlos."
+      ]
+    },
+    {
+      "unit": 1,
+      "type": "translation_es_to_en",
+      "question": "Tengo veinticinco años.",
+      "answer": "J'ai vingt-cinq ans.",
+      "alternatives": [
+        "J'ai 25 ans."
+      ]
+    },
+    {
+      "unit": 1,
+      "type": "translation_es_to_en",
+      "question": "Soy de Argentina.",
+      "answer": "Je viens d'Argentine.",
+      "alternatives": [
+        "Je suis argentin.",
+        "Je suis argentine.",
+        "Je suis d'Argentine."
+      ]
+    },
+    {
+      "unit": 1,
+      "type": "translation_es_to_en",
+      "question": "Hola, ¿cómo estás?",
+      "answer": "Salut, comment ça va ?",
+      "alternatives": [
+        "Bonjour, comment ça va ?",
+        "Salut, ça va ?",
+        "Salut, comment vas-tu ?",
+        "Bonjour, comment vas-tu ?"
+      ]
+    },
+    {
+      "unit": 1,
+      "type": "translation_es_to_en",
+      "question": "Buenos días, señora. ¿Cómo está usted?",
+      "answer": "Bonjour, madame. Comment allez-vous ?",
+      "alternatives": [
+        "Bonjour madame, comment allez-vous ?"
+      ]
+    },
+    {
+      "unit": 1,
+      "type": "translation_es_to_en",
+      "question": "Hoy es lunes.",
+      "answer": "Aujourd'hui, c'est lundi.",
+      "alternatives": [
+        "Nous sommes lundi.",
+        "On est lundi."
+      ]
+    },
+    {
+      "unit": 1,
+      "type": "translation_es_to_en",
+      "question": "Mi cumpleaños es el doce de marzo.",
+      "answer": "Mon anniversaire est le douze mars.",
+      "alternatives": [
+        "Mon anniversaire est le 12 mars.",
+        "Mon anniversaire, c'est le 12 mars."
+      ]
+    },
+    {
+      "unit": 1,
+      "type": "translation_es_to_en",
+      "question": "Somos estudiantes.",
+      "answer": "Nous sommes étudiants.",
+      "alternatives": [
+        "Nous sommes étudiantes.",
+        "On est étudiants."
+      ]
+    },
+    {
+      "unit": 1,
+      "type": "translation_es_to_en",
+      "question": "Ella es profesora.",
+      "answer": "Elle est professeure.",
+      "alternatives": [
+        "Elle est professeur.",
+        "Elle est prof."
+      ]
+    },
+    {
+      "unit": 1,
+      "type": "translation_es_to_en",
+      "question": "¿Cómo se escribe tu apellido?",
+      "answer": "Comment s'écrit ton nom de famille ?",
+      "alternatives": [
+        "Comment tu écris ton nom de famille ?",
+        "Comment est-ce que tu écris ton nom de famille ?"
+      ]
+    },
+    {
+      "unit": 1,
+      "type": "correction",
+      "question": "Je suis 25 ans.",
+      "answer": "J'ai 25 ans.",
+      "explanation": "La edad se dice con avoir: j'ai 25 ans, no « je suis »."
+    },
+    {
+      "unit": 1,
+      "type": "correction",
+      "question": "Elle sont médecin.",
+      "answer": "Elle est médecin.",
+      "explanation": "Con il/elle, el verbo être es « est »."
+    },
+    {
+      "unit": 1,
+      "type": "correction",
+      "question": "Nous sont amis.",
+      "answer": "Nous sommes amis.",
+      "explanation": "Con nous, être es « sommes »."
+    },
+    {
+      "unit": 1,
+      "type": "correction",
+      "question": "Je suis un professeur.",
+      "answer": "Je suis professeur.",
+      "explanation": "La profesión después de être va sin artículo."
+    },
+    {
+      "unit": 1,
+      "type": "correction",
+      "question": "Bonjour monsieur, comment vas-tu ?",
+      "answer": "Bonjour monsieur, comment allez-vous ?",
+      "explanation": "A un desconocido se le habla de vous."
+    },
+    {
+      "unit": 1,
+      "type": "correction",
+      "question": "Je suis né en mars douze.",
+      "answer": "Je suis né le douze mars.",
+      "explanation": "La fecha: le + número + mes."
+    },
+    {
+      "unit": 1,
+      "type": "correction",
+      "question": "Ils est français.",
+      "answer": "Ils sont français.",
+      "explanation": "Con ils/elles, être es « sont »."
+    },
+    {
+      "unit": 1,
+      "type": "correction",
+      "question": "Je m'appelle est Marie.",
+      "answer": "Je m'appelle Marie.",
+      "explanation": "« Je m'appelle » ya es « me llamo »: no lleva est."
+    },
+    {
+      "unit": 1,
+      "type": "correction",
+      "question": "Elle a française.",
+      "answer": "Elle est française.",
+      "explanation": "La nacionalidad va con être, no con avoir."
+    },
+    {
+      "unit": 1,
+      "type": "correction",
+      "question": "Il y a vingt-et-trois élèves.",
+      "answer": "Il y a vingt-trois élèves.",
+      "explanation": "El « et » solo va con el 1: vingt et un, trente et un."
+    },
+    {
+      "unit": 1,
+      "type": "fill_blank",
+      "question": "Je ___ (être) étudiant.",
+      "answer": "suis",
+      "alternatives": []
+    },
+    {
+      "unit": 1,
+      "type": "fill_blank",
+      "question": "Tu ___ (être) français ?",
+      "answer": "es",
+      "alternatives": []
+    },
+    {
+      "unit": 1,
+      "type": "fill_blank",
+      "question": "Nous ___ (être) en classe.",
+      "answer": "sommes",
+      "alternatives": []
+    },
+    {
+      "unit": 1,
+      "type": "fill_blank",
+      "question": "Vous ___ (être) madame Dupont ?",
+      "answer": "êtes",
+      "alternatives": []
+    },
+    {
+      "unit": 1,
+      "type": "fill_blank",
+      "question": "Ils ___ (être) au bureau.",
+      "answer": "sont",
+      "alternatives": []
+    },
+    {
+      "unit": 1,
+      "type": "fill_blank",
+      "question": "Bonjour madame, comment ___-vous ? (aller)",
+      "answer": "allez",
+      "alternatives": []
+    },
+    {
+      "unit": 1,
+      "type": "fill_blank",
+      "question": "Après lundi vient ___ .",
+      "answer": "mardi",
+      "alternatives": []
+    },
+    {
+      "unit": 1,
+      "type": "fill_blank",
+      "question": "Trente plus vingt font ___ .",
+      "answer": "cinquante",
+      "alternatives": [
+        "50"
+      ]
+    },
+    {
+      "unit": 1,
+      "type": "fill_blank",
+      "question": "Je ___ Julie. (s'appeler)",
+      "answer": "m'appelle",
+      "alternatives": []
+    },
+    {
+      "unit": 1,
+      "type": "fill_blank",
+      "question": "Noël est le vingt-cinq ___ .",
+      "answer": "décembre",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "translation_es_to_en",
+      "question": "Tengo un perro y dos gatos.",
+      "answer": "J'ai un chien et deux chats.",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "translation_es_to_en",
+      "question": "La casa es grande.",
+      "answer": "La maison est grande.",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "translation_es_to_en",
+      "question": "Mi hermana es italiana.",
+      "answer": "Ma sœur est italienne.",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "translation_es_to_en",
+      "question": "Nuestros padres tienen un coche rojo.",
+      "answer": "Nos parents ont une voiture rouge.",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "translation_es_to_en",
+      "question": "¿Tienes hermanos?",
+      "answer": "Tu as des frères et sœurs ?",
+      "alternatives": [
+        "As-tu des frères et sœurs ?",
+        "Est-ce que tu as des frères et sœurs ?",
+        "Tu as des frères ?"
+      ]
+    },
+    {
+      "unit": 2,
+      "type": "translation_es_to_en",
+      "question": "Su amiga es canadiense.",
+      "answer": "Son amie est canadienne.",
+      "alternatives": [
+        "Sa copine est canadienne."
+      ]
+    },
+    {
+      "unit": 2,
+      "type": "translation_es_to_en",
+      "question": "Es una ciudad bonita.",
+      "answer": "C'est une jolie ville.",
+      "alternatives": [
+        "C'est une belle ville."
+      ]
+    },
+    {
+      "unit": 2,
+      "type": "translation_es_to_en",
+      "question": "Los niños tienen hambre.",
+      "answer": "Les enfants ont faim.",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "translation_es_to_en",
+      "question": "Mi escuela está cerca.",
+      "answer": "Mon école est près.",
+      "alternatives": [
+        "Mon école est proche.",
+        "Mon école n'est pas loin."
+      ]
+    },
+    {
+      "unit": 2,
+      "type": "translation_es_to_en",
+      "question": "Tenemos una pregunta.",
+      "answer": "Nous avons une question.",
+      "alternatives": [
+        "On a une question."
+      ]
+    },
+    {
+      "unit": 2,
+      "type": "correction",
+      "question": "Ma amie est belge.",
+      "answer": "Mon amie est belge.",
+      "explanation": "Delante de vocal se usa mon/ton/son, aunque el sustantivo sea femenino."
+    },
+    {
+      "unit": 2,
+      "type": "correction",
+      "question": "Le maison est petite.",
+      "answer": "La maison est petite.",
+      "explanation": "Maison es femenino: la maison."
+    },
+    {
+      "unit": 2,
+      "type": "correction",
+      "question": "Elle est espagnol.",
+      "answer": "Elle est espagnole.",
+      "explanation": "El femenino de la nacionalidad suma -e."
+    },
+    {
+      "unit": 2,
+      "type": "correction",
+      "question": "Nous ont un appartement.",
+      "answer": "Nous avons un appartement.",
+      "explanation": "Avoir con nous: avons."
+    },
+    {
+      "unit": 2,
+      "type": "correction",
+      "question": "Il est italien et sa femme est italien.",
+      "answer": "Il est italien et sa femme est italienne.",
+      "explanation": "Italien → italienne: se duplica la n y se agrega -e."
+    },
+    {
+      "unit": 2,
+      "type": "correction",
+      "question": "Le enfant joue.",
+      "answer": "L'enfant joue.",
+      "explanation": "Delante de vocal, le/la se apostrofan: l'enfant."
+    },
+    {
+      "unit": 2,
+      "type": "correction",
+      "question": "Dans ma rue, il y a la boulangerie.",
+      "answer": "Dans ma rue, il y a une boulangerie.",
+      "explanation": "Después de il y a, para presentar algo nuevo, va el indefinido un/une."
+    },
+    {
+      "unit": 2,
+      "type": "correction",
+      "question": "Ils a deux enfants.",
+      "answer": "Ils ont deux enfants.",
+      "explanation": "Avoir con ils: ont."
+    },
+    {
+      "unit": 2,
+      "type": "correction",
+      "question": "Mes frère est grand.",
+      "answer": "Mon frère est grand.",
+      "explanation": "Mes es plural; con un solo hermano: mon frère."
+    },
+    {
+      "unit": 2,
+      "type": "correction",
+      "question": "Elle est une avocate.",
+      "answer": "Elle est avocate.",
+      "explanation": "La profesión después de être va sin artículo."
+    },
+    {
+      "unit": 2,
+      "type": "fill_blank",
+      "question": "J'___ (avoir) un vélo bleu.",
+      "answer": "ai",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "fill_blank",
+      "question": "Tu ___ (avoir) un stylo ?",
+      "answer": "as",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "fill_blank",
+      "question": "Elle ___ (avoir) les yeux verts.",
+      "answer": "a",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "fill_blank",
+      "question": "Vous ___ (avoir) une chambre libre ?",
+      "answer": "avez",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "fill_blank",
+      "question": "___ voiture de mon père est vieille. (artículo definido)",
+      "answer": "La",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "fill_blank",
+      "question": "C'est ___ livre intéressant. (artículo indefinido)",
+      "answer": "un",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "fill_blank",
+      "question": "Pedro est mexicain et Ana est ___ .",
+      "answer": "mexicaine",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "fill_blank",
+      "question": "Paul et Marc sont ___ amis. (nuestros)",
+      "answer": "nos",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "fill_blank",
+      "question": "C'est ___ ordinateur, Léa ? (tu)",
+      "answer": "ton",
+      "alternatives": []
+    },
+    {
+      "unit": 2,
+      "type": "fill_blank",
+      "question": "Elle aime ___ chien. (su, de ella)",
+      "answer": "son",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "translation_es_to_en",
+      "question": "Trabajo en un banco.",
+      "answer": "Je travaille dans une banque.",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "translation_es_to_en",
+      "question": "No hablo alemán.",
+      "answer": "Je ne parle pas allemand.",
+      "alternatives": [
+        "Je parle pas allemand."
+      ]
+    },
+    {
+      "unit": 3,
+      "type": "translation_es_to_en",
+      "question": "Hay un libro sobre la mesa.",
+      "answer": "Il y a un livre sur la table.",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "translation_es_to_en",
+      "question": "El gato está debajo de la cama.",
+      "answer": "Le chat est sous le lit.",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "translation_es_to_en",
+      "question": "Son las tres y media.",
+      "answer": "Il est trois heures et demie.",
+      "alternatives": [
+        "Il est 15 h 30.",
+        "Il est trois heures trente."
+      ]
+    },
+    {
+      "unit": 3,
+      "type": "translation_es_to_en",
+      "question": "Estudiamos francés los martes.",
+      "answer": "Nous étudions le français le mardi.",
+      "alternatives": [
+        "On étudie le français le mardi."
+      ]
+    },
+    {
+      "unit": 3,
+      "type": "translation_es_to_en",
+      "question": "No hay leche en la heladera.",
+      "answer": "Il n'y a pas de lait dans le frigo.",
+      "alternatives": [
+        "Il n'y a pas de lait dans le réfrigérateur.",
+        "Il y a pas de lait dans le frigo."
+      ]
+    },
+    {
+      "unit": 3,
+      "type": "translation_es_to_en",
+      "question": "Ellos escuchan música.",
+      "answer": "Ils écoutent de la musique.",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "translation_es_to_en",
+      "question": "El banco está al lado de la farmacia.",
+      "answer": "La banque est à côté de la pharmacie.",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "translation_es_to_en",
+      "question": "¿Qué hora es?",
+      "answer": "Quelle heure est-il ?",
+      "alternatives": [
+        "Il est quelle heure ?"
+      ]
+    },
+    {
+      "unit": 3,
+      "type": "correction",
+      "question": "Je ne parle français.",
+      "answer": "Je ne parle pas français.",
+      "explanation": "La negación tiene dos partes: ne... pas."
+    },
+    {
+      "unit": 3,
+      "type": "correction",
+      "question": "Il n'y a pas du pain.",
+      "answer": "Il n'y a pas de pain.",
+      "explanation": "Después de la negación, du/de la/des pasan a de."
+    },
+    {
+      "unit": 3,
+      "type": "correction",
+      "question": "Nous parlez anglais.",
+      "answer": "Nous parlons anglais.",
+      "explanation": "Los verbos en -er con nous terminan en -ons."
+    },
+    {
+      "unit": 3,
+      "type": "correction",
+      "question": "Il est trois heures et demi.",
+      "answer": "Il est trois heures et demie.",
+      "explanation": "Después de heures (femenino): et demie."
+    },
+    {
+      "unit": 3,
+      "type": "correction",
+      "question": "Le livre est sur de la table.",
+      "answer": "Le livre est sur la table.",
+      "explanation": "Sur va directo con el artículo: sur la table."
+    },
+    {
+      "unit": 3,
+      "type": "correction",
+      "question": "Ils travaillent pas le dimanche.",
+      "answer": "Ils ne travaillent pas le dimanche.",
+      "explanation": "En la lengua escrita, la negación lleva ne... pas."
+    },
+    {
+      "unit": 3,
+      "type": "correction",
+      "question": "Elle regardes la télé.",
+      "answer": "Elle regarde la télé.",
+      "explanation": "Con il/elle, los verbos en -er terminan en -e, sin s."
+    },
+    {
+      "unit": 3,
+      "type": "correction",
+      "question": "Il est un problème avec la porte.",
+      "answer": "Il y a un problème avec la porte.",
+      "explanation": "« Hay » se dice il y a."
+    },
+    {
+      "unit": 3,
+      "type": "correction",
+      "question": "Le chat est en dessous la chaise.",
+      "answer": "Le chat est sous la chaise.",
+      "explanation": "« Debajo de » se dice sous."
+    },
+    {
+      "unit": 3,
+      "type": "correction",
+      "question": "Tu habite à Lyon ?",
+      "answer": "Tu habites à Lyon ?",
+      "explanation": "Con tu, los verbos en -er terminan en -es."
+    },
+    {
+      "unit": 3,
+      "type": "fill_blank",
+      "question": "Nous ___ (manger) à midi.",
+      "answer": "mangeons",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "fill_blank",
+      "question": "Vous ___ (parler) espagnol ?",
+      "answer": "parlez",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "fill_blank",
+      "question": "Ils ___ (aimer) le cinéma.",
+      "answer": "aiment",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "fill_blank",
+      "question": "Je ne fume ___ .",
+      "answer": "pas",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "fill_blank",
+      "question": "Il ___ a une pharmacie près d'ici.",
+      "answer": "y",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "fill_blank",
+      "question": "Les clés sont ___ le sac. (dentro de)",
+      "answer": "dans",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "fill_blank",
+      "question": "Le parc est en face ___ l'école.",
+      "answer": "de",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "fill_blank",
+      "question": "Il est sept heures et ___ . (y cuarto)",
+      "answer": "quart",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "fill_blank",
+      "question": "Il est midi moins le ___ . (menos cuarto)",
+      "answer": "quart",
+      "alternatives": []
+    },
+    {
+      "unit": 3,
+      "type": "fill_blank",
+      "question": "Elle ___ (chercher) ses lunettes.",
+      "answer": "cherche",
+      "alternatives": []
+    },
+    {
+      "unit": 4,
+      "type": "translation_es_to_en",
+      "question": "Voy al cine esta noche.",
+      "answer": "Je vais au cinéma ce soir.",
+      "alternatives": []
+    },
+    {
+      "unit": 4,
+      "type": "translation_es_to_en",
+      "question": "Venimos de la playa.",
+      "answer": "Nous venons de la plage.",
+      "alternatives": [
+        "On vient de la plage."
+      ]
+    },
+    {
+      "unit": 4,
+      "type": "translation_es_to_en",
+      "question": "Esta camisa cuesta setenta euros.",
+      "answer": "Cette chemise coûte soixante-dix euros.",
+      "alternatives": [
+        "Cette chemise coûte 70 euros."
+      ]
+    },
+    {
+      "unit": 4,
+      "type": "translation_es_to_en",
+      "question": "¿Cuánto cuesta este libro?",
+      "answer": "Combien coûte ce livre ?",
+      "alternatives": [
+        "Ce livre coûte combien ?",
+        "C'est combien, ce livre ?"
+      ]
+    },
+    {
+      "unit": 4,
+      "type": "translation_es_to_en",
+      "question": "Ellos van a los Estados Unidos.",
+      "answer": "Ils vont aux États-Unis.",
+      "alternatives": []
+    },
+    {
+      "unit": 4,
+      "type": "translation_es_to_en",
+      "question": "Mi madre viene del mercado.",
+      "answer": "Ma mère vient du marché.",
+      "alternatives": []
+    },
+    {
+      "unit": 4,
+      "type": "translation_es_to_en",
+      "question": "Estos zapatos son caros.",
+      "answer": "Ces chaussures sont chères.",
+      "alternatives": []
+    },
+    {
+      "unit": 4,
+      "type": "translation_es_to_en",
+      "question": "En el tren hay noventa y cinco pasajeros.",
+      "answer": "Il y a quatre-vingt-quinze passagers dans le train.",
+      "alternatives": [
+        "Dans le train, il y a quatre-vingt-quinze passagers.",
+        "Il y a 95 passagers dans le train."
+      ]
+    },
+    {
+      "unit": 4,
+      "type": "translation_es_to_en",
+      "question": "Vamos al hospital.",
+      "answer": "Nous allons à l'hôpital.",
+      "alternatives": [
+        "On va à l'hôpital."
+      ]
+    },
+    {
+      "unit": 4,
+      "type": "translation_es_to_en",
+      "question": "Este hotel es barato.",
+      "answer": "Cet hôtel est bon marché.",
+      "alternatives": [
+        "Cet hôtel n'est pas cher.",
+        "Cet hôtel est pas cher."
+      ]
+    },
+    {
+      "unit": 4,
+      "type": "correction",
+      "question": "Je vais à le parc.",
+      "answer": "Je vais au parc.",
+      "explanation": "À + le se contrae en au."
+    },
+    {
+      "unit": 4,
+      "type": "correction",
+      "question": "Il vient de le bureau.",
+      "answer": "Il vient du bureau.",
+      "explanation": "De + le se contrae en du."
+    },
+    {
+      "unit": 4,
+      "type": "correction",
+      "question": "Ce école est grande.",
+      "answer": "Cette école est grande.",
+      "explanation": "Con femenino se usa cette."
+    },
+    {
+      "unit": 4,
+      "type": "correction",
+      "question": "Ce arbre est vieux.",
+      "answer": "Cet arbre est vieux.",
+      "explanation": "Masculino delante de vocal o h muda: cet."
+    },
+    {
+      "unit": 4,
+      "type": "correction",
+      "question": "Nous allez à Paris.",
+      "answer": "Nous allons à Paris.",
+      "explanation": "Aller con nous: allons."
+    },
+    {
+      "unit": 4,
+      "type": "correction",
+      "question": "Ils venent demain.",
+      "answer": "Ils viennent demain.",
+      "explanation": "Venir con ils: viennent."
+    },
+    {
+      "unit": 4,
+      "type": "correction",
+      "question": "Je vais à les magasins.",
+      "answer": "Je vais aux magasins.",
+      "explanation": "À + les se contrae en aux."
+    },
+    {
+      "unit": 4,
+      "type": "correction",
+      "question": "Ça coûte soixante-dix-dix euros.",
+      "answer": "Ça coûte quatre-vingts euros.",
+      "explanation": "80 se dice quatre-vingts."
+    },
+    {
+      "unit": 4,
+      "type": "correction",
+      "question": "Combien est ce pull ?",
+      "answer": "Combien coûte ce pull ?",
+      "explanation": "Para el precio: combien coûte...? o c'est combien ?"
+    },
+    {
+      "unit": 4,
+      "type": "correction",
+      "question": "Tu viens de les Pays-Bas ?",
+      "answer": "Tu viens des Pays-Bas ?",
+      "explanation": "De + les se contrae en des."
+    },
+    {
+      "unit": 4,
+      "type": "fill_blank",
+      "question": "Je ___ (aller) à la boulangerie.",
+      "answer": "vais",
+      "alternatives": []
+    },
+    {
+      "unit": 4,
+      "type": "fill_blank",
+      "question": "Tu ___ (venir) avec nous ?",
+      "answer": "viens",
+      "alternatives": []
+    },
+    {
+      "unit": 4,
+      "type": "fill_blank",
+      "question": "Elles ___ (aller) au concert.",
+      "answer": "vont",
+      "alternatives": []
+    },
+    {
+      "unit": 4,
+      "type": "fill_blank",
+      "question": "Nous parlons ___ professeur. (a + el)",
+      "answer": "au",
+      "alternatives": []
+    },
+    {
+      "unit": 4,
+      "type": "fill_blank",
+      "question": "Il revient ___ États-Unis. (de + los)",
+      "answer": "des",
+      "alternatives": []
+    },
+    {
+      "unit": 4,
+      "type": "fill_blank",
+      "question": "___ voiture est à moi. (esta)",
+      "answer": "Cette",
+      "alternatives": []
+    },
+    {
+      "unit": 4,
+      "type": "fill_blank",
+      "question": "___ enfants sont sages. (estos)",
+      "answer": "Ces",
+      "alternatives": []
+    },
+    {
+      "unit": 4,
+      "type": "fill_blank",
+      "question": "Quatre-vingt-dix, c'est ___ . (en cifras)",
+      "answer": "90",
+      "alternatives": []
+    },
+    {
+      "unit": 4,
+      "type": "fill_blank",
+      "question": "___ coûtent les pommes ?",
+      "answer": "Combien",
+      "alternatives": []
+    },
+    {
+      "unit": 4,
+      "type": "fill_blank",
+      "question": "Vous ___ (venir) d'où ?",
+      "answer": "venez",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "translation_es_to_en",
+      "question": "Me gusta el chocolate.",
+      "answer": "J'aime le chocolat.",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "translation_es_to_en",
+      "question": "Prefiero el té al café.",
+      "answer": "Je préfère le thé au café.",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "translation_es_to_en",
+      "question": "¿Dónde vives?",
+      "answer": "Où est-ce que tu habites ?",
+      "alternatives": [
+        "Où habites-tu ?",
+        "Tu habites où ?"
+      ]
+    },
+    {
+      "unit": 5,
+      "type": "translation_es_to_en",
+      "question": "¿Hablas francés?",
+      "answer": "Est-ce que tu parles français ?",
+      "alternatives": [
+        "Tu parles français ?",
+        "Parles-tu français ?"
+      ]
+    },
+    {
+      "unit": 5,
+      "type": "translation_es_to_en",
+      "question": "Hago deporte los sábados.",
+      "answer": "Je fais du sport le samedi.",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "translation_es_to_en",
+      "question": "Quiero pan y queso.",
+      "answer": "Je veux du pain et du fromage.",
+      "alternatives": [
+        "Je voudrais du pain et du fromage."
+      ]
+    },
+    {
+      "unit": 5,
+      "type": "translation_es_to_en",
+      "question": "¿Por qué estudias francés?",
+      "answer": "Pourquoi est-ce que tu étudies le français ?",
+      "alternatives": [
+        "Pourquoi tu étudies le français ?",
+        "Pourquoi étudies-tu le français ?"
+      ]
+    },
+    {
+      "unit": 5,
+      "type": "translation_es_to_en",
+      "question": "No me gusta la carne.",
+      "answer": "Je n'aime pas la viande.",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "translation_es_to_en",
+      "question": "Ella toma agua.",
+      "answer": "Elle boit de l'eau.",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "translation_es_to_en",
+      "question": "¿Qué hacen ustedes el fin de semana?",
+      "answer": "Qu'est-ce que vous faites le week-end ?",
+      "alternatives": [
+        "Que faites-vous le week-end ?",
+        "Vous faites quoi le week-end ?"
+      ]
+    },
+    {
+      "unit": 5,
+      "type": "correction",
+      "question": "J'aime du chocolat.",
+      "answer": "J'aime le chocolat.",
+      "explanation": "Con aimer/préférer el gusto general va con le/la/les."
+    },
+    {
+      "unit": 5,
+      "type": "correction",
+      "question": "Je mange le pain tous les matins.",
+      "answer": "Je mange du pain tous les matins.",
+      "explanation": "Una cantidad indeterminada: partitivo du/de la."
+    },
+    {
+      "unit": 5,
+      "type": "correction",
+      "question": "Est-ce que tu parles anglais est-ce que ?",
+      "answer": "Est-ce que tu parles anglais ?",
+      "explanation": "Est-ce que va una sola vez, al principio."
+    },
+    {
+      "unit": 5,
+      "type": "correction",
+      "question": "Vous faisez du ski ?",
+      "answer": "Vous faites du ski ?",
+      "explanation": "Faire con vous: faites."
+    },
+    {
+      "unit": 5,
+      "type": "correction",
+      "question": "Je ne bois pas du café.",
+      "answer": "Je ne bois pas de café.",
+      "explanation": "Tras la negación, el partitivo pasa a de."
+    },
+    {
+      "unit": 5,
+      "type": "correction",
+      "question": "Où tu est-ce que habites ?",
+      "answer": "Où est-ce que tu habites ?",
+      "explanation": "Palabra interrogativa + est-ce que + sujeto + verbo."
+    },
+    {
+      "unit": 5,
+      "type": "correction",
+      "question": "Nous préférons de la mer.",
+      "answer": "Nous préférons la mer.",
+      "explanation": "Préférer va con artículo definido."
+    },
+    {
+      "unit": 5,
+      "type": "correction",
+      "question": "Quel est-ce que tu fais ?",
+      "answer": "Qu'est-ce que tu fais ?",
+      "explanation": "« ¿Qué...? » con est-ce que: qu'est-ce que."
+    },
+    {
+      "unit": 5,
+      "type": "correction",
+      "question": "Ils font le natation.",
+      "answer": "Ils font de la natation.",
+      "explanation": "Faire + deporte: du/de la."
+    },
+    {
+      "unit": 5,
+      "type": "correction",
+      "question": "Combien de frères tu as est-ce que ?",
+      "answer": "Combien de frères est-ce que tu as ?",
+      "explanation": "Est-ce que va después de la palabra interrogativa."
+    },
+    {
+      "unit": 5,
+      "type": "fill_blank",
+      "question": "Je ___ (faire) mes devoirs.",
+      "answer": "fais",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "fill_blank",
+      "question": "Nous ___ (faire) une promenade.",
+      "answer": "faisons",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "fill_blank",
+      "question": "Ils ___ (faire) la cuisine.",
+      "answer": "font",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "fill_blank",
+      "question": "Je voudrais ___ eau, s'il vous plaît. (partitivo)",
+      "answer": "de l'",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "fill_blank",
+      "question": "Tu prends ___ salade ? (partitivo)",
+      "answer": "de la",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "fill_blank",
+      "question": "___ est-ce que tu travailles ? (dónde)",
+      "answer": "Où",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "fill_blank",
+      "question": "___ tu aimes le jazz ? (pregunta de sí o no)",
+      "answer": "Est-ce que",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "fill_blank",
+      "question": "___ est-ce que le cours commence ? (cuándo)",
+      "answer": "Quand",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "fill_blank",
+      "question": "Elle ___ (préférer) le vélo.",
+      "answer": "préfère",
+      "alternatives": []
+    },
+    {
+      "unit": 5,
+      "type": "fill_blank",
+      "question": "Vous ___ (aimer) danser ?",
+      "answer": "aimez",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "translation_es_to_en",
+      "question": "Tengo una camisa blanca.",
+      "answer": "J'ai une chemise blanche.",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "translation_es_to_en",
+      "question": "Es una casa vieja y bonita.",
+      "answer": "C'est une vieille et jolie maison.",
+      "alternatives": [
+        "C'est une jolie vieille maison.",
+        "C'est une belle vieille maison."
+      ]
+    },
+    {
+      "unit": 6,
+      "type": "translation_es_to_en",
+      "question": "Siempre termino mi trabajo a las seis.",
+      "answer": "Je finis toujours mon travail à six heures.",
+      "alternatives": [
+        "Je finis toujours mon travail à 18 heures."
+      ]
+    },
+    {
+      "unit": 6,
+      "type": "translation_es_to_en",
+      "question": "Mi hermano es más alto que yo.",
+      "answer": "Mon frère est plus grand que moi.",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "translation_es_to_en",
+      "question": "Este libro es menos interesante que la película.",
+      "answer": "Ce livre est moins intéressant que le film.",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "translation_es_to_en",
+      "question": "Nunca vendemos nuestros libros.",
+      "answer": "Nous ne vendons jamais nos livres.",
+      "alternatives": [
+        "On ne vend jamais nos livres."
+      ]
+    },
+    {
+      "unit": 6,
+      "type": "translation_es_to_en",
+      "question": "A menudo esperan el autobús aquí.",
+      "answer": "Ils attendent souvent le bus ici.",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "translation_es_to_en",
+      "question": "Ella es tan inteligente como su madre.",
+      "answer": "Elle est aussi intelligente que sa mère.",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "translation_es_to_en",
+      "question": "Este restaurante es mejor que el otro.",
+      "answer": "Ce restaurant est meilleur que l'autre.",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "translation_es_to_en",
+      "question": "Elijo las flores rojas.",
+      "answer": "Je choisis les fleurs rouges.",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "correction",
+      "question": "Elle est très gentil.",
+      "answer": "Elle est très gentille.",
+      "explanation": "Gentil → gentille en femenino."
+    },
+    {
+      "unit": 6,
+      "type": "correction",
+      "question": "Il habite dans une maison grande.",
+      "answer": "Il habite dans une grande maison.",
+      "explanation": "Grand, petit, beau, vieux, jeune... van antes del sustantivo."
+    },
+    {
+      "unit": 6,
+      "type": "correction",
+      "question": "Ils finisent à cinq heures.",
+      "answer": "Ils finissent à cinq heures.",
+      "explanation": "Los verbos como finir llevan -iss- en plural: ils finissent."
+    },
+    {
+      "unit": 6,
+      "type": "correction",
+      "question": "Ce gâteau est plus bon que l'autre.",
+      "answer": "Ce gâteau est meilleur que l'autre.",
+      "explanation": "Plus bon no existe: se dice meilleur."
+    },
+    {
+      "unit": 6,
+      "type": "correction",
+      "question": "Je vais jamais au théâtre.",
+      "answer": "Je ne vais jamais au théâtre.",
+      "explanation": "Jamais va con ne: ne... jamais."
+    },
+    {
+      "unit": 6,
+      "type": "correction",
+      "question": "Je toujours prends le métro.",
+      "answer": "Je prends toujours le métro.",
+      "explanation": "El adverbio de frecuencia va después del verbo conjugado."
+    },
+    {
+      "unit": 6,
+      "type": "correction",
+      "question": "C'est un bel homme et une bel femme.",
+      "answer": "C'est un bel homme et une belle femme.",
+      "explanation": "Bel solo delante de masculino con vocal; el femenino es belle."
+    },
+    {
+      "unit": 6,
+      "type": "correction",
+      "question": "Elle est plus âgée de son frère.",
+      "answer": "Elle est plus âgée que son frère.",
+      "explanation": "La comparación se hace con que."
+    },
+    {
+      "unit": 6,
+      "type": "correction",
+      "question": "Tu réponds souvent pas.",
+      "answer": "Tu ne réponds pas souvent.",
+      "explanation": "La negación rodea al verbo: ne réponds pas."
+    },
+    {
+      "unit": 6,
+      "type": "correction",
+      "question": "Mes amies sont très heureux.",
+      "answer": "Mes amies sont très heureuses.",
+      "explanation": "Heureux → heureuse(s) en femenino."
+    },
+    {
+      "unit": 6,
+      "type": "fill_blank",
+      "question": "Les chaussures sont ___ . (noir)",
+      "answer": "noires",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "fill_blank",
+      "question": "C'est une ___ idée. (bon)",
+      "answer": "bonne",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "fill_blank",
+      "question": "Il a un ___ appartement. (beau)",
+      "answer": "bel",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "fill_blank",
+      "question": "Nous ___ (finir) le projet demain.",
+      "answer": "finissons",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "fill_blank",
+      "question": "Vous ___ (vendre) votre voiture ?",
+      "answer": "vendez",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "fill_blank",
+      "question": "Elle ___ (choisir) toujours le dessert.",
+      "answer": "choisit",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "fill_blank",
+      "question": "Ce film est ___ que le livre. (mejor)",
+      "answer": "meilleur",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "fill_blank",
+      "question": "Paris est ___ grand que Lyon. (más)",
+      "answer": "plus",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "fill_blank",
+      "question": "Je ne mange ___ de viande. (nunca)",
+      "answer": "jamais",
+      "alternatives": []
+    },
+    {
+      "unit": 6,
+      "type": "fill_blank",
+      "question": "Il ___ (attendre) ses amis.",
+      "answer": "attend",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "translation_es_to_en",
+      "question": "Ayer comí en un restaurante.",
+      "answer": "Hier, j'ai mangé au restaurant.",
+      "alternatives": [
+        "Hier j'ai mangé dans un restaurant.",
+        "J'ai mangé au restaurant hier."
+      ]
+    },
+    {
+      "unit": 7,
+      "type": "translation_es_to_en",
+      "question": "Ella llegó tarde.",
+      "answer": "Elle est arrivée en retard.",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "translation_es_to_en",
+      "question": "Fuimos a la playa.",
+      "answer": "Nous sommes allés à la plage.",
+      "alternatives": [
+        "On est allés à la plage.",
+        "Nous sommes allées à la plage."
+      ]
+    },
+    {
+      "unit": 7,
+      "type": "translation_es_to_en",
+      "question": "Vi una buena película.",
+      "answer": "J'ai vu un bon film.",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "translation_es_to_en",
+      "question": "Voy a llamar a mi madre.",
+      "answer": "Je vais appeler ma mère.",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "translation_es_to_en",
+      "question": "¿Hiciste los deberes?",
+      "answer": "Tu as fait tes devoirs ?",
+      "alternatives": [
+        "As-tu fait tes devoirs ?",
+        "Est-ce que tu as fait tes devoirs ?"
+      ]
+    },
+    {
+      "unit": 7,
+      "type": "translation_es_to_en",
+      "question": "La miro.",
+      "answer": "Je la regarde.",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "translation_es_to_en",
+      "question": "Ellos nacieron en París.",
+      "answer": "Ils sont nés à Paris.",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "translation_es_to_en",
+      "question": "Vamos a viajar en junio.",
+      "answer": "Nous allons voyager en juin.",
+      "alternatives": [
+        "On va voyager en juin."
+      ]
+    },
+    {
+      "unit": 7,
+      "type": "translation_es_to_en",
+      "question": "No lo entendí.",
+      "answer": "Je ne l'ai pas compris.",
+      "alternatives": [
+        "Je n'ai pas compris."
+      ]
+    },
+    {
+      "unit": 7,
+      "type": "correction",
+      "question": "Elle a allé au marché.",
+      "answer": "Elle est allée au marché.",
+      "explanation": "Aller hace el passé composé con être, y el participio concuerda."
+    },
+    {
+      "unit": 7,
+      "type": "correction",
+      "question": "J'ai prendu le bus.",
+      "answer": "J'ai pris le bus.",
+      "explanation": "El participio de prendre es pris."
+    },
+    {
+      "unit": 7,
+      "type": "correction",
+      "question": "Nous avons venu hier.",
+      "answer": "Nous sommes venus hier.",
+      "explanation": "Venir va con être."
+    },
+    {
+      "unit": 7,
+      "type": "correction",
+      "question": "Il a fait pas ses devoirs.",
+      "answer": "Il n'a pas fait ses devoirs.",
+      "explanation": "En el passé composé, ne... pas rodea al auxiliar."
+    },
+    {
+      "unit": 7,
+      "type": "correction",
+      "question": "J'ai vu elle au cinéma.",
+      "answer": "Je l'ai vue au cinéma.",
+      "explanation": "El pronombre complemento va delante del verbo: je l'ai vue."
+    },
+    {
+      "unit": 7,
+      "type": "correction",
+      "question": "Je vais à partir demain.",
+      "answer": "Je vais partir demain.",
+      "explanation": "Futur proche: aller + infinitivo, sin à."
+    },
+    {
+      "unit": 7,
+      "type": "correction",
+      "question": "Elles sont parti à huit heures.",
+      "answer": "Elles sont parties à huit heures.",
+      "explanation": "Con être el participio concuerda: parties."
+    },
+    {
+      "unit": 7,
+      "type": "correction",
+      "question": "Tu as mettu ton manteau ?",
+      "answer": "Tu as mis ton manteau ?",
+      "explanation": "El participio de mettre es mis."
+    },
+    {
+      "unit": 7,
+      "type": "correction",
+      "question": "Je connais le et je aime le.",
+      "answer": "Je le connais et je l'aime.",
+      "explanation": "Los pronombres le/la/les van delante del verbo."
+    },
+    {
+      "unit": 7,
+      "type": "correction",
+      "question": "Nous avons resté chez nous.",
+      "answer": "Nous sommes restés chez nous.",
+      "explanation": "Rester va con être."
+    },
+    {
+      "unit": 7,
+      "type": "fill_blank",
+      "question": "Hier, nous ___ (regarder) un film. (passé composé)",
+      "answer": "avons regardé",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "fill_blank",
+      "question": "Elle ___ (partir) ce matin. (passé composé)",
+      "answer": "est partie",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "fill_blank",
+      "question": "J'___ (lire) ce roman l'an dernier. (passé composé)",
+      "answer": "ai lu",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "fill_blank",
+      "question": "Ils ___ (boire) du café. (passé composé)",
+      "answer": "ont bu",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "fill_blank",
+      "question": "Tu ___ (écrire) à ta grand-mère ? (passé composé)",
+      "answer": "as écrit",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "fill_blank",
+      "question": "Demain, je ___ visiter le musée. (futur proche)",
+      "answer": "vais",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "fill_blank",
+      "question": "Ce soir, nous ___ dîner chez Paul. (futur proche)",
+      "answer": "allons",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "fill_blank",
+      "question": "Tu vois Marie ? Oui, je ___ vois.",
+      "answer": "la",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "fill_blank",
+      "question": "Tu aimes ces chansons ? Oui, je ___ adore.",
+      "answer": "les",
+      "alternatives": []
+    },
+    {
+      "unit": 7,
+      "type": "fill_blank",
+      "question": "Ils ___ (devenir) célèbres. (passé composé)",
+      "answer": "sont devenus",
+      "alternatives": []
+    },
+    {
+      "unit": 8,
+      "type": "translation_es_to_en",
+      "question": "Cuando era chico, vivía en el campo.",
+      "answer": "Quand j'étais petit, j'habitais à la campagne.",
+      "alternatives": [
+        "Quand j'étais petite, j'habitais à la campagne.",
+        "Quand j'étais enfant, je vivais à la campagne."
+      ]
+    },
+    {
+      "unit": 8,
+      "type": "translation_es_to_en",
+      "question": "Llovía cuando salí.",
+      "answer": "Il pleuvait quand je suis sorti.",
+      "alternatives": [
+        "Il pleuvait quand je suis sortie."
+      ]
+    },
+    {
+      "unit": 8,
+      "type": "translation_es_to_en",
+      "question": "Hay que estudiar todos los días.",
+      "answer": "Il faut étudier tous les jours.",
+      "alternatives": []
+    },
+    {
+      "unit": 8,
+      "type": "translation_es_to_en",
+      "question": "Debo irme.",
+      "answer": "Je dois partir.",
+      "alternatives": [
+        "Je dois m'en aller.",
+        "Il faut que je parte."
+      ]
+    },
+    {
+      "unit": 8,
+      "type": "translation_es_to_en",
+      "question": "Le escribo a mi abuela.",
+      "answer": "J'écris à ma grand-mère.",
+      "alternatives": []
+    },
+    {
+      "unit": 8,
+      "type": "translation_es_to_en",
+      "question": "Les hablé ayer.",
+      "answer": "Je leur ai parlé hier.",
+      "alternatives": [
+        "Hier, je leur ai parlé."
+      ]
+    },
+    {
+      "unit": 8,
+      "type": "translation_es_to_en",
+      "question": "Vivo aquí desde hace dos años.",
+      "answer": "J'habite ici depuis deux ans.",
+      "alternatives": []
+    },
+    {
+      "unit": 8,
+      "type": "translation_es_to_en",
+      "question": "Llegué hace tres días.",
+      "answer": "Je suis arrivé il y a trois jours.",
+      "alternatives": [
+        "Je suis arrivée il y a trois jours."
+      ]
+    },
+    {
+      "unit": 8,
+      "type": "translation_es_to_en",
+      "question": "Mientras yo cocinaba, él miraba la tele.",
+      "answer": "Pendant que je cuisinais, il regardait la télé.",
+      "alternatives": [
+        "Pendant que je faisais la cuisine, il regardait la télé."
+      ]
+    },
+    {
+      "unit": 8,
+      "type": "translation_es_to_en",
+      "question": "Ella le da un regalo a su amigo.",
+      "answer": "Elle donne un cadeau à son ami.",
+      "alternatives": []
+    },
+    {
+      "unit": 8,
+      "type": "correction",
+      "question": "Quand j'ai été petit, je jouais au foot.",
+      "answer": "Quand j'étais petit, je jouais au foot.",
+      "explanation": "Para describir el pasado (la infancia) se usa el imparfait."
+    },
+    {
+      "unit": 8,
+      "type": "correction",
+      "question": "Il faut que tu étudies et il faut de dormir.",
+      "answer": "Il faut que tu étudies et il faut dormir.",
+      "explanation": "Il faut va directo con el infinitivo, sin de."
+    },
+    {
+      "unit": 8,
+      "type": "correction",
+      "question": "Je lui vois tous les jours.",
+      "answer": "Je le vois tous les jours.",
+      "explanation": "Voir lleva complemento directo: le, no lui."
+    },
+    {
+      "unit": 8,
+      "type": "correction",
+      "question": "Je parle à lui demain.",
+      "answer": "Je lui parle demain.",
+      "explanation": "Parler à quelqu'un → lui, delante del verbo."
+    },
+    {
+      "unit": 8,
+      "type": "correction",
+      "question": "J'habite à Lyon il y a cinq ans.",
+      "answer": "J'habite à Lyon depuis cinq ans.",
+      "explanation": "Algo que sigue: depuis. Il y a es para algo terminado."
+    },
+    {
+      "unit": 8,
+      "type": "correction",
+      "question": "Nous devons de partir.",
+      "answer": "Nous devons partir.",
+      "explanation": "Devoir va directo con el infinitivo."
+    },
+    {
+      "unit": 8,
+      "type": "correction",
+      "question": "Il regardait la télé quand le téléphone sonnait.",
+      "answer": "Il regardait la télé quand le téléphone a sonné.",
+      "explanation": "La acción puntual que interrumpe va en passé composé."
+    },
+    {
+      "unit": 8,
+      "type": "correction",
+      "question": "Je leurs ai téléphoné.",
+      "answer": "Je leur ai téléphoné.",
+      "explanation": "El pronombre leur no lleva s."
+    },
+    {
+      "unit": 8,
+      "type": "correction",
+      "question": "Elle est partie depuis une heure.",
+      "answer": "Elle est partie il y a une heure.",
+      "explanation": "Para un momento del pasado: il y a."
+    },
+    {
+      "unit": 8,
+      "type": "correction",
+      "question": "Avant, nous allons à la plage chaque été.",
+      "answer": "Avant, nous allions à la plage chaque été.",
+      "explanation": "Un hábito del pasado va en imparfait."
+    },
+    {
+      "unit": 8,
+      "type": "fill_blank",
+      "question": "Avant, je ___ (faire) du piano.",
+      "answer": "faisais",
+      "alternatives": []
+    },
+    {
+      "unit": 8,
+      "type": "fill_blank",
+      "question": "Nous ___ (être) très contents.",
+      "answer": "étions",
+      "alternatives": []
+    },
+    {
+      "unit": 8,
+      "type": "fill_blank",
+      "question": "Il ___ (avoir) dix ans en 2010.",
+      "answer": "avait",
+      "alternatives": []
+    },
+    {
+      "unit": 8,
+      "type": "fill_blank",
+      "question": "Vous ___ (habiter) où avant ?",
+      "answer": "habitiez",
+      "alternatives": []
+    },
+    {
+      "unit": 8,
+      "type": "fill_blank",
+      "question": "Il ___ prendre un parapluie. (hace falta)",
+      "answer": "faut",
+      "alternatives": []
+    },
+    {
+      "unit": 8,
+      "type": "fill_blank",
+      "question": "Tu ___ (devoir) te reposer.",
+      "answer": "dois",
+      "alternatives": []
+    },
+    {
+      "unit": 8,
+      "type": "fill_blank",
+      "question": "Tu as parlé à Paul ? Oui, je ___ ai parlé.",
+      "answer": "lui",
+      "alternatives": []
+    },
+    {
+      "unit": 8,
+      "type": "fill_blank",
+      "question": "Tu écris à tes parents ? Oui, je ___ écris.",
+      "answer": "leur",
+      "alternatives": []
+    },
+    {
+      "unit": 8,
+      "type": "fill_blank",
+      "question": "J'apprends le français ___ six mois. (desde hace)",
+      "answer": "depuis",
+      "alternatives": []
+    },
+    {
+      "unit": 8,
+      "type": "fill_blank",
+      "question": "Il est parti ___ une semaine. (hace)",
+      "answer": "il y a",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "translation_es_to_en",
+      "question": "¡Cerrá la puerta, por favor!",
+      "answer": "Ferme la porte, s'il te plaît !",
+      "alternatives": [
+        "Fermez la porte, s'il vous plaît !"
+      ]
+    },
+    {
+      "unit": 9,
+      "type": "translation_es_to_en",
+      "question": "No toques eso.",
+      "answer": "Ne touche pas à ça.",
+      "alternatives": [
+        "Ne touchez pas à ça."
+      ]
+    },
+    {
+      "unit": 9,
+      "type": "translation_es_to_en",
+      "question": "Me levanto a las siete.",
+      "answer": "Je me lève à sept heures.",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "translation_es_to_en",
+      "question": "Nos vemos mañana.",
+      "answer": "On se voit demain.",
+      "alternatives": [
+        "Nous nous voyons demain."
+      ]
+    },
+    {
+      "unit": 9,
+      "type": "translation_es_to_en",
+      "question": "¿Vas a París? Sí, voy mañana.",
+      "answer": "Tu vas à Paris ? Oui, j'y vais demain.",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "translation_es_to_en",
+      "question": "¿Querés pan? Sí, quiero un poco.",
+      "answer": "Tu veux du pain ? Oui, j'en veux un peu.",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "translation_es_to_en",
+      "question": "Me duele la cabeza.",
+      "answer": "J'ai mal à la tête.",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "translation_es_to_en",
+      "question": "Vamos, ¡apurémonos!",
+      "answer": "Allez, dépêchons-nous !",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "translation_es_to_en",
+      "question": "Ella se ducha antes de desayunar.",
+      "answer": "Elle se douche avant de prendre le petit-déjeuner.",
+      "alternatives": [
+        "Elle prend une douche avant le petit-déjeuner."
+      ]
+    },
+    {
+      "unit": 9,
+      "type": "translation_es_to_en",
+      "question": "Tengo tres hermanos. Tengo tres.",
+      "answer": "J'ai trois frères. J'en ai trois.",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "correction",
+      "question": "Tu te lèves pas tôt.",
+      "answer": "Tu ne te lèves pas tôt.",
+      "explanation": "Con los pronominales: ne + pronombre + verbo + pas."
+    },
+    {
+      "unit": 9,
+      "type": "correction",
+      "question": "Lève-tu !",
+      "answer": "Lève-toi !",
+      "explanation": "En el imperativo afirmativo, te pasa a toi."
+    },
+    {
+      "unit": 9,
+      "type": "correction",
+      "question": "Je vais à la poste. J'en vais.",
+      "answer": "Je vais à la poste. J'y vais.",
+      "explanation": "Y reemplaza un lugar con à; en reemplaza de + algo."
+    },
+    {
+      "unit": 9,
+      "type": "correction",
+      "question": "Des pommes ? J'y ai acheté trois.",
+      "answer": "Des pommes ? J'en ai acheté trois.",
+      "explanation": "Con cantidades se usa en."
+    },
+    {
+      "unit": 9,
+      "type": "correction",
+      "question": "J'ai mal à le ventre.",
+      "answer": "J'ai mal au ventre.",
+      "explanation": "À + le = au: avoir mal au ventre."
+    },
+    {
+      "unit": 9,
+      "type": "correction",
+      "question": "Ne fais pas-le !",
+      "answer": "Ne le fais pas !",
+      "explanation": "Imperativo negativo: el pronombre va delante, como en la frase normal."
+    },
+    {
+      "unit": 9,
+      "type": "correction",
+      "question": "Nous nous avons couchés tard.",
+      "answer": "Nous nous sommes couchés tard.",
+      "explanation": "Los pronominales hacen el passé composé con être."
+    },
+    {
+      "unit": 9,
+      "type": "correction",
+      "question": "Mange ta soupe pas !",
+      "answer": "Ne mange pas ta soupe !",
+      "explanation": "Imperativo negativo: ne + verbo + pas."
+    },
+    {
+      "unit": 9,
+      "type": "correction",
+      "question": "Assieds-vous, monsieur.",
+      "answer": "Asseyez-vous, monsieur.",
+      "explanation": "Con vous, el imperativo es asseyez-vous."
+    },
+    {
+      "unit": 9,
+      "type": "correction",
+      "question": "J'ai mal aux dent.",
+      "answer": "J'ai mal aux dents.",
+      "explanation": "Aux es plural: las dents."
+    },
+    {
+      "unit": 9,
+      "type": "fill_blank",
+      "question": "___ tes devoirs ! (finir, tu)",
+      "answer": "Finis",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "fill_blank",
+      "question": "___ ici, s'il vous plaît. (signer, vous)",
+      "answer": "Signez",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "fill_blank",
+      "question": "Je ___ (s'appeler) Hugo.",
+      "answer": "m'appelle",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "fill_blank",
+      "question": "Nous ___ (se promener) au parc.",
+      "answer": "nous promenons",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "fill_blank",
+      "question": "Ils ___ (se reposer) le dimanche.",
+      "answer": "se reposent",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "fill_blank",
+      "question": "Tu vas au cinéma ? Oui, j'___ vais ce soir.",
+      "answer": "y",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "fill_blank",
+      "question": "Tu as du temps ? Oui, j'___ ai.",
+      "answer": "en",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "fill_blank",
+      "question": "Elle a mal ___ dos.",
+      "answer": "au",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "fill_blank",
+      "question": "J'ai mal ___ jambes.",
+      "answer": "aux",
+      "alternatives": []
+    },
+    {
+      "unit": 9,
+      "type": "fill_blank",
+      "question": "___-toi ! (s'asseoir, imperativo con tu)",
+      "answer": "Assieds",
+      "alternatives": []
+    },
+    {
+      "unit": 10,
+      "type": "translation_es_to_en",
+      "question": "Mañana trabajaré en casa.",
+      "answer": "Demain, je travaillerai à la maison.",
+      "alternatives": [
+        "Demain je travaillerai chez moi."
+      ]
+    },
+    {
+      "unit": 10,
+      "type": "translation_es_to_en",
+      "question": "El año que viene iremos a Canadá.",
+      "answer": "L'année prochaine, nous irons au Canada.",
+      "alternatives": [
+        "L'an prochain, nous irons au Canada.",
+        "L'année prochaine, on ira au Canada."
+      ]
+    },
+    {
+      "unit": 10,
+      "type": "translation_es_to_en",
+      "question": "Me gustaría un café.",
+      "answer": "J'aimerais un café.",
+      "alternatives": [
+        "Je voudrais un café."
+      ]
+    },
+    {
+      "unit": 10,
+      "type": "translation_es_to_en",
+      "question": "¿Podrías ayudarme?",
+      "answer": "Pourrais-tu m'aider ?",
+      "alternatives": [
+        "Tu pourrais m'aider ?"
+      ]
+    },
+    {
+      "unit": 10,
+      "type": "translation_es_to_en",
+      "question": "El hombre que habla es mi tío.",
+      "answer": "L'homme qui parle est mon oncle.",
+      "alternatives": []
+    },
+    {
+      "unit": 10,
+      "type": "translation_es_to_en",
+      "question": "El libro que leo es muy bueno.",
+      "answer": "Le livre que je lis est très bon.",
+      "alternatives": []
+    },
+    {
+      "unit": 10,
+      "type": "translation_es_to_en",
+      "question": "En Francia se come pan todos los días.",
+      "answer": "En France, on mange du pain tous les jours.",
+      "alternatives": []
+    },
+    {
+      "unit": 10,
+      "type": "translation_es_to_en",
+      "question": "Tendrás tiempo el sábado.",
+      "answer": "Tu auras du temps samedi.",
+      "alternatives": [
+        "Tu auras le temps samedi."
+      ]
+    },
+    {
+      "unit": 10,
+      "type": "translation_es_to_en",
+      "question": "Seré médico.",
+      "answer": "Je serai médecin.",
+      "alternatives": []
+    },
+    {
+      "unit": 10,
+      "type": "translation_es_to_en",
+      "question": "Con gusto haríamos un viaje.",
+      "answer": "Nous ferions volontiers un voyage.",
+      "alternatives": [
+        "On ferait volontiers un voyage."
+      ]
+    },
+    {
+      "unit": 10,
+      "type": "correction",
+      "question": "Demain, je vais irai à la mer.",
+      "answer": "Demain, j'irai à la mer.",
+      "explanation": "Futur simple o futur proche, no los dos juntos."
+    },
+    {
+      "unit": 10,
+      "type": "correction",
+      "question": "Nous avoirons le temps.",
+      "answer": "Nous aurons le temps.",
+      "explanation": "El futuro de avoir es irregular: aur-."
+    },
+    {
+      "unit": 10,
+      "type": "correction",
+      "question": "Je voudrai un thé, s'il vous plaît.",
+      "answer": "Je voudrais un thé, s'il vous plaît.",
+      "explanation": "Para pedir con cortesía: condicional, voudrais."
+    },
+    {
+      "unit": 10,
+      "type": "correction",
+      "question": "La fille que parle est ma cousine.",
+      "answer": "La fille qui parle est ma cousine.",
+      "explanation": "Qui es sujeto del verbo que sigue."
+    },
+    {
+      "unit": 10,
+      "type": "correction",
+      "question": "Le film qui j'ai vu était drôle.",
+      "answer": "Le film que j'ai vu était drôle.",
+      "explanation": "Que es complemento: el sujeto es je."
+    },
+    {
+      "unit": 10,
+      "type": "correction",
+      "question": "On sommes contents.",
+      "answer": "On est contents.",
+      "explanation": "On va con el verbo en tercera persona singular."
+    },
+    {
+      "unit": 10,
+      "type": "correction",
+      "question": "Il fera beau et il allera à la plage.",
+      "answer": "Il fera beau et il ira à la plage.",
+      "explanation": "El futuro de aller es ir-."
+    },
+    {
+      "unit": 10,
+      "type": "correction",
+      "question": "Tu pourrais m'aider ? Oui, je peuvrai.",
+      "answer": "Tu pourrais m'aider ? Oui, je pourrai.",
+      "explanation": "El futuro de pouvoir es pourr-."
+    },
+    {
+      "unit": 10,
+      "type": "correction",
+      "question": "Ils voir leurs amis demain.",
+      "answer": "Ils verront leurs amis demain.",
+      "explanation": "Para algo futuro hay que conjugar: ils verront."
+    },
+    {
+      "unit": 10,
+      "type": "correction",
+      "question": "Si tu veux, nous venirons.",
+      "answer": "Si tu veux, nous viendrons.",
+      "explanation": "El futuro de venir es viendr-."
+    },
+    {
+      "unit": 10,
+      "type": "fill_blank",
+      "question": "Demain, il ___ (faire) beau.",
+      "answer": "fera",
+      "alternatives": []
+    },
+    {
+      "unit": 10,
+      "type": "fill_blank",
+      "question": "Nous ___ (être) à l'heure.",
+      "answer": "serons",
+      "alternatives": []
+    },
+    {
+      "unit": 10,
+      "type": "fill_blank",
+      "question": "Je t'___ (appeler) ce soir. (futur simple)",
+      "answer": "appellerai",
+      "alternatives": []
+    },
+    {
+      "unit": 10,
+      "type": "fill_blank",
+      "question": "Ils ___ (savoir) la réponse demain.",
+      "answer": "sauront",
+      "alternatives": []
+    },
+    {
+      "unit": 10,
+      "type": "fill_blank",
+      "question": "Vous ___ (venir) avec nous ? (futur simple)",
+      "answer": "viendrez",
+      "alternatives": []
+    },
+    {
+      "unit": 10,
+      "type": "fill_blank",
+      "question": "J'___ (aimer) partir en Italie. (conditionnel)",
+      "answer": "aimerais",
+      "alternatives": []
+    },
+    {
+      "unit": 10,
+      "type": "fill_blank",
+      "question": "Tu ___ (devoir) dormir plus. (conditionnel)",
+      "answer": "devrais",
+      "alternatives": []
+    },
+    {
+      "unit": 10,
+      "type": "fill_blank",
+      "question": "C'est la femme ___ habite à côté.",
+      "answer": "qui",
+      "alternatives": []
+    },
+    {
+      "unit": 10,
+      "type": "fill_blank",
+      "question": "Voici le gâteau ___ j'ai fait.",
+      "answer": "que",
+      "alternatives": []
+    },
+    {
+      "unit": 10,
+      "type": "fill_blank",
+      "question": "Ici, ___ parle français. (se dice)",
+      "answer": "on",
+      "alternatives": []
+    },
+    {
+      "unit": 11,
+      "type": "translation_es_to_en",
+      "question": "Cuando llegué, el tren ya había salido.",
+      "answer": "Quand je suis arrivé, le train était déjà parti.",
+      "alternatives": [
+        "Quand je suis arrivée, le train était déjà parti."
+      ]
+    },
+    {
+      "unit": 11,
+      "type": "translation_es_to_en",
+      "question": "Te lo doy.",
+      "answer": "Je te le donne.",
+      "alternatives": []
+    },
+    {
+      "unit": 11,
+      "type": "translation_es_to_en",
+      "question": "Hace falta que vengas.",
+      "answer": "Il faut que tu viennes.",
+      "alternatives": []
+    },
+    {
+      "unit": 11,
+      "type": "translation_es_to_en",
+      "question": "Acabo de terminar el informe.",
+      "answer": "Je viens de finir le rapport.",
+      "alternatives": [
+        "Je viens de terminer le rapport."
+      ]
+    },
+    {
+      "unit": 11,
+      "type": "translation_es_to_en",
+      "question": "Estoy cocinando.",
+      "answer": "Je suis en train de cuisiner.",
+      "alternatives": [
+        "Je suis en train de faire la cuisine."
+      ]
+    },
+    {
+      "unit": 11,
+      "type": "translation_es_to_en",
+      "question": "Dice que está cansado.",
+      "answer": "Il dit qu'il est fatigué.",
+      "alternatives": []
+    },
+    {
+      "unit": 11,
+      "type": "translation_es_to_en",
+      "question": "Me pregunta si quiero salir.",
+      "answer": "Il me demande si je veux sortir.",
+      "alternatives": [
+        "Elle me demande si je veux sortir."
+      ]
+    },
+    {
+      "unit": 11,
+      "type": "translation_es_to_en",
+      "question": "Ya habíamos comido.",
+      "answer": "Nous avions déjà mangé.",
+      "alternatives": [
+        "On avait déjà mangé."
+      ]
+    },
+    {
+      "unit": 11,
+      "type": "translation_es_to_en",
+      "question": "¿Le mandaste la carta? Sí, se la mandé.",
+      "answer": "Tu lui as envoyé la lettre ? Oui, je la lui ai envoyée.",
+      "alternatives": []
+    },
+    {
+      "unit": 11,
+      "type": "translation_es_to_en",
+      "question": "Es necesario que hagamos un esfuerzo.",
+      "answer": "Il faut que nous fassions un effort.",
+      "alternatives": [
+        "Il est nécessaire que nous fassions un effort."
+      ]
+    },
+    {
+      "unit": 11,
+      "type": "correction",
+      "question": "Il faut que tu fais attention.",
+      "answer": "Il faut que tu fasses attention.",
+      "explanation": "Después de il faut que va el subjuntivo: fasses."
+    },
+    {
+      "unit": 11,
+      "type": "correction",
+      "question": "Je lui le donne.",
+      "answer": "Je le lui donne.",
+      "explanation": "Orden: le/la/les antes de lui/leur."
+    },
+    {
+      "unit": 11,
+      "type": "correction",
+      "question": "Elle vient de partie.",
+      "answer": "Elle vient de partir.",
+      "explanation": "Venir de + infinitivo."
+    },
+    {
+      "unit": 11,
+      "type": "correction",
+      "question": "Nous sommes en train de dînons.",
+      "answer": "Nous sommes en train de dîner.",
+      "explanation": "En train de + infinitivo."
+    },
+    {
+      "unit": 11,
+      "type": "correction",
+      "question": "Il dit qu'il viendra pas.",
+      "answer": "Il dit qu'il ne viendra pas.",
+      "explanation": "En la escritura, la negación lleva ne."
+    },
+    {
+      "unit": 11,
+      "type": "correction",
+      "question": "Quand il est arrivé, nous avons déjà fini.",
+      "answer": "Quand il est arrivé, nous avions déjà fini.",
+      "explanation": "Lo anterior a otro pasado: plus-que-parfait."
+    },
+    {
+      "unit": 11,
+      "type": "correction",
+      "question": "Il me demande que je veux.",
+      "answer": "Il me demande ce que je veux.",
+      "explanation": "En el estilo indirecto, « qu'est-ce que » pasa a ce que."
+    },
+    {
+      "unit": 11,
+      "type": "correction",
+      "question": "Tu me les a pas rendus.",
+      "answer": "Tu ne me les as pas rendus.",
+      "explanation": "Ne va delante de los pronombres y el auxiliar con tu es as."
+    },
+    {
+      "unit": 11,
+      "type": "correction",
+      "question": "Il faut que je pars.",
+      "answer": "Il faut que je parte.",
+      "explanation": "Subjuntivo de partir: que je parte."
+    },
+    {
+      "unit": 11,
+      "type": "correction",
+      "question": "Elle avait dejà finie ses devoirs.",
+      "answer": "Elle avait déjà fini ses devoirs.",
+      "explanation": "Con avoir, el participio no concuerda con el sujeto."
+    },
+    {
+      "unit": 11,
+      "type": "fill_blank",
+      "question": "Quand tu as appelé, j'___ déjà ___ (partir). (plus-que-parfait)",
+      "answer": "étais parti",
+      "alternatives": [
+        "étais partie"
+      ]
+    },
+    {
+      "unit": 11,
+      "type": "fill_blank",
+      "question": "Ils ___ (oublier) leurs clés. (plus-que-parfait)",
+      "answer": "avaient oublié",
+      "alternatives": []
+    },
+    {
+      "unit": 11,
+      "type": "fill_blank",
+      "question": "Le livre ? Je ___ ___ ai prêté. (a ella)",
+      "answer": "le lui",
+      "alternatives": []
+    },
+    {
+      "unit": 11,
+      "type": "fill_blank",
+      "question": "Il faut que vous ___ (être) à l'heure.",
+      "answer": "soyez",
+      "alternatives": []
+    },
+    {
+      "unit": 11,
+      "type": "fill_blank",
+      "question": "Il faut que nous ___ (finir) ce soir.",
+      "answer": "finissions",
+      "alternatives": []
+    },
+    {
+      "unit": 11,
+      "type": "fill_blank",
+      "question": "Il faut qu'elle ___ (avoir) de la patience.",
+      "answer": "ait",
+      "alternatives": []
+    },
+    {
+      "unit": 11,
+      "type": "fill_blank",
+      "question": "Nous ___ de rentrer. (acabar de, presente)",
+      "answer": "venons",
+      "alternatives": []
+    },
+    {
+      "unit": 11,
+      "type": "fill_blank",
+      "question": "Ils sont ___ train de jouer.",
+      "answer": "en",
+      "alternatives": []
+    },
+    {
+      "unit": 11,
+      "type": "fill_blank",
+      "question": "Elle dit ___ elle a faim.",
+      "answer": "qu'",
+      "alternatives": []
+    },
+    {
+      "unit": 11,
+      "type": "fill_blank",
+      "question": "Il demande ___ nous venons ce soir. (si)",
+      "answer": "si",
+      "alternatives": []
+    },
+    {
+      "unit": 12,
+      "type": "translation_es_to_en",
+      "question": "Quiero que vengas a mi fiesta.",
+      "answer": "Je veux que tu viennes à ma fête.",
+      "alternatives": [
+        "Je voudrais que tu viennes à ma fête."
+      ]
+    },
+    {
+      "unit": 12,
+      "type": "translation_es_to_en",
+      "question": "Me alegra que estés aquí.",
+      "answer": "Je suis content que tu sois là.",
+      "alternatives": [
+        "Je suis contente que tu sois là.",
+        "Je suis heureux que tu sois ici."
+      ]
+    },
+    {
+      "unit": 12,
+      "type": "translation_es_to_en",
+      "question": "Si llueve, nos quedaremos en casa.",
+      "answer": "S'il pleut, nous resterons à la maison.",
+      "alternatives": [
+        "S'il pleut, on restera à la maison."
+      ]
+    },
+    {
+      "unit": 12,
+      "type": "translation_es_to_en",
+      "question": "Es la ciudad donde nací.",
+      "answer": "C'est la ville où je suis né.",
+      "alternatives": [
+        "C'est la ville où je suis née."
+      ]
+    },
+    {
+      "unit": 12,
+      "type": "translation_es_to_en",
+      "question": "Es el libro del que te hablé.",
+      "answer": "C'est le livre dont je t'ai parlé.",
+      "alternatives": []
+    },
+    {
+      "unit": 12,
+      "type": "translation_es_to_en",
+      "question": "Temo que sea demasiado tarde.",
+      "answer": "J'ai peur qu'il soit trop tard.",
+      "alternatives": [
+        "Je crains qu'il ne soit trop tard."
+      ]
+    },
+    {
+      "unit": 12,
+      "type": "translation_es_to_en",
+      "question": "Si tienes tiempo, llámame.",
+      "answer": "Si tu as le temps, appelle-moi.",
+      "alternatives": []
+    },
+    {
+      "unit": 12,
+      "type": "translation_es_to_en",
+      "question": "Es una persona de la que estoy orgulloso.",
+      "answer": "C'est une personne dont je suis fier.",
+      "alternatives": []
+    },
+    {
+      "unit": 12,
+      "type": "translation_es_to_en",
+      "question": "Mis padres quieren que yo estudie medicina.",
+      "answer": "Mes parents veulent que je fasse médecine.",
+      "alternatives": [
+        "Mes parents veulent que j'étudie la médecine."
+      ]
+    },
+    {
+      "unit": 12,
+      "type": "translation_es_to_en",
+      "question": "Siento que no puedas venir.",
+      "answer": "Je regrette que tu ne puisses pas venir.",
+      "alternatives": [
+        "Je suis désolé que tu ne puisses pas venir."
+      ]
+    },
+    {
+      "unit": 12,
+      "type": "correction",
+      "question": "Je veux que tu vas avec moi.",
+      "answer": "Je veux que tu ailles avec moi.",
+      "explanation": "Vouloir que + subjuntivo: que tu ailles."
+    },
+    {
+      "unit": 12,
+      "type": "correction",
+      "question": "Si il fait beau, on sortira.",
+      "answer": "S'il fait beau, on sortira.",
+      "explanation": "Si + il se apostrofa: s'il."
+    },
+    {
+      "unit": 12,
+      "type": "correction",
+      "question": "Si tu viendras, je serai content.",
+      "answer": "Si tu viens, je serai content.",
+      "explanation": "Después de si (condición) no va futuro: presente."
+    },
+    {
+      "unit": 12,
+      "type": "correction",
+      "question": "C'est la maison que je suis né.",
+      "answer": "C'est la maison où je suis né.",
+      "explanation": "Para un lugar se usa où."
+    },
+    {
+      "unit": 12,
+      "type": "correction",
+      "question": "C'est le film que je t'ai parlé.",
+      "answer": "C'est le film dont je t'ai parlé.",
+      "explanation": "Parler de → dont."
+    },
+    {
+      "unit": 12,
+      "type": "correction",
+      "question": "Je suis heureux que tu es là.",
+      "answer": "Je suis heureux que tu sois là.",
+      "explanation": "Las emociones + que llevan subjuntivo."
+    },
+    {
+      "unit": 12,
+      "type": "correction",
+      "question": "Elle souhaite que nous pouvons venir.",
+      "answer": "Elle souhaite que nous puissions venir.",
+      "explanation": "Subjuntivo de pouvoir: puissions."
+    },
+    {
+      "unit": 12,
+      "type": "correction",
+      "question": "Je veux que je parte.",
+      "answer": "Je veux partir.",
+      "explanation": "Mismo sujeto: infinitivo, no que + subjuntivo."
+    },
+    {
+      "unit": 12,
+      "type": "correction",
+      "question": "L'ami dont je te parle de lui arrive demain.",
+      "answer": "L'ami dont je te parle arrive demain.",
+      "explanation": "Dont ya contiene el « de »: no se repite."
+    },
+    {
+      "unit": 12,
+      "type": "correction",
+      "question": "Il faut que vous savez la vérité.",
+      "answer": "Il faut que vous sachiez la vérité.",
+      "explanation": "Subjuntivo de savoir: sachiez."
+    },
+    {
+      "unit": 12,
+      "type": "fill_blank",
+      "question": "Je veux que tu ___ (faire) attention.",
+      "answer": "fasses",
+      "alternatives": []
+    },
+    {
+      "unit": 12,
+      "type": "fill_blank",
+      "question": "Il faut que nous ___ (aller) à la banque.",
+      "answer": "allions",
+      "alternatives": []
+    },
+    {
+      "unit": 12,
+      "type": "fill_blank",
+      "question": "Je suis triste que tu ___ (partir).",
+      "answer": "partes",
+      "alternatives": []
+    },
+    {
+      "unit": 12,
+      "type": "fill_blank",
+      "question": "Elle aimerait que vous ___ (venir).",
+      "answer": "veniez",
+      "alternatives": []
+    },
+    {
+      "unit": 12,
+      "type": "fill_blank",
+      "question": "S'il ___ (neiger), nous ferons du ski.",
+      "answer": "neige",
+      "alternatives": []
+    },
+    {
+      "unit": 12,
+      "type": "fill_blank",
+      "question": "Si tu travailles bien, tu ___ (réussir).",
+      "answer": "réussiras",
+      "alternatives": []
+    },
+    {
+      "unit": 12,
+      "type": "fill_blank",
+      "question": "Le quartier ___ j'habite est calme.",
+      "answer": "où",
+      "alternatives": []
+    },
+    {
+      "unit": 12,
+      "type": "fill_blank",
+      "question": "Voici le collègue ___ je t'ai parlé.",
+      "answer": "dont",
+      "alternatives": []
+    },
+    {
+      "unit": 12,
+      "type": "fill_blank",
+      "question": "C'est un outil ___ j'ai besoin.",
+      "answer": "dont",
+      "alternatives": []
+    },
+    {
+      "unit": 12,
+      "type": "fill_blank",
+      "question": "Je doute qu'il ___ (pouvoir) venir. (subjuntivo)",
+      "answer": "puisse",
+      "alternatives": []
+    },
+    {
+      "unit": 13,
+      "type": "translation_es_to_en",
+      "question": "No creo que tenga razón.",
+      "answer": "Je ne crois pas qu'il ait raison.",
+      "alternatives": [
+        "Je ne pense pas qu'il ait raison."
+      ]
+    },
+    {
+      "unit": 13,
+      "type": "translation_es_to_en",
+      "question": "Aprendo francés escuchando canciones.",
+      "answer": "J'apprends le français en écoutant des chansons.",
+      "alternatives": []
+    },
+    {
+      "unit": 13,
+      "type": "translation_es_to_en",
+      "question": "Aunque está cansado, sigue trabajando.",
+      "answer": "Bien qu'il soit fatigué, il continue de travailler.",
+      "alternatives": [
+        "Même s'il est fatigué, il continue à travailler."
+      ]
+    },
+    {
+      "unit": 13,
+      "type": "translation_es_to_en",
+      "question": "Habría venido, pero estaba enfermo.",
+      "answer": "Je serais venu, mais j'étais malade.",
+      "alternatives": [
+        "Je serais venue, mais j'étais malade."
+      ]
+    },
+    {
+      "unit": 13,
+      "type": "translation_es_to_en",
+      "question": "La casa fue construida en 1900.",
+      "answer": "La maison a été construite en 1900.",
+      "alternatives": []
+    },
+    {
+      "unit": 13,
+      "type": "translation_es_to_en",
+      "question": "Sin embargo, el proyecto es interesante.",
+      "answer": "Pourtant, le projet est intéressant.",
+      "alternatives": [
+        "Cependant, le projet est intéressant."
+      ]
+    },
+    {
+      "unit": 13,
+      "type": "translation_es_to_en",
+      "question": "Dudo que lleguen a tiempo.",
+      "answer": "Je doute qu'ils arrivent à temps.",
+      "alternatives": [
+        "Je doute qu'ils arrivent à l'heure."
+      ]
+    },
+    {
+      "unit": 13,
+      "type": "translation_es_to_en",
+      "question": "Habríamos podido ganar.",
+      "answer": "Nous aurions pu gagner.",
+      "alternatives": [
+        "On aurait pu gagner."
+      ]
+    },
+    {
+      "unit": 13,
+      "type": "translation_es_to_en",
+      "question": "El correo es enviado cada mañana.",
+      "answer": "Le courrier est envoyé chaque matin.",
+      "alternatives": []
+    },
+    {
+      "unit": 13,
+      "type": "translation_es_to_en",
+      "question": "Al salir, cerré la puerta.",
+      "answer": "En sortant, j'ai fermé la porte.",
+      "alternatives": []
+    },
+    {
+      "unit": 13,
+      "type": "correction",
+      "question": "Je ne pense pas qu'il a raison.",
+      "answer": "Je ne pense pas qu'il ait raison.",
+      "explanation": "Pensar en negativo + que: subjuntivo."
+    },
+    {
+      "unit": 13,
+      "type": "correction",
+      "question": "Il lit en mange.",
+      "answer": "Il lit en mangeant.",
+      "explanation": "Gérondif: en + participio presente (-ant)."
+    },
+    {
+      "unit": 13,
+      "type": "correction",
+      "question": "Bien qu'il pleut, nous sortons.",
+      "answer": "Bien qu'il pleuve, nous sortons.",
+      "explanation": "Bien que va con subjuntivo."
+    },
+    {
+      "unit": 13,
+      "type": "correction",
+      "question": "J'aurais venu avec plaisir.",
+      "answer": "Je serais venu avec plaisir.",
+      "explanation": "Venir va con être también en el conditionnel passé."
+    },
+    {
+      "unit": 13,
+      "type": "correction",
+      "question": "Le pont a construit en 1900.",
+      "answer": "Le pont a été construit en 1900.",
+      "explanation": "Pasiva: être + participio (a été construit)."
+    },
+    {
+      "unit": 13,
+      "type": "correction",
+      "question": "La lettre est écrit par Paul.",
+      "answer": "La lettre est écrite par Paul.",
+      "explanation": "En la pasiva el participio concuerda con el sujeto."
+    },
+    {
+      "unit": 13,
+      "type": "correction",
+      "question": "Malgré il est riche, il est malheureux.",
+      "answer": "Malgré sa richesse, il est malheureux.",
+      "explanation": "Malgré va con un sustantivo; con verbo, bien que."
+    },
+    {
+      "unit": 13,
+      "type": "correction",
+      "question": "Si tu avais su, tu serais venu ? Oui, je serai venu.",
+      "answer": "Si tu avais su, tu serais venu ? Oui, je serais venu.",
+      "explanation": "Conditionnel passé: serais + participio, no futuro."
+    },
+    {
+      "unit": 13,
+      "type": "correction",
+      "question": "En étant arrivant, il a dit bonjour.",
+      "answer": "En arrivant, il a dit bonjour.",
+      "explanation": "El gérondif es simplemente en + -ant."
+    },
+    {
+      "unit": 13,
+      "type": "correction",
+      "question": "Je crois qu'il soit malade.",
+      "answer": "Je crois qu'il est malade.",
+      "explanation": "Croire en afirmativo va con indicativo."
+    },
+    {
+      "unit": 13,
+      "type": "fill_blank",
+      "question": "Je ne crois pas qu'elle ___ (venir).",
+      "answer": "vienne",
+      "alternatives": []
+    },
+    {
+      "unit": 13,
+      "type": "fill_blank",
+      "question": "Il chante en ___ (conduire).",
+      "answer": "conduisant",
+      "alternatives": []
+    },
+    {
+      "unit": 13,
+      "type": "fill_blank",
+      "question": "C'est en ___ (forger) qu'on devient forgeron.",
+      "answer": "forgeant",
+      "alternatives": []
+    },
+    {
+      "unit": 13,
+      "type": "fill_blank",
+      "question": "Bien qu'il ___ (être) tard, ils travaillent.",
+      "answer": "soit",
+      "alternatives": []
+    },
+    {
+      "unit": 13,
+      "type": "fill_blank",
+      "question": "Tu ___ (devoir) me le dire. (conditionnel passé)",
+      "answer": "aurais dû",
+      "alternatives": []
+    },
+    {
+      "unit": 13,
+      "type": "fill_blank",
+      "question": "Nous ___ (aimer) te voir. (conditionnel passé)",
+      "answer": "aurions aimé",
+      "alternatives": []
+    },
+    {
+      "unit": 13,
+      "type": "fill_blank",
+      "question": "Le voleur a été ___ (arrêter) par la police.",
+      "answer": "arrêté",
+      "alternatives": []
+    },
+    {
+      "unit": 13,
+      "type": "fill_blank",
+      "question": "Les maisons sont ___ (vendre) très cher.",
+      "answer": "vendues",
+      "alternatives": []
+    },
+    {
+      "unit": 13,
+      "type": "fill_blank",
+      "question": "Il est malade ; ___, il travaille. (sin embargo)",
+      "answer": "pourtant",
+      "alternatives": [
+        "cependant",
+        "pourtant,",
+        "cependant,"
+      ]
+    },
+    {
+      "unit": 13,
+      "type": "fill_blank",
+      "question": "Je doute que vous ___ (avoir) raison.",
+      "answer": "ayez",
+      "alternatives": []
+    },
+    {
+      "unit": 14,
+      "type": "translation_es_to_en",
+      "question": "Dijo que vendría.",
+      "answer": "Il a dit qu'il viendrait.",
+      "alternatives": [
+        "Elle a dit qu'elle viendrait."
+      ]
+    },
+    {
+      "unit": 14,
+      "type": "translation_es_to_en",
+      "question": "Me preguntó dónde vivía.",
+      "answer": "Il m'a demandé où j'habitais.",
+      "alternatives": [
+        "Elle m'a demandé où j'habitais."
+      ]
+    },
+    {
+      "unit": 14,
+      "type": "translation_es_to_en",
+      "question": "Si tuviera dinero, viajaría.",
+      "answer": "Si j'avais de l'argent, je voyagerais.",
+      "alternatives": []
+    },
+    {
+      "unit": 14,
+      "type": "translation_es_to_en",
+      "question": "Cuando hayas terminado, llámame.",
+      "answer": "Quand tu auras fini, appelle-moi.",
+      "alternatives": [
+        "Quand tu auras terminé, appelle-moi."
+      ]
+    },
+    {
+      "unit": 14,
+      "type": "translation_es_to_en",
+      "question": "Es la mesa sobre la cual puse las llaves.",
+      "answer": "C'est la table sur laquelle j'ai posé les clés.",
+      "alternatives": [
+        "C'est la table sur laquelle j'ai mis les clés."
+      ]
+    },
+    {
+      "unit": 14,
+      "type": "translation_es_to_en",
+      "question": "La construcción del puente duró dos años.",
+      "answer": "La construction du pont a duré deux ans.",
+      "alternatives": []
+    },
+    {
+      "unit": 14,
+      "type": "translation_es_to_en",
+      "question": "Si fuera tú, aceptaría.",
+      "answer": "Si j'étais toi, j'accepterais.",
+      "alternatives": [
+        "À ta place, j'accepterais."
+      ]
+    },
+    {
+      "unit": 14,
+      "type": "translation_es_to_en",
+      "question": "Me dijo que había perdido su teléfono.",
+      "answer": "Il m'a dit qu'il avait perdu son téléphone.",
+      "alternatives": [
+        "Elle m'a dit qu'elle avait perdu son téléphone."
+      ]
+    },
+    {
+      "unit": 14,
+      "type": "translation_es_to_en",
+      "question": "Para mañana habremos terminado.",
+      "answer": "Demain, nous aurons fini.",
+      "alternatives": [
+        "D'ici demain, nous aurons terminé.",
+        "Demain, nous aurons terminé."
+      ]
+    },
+    {
+      "unit": 14,
+      "type": "translation_es_to_en",
+      "question": "¿Cuál de estos libros prefieres?",
+      "answer": "Lequel de ces livres préfères-tu ?",
+      "alternatives": [
+        "Lequel de ces livres tu préfères ?"
+      ]
+    },
+    {
+      "unit": 14,
+      "type": "correction",
+      "question": "Il a dit qu'il viendra demain.",
+      "answer": "Il a dit qu'il viendrait le lendemain.",
+      "explanation": "Estilo indirecto en pasado: futuro → condicional, demain → le lendemain."
+    },
+    {
+      "unit": 14,
+      "type": "correction",
+      "question": "Si j'aurais le temps, je viendrais.",
+      "answer": "Si j'avais le temps, je viendrais.",
+      "explanation": "Después de si nunca va condicional: imparfait."
+    },
+    {
+      "unit": 14,
+      "type": "correction",
+      "question": "Elle m'a demandé qu'est-ce que je faisais.",
+      "answer": "Elle m'a demandé ce que je faisais.",
+      "explanation": "Estilo indirecto: ce que."
+    },
+    {
+      "unit": 14,
+      "type": "correction",
+      "question": "C'est le stylo avec qui j'écris.",
+      "answer": "C'est le stylo avec lequel j'écris.",
+      "explanation": "Para cosas, tras preposición: lequel."
+    },
+    {
+      "unit": 14,
+      "type": "correction",
+      "question": "Quand tu as fini demain, tu pourras sortir.",
+      "answer": "Quand tu auras fini demain, tu pourras sortir.",
+      "explanation": "Lo que estará terminado antes de otro futuro: futur antérieur."
+    },
+    {
+      "unit": 14,
+      "type": "correction",
+      "question": "Il m'a demandé si je suis libre.",
+      "answer": "Il m'a demandé si j'étais libre.",
+      "explanation": "Con el verbo introductor en pasado, el presente pasa a imparfait."
+    },
+    {
+      "unit": 14,
+      "type": "correction",
+      "question": "La ville dans laquel il vit est belle.",
+      "answer": "La ville dans laquelle il vit est belle.",
+      "explanation": "Ville es femenino: laquelle."
+    },
+    {
+      "unit": 14,
+      "type": "correction",
+      "question": "Si nous serions riches, nous achèterions une maison.",
+      "answer": "Si nous étions riches, nous achèterions une maison.",
+      "explanation": "Si + imparfait, luego condicional."
+    },
+    {
+      "unit": 14,
+      "type": "correction",
+      "question": "Le développer de la ville est rapide.",
+      "answer": "Le développement de la ville est rapide.",
+      "explanation": "El sustantivo de développer es développement."
+    },
+    {
+      "unit": 14,
+      "type": "correction",
+      "question": "Elle a dit : « je viendrai » qu'elle viendrait.",
+      "answer": "Elle a dit qu'elle viendrait.",
+      "explanation": "Estilo directo o indirecto, no los dos."
+    },
+    {
+      "unit": 14,
+      "type": "fill_blank",
+      "question": "Il a dit qu'il ___ (être) en retard. (estilo indirecto)",
+      "answer": "serait",
+      "alternatives": []
+    },
+    {
+      "unit": 14,
+      "type": "fill_blank",
+      "question": "Elle m'a demandé si j'___ (avoir) faim.",
+      "answer": "avais",
+      "alternatives": []
+    },
+    {
+      "unit": 14,
+      "type": "fill_blank",
+      "question": "Si je ___ (savoir), je te le dirais.",
+      "answer": "savais",
+      "alternatives": []
+    },
+    {
+      "unit": 14,
+      "type": "fill_blank",
+      "question": "Si vous veniez, nous ___ (être) contents.",
+      "answer": "serions",
+      "alternatives": []
+    },
+    {
+      "unit": 14,
+      "type": "fill_blank",
+      "question": "Quand vous ___ ___ (lire) ce livre, rendez-le-moi. (futur antérieur)",
+      "answer": "aurez lu",
+      "alternatives": []
+    },
+    {
+      "unit": 14,
+      "type": "fill_blank",
+      "question": "Dès qu'elle ___ ___ (arriver), nous partirons. (futur antérieur)",
+      "answer": "sera arrivée",
+      "alternatives": []
+    },
+    {
+      "unit": 14,
+      "type": "fill_blank",
+      "question": "Voici l'entreprise pour ___ je travaille.",
+      "answer": "laquelle",
+      "alternatives": []
+    },
+    {
+      "unit": 14,
+      "type": "fill_blank",
+      "question": "Ce sont les amis avec ___ je pars en vacances.",
+      "answer": "qui",
+      "alternatives": [
+        "lesquels"
+      ]
+    },
+    {
+      "unit": 14,
+      "type": "fill_blank",
+      "question": "Le ___ du train est prévu à huit heures. (partir)",
+      "answer": "départ",
+      "alternatives": []
+    },
+    {
+      "unit": 14,
+      "type": "fill_blank",
+      "question": "La ___ des impôts inquiète les gens. (augmenter)",
+      "answer": "hausse",
+      "alternatives": [
+        "augmentation"
+      ]
+    },
+    {
+      "unit": 15,
+      "type": "translation_es_to_en",
+      "question": "Te lo explico para que entiendas.",
+      "answer": "Je te l'explique pour que tu comprennes.",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "translation_es_to_en",
+      "question": "Me alegra que hayas venido.",
+      "answer": "Je suis content que tu sois venu.",
+      "alternatives": [
+        "Je suis contente que tu sois venu.",
+        "Je suis content que tu sois venue.",
+        "Je suis heureux que tu sois venu."
+      ]
+    },
+    {
+      "unit": 15,
+      "type": "translation_es_to_en",
+      "question": "Es el mejor restaurante de la ciudad.",
+      "answer": "C'est le meilleur restaurant de la ville.",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "translation_es_to_en",
+      "question": "Solo tengo diez euros.",
+      "answer": "Je n'ai que dix euros.",
+      "alternatives": [
+        "J'ai seulement dix euros."
+      ]
+    },
+    {
+      "unit": 15,
+      "type": "translation_es_to_en",
+      "question": "No vino nadie.",
+      "answer": "Personne n'est venu.",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "translation_es_to_en",
+      "question": "No vi nada.",
+      "answer": "Je n'ai rien vu.",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "translation_es_to_en",
+      "question": "Antes de que salgas, cerrá las ventanas.",
+      "answer": "Avant que tu sortes, ferme les fenêtres.",
+      "alternatives": [
+        "Avant que tu partes, ferme les fenêtres."
+      ]
+    },
+    {
+      "unit": 15,
+      "type": "translation_es_to_en",
+      "question": "Es la película más larga que he visto.",
+      "answer": "C'est le film le plus long que j'aie vu.",
+      "alternatives": [
+        "C'est le plus long film que j'aie vu.",
+        "C'est le film le plus long que j'ai vu."
+      ]
+    },
+    {
+      "unit": 15,
+      "type": "translation_es_to_en",
+      "question": "No conozco a nadie aquí.",
+      "answer": "Je ne connais personne ici.",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "translation_es_to_en",
+      "question": "Esperaré hasta que vuelvas.",
+      "answer": "J'attendrai jusqu'à ce que tu reviennes.",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "correction",
+      "question": "Je parle lentement pour que tu comprends.",
+      "answer": "Je parle lentement pour que tu comprennes.",
+      "explanation": "Pour que + subjuntivo."
+    },
+    {
+      "unit": 15,
+      "type": "correction",
+      "question": "C'est la plus belle ville que je connais de la monde.",
+      "answer": "C'est la plus belle ville du monde.",
+      "explanation": "Superlativo: le/la plus + adjetivo + de (du monde)."
+    },
+    {
+      "unit": 15,
+      "type": "correction",
+      "question": "Je n'ai pas que deux euros.",
+      "answer": "Je n'ai que deux euros.",
+      "explanation": "« Solo » es ne... que, sin pas."
+    },
+    {
+      "unit": 15,
+      "type": "correction",
+      "question": "Personne ne pas est venu.",
+      "answer": "Personne n'est venu.",
+      "explanation": "Personne ya es la negación: ne sin pas."
+    },
+    {
+      "unit": 15,
+      "type": "correction",
+      "question": "Je n'ai vu pas rien.",
+      "answer": "Je n'ai rien vu.",
+      "explanation": "Rien reemplaza a pas."
+    },
+    {
+      "unit": 15,
+      "type": "correction",
+      "question": "Avant que il arrive, rangeons.",
+      "answer": "Avant qu'il arrive, rangeons.",
+      "explanation": "Que se apostrofa delante de vocal."
+    },
+    {
+      "unit": 15,
+      "type": "correction",
+      "question": "Je suis content que tu es venu.",
+      "answer": "Je suis content que tu sois venu.",
+      "explanation": "Subjuntivo pasado: sois + participio."
+    },
+    {
+      "unit": 15,
+      "type": "correction",
+      "question": "C'est le plus bon gâteau.",
+      "answer": "C'est le meilleur gâteau.",
+      "explanation": "El superlativo de bon es le meilleur."
+    },
+    {
+      "unit": 15,
+      "type": "correction",
+      "question": "Je ne vais nul part.",
+      "answer": "Je ne vais nulle part.",
+      "explanation": "Se escribe nulle part."
+    },
+    {
+      "unit": 15,
+      "type": "correction",
+      "question": "Bien qu'elle a fini, elle reste.",
+      "answer": "Bien qu'elle ait fini, elle reste.",
+      "explanation": "Bien que + subjuntivo (pasado: ait fini)."
+    },
+    {
+      "unit": 15,
+      "type": "fill_blank",
+      "question": "Je t'aide pour que tu ___ (réussir).",
+      "answer": "réussisses",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "fill_blank",
+      "question": "À moins qu'il ___ (pleuvoir), on ira.",
+      "answer": "pleuve",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "fill_blank",
+      "question": "Je suis désolé qu'elle ___ ___ (partir). (subjuntivo pasado)",
+      "answer": "soit partie",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "fill_blank",
+      "question": "Il est triste que vous ___ ___ (perdre). (subjuntivo pasado)",
+      "answer": "ayez perdu",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "fill_blank",
+      "question": "C'est ___ meilleure amie. (mi)",
+      "answer": "ma",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "fill_blank",
+      "question": "C'est la ville la ___ peuplée du pays. (más)",
+      "answer": "plus",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "fill_blank",
+      "question": "Il ne boit ___ de l'eau. (solo)",
+      "answer": "que",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "fill_blank",
+      "question": "Je n'ai ___ entendu. (nada)",
+      "answer": "rien",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "fill_blank",
+      "question": "Il n'y a ___ dans la salle. (nadie)",
+      "answer": "personne",
+      "alternatives": []
+    },
+    {
+      "unit": 15,
+      "type": "fill_blank",
+      "question": "Je ne l'ai vu ___ part. (en ningún lado)",
+      "answer": "nulle",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "translation_es_to_en",
+      "question": "Si hubiera sabido, habría venido antes.",
+      "answer": "Si j'avais su, je serais venu plus tôt.",
+      "alternatives": [
+        "Si j'avais su, je serais venue plus tôt."
+      ]
+    },
+    {
+      "unit": 16,
+      "type": "translation_es_to_en",
+      "question": "No fuimos porque llovía.",
+      "answer": "Nous ne sommes pas allés parce qu'il pleuvait.",
+      "alternatives": [
+        "On n'y est pas allés parce qu'il pleuvait.",
+        "Nous n'y sommes pas allés parce qu'il pleuvait."
+      ]
+    },
+    {
+      "unit": 16,
+      "type": "translation_es_to_en",
+      "question": "Busco un piso que tenga balcón.",
+      "answer": "Je cherche un appartement qui ait un balcon.",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "translation_es_to_en",
+      "question": "Siendo médico, conoce los riesgos.",
+      "answer": "Étant médecin, il connaît les risques.",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "translation_es_to_en",
+      "question": "Es la contaminación lo que me preocupa.",
+      "answer": "C'est la pollution qui m'inquiète.",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "translation_es_to_en",
+      "question": "Gracias a tu ayuda, terminamos a tiempo.",
+      "answer": "Grâce à ton aide, nous avons fini à temps.",
+      "alternatives": [
+        "Grâce à ton aide, on a fini à temps."
+      ]
+    },
+    {
+      "unit": 16,
+      "type": "translation_es_to_en",
+      "question": "A causa de la huelga, el tren no circula.",
+      "answer": "À cause de la grève, le train ne circule pas.",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "translation_es_to_en",
+      "question": "Si no hubieras perdido el mapa, no nos habríamos perdido.",
+      "answer": "Si tu n'avais pas perdu la carte, nous ne nous serions pas perdus.",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "translation_es_to_en",
+      "question": "Es él quien tomó la decisión.",
+      "answer": "C'est lui qui a pris la décision.",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "translation_es_to_en",
+      "question": "Como no tenía coche, tomé el tren.",
+      "answer": "Comme je n'avais pas de voiture, j'ai pris le train.",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "correction",
+      "question": "Si j'aurais su, je serais venu.",
+      "answer": "Si j'avais su, je serais venu.",
+      "explanation": "Si + plus-que-parfait, luego conditionnel passé."
+    },
+    {
+      "unit": 16,
+      "type": "correction",
+      "question": "Si tu étais venu, tu as vu Marie.",
+      "answer": "Si tu étais venu, tu aurais vu Marie.",
+      "explanation": "Si + plus-que-parfait se completa con el conditionnel passé."
+    },
+    {
+      "unit": 16,
+      "type": "correction",
+      "question": "Je cherche quelqu'un qui peut m'aider.",
+      "answer": "Je cherche quelqu'un qui puisse m'aider.",
+      "explanation": "Relativo con algo buscado, no seguro: subjuntivo."
+    },
+    {
+      "unit": 16,
+      "type": "correction",
+      "question": "À cause de ton aide, j'ai réussi.",
+      "answer": "Grâce à ton aide, j'ai réussi.",
+      "explanation": "Causa positiva: grâce à; à cause de es negativa o neutra."
+    },
+    {
+      "unit": 16,
+      "type": "correction",
+      "question": "C'est moi qui a raison.",
+      "answer": "C'est moi qui ai raison.",
+      "explanation": "C'est moi qui... el verbo concuerda con moi: ai."
+    },
+    {
+      "unit": 16,
+      "type": "correction",
+      "question": "Comme il pleuvait, donc nous sommes restés.",
+      "answer": "Comme il pleuvait, nous sommes restés.",
+      "explanation": "Comme ya expresa la causa: no hace falta donc."
+    },
+    {
+      "unit": 16,
+      "type": "correction",
+      "question": "Étant malade, donc il est resté chez lui.",
+      "answer": "Étant malade, il est resté chez lui.",
+      "explanation": "El participio presente ya expresa la causa: sin donc."
+    },
+    {
+      "unit": 16,
+      "type": "correction",
+      "question": "C'est ce livre que je t'en ai parlé.",
+      "answer": "C'est de ce livre que je t'ai parlé.",
+      "explanation": "Mise en relief con de: c'est de... que."
+    },
+    {
+      "unit": 16,
+      "type": "correction",
+      "question": "Car il pleut, nous restons.",
+      "answer": "Comme il pleut, nous restons.",
+      "explanation": "Car no va al principio de la frase: comme."
+    },
+    {
+      "unit": 16,
+      "type": "correction",
+      "question": "Si nous avions parti plus tôt, nous serions arrivés.",
+      "answer": "Si nous étions partis plus tôt, nous serions arrivés.",
+      "explanation": "Partir va con être: étions partis."
+    },
+    {
+      "unit": 16,
+      "type": "fill_blank",
+      "question": "Si tu ___ ___ (venir), tu aurais rencontré mon frère.",
+      "answer": "étais venu",
+      "alternatives": [
+        "étais venue"
+      ]
+    },
+    {
+      "unit": 16,
+      "type": "fill_blank",
+      "question": "S'il avait travaillé, il ___ ___ (réussir).",
+      "answer": "aurait réussi",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "fill_blank",
+      "question": "Je cherche un hôtel qui ___ (être) calme.",
+      "answer": "soit",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "fill_blank",
+      "question": "Il n'y a personne qui ___ (savoir) répondre.",
+      "answer": "sache",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "fill_blank",
+      "question": "___ (avoir) faim, il a mangé une pomme. (participio presente)",
+      "answer": "Ayant",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "fill_blank",
+      "question": "___ à toi, j'ai trouvé un travail. (gracias)",
+      "answer": "Grâce",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "fill_blank",
+      "question": "Il est parti ___ il était malade. (porque)",
+      "answer": "parce qu'",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "fill_blank",
+      "question": "C'est elle ___ m'a aidé. (mise en relief, sujeto)",
+      "answer": "qui",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "fill_blank",
+      "question": "C'est ce film ___ je préfère. (mise en relief, complemento)",
+      "answer": "que",
+      "alternatives": []
+    },
+    {
+      "unit": 16,
+      "type": "fill_blank",
+      "question": "___ tu es là, on peut commencer. (ya que)",
+      "answer": "Puisque",
+      "alternatives": [
+        "Comme"
+      ]
+    },
+    {
+      "unit": 17,
+      "type": "translation_es_to_en",
+      "question": "No sé si vendrá.",
+      "answer": "Je ne sais pas s'il viendra.",
+      "alternatives": [
+        "Je ne sais pas si elle viendra."
+      ]
+    },
+    {
+      "unit": 17,
+      "type": "translation_es_to_en",
+      "question": "Me pregunto qué quiere.",
+      "answer": "Je me demande ce qu'il veut.",
+      "alternatives": [
+        "Je me demande ce qu'elle veut."
+      ]
+    },
+    {
+      "unit": 17,
+      "type": "translation_es_to_en",
+      "question": "Es importante que todos participen.",
+      "answer": "Il est important que tout le monde participe.",
+      "alternatives": [
+        "Il est important que tous participent."
+      ]
+    },
+    {
+      "unit": 17,
+      "type": "translation_es_to_en",
+      "question": "En cambio, mi hermano odia el deporte.",
+      "answer": "En revanche, mon frère déteste le sport.",
+      "alternatives": [
+        "Par contre, mon frère déteste le sport."
+      ]
+    },
+    {
+      "unit": 17,
+      "type": "translation_es_to_en",
+      "question": "Aquí se habla francés.",
+      "answer": "Ici, on parle français.",
+      "alternatives": [
+        "Ici, le français se parle."
+      ]
+    },
+    {
+      "unit": 17,
+      "type": "translation_es_to_en",
+      "question": "Primero, leé el texto; luego, contestá las preguntas.",
+      "answer": "D'abord, lis le texte ; ensuite, réponds aux questions.",
+      "alternatives": [
+        "Tout d'abord, lis le texte, puis réponds aux questions."
+      ]
+    },
+    {
+      "unit": 17,
+      "type": "translation_es_to_en",
+      "question": "Es posible que llueva mañana.",
+      "answer": "Il est possible qu'il pleuve demain.",
+      "alternatives": []
+    },
+    {
+      "unit": 17,
+      "type": "translation_es_to_en",
+      "question": "Este libro se vende bien.",
+      "answer": "Ce livre se vend bien.",
+      "alternatives": []
+    },
+    {
+      "unit": 17,
+      "type": "translation_es_to_en",
+      "question": "Mientras que él trabaja, ella descansa.",
+      "answer": "Alors qu'il travaille, elle se repose.",
+      "alternatives": [
+        "Tandis qu'il travaille, elle se repose."
+      ]
+    },
+    {
+      "unit": 17,
+      "type": "translation_es_to_en",
+      "question": "Por último, quiero agradecerles.",
+      "answer": "Enfin, je voudrais vous remercier.",
+      "alternatives": [
+        "Pour finir, je voudrais vous remercier."
+      ]
+    },
+    {
+      "unit": 17,
+      "type": "correction",
+      "question": "Je ne sais pas qu'est-ce qu'il veut.",
+      "answer": "Je ne sais pas ce qu'il veut.",
+      "explanation": "Pregunta indirecta: ce que, no qu'est-ce que."
+    },
+    {
+      "unit": 17,
+      "type": "correction",
+      "question": "Dis-moi où est-ce que tu habites.",
+      "answer": "Dis-moi où tu habites.",
+      "explanation": "En la pregunta indirecta no va est-ce que."
+    },
+    {
+      "unit": 17,
+      "type": "correction",
+      "question": "Il est nécessaire qu'on part maintenant.",
+      "answer": "Il est nécessaire qu'on parte maintenant.",
+      "explanation": "Il est nécessaire que + subjuntivo."
+    },
+    {
+      "unit": 17,
+      "type": "correction",
+      "question": "Je me demande si est-ce qu'il viendra.",
+      "answer": "Je me demande s'il viendra.",
+      "explanation": "Si + il → s'il, sin est-ce que."
+    },
+    {
+      "unit": 17,
+      "type": "correction",
+      "question": "Il est évident qu'il ait tort.",
+      "answer": "Il est évident qu'il a tort.",
+      "explanation": "Lo evidente va con indicativo."
+    },
+    {
+      "unit": 17,
+      "type": "correction",
+      "question": "Ce plat se mange chaud et il est mangé chaud.",
+      "answer": "Ce plat se mange chaud.",
+      "explanation": "La forma pronominal ya tiene sentido pasivo."
+    },
+    {
+      "unit": 17,
+      "type": "correction",
+      "question": "Premièrement, ensuite, nous parlerons du budget.",
+      "answer": "Premièrement, nous parlerons du budget.",
+      "explanation": "Un solo conector de orden por frase."
+    },
+    {
+      "unit": 17,
+      "type": "correction",
+      "question": "Malgré qu'il soit riche, il est triste.",
+      "answer": "Bien qu'il soit riche, il est triste.",
+      "explanation": "Malgré va con sustantivo; con verbo conjugado: bien que."
+    },
+    {
+      "unit": 17,
+      "type": "correction",
+      "question": "Cette maison a vendu l'an dernier.",
+      "answer": "Cette maison a été vendue l'an dernier.",
+      "explanation": "Pasiva: être + participio, que concuerda."
+    },
+    {
+      "unit": 17,
+      "type": "correction",
+      "question": "Il est dommage qu'il est parti.",
+      "answer": "Il est dommage qu'il soit parti.",
+      "explanation": "Il est dommage que + subjuntivo."
+    },
+    {
+      "unit": 17,
+      "type": "fill_blank",
+      "question": "Je ne sais pas ___ il est. (dónde)",
+      "answer": "où",
+      "alternatives": []
+    },
+    {
+      "unit": 17,
+      "type": "fill_blank",
+      "question": "Il m'a demandé ___ je voulais boire. (qué)",
+      "answer": "ce que",
+      "alternatives": []
+    },
+    {
+      "unit": 17,
+      "type": "fill_blank",
+      "question": "Dis-moi ___ tu viens ou non. (si)",
+      "answer": "si",
+      "alternatives": []
+    },
+    {
+      "unit": 17,
+      "type": "fill_blank",
+      "question": "Il est essentiel que vous ___ (lire) le contrat.",
+      "answer": "lisiez",
+      "alternatives": []
+    },
+    {
+      "unit": 17,
+      "type": "fill_blank",
+      "question": "Il vaut mieux que tu ___ (prendre) un taxi.",
+      "answer": "prennes",
+      "alternatives": []
+    },
+    {
+      "unit": 17,
+      "type": "fill_blank",
+      "question": "Il semble qu'il y ___ (avoir) un problème.",
+      "answer": "ait",
+      "alternatives": []
+    },
+    {
+      "unit": 17,
+      "type": "fill_blank",
+      "question": "Le vin blanc ___ boit frais. (pasiva pronominal)",
+      "answer": "se",
+      "alternatives": []
+    },
+    {
+      "unit": 17,
+      "type": "fill_blank",
+      "question": "Paul aime la mer ; Léa, ___, préfère la montagne. (en cambio)",
+      "answer": "en revanche",
+      "alternatives": [
+        "par contre",
+        "elle"
+      ]
+    },
+    {
+      "unit": 17,
+      "type": "fill_blank",
+      "question": "D'abord on mélange, ___ on fait cuire. (luego)",
+      "answer": "ensuite",
+      "alternatives": [
+        "puis"
+      ]
+    },
+    {
+      "unit": 17,
+      "type": "fill_blank",
+      "question": "___, je vous remercie de votre attention. (por último)",
+      "answer": "Enfin",
+      "alternatives": [
+        "Pour finir"
+      ]
+    },
+    {
+      "unit": 18,
+      "type": "translation_es_to_en",
+      "question": "Las cartas que escribí están sobre la mesa.",
+      "answer": "Les lettres que j'ai écrites sont sur la table.",
+      "alternatives": []
+    },
+    {
+      "unit": 18,
+      "type": "translation_es_to_en",
+      "question": "Exijo que me respondan hoy.",
+      "answer": "J'exige qu'on me réponde aujourd'hui.",
+      "alternatives": [
+        "J'exige que vous me répondiez aujourd'hui."
+      ]
+    },
+    {
+      "unit": 18,
+      "type": "translation_es_to_en",
+      "question": "Me dijo que volvería al día siguiente.",
+      "answer": "Il m'a dit qu'il reviendrait le lendemain.",
+      "alternatives": [
+        "Elle m'a dit qu'elle reviendrait le lendemain."
+      ]
+    },
+    {
+      "unit": 18,
+      "type": "translation_es_to_en",
+      "question": "Temo que se equivoque.",
+      "answer": "Je crains qu'il ne se trompe.",
+      "alternatives": [
+        "J'ai peur qu'il se trompe.",
+        "Je crains qu'il se trompe."
+      ]
+    },
+    {
+      "unit": 18,
+      "type": "translation_es_to_en",
+      "question": "Las chicas se levantaron temprano.",
+      "answer": "Les filles se sont levées tôt.",
+      "alternatives": []
+    },
+    {
+      "unit": 18,
+      "type": "translation_es_to_en",
+      "question": "Prefiero que no digas nada.",
+      "answer": "Je préfère que tu ne dises rien.",
+      "alternatives": []
+    },
+    {
+      "unit": 18,
+      "type": "translation_es_to_en",
+      "question": "Me preguntó si había visto la película.",
+      "answer": "Il m'a demandé si j'avais vu le film.",
+      "alternatives": [
+        "Elle m'a demandé si j'avais vu le film."
+      ]
+    },
+    {
+      "unit": 18,
+      "type": "translation_es_to_en",
+      "question": "¿Las fotos? Las he mirado.",
+      "answer": "Les photos ? Je les ai regardées.",
+      "alternatives": []
+    },
+    {
+      "unit": 18,
+      "type": "translation_es_to_en",
+      "question": "Llegó antes de que empezara la reunión.",
+      "answer": "Il est arrivé avant que la réunion ne commence.",
+      "alternatives": [
+        "Il est arrivé avant que la réunion commence."
+      ]
+    },
+    {
+      "unit": 18,
+      "type": "translation_es_to_en",
+      "question": "Pido que se respete la ley.",
+      "answer": "Je demande que la loi soit respectée.",
+      "alternatives": []
+    },
+    {
+      "unit": 18,
+      "type": "correction",
+      "question": "Les fleurs que j'ai acheté sont belles.",
+      "answer": "Les fleurs que j'ai achetées sont belles.",
+      "explanation": "Con avoir, el participio concuerda con el COD que va delante."
+    },
+    {
+      "unit": 18,
+      "type": "correction",
+      "question": "Elles se sont parlées hier.",
+      "answer": "Elles se sont parlé hier.",
+      "explanation": "Parler à: el pronombre es indirecto, no hay concordancia."
+    },
+    {
+      "unit": 18,
+      "type": "correction",
+      "question": "Je souhaite qu'il vient.",
+      "answer": "Je souhaite qu'il vienne.",
+      "explanation": "Souhaiter que + subjuntivo."
+    },
+    {
+      "unit": 18,
+      "type": "correction",
+      "question": "Il m'a dit qu'il partira hier.",
+      "answer": "Il m'a dit qu'il partirait le lendemain.",
+      "explanation": "Estilo indirecto en pasado: futuro → condicional; marcadores de tiempo cambian."
+    },
+    {
+      "unit": 18,
+      "type": "correction",
+      "question": "Il m'a demandé est-ce que j'étais prêt.",
+      "answer": "Il m'a demandé si j'étais prêt.",
+      "explanation": "Pregunta indirecta de sí o no: si."
+    },
+    {
+      "unit": 18,
+      "type": "correction",
+      "question": "La maison qu'ils ont construit est grande.",
+      "answer": "La maison qu'ils ont construite est grande.",
+      "explanation": "El COD (la maison) va antes: construite."
+    },
+    {
+      "unit": 18,
+      "type": "correction",
+      "question": "J'insiste pour qu'il vient.",
+      "answer": "J'insiste pour qu'il vienne.",
+      "explanation": "Insister pour que + subjuntivo."
+    },
+    {
+      "unit": 18,
+      "type": "correction",
+      "question": "Il a dit que je viens ici demain.",
+      "answer": "Il a dit qu'il viendrait là le lendemain.",
+      "explanation": "Estilo indirecto: cambian personas, tiempo, ici → là y demain → le lendemain."
+    },
+    {
+      "unit": 18,
+      "type": "correction",
+      "question": "Elles sont arrivé en retard.",
+      "answer": "Elles sont arrivées en retard.",
+      "explanation": "Con être el participio concuerda con el sujeto."
+    },
+    {
+      "unit": 18,
+      "type": "correction",
+      "question": "Je propose qu'on va au restaurant.",
+      "answer": "Je propose qu'on aille au restaurant.",
+      "explanation": "Proposer que + subjuntivo."
+    },
+    {
+      "unit": 18,
+      "type": "fill_blank",
+      "question": "Les chansons qu'il a ___ (chanter) étaient belles.",
+      "answer": "chantées",
+      "alternatives": []
+    },
+    {
+      "unit": 18,
+      "type": "fill_blank",
+      "question": "La voiture ? Je l'ai ___ (vendre).",
+      "answer": "vendue",
+      "alternatives": []
+    },
+    {
+      "unit": 18,
+      "type": "fill_blank",
+      "question": "Elles se sont ___ (laver) les mains.",
+      "answer": "lavé",
+      "alternatives": []
+    },
+    {
+      "unit": 18,
+      "type": "fill_blank",
+      "question": "Nous nous sommes ___ (promener) au bord de la mer. (nosotras)",
+      "answer": "promenées",
+      "alternatives": []
+    },
+    {
+      "unit": 18,
+      "type": "fill_blank",
+      "question": "Le directeur exige que nous ___ (venir) à l'heure.",
+      "answer": "venions",
+      "alternatives": []
+    },
+    {
+      "unit": 18,
+      "type": "fill_blank",
+      "question": "Je tiens à ce que tu ___ (être) là.",
+      "answer": "sois",
+      "alternatives": []
+    },
+    {
+      "unit": 18,
+      "type": "fill_blank",
+      "question": "Elle a dit qu'elle ___ (avoir) fini. (plus-que-parfait)",
+      "answer": "avait",
+      "alternatives": []
+    },
+    {
+      "unit": 18,
+      "type": "fill_blank",
+      "question": "Il m'a demandé ce que je ___ (faire) le lendemain.",
+      "answer": "ferais",
+      "alternatives": []
+    },
+    {
+      "unit": 18,
+      "type": "fill_blank",
+      "question": "J'ai peur qu'il ___ soit trop tard. (ne expletivo)",
+      "answer": "ne",
+      "alternatives": []
+    },
+    {
+      "unit": 18,
+      "type": "fill_blank",
+      "question": "Partons avant qu'il ___ pleuve. (ne expletivo)",
+      "answer": "ne",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "translation_es_to_en",
+      "question": "Aunque llueva, saldremos.",
+      "answer": "Même s'il pleut, nous sortirons.",
+      "alternatives": [
+        "Même s'il pleut, on sortira."
+      ]
+    },
+    {
+      "unit": 19,
+      "type": "translation_es_to_en",
+      "question": "Diga lo que diga, no le creo.",
+      "answer": "Quoi qu'il dise, je ne le crois pas.",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "translation_es_to_en",
+      "question": "Por más que estudie, no aprueba.",
+      "answer": "Il a beau étudier, il ne réussit pas.",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "translation_es_to_en",
+      "question": "Estaba tan cansado que se durmió.",
+      "answer": "Il était si fatigué qu'il s'est endormi.",
+      "alternatives": [
+        "Il était tellement fatigué qu'il s'est endormi."
+      ]
+    },
+    {
+      "unit": 19,
+      "type": "translation_es_to_en",
+      "question": "El hecho de que sea joven no es un problema.",
+      "answer": "Le fait qu'il soit jeune n'est pas un problème.",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "translation_es_to_en",
+      "question": "Cualquiera que sea el precio, lo compraré.",
+      "answer": "Quel que soit le prix, je l'achèterai.",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "translation_es_to_en",
+      "question": "Aun si me lo pidieras, no lo haría.",
+      "answer": "Quand bien même tu me le demanderais, je ne le ferais pas.",
+      "alternatives": [
+        "Même si tu me le demandais, je ne le ferais pas."
+      ]
+    },
+    {
+      "unit": 19,
+      "type": "translation_es_to_en",
+      "question": "Por mucho que grite, nadie lo escucha.",
+      "answer": "Il a beau crier, personne ne l'écoute.",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "translation_es_to_en",
+      "question": "Hacía tanto frío que nos quedamos adentro.",
+      "answer": "Il faisait si froid que nous sommes restés à l'intérieur.",
+      "alternatives": [
+        "Il faisait tellement froid qu'on est restés dedans."
+      ]
+    },
+    {
+      "unit": 19,
+      "type": "translation_es_to_en",
+      "question": "Dondequiera que vayas, te seguiré.",
+      "answer": "Où que tu ailles, je te suivrai.",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "correction",
+      "question": "Même s'il pleuvrait, nous sortirons.",
+      "answer": "Même s'il pleut, nous sortirons.",
+      "explanation": "Même si va con presente o imparfait, nunca con condicional."
+    },
+    {
+      "unit": 19,
+      "type": "correction",
+      "question": "Quoi qu'il dit, je ne change pas d'avis.",
+      "answer": "Quoi qu'il dise, je ne change pas d'avis.",
+      "explanation": "Quoi que + subjuntivo."
+    },
+    {
+      "unit": 19,
+      "type": "correction",
+      "question": "Il a beau de travailler, il échoue.",
+      "answer": "Il a beau travailler, il échoue.",
+      "explanation": "Avoir beau + infinitivo, sin de."
+    },
+    {
+      "unit": 19,
+      "type": "correction",
+      "question": "Il était si tant fatigué qu'il s'est endormi.",
+      "answer": "Il était si fatigué qu'il s'est endormi.",
+      "explanation": "Si o tant, no los dos; delante de un adjetivo: si."
+    },
+    {
+      "unit": 19,
+      "type": "correction",
+      "question": "Le fait qu'il ment est grave.",
+      "answer": "Le fait qu'il mente est grave.",
+      "explanation": "Le fait que al principio de la frase suele ir con subjuntivo."
+    },
+    {
+      "unit": 19,
+      "type": "correction",
+      "question": "Quelque soit la situation, reste calme.",
+      "answer": "Quelle que soit la situation, reste calme.",
+      "explanation": "Quel que concuerda con el sujeto: quelle que soit la situation."
+    },
+    {
+      "unit": 19,
+      "type": "correction",
+      "question": "Quand bien même il viendrait, je partirai.",
+      "answer": "Quand bien même il viendrait, je partirais.",
+      "explanation": "Quand bien même + condicional en las dos partes."
+    },
+    {
+      "unit": 19,
+      "type": "correction",
+      "question": "Il a beau qu'il pleuve, on sort.",
+      "answer": "Il a beau pleuvoir, on sort.",
+      "explanation": "Avoir beau va con infinitivo: il a beau pleuvoir."
+    },
+    {
+      "unit": 19,
+      "type": "correction",
+      "question": "C'était tant difficile qu'il a abandonné.",
+      "answer": "C'était si difficile qu'il a abandonné.",
+      "explanation": "Delante de un adjetivo: si (o tellement), no tant."
+    },
+    {
+      "unit": 19,
+      "type": "correction",
+      "question": "Où que tu vas, je te suivrai.",
+      "answer": "Où que tu ailles, je te suivrai.",
+      "explanation": "Où que + subjuntivo."
+    },
+    {
+      "unit": 19,
+      "type": "fill_blank",
+      "question": "Même s'il ___ (faire) froid, je me baignerai.",
+      "answer": "fait",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "fill_blank",
+      "question": "Quoi que tu ___ (faire), fais-le bien.",
+      "answer": "fasses",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "fill_blank",
+      "question": "Nous avons ___ chercher, nous ne trouvons rien.",
+      "answer": "beau",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "fill_blank",
+      "question": "Elle parle ___ vite qu'on ne la comprend pas. (tan)",
+      "answer": "si",
+      "alternatives": [
+        "tellement"
+      ]
+    },
+    {
+      "unit": 19,
+      "type": "fill_blank",
+      "question": "___ que soient vos raisons, c'est interdit. (cualesquiera, femenino plural)",
+      "answer": "Quelles",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "fill_blank",
+      "question": "___ que soit le temps, on part. (masculino singular)",
+      "answer": "Quel",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "fill_blank",
+      "question": "Le fait qu'elle ___ (partir) m'attriste.",
+      "answer": "parte",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "fill_blank",
+      "question": "Quand bien même il ___ (pleuvoir), nous irions.",
+      "answer": "pleuvrait",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "fill_blank",
+      "question": "Tu as beau ___ (dire), personne ne te croit.",
+      "answer": "dire",
+      "alternatives": []
+    },
+    {
+      "unit": 19,
+      "type": "fill_blank",
+      "question": "Il y avait ___ de monde qu'on ne pouvait pas entrer. (tanta)",
+      "answer": "tellement",
+      "alternatives": [
+        "tant"
+      ]
+    },
+    {
+      "unit": 20,
+      "type": "translation_es_to_en",
+      "question": "Puede que tenga razón.",
+      "answer": "Il se peut qu'il ait raison.",
+      "alternatives": [
+        "Il se peut qu'elle ait raison.",
+        "Il est possible qu'il ait raison."
+      ]
+    },
+    {
+      "unit": 20,
+      "type": "translation_es_to_en",
+      "question": "Quiero que salgas conmigo.",
+      "answer": "Je veux que tu sortes avec moi.",
+      "alternatives": []
+    },
+    {
+      "unit": 20,
+      "type": "translation_es_to_en",
+      "question": "Estoy por irme.",
+      "answer": "Je suis sur le point de partir.",
+      "alternatives": []
+    },
+    {
+      "unit": 20,
+      "type": "translation_es_to_en",
+      "question": "Según los expertos, la crisis habría terminado.",
+      "answer": "Selon les experts, la crise serait terminée.",
+      "alternatives": []
+    },
+    {
+      "unit": 20,
+      "type": "translation_es_to_en",
+      "question": "Fue a París en 1850. (passé simple)",
+      "answer": "Il alla à Paris en 1850.",
+      "alternatives": []
+    },
+    {
+      "unit": 20,
+      "type": "translation_es_to_en",
+      "question": "Al parecer el ministro habría renunciado.",
+      "answer": "Le ministre aurait démissionné.",
+      "alternatives": [
+        "Apparemment, le ministre aurait démissionné."
+      ]
+    },
+    {
+      "unit": 20,
+      "type": "translation_es_to_en",
+      "question": "Termino de escribir y voy.",
+      "answer": "Je finis d'écrire et j'arrive.",
+      "alternatives": [
+        "Je termine d'écrire et j'arrive."
+      ]
+    },
+    {
+      "unit": 20,
+      "type": "translation_es_to_en",
+      "question": "Me puse a llorar.",
+      "answer": "Je me suis mis à pleurer.",
+      "alternatives": [
+        "Je me suis mise à pleurer."
+      ]
+    },
+    {
+      "unit": 20,
+      "type": "translation_es_to_en",
+      "question": "Es posible que ya se hayan ido.",
+      "answer": "Il se peut qu'ils soient déjà partis.",
+      "alternatives": [
+        "Il est possible qu'ils soient déjà partis."
+      ]
+    },
+    {
+      "unit": 20,
+      "type": "translation_es_to_en",
+      "question": "Antes de salir, apagá la luz.",
+      "answer": "Avant de sortir, éteins la lumière.",
+      "alternatives": []
+    },
+    {
+      "unit": 20,
+      "type": "correction",
+      "question": "Il se peut qu'il vient ce soir.",
+      "answer": "Il se peut qu'il vienne ce soir.",
+      "explanation": "Il se peut que + subjuntivo."
+    },
+    {
+      "unit": 20,
+      "type": "correction",
+      "question": "Je veux que je réussisse.",
+      "answer": "Je veux réussir.",
+      "explanation": "Mismo sujeto: infinitivo."
+    },
+    {
+      "unit": 20,
+      "type": "correction",
+      "question": "Avant que partir, ferme la porte.",
+      "answer": "Avant de partir, ferme la porte.",
+      "explanation": "Mismo sujeto: avant de + infinitivo."
+    },
+    {
+      "unit": 20,
+      "type": "correction",
+      "question": "Je suis sur le point à partir.",
+      "answer": "Je suis sur le point de partir.",
+      "explanation": "Être sur le point de + infinitivo."
+    },
+    {
+      "unit": 20,
+      "type": "correction",
+      "question": "Selon la presse, le président démissionnera, c'est sûr.",
+      "answer": "Selon la presse, le président démissionnerait.",
+      "explanation": "Información no confirmada: condicional periodístico."
+    },
+    {
+      "unit": 20,
+      "type": "correction",
+      "question": "Il se mettait de rire.",
+      "answer": "Il se mettait à rire.",
+      "explanation": "Se mettre à + infinitivo."
+    },
+    {
+      "unit": 20,
+      "type": "correction",
+      "question": "Je suis content de que tu viennes.",
+      "answer": "Je suis content que tu viennes.",
+      "explanation": "Content que + subjuntivo, sin de."
+    },
+    {
+      "unit": 20,
+      "type": "correction",
+      "question": "Je suis content que je sois là.",
+      "answer": "Je suis content d'être là.",
+      "explanation": "Mismo sujeto: de + infinitivo."
+    },
+    {
+      "unit": 20,
+      "type": "correction",
+      "question": "Il vient de finir à manger.",
+      "answer": "Il vient de finir de manger.",
+      "explanation": "Finir de + infinitivo."
+    },
+    {
+      "unit": 20,
+      "type": "correction",
+      "question": "Pour que je comprenne, je relis le texte.",
+      "answer": "Pour comprendre, je relis le texte.",
+      "explanation": "Mismo sujeto: pour + infinitivo."
+    },
+    {
+      "unit": 20,
+      "type": "fill_blank",
+      "question": "Il se peut que nous ___ (être) en retard.",
+      "answer": "soyons",
+      "alternatives": []
+    },
+    {
+      "unit": 20,
+      "type": "fill_blank",
+      "question": "Je suis heureux ___ te voir. (mismo sujeto)",
+      "answer": "de",
+      "alternatives": []
+    },
+    {
+      "unit": 20,
+      "type": "fill_blank",
+      "question": "Elle travaille pour ___ (payer) ses études.",
+      "answer": "payer",
+      "alternatives": []
+    },
+    {
+      "unit": 20,
+      "type": "fill_blank",
+      "question": "Nous sommes sur le point ___ signer.",
+      "answer": "de",
+      "alternatives": []
+    },
+    {
+      "unit": 20,
+      "type": "fill_blank",
+      "question": "Il s'est mis ___ pleuvoir.",
+      "answer": "à",
+      "alternatives": []
+    },
+    {
+      "unit": 20,
+      "type": "fill_blank",
+      "question": "Selon la radio, il y ___ (avoir) dix blessés. (condicional periodístico)",
+      "answer": "aurait",
+      "alternatives": []
+    },
+    {
+      "unit": 20,
+      "type": "fill_blank",
+      "question": "Victor Hugo ___ (être) exilé en 1851. (passé simple)",
+      "answer": "fut",
+      "alternatives": []
+    },
+    {
+      "unit": 20,
+      "type": "fill_blank",
+      "question": "Ils ___ (partir) le lendemain. (passé simple)",
+      "answer": "partirent",
+      "alternatives": []
+    },
+    {
+      "unit": 20,
+      "type": "fill_blank",
+      "question": "Elle ___ (prendre) la lettre et la lut. (passé simple)",
+      "answer": "prit",
+      "alternatives": []
+    },
+    {
+      "unit": 20,
+      "type": "fill_blank",
+      "question": "Je viens ___ arriver.",
+      "answer": "d'",
+      "alternatives": []
+    },
+    {
+      "unit": 21,
+      "type": "translation_es_to_en",
+      "question": "Además, los resultados confirman la hipótesis.",
+      "answer": "En outre, les résultats confirment l'hypothèse.",
+      "alternatives": [
+        "De plus, les résultats confirment l'hypothèse."
+      ]
+    },
+    {
+      "unit": 21,
+      "type": "translation_es_to_en",
+      "question": "El autor sostiene que la teoría es incompleta.",
+      "answer": "L'auteur soutient que la théorie est incomplète.",
+      "alternatives": [
+        "L'auteur affirme que la théorie est incomplète."
+      ]
+    },
+    {
+      "unit": 21,
+      "type": "translation_es_to_en",
+      "question": "Quizás tenga razón.",
+      "answer": "Peut-être a-t-il raison.",
+      "alternatives": [
+        "Peut-être qu'il a raison."
+      ]
+    },
+    {
+      "unit": 21,
+      "type": "translation_es_to_en",
+      "question": "La aplicación de la ley es difícil.",
+      "answer": "L'application de la loi est difficile.",
+      "alternatives": []
+    },
+    {
+      "unit": 21,
+      "type": "translation_es_to_en",
+      "question": "Por consiguiente, proponemos una nueva metodología.",
+      "answer": "Par conséquent, nous proposons une nouvelle méthodologie.",
+      "alternatives": []
+    },
+    {
+      "unit": 21,
+      "type": "translation_es_to_en",
+      "question": "Según el informe, el desempleo ha bajado.",
+      "answer": "Selon le rapport, le chômage a baissé.",
+      "alternatives": [
+        "D'après le rapport, le chômage a baissé."
+      ]
+    },
+    {
+      "unit": 21,
+      "type": "translation_es_to_en",
+      "question": "Le ruego que acepte mis disculpas.",
+      "answer": "Je vous prie d'accepter mes excuses.",
+      "alternatives": [
+        "Veuillez accepter mes excuses."
+      ]
+    },
+    {
+      "unit": 21,
+      "type": "translation_es_to_en",
+      "question": "Apenas había llegado cuando empezó a llover.",
+      "answer": "À peine était-il arrivé qu'il a commencé à pleuvoir.",
+      "alternatives": [
+        "À peine était-il arrivé qu'il commença à pleuvoir."
+      ]
+    },
+    {
+      "unit": 21,
+      "type": "translation_es_to_en",
+      "question": "El autor subraya la importancia del contexto.",
+      "answer": "L'auteur souligne l'importance du contexte.",
+      "alternatives": []
+    },
+    {
+      "unit": 21,
+      "type": "translation_es_to_en",
+      "question": "El aumento de los precios preocupa a los consumidores.",
+      "answer": "L'augmentation des prix inquiète les consommateurs.",
+      "alternatives": [
+        "La hausse des prix inquiète les consommateurs."
+      ]
+    },
+    {
+      "unit": 21,
+      "type": "correction",
+      "question": "Peut-être il a raison.",
+      "answer": "Peut-être a-t-il raison.",
+      "explanation": "Peut-être al principio exige inversión (o peut-être que)."
+    },
+    {
+      "unit": 21,
+      "type": "correction",
+      "question": "À peine il était arrivé qu'il est reparti.",
+      "answer": "À peine était-il arrivé qu'il est reparti.",
+      "explanation": "À peine al principio exige inversión."
+    },
+    {
+      "unit": 21,
+      "type": "correction",
+      "question": "Comme l'affirme l'auteur, il affirme que la crise est finie.",
+      "answer": "Comme l'affirme l'auteur, la crise est finie.",
+      "explanation": "Comme l'affirme... ya introduce la cita: no se repite el verbo."
+    },
+    {
+      "unit": 21,
+      "type": "correction",
+      "question": "En outre de cela, les données sont incomplètes.",
+      "answer": "En outre, les données sont incomplètes.",
+      "explanation": "En outre va solo, sin « de cela »."
+    },
+    {
+      "unit": 21,
+      "type": "correction",
+      "question": "Par conséquence, le projet est annulé.",
+      "answer": "Par conséquent, le projet est annulé.",
+      "explanation": "La locución es par conséquent."
+    },
+    {
+      "unit": 21,
+      "type": "correction",
+      "question": "Le gouvernement a décidé de réformer, la réformation sera longue.",
+      "answer": "Le gouvernement a décidé de réformer ; la réforme sera longue.",
+      "explanation": "El sustantivo de réformer es réforme."
+    },
+    {
+      "unit": 21,
+      "type": "correction",
+      "question": "Je vous prie de bien vouloir me répondre vite stp.",
+      "answer": "Je vous prie de bien vouloir me répondre rapidement.",
+      "explanation": "En una carta formal no se usan abreviaturas como stp."
+    },
+    {
+      "unit": 21,
+      "type": "correction",
+      "question": "Ainsi il faut-il agir.",
+      "answer": "Aussi faut-il agir.",
+      "explanation": "Con inversión, el conector es aussi (= por eso)."
+    },
+    {
+      "unit": 21,
+      "type": "correction",
+      "question": "Selon l'auteur affirme, la crise est finie.",
+      "answer": "Selon l'auteur, la crise est finie.",
+      "explanation": "Selon va con un sustantivo, sin verbo."
+    },
+    {
+      "unit": 21,
+      "type": "correction",
+      "question": "Les chercheurs ont analysé les donnés.",
+      "answer": "Les chercheurs ont analysé les données.",
+      "explanation": "Données es femenino plural: les données."
+    },
+    {
+      "unit": 21,
+      "type": "fill_blank",
+      "question": "___, cette étude présente des limites. (sin embargo, formal)",
+      "answer": "Toutefois",
+      "alternatives": [
+        "Néanmoins",
+        "Cependant"
+      ]
+    },
+    {
+      "unit": 21,
+      "type": "fill_blank",
+      "question": "Le chercheur ___ que les résultats sont provisoires. (subraya)",
+      "answer": "souligne",
+      "alternatives": []
+    },
+    {
+      "unit": 21,
+      "type": "fill_blank",
+      "question": "L'auteur ___ la thèse de son collègue. (refuta)",
+      "answer": "réfute",
+      "alternatives": []
+    },
+    {
+      "unit": 21,
+      "type": "fill_blank",
+      "question": "Sans doute ___-il trop tard. (être)",
+      "answer": "est",
+      "alternatives": []
+    },
+    {
+      "unit": 21,
+      "type": "fill_blank",
+      "question": "Ainsi ___-t-on conclure que... (poder, on)",
+      "answer": "peut",
+      "alternatives": []
+    },
+    {
+      "unit": 21,
+      "type": "fill_blank",
+      "question": "La ___ du projet a pris deux ans. (réaliser)",
+      "answer": "réalisation",
+      "alternatives": []
+    },
+    {
+      "unit": 21,
+      "type": "fill_blank",
+      "question": "L'___ des frontières a facilité le commerce. (ouvrir)",
+      "answer": "ouverture",
+      "alternatives": []
+    },
+    {
+      "unit": 21,
+      "type": "fill_blank",
+      "question": "Nous vous ___ d'agréer nos salutations distinguées. (rogar)",
+      "answer": "prions",
+      "alternatives": []
+    },
+    {
+      "unit": 21,
+      "type": "fill_blank",
+      "question": "___ de répondre avant le 10 mai. (tenga a bien, vous)",
+      "answer": "Veuillez",
+      "alternatives": []
+    },
+    {
+      "unit": 21,
+      "type": "fill_blank",
+      "question": "Il convient ___ souligner l'importance de ce point.",
+      "answer": "de",
+      "alternatives": []
+    },
+    {
+      "unit": 22,
+      "type": "translation_es_to_en",
+      "question": "Lo que me molesta es su actitud.",
+      "answer": "Ce qui me dérange, c'est son attitude.",
+      "alternatives": [
+        "Ce qui me gêne, c'est son attitude."
+      ]
+    },
+    {
+      "unit": 22,
+      "type": "translation_es_to_en",
+      "question": "Lo que quiero es descansar.",
+      "answer": "Ce que je veux, c'est me reposer.",
+      "alternatives": []
+    },
+    {
+      "unit": 22,
+      "type": "translation_es_to_en",
+      "question": "Ese libro, ya lo leí.",
+      "answer": "Ce livre, je l'ai déjà lu.",
+      "alternatives": []
+    },
+    {
+      "unit": 22,
+      "type": "translation_es_to_en",
+      "question": "En mi opinión, es un error.",
+      "answer": "À mon avis, c'est une erreur.",
+      "alternatives": [
+        "Selon moi, c'est une erreur."
+      ]
+    },
+    {
+      "unit": 22,
+      "type": "translation_es_to_en",
+      "question": "Por cierto que es caro, pero vale la pena.",
+      "answer": "Certes, c'est cher, mais ça vaut la peine.",
+      "alternatives": [
+        "Certes, c'est cher, mais cela en vaut la peine."
+      ]
+    },
+    {
+      "unit": 22,
+      "type": "translation_es_to_en",
+      "question": "Según la prensa, el ministro habría mentido.",
+      "answer": "Selon la presse, le ministre aurait menti.",
+      "alternatives": []
+    },
+    {
+      "unit": 22,
+      "type": "translation_es_to_en",
+      "question": "Mi hermano, a él no le gusta el cine.",
+      "answer": "Mon frère, lui, n'aime pas le cinéma.",
+      "alternatives": [
+        "Mon frère, il n'aime pas le cinéma."
+      ]
+    },
+    {
+      "unit": 22,
+      "type": "translation_es_to_en",
+      "question": "Me parece que tienes razón.",
+      "answer": "Il me semble que tu as raison.",
+      "alternatives": []
+    },
+    {
+      "unit": 22,
+      "type": "translation_es_to_en",
+      "question": "Aunque reconozco sus esfuerzos, el resultado es insuficiente.",
+      "answer": "Même si je reconnais ses efforts, le résultat est insuffisant.",
+      "alternatives": [
+        "Bien que je reconnaisse ses efforts, le résultat est insuffisant."
+      ]
+    },
+    {
+      "unit": 22,
+      "type": "translation_es_to_en",
+      "question": "El incendio habría causado tres víctimas.",
+      "answer": "L'incendie aurait fait trois victimes.",
+      "alternatives": [
+        "L'incendie aurait causé trois victimes."
+      ]
+    },
+    {
+      "unit": 22,
+      "type": "correction",
+      "question": "Ce que me dérange, c'est le bruit.",
+      "answer": "Ce qui me dérange, c'est le bruit.",
+      "explanation": "Ce qui cuando es sujeto del verbo que sigue."
+    },
+    {
+      "unit": 22,
+      "type": "correction",
+      "question": "Ce qui je préfère, c'est la mer.",
+      "answer": "Ce que je préfère, c'est la mer.",
+      "explanation": "Ce que cuando es complemento (el sujeto es je)."
+    },
+    {
+      "unit": 22,
+      "type": "correction",
+      "question": "Ce film, je ai vu.",
+      "answer": "Ce film, je l'ai vu.",
+      "explanation": "En la dislocación se retoma con un pronombre: je l'ai vu."
+    },
+    {
+      "unit": 22,
+      "type": "correction",
+      "question": "À mon avis, je pense que c'est faux.",
+      "answer": "À mon avis, c'est faux.",
+      "explanation": "À mon avis y je pense dicen lo mismo: uno solo."
+    },
+    {
+      "unit": 22,
+      "type": "correction",
+      "question": "Certes c'est difficile, donc c'est possible.",
+      "answer": "Certes, c'est difficile, mais c'est possible.",
+      "explanation": "Certes... mais: concesión y oposición."
+    },
+    {
+      "unit": 22,
+      "type": "correction",
+      "question": "Selon la police, le suspect a fui à l'étranger, c'est confirmé.",
+      "answer": "Selon la police, le suspect aurait fui à l'étranger.",
+      "explanation": "Información no confirmada: conditionnel passé."
+    },
+    {
+      "unit": 22,
+      "type": "correction",
+      "question": "Moi, je pense que, moi, c'est juste.",
+      "answer": "Moi, je pense que c'est juste.",
+      "explanation": "El pronombre tónico se usa una vez para enfatizar."
+    },
+    {
+      "unit": 22,
+      "type": "correction",
+      "question": "Ce dont j'ai peur, c'est que le chômage.",
+      "answer": "Ce dont j'ai peur, c'est le chômage.",
+      "explanation": "Ce dont..., c'est + sustantivo."
+    },
+    {
+      "unit": 22,
+      "type": "correction",
+      "question": "Il me semble que tu aies raison.",
+      "answer": "Il me semble que tu as raison.",
+      "explanation": "Il me semble que va con indicativo."
+    },
+    {
+      "unit": 22,
+      "type": "correction",
+      "question": "Quoique il soit tard, nous continuons.",
+      "answer": "Quoiqu'il soit tard, nous continuons.",
+      "explanation": "Quoique se apostrofa delante de il/elle."
+    },
+    {
+      "unit": 22,
+      "type": "fill_blank",
+      "question": "___ m'intéresse, c'est l'histoire. (lo que, sujeto)",
+      "answer": "Ce qui",
+      "alternatives": []
+    },
+    {
+      "unit": 22,
+      "type": "fill_blank",
+      "question": "___ tu dis est vrai. (lo que, complemento)",
+      "answer": "Ce que",
+      "alternatives": []
+    },
+    {
+      "unit": 22,
+      "type": "fill_blank",
+      "question": "___ j'ai besoin, c'est de calme. (lo que, con de)",
+      "answer": "Ce dont",
+      "alternatives": []
+    },
+    {
+      "unit": 22,
+      "type": "fill_blank",
+      "question": "Ces gens, je ne ___ connais pas.",
+      "answer": "les",
+      "alternatives": []
+    },
+    {
+      "unit": 22,
+      "type": "fill_blank",
+      "question": "Le chocolat, j'___ mange trop.",
+      "answer": "en",
+      "alternatives": []
+    },
+    {
+      "unit": 22,
+      "type": "fill_blank",
+      "question": "___ avis, il faut agir vite. (en mi)",
+      "answer": "À mon",
+      "alternatives": []
+    },
+    {
+      "unit": 22,
+      "type": "fill_blank",
+      "question": "___, l'idée est bonne, mais elle coûte cher. (por cierto)",
+      "answer": "Certes",
+      "alternatives": []
+    },
+    {
+      "unit": 22,
+      "type": "fill_blank",
+      "question": "Le président ___ (démissionner) hier soir. (condicional periodístico pasado)",
+      "answer": "aurait démissionné",
+      "alternatives": []
+    },
+    {
+      "unit": 22,
+      "type": "fill_blank",
+      "question": "Il ___ que la situation s'améliore. (parece, me)",
+      "answer": "me semble",
+      "alternatives": []
+    },
+    {
+      "unit": 22,
+      "type": "fill_blank",
+      "question": "Toi, ___ as toujours raison ! (pronombre sujeto)",
+      "answer": "tu",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "translation_es_to_en",
+      "question": "Mi coche es rojo; el tuyo es azul.",
+      "answer": "Ma voiture est rouge ; la tienne est bleue.",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "translation_es_to_en",
+      "question": "Algunos estudiantes aprobaron, otros no.",
+      "answer": "Certains étudiants ont réussi, d'autres non.",
+      "alternatives": [
+        "Quelques étudiants ont réussi, d'autres non."
+      ]
+    },
+    {
+      "unit": 23,
+      "type": "translation_es_to_en",
+      "question": "Eso es en lo que pienso.",
+      "answer": "C'est ce à quoi je pense.",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "translation_es_to_en",
+      "question": "Cualquiera puede hacerlo.",
+      "answer": "N'importe qui peut le faire.",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "translation_es_to_en",
+      "question": "Busco a alguien que hable japonés.",
+      "answer": "Je cherche quelqu'un qui parle japonais.",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "translation_es_to_en",
+      "question": "Ella misma lo dijo.",
+      "answer": "Elle l'a dit elle-même.",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "translation_es_to_en",
+      "question": "Esos libros son los nuestros.",
+      "answer": "Ces livres sont les nôtres.",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "translation_es_to_en",
+      "question": "Cada uno tiene su opinión.",
+      "answer": "Chacun a son opinion.",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "translation_es_to_en",
+      "question": "No hay nadie que lo sepa.",
+      "answer": "Il n'y a personne qui le sache.",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "translation_es_to_en",
+      "question": "Es lo que temía.",
+      "answer": "C'est ce que je craignais.",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "correction",
+      "question": "C'est ton livre ou le mon ?",
+      "answer": "C'est ton livre ou le mien ?",
+      "explanation": "El pronombre posesivo es le mien."
+    },
+    {
+      "unit": 23,
+      "type": "correction",
+      "question": "Ces maisons sont la nôtre.",
+      "answer": "Ces maisons sont les nôtres.",
+      "explanation": "En plural: les nôtres."
+    },
+    {
+      "unit": 23,
+      "type": "correction",
+      "question": "C'est ce que je pense à.",
+      "answer": "C'est ce à quoi je pense.",
+      "explanation": "Penser à → ce à quoi."
+    },
+    {
+      "unit": 23,
+      "type": "correction",
+      "question": "Chaque a son style.",
+      "answer": "Chacun a son style.",
+      "explanation": "Chaque es adjetivo; como pronombre: chacun."
+    },
+    {
+      "unit": 23,
+      "type": "correction",
+      "question": "N'importe quoi personne peut venir.",
+      "answer": "N'importe qui peut venir.",
+      "explanation": "Para personas: n'importe qui."
+    },
+    {
+      "unit": 23,
+      "type": "correction",
+      "question": "Il n'y a rien qui peut le convaincre.",
+      "answer": "Il n'y a rien qui puisse le convaincre.",
+      "explanation": "Rien/personne qui + subjuntivo."
+    },
+    {
+      "unit": 23,
+      "type": "correction",
+      "question": "Moi-même je l'ai fait moi.",
+      "answer": "Je l'ai fait moi-même.",
+      "explanation": "Moi-même una sola vez."
+    },
+    {
+      "unit": 23,
+      "type": "correction",
+      "question": "Certains d'eux sont partis.",
+      "answer": "Certains d'entre eux sont partis.",
+      "explanation": "Certains d'entre eux."
+    },
+    {
+      "unit": 23,
+      "type": "correction",
+      "question": "Ce dont il s'agit de, c'est l'argent.",
+      "answer": "Ce dont il s'agit, c'est l'argent.",
+      "explanation": "Dont ya contiene el de."
+    },
+    {
+      "unit": 23,
+      "type": "correction",
+      "question": "Ses enfants et les leur jouent ensemble.",
+      "answer": "Ses enfants et les leurs jouent ensemble.",
+      "explanation": "Pronombre posesivo plural: les leurs."
+    },
+    {
+      "unit": 23,
+      "type": "fill_blank",
+      "question": "Mon téléphone est cassé, tu peux me prêter le ___ ?",
+      "answer": "tien",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "fill_blank",
+      "question": "Nos idées sont différentes des ___ . (de ellos)",
+      "answer": "leurs",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "fill_blank",
+      "question": "C'est ce à ___ je m'attendais.",
+      "answer": "quoi",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "fill_blank",
+      "question": "C'est ___ dont je me souviens. (lo que)",
+      "answer": "ce",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "fill_blank",
+      "question": "___ peut se tromper. (cualquiera)",
+      "answer": "N'importe qui",
+      "alternatives": [
+        "Tout le monde"
+      ]
+    },
+    {
+      "unit": 23,
+      "type": "fill_blank",
+      "question": "Je cherche un livre qui ___ (être) facile à lire.",
+      "answer": "soit",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "fill_blank",
+      "question": "Il n'y a personne qui ___ (pouvoir) m'aider.",
+      "answer": "puisse",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "fill_blank",
+      "question": "Nous l'avons construit nous-___ .",
+      "answer": "mêmes",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "fill_blank",
+      "question": "___ de ces solutions est valable. (cada una)",
+      "answer": "Chacune",
+      "alternatives": []
+    },
+    {
+      "unit": 23,
+      "type": "fill_blank",
+      "question": "Il a lu ___ les livres de la liste. (todos)",
+      "answer": "tous",
+      "alternatives": []
+    },
+    {
+      "unit": 24,
+      "type": "translation_es_to_en",
+      "question": "El inquilino está obligado a pagar el alquiler.",
+      "answer": "Le locataire est tenu de payer le loyer.",
+      "alternatives": [
+        "Le locataire est obligé de payer le loyer."
+      ]
+    },
+    {
+      "unit": 24,
+      "type": "translation_es_to_en",
+      "question": "Está prohibido fumar.",
+      "answer": "Il est interdit de fumer.",
+      "alternatives": [
+        "Défense de fumer."
+      ]
+    },
+    {
+      "unit": 24,
+      "type": "translation_es_to_en",
+      "question": "La tienda está cerrada.",
+      "answer": "Le magasin est fermé.",
+      "alternatives": []
+    },
+    {
+      "unit": 24,
+      "type": "translation_es_to_en",
+      "question": "En caso de incendio, salga por la escalera.",
+      "answer": "En cas d'incendie, sortez par l'escalier.",
+      "alternatives": [
+        "En cas d'incendie, prenez l'escalier."
+      ]
+    },
+    {
+      "unit": 24,
+      "type": "translation_es_to_en",
+      "question": "A condición de que pague, acepto.",
+      "answer": "À condition qu'il paie, j'accepte.",
+      "alternatives": [
+        "À condition qu'il paye, j'accepte."
+      ]
+    },
+    {
+      "unit": 24,
+      "type": "translation_es_to_en",
+      "question": "El contrato está firmado.",
+      "answer": "Le contrat est signé.",
+      "alternatives": []
+    },
+    {
+      "unit": 24,
+      "type": "translation_es_to_en",
+      "question": "Siempre que respetes las reglas, puedes quedarte.",
+      "answer": "Pourvu que tu respectes les règles, tu peux rester.",
+      "alternatives": [
+        "À condition que tu respectes les règles, tu peux rester."
+      ]
+    },
+    {
+      "unit": 24,
+      "type": "translation_es_to_en",
+      "question": "No obstante, la empresa debe indemnizar al cliente.",
+      "answer": "Néanmoins, l'entreprise doit indemniser le client.",
+      "alternatives": [
+        "Toutefois, l'entreprise doit indemniser le client."
+      ]
+    },
+    {
+      "unit": 24,
+      "type": "translation_es_to_en",
+      "question": "Todo empleado deberá respetar el reglamento.",
+      "answer": "Tout employé devra respecter le règlement.",
+      "alternatives": []
+    },
+    {
+      "unit": 24,
+      "type": "translation_es_to_en",
+      "question": "Salvo que haya un imprevisto, llegaremos el lunes.",
+      "answer": "Sauf imprévu, nous arriverons lundi.",
+      "alternatives": [
+        "À moins d'un imprévu, nous arriverons lundi."
+      ]
+    },
+    {
+      "unit": 24,
+      "type": "correction",
+      "question": "Le locataire est tenu à payer le loyer.",
+      "answer": "Le locataire est tenu de payer le loyer.",
+      "explanation": "Être tenu de + infinitivo."
+    },
+    {
+      "unit": 24,
+      "type": "correction",
+      "question": "Il est interdit à fumer.",
+      "answer": "Il est interdit de fumer.",
+      "explanation": "Il est interdit de + infinitivo."
+    },
+    {
+      "unit": 24,
+      "type": "correction",
+      "question": "À condition qu'il paie, sinon pas.",
+      "answer": "À condition qu'il paie, j'accepte.",
+      "explanation": "La condición necesita su oración principal."
+    },
+    {
+      "unit": 24,
+      "type": "correction",
+      "question": "En cas de qu'il pleuve, on annule.",
+      "answer": "Au cas où il pleuvrait, on annule.",
+      "explanation": "Au cas où + condicional; en cas de + sustantivo."
+    },
+    {
+      "unit": 24,
+      "type": "correction",
+      "question": "Pourvu qu'il vient, je serai heureux.",
+      "answer": "Pourvu qu'il vienne, je serai heureux.",
+      "explanation": "Pourvu que + subjuntivo."
+    },
+    {
+      "unit": 24,
+      "type": "correction",
+      "question": "La porte est fermé.",
+      "answer": "La porte est fermée.",
+      "explanation": "Être + participio (resultado) concuerda."
+    },
+    {
+      "unit": 24,
+      "type": "correction",
+      "question": "Tout employés doivent badger.",
+      "answer": "Tous les employés doivent badger.",
+      "explanation": "Tout + singular, o tous les + plural."
+    },
+    {
+      "unit": 24,
+      "type": "correction",
+      "question": "Le contrat doit être signer par les deux parties.",
+      "answer": "Le contrat doit être signé par les deux parties.",
+      "explanation": "Être + participio, no infinitivo."
+    },
+    {
+      "unit": 24,
+      "type": "correction",
+      "question": "Sauf qu'imprévu, nous partirons.",
+      "answer": "Sauf imprévu, nous partirons.",
+      "explanation": "Sauf + sustantivo, sin que."
+    },
+    {
+      "unit": 24,
+      "type": "correction",
+      "question": "Néanmoins que la loi l'interdit, il le fait.",
+      "answer": "Bien que la loi l'interdise, il le fait.",
+      "explanation": "Néanmoins es adverbio; para subordinar: bien que + subjuntivo."
+    },
+    {
+      "unit": 24,
+      "type": "fill_blank",
+      "question": "Les candidats sont ___ de présenter une pièce d'identité. (obligados)",
+      "answer": "tenus",
+      "alternatives": []
+    },
+    {
+      "unit": 24,
+      "type": "fill_blank",
+      "question": "Il est ___ de stationner ici. (prohibido)",
+      "answer": "interdit",
+      "alternatives": []
+    },
+    {
+      "unit": 24,
+      "type": "fill_blank",
+      "question": "Les portes sont ___ à 20 heures. (fermer)",
+      "answer": "fermées",
+      "alternatives": []
+    },
+    {
+      "unit": 24,
+      "type": "fill_blank",
+      "question": "À condition que vous ___ (signer), le contrat sera valable.",
+      "answer": "signiez",
+      "alternatives": []
+    },
+    {
+      "unit": 24,
+      "type": "fill_blank",
+      "question": "___ cas de retard, prévenez-nous.",
+      "answer": "En",
+      "alternatives": []
+    },
+    {
+      "unit": 24,
+      "type": "fill_blank",
+      "question": "Au cas ___ vous seriez absent, appelez-nous.",
+      "answer": "où",
+      "alternatives": []
+    },
+    {
+      "unit": 24,
+      "type": "fill_blank",
+      "question": "Le dossier est ___ (compléter). (resultado)",
+      "answer": "complété",
+      "alternatives": []
+    },
+    {
+      "unit": 24,
+      "type": "fill_blank",
+      "question": "___ que tu sois là à temps ! (ojalá)",
+      "answer": "Pourvu",
+      "alternatives": []
+    },
+    {
+      "unit": 24,
+      "type": "fill_blank",
+      "question": "Le salarié ___ (devoir) respecter les horaires. (futuro)",
+      "answer": "devra",
+      "alternatives": []
+    },
+    {
+      "unit": 24,
+      "type": "fill_blank",
+      "question": "___ accord écrit, aucune modification n'est possible. (salvo)",
+      "answer": "Sauf",
+      "alternatives": []
+    },
+    {
+      "unit": 25,
+      "type": "translation_es_to_en",
+      "question": "Es cierto que el proyecto es costoso; sin embargo, es necesario.",
+      "answer": "Il est vrai que le projet est coûteux ; il n'en reste pas moins nécessaire.",
+      "alternatives": [
+        "Certes, le projet est coûteux ; néanmoins, il est nécessaire."
+      ]
+    },
+    {
+      "unit": 25,
+      "type": "translation_es_to_en",
+      "question": "Ni el dinero ni la fama dan la felicidad.",
+      "answer": "Ni l'argent ni la gloire ne font le bonheur.",
+      "alternatives": []
+    },
+    {
+      "unit": 25,
+      "type": "translation_es_to_en",
+      "question": "Esto es lo que debemos cambiar.",
+      "answer": "Voilà ce que nous devons changer.",
+      "alternatives": [
+        "C'est ce que nous devons changer."
+      ]
+    },
+    {
+      "unit": 25,
+      "type": "translation_es_to_en",
+      "question": "¿Acaso podemos ignorar este problema?",
+      "answer": "Pouvons-nous ignorer ce problème ?",
+      "alternatives": [
+        "Peut-on ignorer ce problème ?"
+      ]
+    },
+    {
+      "unit": 25,
+      "type": "translation_es_to_en",
+      "question": "Cabría pensar que la reforma es inútil.",
+      "answer": "On pourrait penser que la réforme est inutile.",
+      "alternatives": []
+    },
+    {
+      "unit": 25,
+      "type": "translation_es_to_en",
+      "question": "Educar es liberar.",
+      "answer": "Éduquer, c'est libérer.",
+      "alternatives": []
+    },
+    {
+      "unit": 25,
+      "type": "translation_es_to_en",
+      "question": "Admitamos que tenga razón: ¿qué cambia?",
+      "answer": "Admettons qu'il ait raison : qu'est-ce que cela change ?",
+      "alternatives": [
+        "Admettons qu'il ait raison : qu'est-ce que ça change ?"
+      ]
+    },
+    {
+      "unit": 25,
+      "type": "translation_es_to_en",
+      "question": "Es este coraje lo que admiro.",
+      "answer": "C'est ce courage que j'admire.",
+      "alternatives": []
+    },
+    {
+      "unit": 25,
+      "type": "translation_es_to_en",
+      "question": "No solo es inútil, sino también peligroso.",
+      "answer": "Non seulement c'est inutile, mais c'est aussi dangereux.",
+      "alternatives": [
+        "C'est non seulement inutile, mais aussi dangereux."
+      ]
+    },
+    {
+      "unit": 25,
+      "type": "translation_es_to_en",
+      "question": "Quizás convendría reconsiderar la decisión.",
+      "answer": "Peut-être conviendrait-il de reconsidérer la décision.",
+      "alternatives": [
+        "Il conviendrait peut-être de reconsidérer la décision."
+      ]
+    },
+    {
+      "unit": 25,
+      "type": "correction",
+      "question": "Admettons qu'il a raison, cela ne change rien.",
+      "answer": "Admettons qu'il ait raison, cela ne change rien.",
+      "explanation": "Admettons que + subjuntivo."
+    },
+    {
+      "unit": 25,
+      "type": "correction",
+      "question": "Ni l'argent ni la gloire font le bonheur.",
+      "answer": "Ni l'argent ni la gloire ne font le bonheur.",
+      "explanation": "Ni... ni lleva ne delante del verbo."
+    },
+    {
+      "unit": 25,
+      "type": "correction",
+      "question": "Non seulement il est riche, mais il est aussi riche.",
+      "answer": "Non seulement il est riche, mais il est aussi généreux.",
+      "explanation": "Non seulement... mais aussi suma una idea nueva."
+    },
+    {
+      "unit": 25,
+      "type": "correction",
+      "question": "C'est ce courage qui j'admire.",
+      "answer": "C'est ce courage que j'admire.",
+      "explanation": "Complemento: c'est... que."
+    },
+    {
+      "unit": 25,
+      "type": "correction",
+      "question": "Peut-être il conviendrait de partir.",
+      "answer": "Peut-être conviendrait-il de partir.",
+      "explanation": "Peut-être al principio exige inversión."
+    },
+    {
+      "unit": 25,
+      "type": "correction",
+      "question": "Pouvons-nous ignorer ce problème ? Bien sûr que non, nous pouvons.",
+      "answer": "Pouvons-nous ignorer ce problème ? Bien sûr que non.",
+      "explanation": "La pregunta retórica ya contiene la respuesta."
+    },
+    {
+      "unit": 25,
+      "type": "correction",
+      "question": "Il est vrai que c'est cher, il n'en reste pas moins que c'est cher.",
+      "answer": "Il est vrai que c'est cher ; il n'en reste pas moins que c'est utile.",
+      "explanation": "La concesión se opone a otra idea."
+    },
+    {
+      "unit": 25,
+      "type": "correction",
+      "question": "Éduquer, c'est de libérer.",
+      "answer": "Éduquer, c'est libérer.",
+      "explanation": "C'est + infinitivo, sin de."
+    },
+    {
+      "unit": 25,
+      "type": "correction",
+      "question": "Ce qui nous devons faire, c'est agir.",
+      "answer": "Ce que nous devons faire, c'est agir.",
+      "explanation": "Ce que (complemento de faire)."
+    },
+    {
+      "unit": 25,
+      "type": "correction",
+      "question": "Quoique il en soit, nous avancerons.",
+      "answer": "Quoi qu'il en soit, nous avancerons.",
+      "explanation": "Quoi qu'il en soit (= sea como sea), en dos palabras."
+    },
+    {
+      "unit": 25,
+      "type": "fill_blank",
+      "question": "Il est vrai que c'est difficile ; il n'en ___ pas moins possible. (être)",
+      "answer": "est",
+      "alternatives": []
+    },
+    {
+      "unit": 25,
+      "type": "fill_blank",
+      "question": "Je n'aime ___ le thé ni le café.",
+      "answer": "ni",
+      "alternatives": []
+    },
+    {
+      "unit": 25,
+      "type": "fill_blank",
+      "question": "Non ___ il ment, mais il accuse les autres.",
+      "answer": "seulement",
+      "alternatives": []
+    },
+    {
+      "unit": 25,
+      "type": "fill_blank",
+      "question": "___ qu'il ait raison : que faire alors ? (admitamos)",
+      "answer": "Admettons",
+      "alternatives": []
+    },
+    {
+      "unit": 25,
+      "type": "fill_blank",
+      "question": "C'est la liberté ___ nous défendons.",
+      "answer": "que",
+      "alternatives": []
+    },
+    {
+      "unit": 25,
+      "type": "fill_blank",
+      "question": "Comment ___-on accepter une telle injustice ? (poder)",
+      "answer": "peut",
+      "alternatives": []
+    },
+    {
+      "unit": 25,
+      "type": "fill_blank",
+      "question": "On ___ penser que tout est perdu. (podría)",
+      "answer": "pourrait",
+      "alternatives": []
+    },
+    {
+      "unit": 25,
+      "type": "fill_blank",
+      "question": "Aussi ___-il de rappeler les faits. (convenir, condicional)",
+      "answer": "conviendrait",
+      "alternatives": []
+    },
+    {
+      "unit": 25,
+      "type": "fill_blank",
+      "question": "Lire, ___ voyager.",
+      "answer": "c'est",
+      "alternatives": []
+    },
+    {
+      "unit": 25,
+      "type": "fill_blank",
+      "question": "Quoi qu'il en ___ , nous continuerons.",
+      "answer": "soit",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "translation_es_to_en",
+      "question": "Abrió la puerta y salió sin decir nada. (relato literario)",
+      "answer": "Il ouvrit la porte et sortit sans rien dire.",
+      "alternatives": [
+        "Elle ouvrit la porte et sortit sans rien dire."
+      ]
+    },
+    {
+      "unit": 26,
+      "type": "translation_es_to_en",
+      "question": "Es un gran hombre.",
+      "answer": "C'est un grand homme.",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "translation_es_to_en",
+      "question": "Es un hombre alto.",
+      "answer": "C'est un homme grand.",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "translation_es_to_en",
+      "question": "Mi antiguo profesor vive en Lyon.",
+      "answer": "Mon ancien professeur habite à Lyon.",
+      "alternatives": [
+        "Mon ancien prof habite à Lyon."
+      ]
+    },
+    {
+      "unit": 26,
+      "type": "translation_es_to_en",
+      "question": "Es un castillo antiguo.",
+      "answer": "C'est un château ancien.",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "translation_es_to_en",
+      "question": "El pobre hombre no tiene suerte.",
+      "answer": "Le pauvre homme n'a pas de chance.",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "translation_es_to_en",
+      "question": "Llegaron al alba. (relato literario)",
+      "answer": "Ils arrivèrent à l'aube.",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "translation_es_to_en",
+      "question": "—Me voy —dijo ella.",
+      "answer": "« Je pars », dit-elle.",
+      "alternatives": [
+        "— Je pars, dit-elle."
+      ]
+    },
+    {
+      "unit": 26,
+      "type": "translation_es_to_en",
+      "question": "Era una casucha al borde del camino.",
+      "answer": "C'était une maisonnette au bord du chemin.",
+      "alternatives": [
+        "C'était une bicoque au bord de la route."
+      ]
+    },
+    {
+      "unit": 26,
+      "type": "translation_es_to_en",
+      "question": "¿Volvería él algún día? Ella ya no lo sabía.",
+      "answer": "Reviendrait-il un jour ? Elle ne le savait plus.",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "correction",
+      "question": "« Je pars », elle dit.",
+      "answer": "« Je pars », dit-elle.",
+      "explanation": "Tras una cita, el verbo declarativo va invertido: dit-elle."
+    },
+    {
+      "unit": 26,
+      "type": "correction",
+      "question": "Il ouvra la porte.",
+      "answer": "Il ouvrit la porte.",
+      "explanation": "El passé simple de ouvrir es ouvrit."
+    },
+    {
+      "unit": 26,
+      "type": "correction",
+      "question": "Ils allèrent au marché et ils achetèrent du pain, et ils sont rentrés.",
+      "answer": "Ils allèrent au marché, achetèrent du pain et rentrèrent.",
+      "explanation": "En el relato literario no se mezclan passé simple y passé composé."
+    },
+    {
+      "unit": 26,
+      "type": "correction",
+      "question": "C'est un homme grand par son courage.",
+      "answer": "C'est un grand homme par son courage.",
+      "explanation": "Grand antepuesto = importante; pospuesto = alto."
+    },
+    {
+      "unit": 26,
+      "type": "correction",
+      "question": "Mon professeur ancien était sévère.",
+      "answer": "Mon ancien professeur était sévère.",
+      "explanation": "Ancien antepuesto = de antes; pospuesto = antiguo, viejo."
+    },
+    {
+      "unit": 26,
+      "type": "correction",
+      "question": "Les enfants furent joyeux et ils ont joué.",
+      "answer": "Les enfants furent joyeux et jouèrent.",
+      "explanation": "Un mismo tiempo de relato: passé simple."
+    },
+    {
+      "unit": 26,
+      "type": "correction",
+      "question": "Ils venèrent le soir.",
+      "answer": "Ils vinrent le soir.",
+      "explanation": "El passé simple de venir es vinrent."
+    },
+    {
+      "unit": 26,
+      "type": "correction",
+      "question": "Un homme pauvre ! Il a perdu sa femme.",
+      "answer": "Le pauvre homme ! Il a perdu sa femme.",
+      "explanation": "Pauvre antepuesto = digno de lástima; pospuesto = sin dinero."
+    },
+    {
+      "unit": 26,
+      "type": "correction",
+      "question": "Elle fit ses valises. Elle partira demain, elle a dit.",
+      "answer": "Elle fit ses valises. Elle partirait le lendemain.",
+      "explanation": "Estilo indirecto libre: condicional y le lendemain."
+    },
+    {
+      "unit": 26,
+      "type": "correction",
+      "question": "Ce sont ses mains propres, à lui.",
+      "answer": "Ce sont ses propres mains.",
+      "explanation": "Propre antepuesto = propio; pospuesto = limpio."
+    },
+    {
+      "unit": 26,
+      "type": "fill_blank",
+      "question": "Elle ___ (prendre) son manteau et sortit.",
+      "answer": "prit",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "fill_blank",
+      "question": "Nous ___ (être) surpris par la nouvelle. (passé simple)",
+      "answer": "fûmes",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "fill_blank",
+      "question": "Ils ___ (faire) le tour du monde. (passé simple)",
+      "answer": "firent",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "fill_blank",
+      "question": "Il ___ (avoir) peur et s'enfuit. (passé simple)",
+      "answer": "eut",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "fill_blank",
+      "question": "« Entrez », ___ -il. (decir, passé simple)",
+      "answer": "dit",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "fill_blank",
+      "question": "C'est un homme ___ : il mesure deux mètres. (posición del adjetivo)",
+      "answer": "grand",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "fill_blank",
+      "question": "Mon ___ appartement était plus petit. (de antes)",
+      "answer": "ancien",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "fill_blank",
+      "question": "Une ___ est une petite maison. (diminutivo)",
+      "answer": "maisonnette",
+      "alternatives": []
+    },
+    {
+      "unit": 26,
+      "type": "fill_blank",
+      "question": "Le suffixe -âtre (rougeâtre) donne une nuance ___ . (positiva o negativa)",
+      "answer": "négative",
+      "alternatives": [
+        "negative"
+      ]
+    },
+    {
+      "unit": 26,
+      "type": "fill_blank",
+      "question": "Il viendrait, c'était sûr. Elle l'___ (attendre). (estilo indirecto libre, imparfait)",
+      "answer": "attendait",
+      "alternatives": []
+    },
+    {
+      "unit": 27,
+      "type": "translation_es_to_en",
+      "question": "¡Qué buen tiempo! (con ironía, llueve)",
+      "answer": "Quel beau temps !",
+      "alternatives": [
+        "Il fait un temps magnifique !"
+      ]
+    },
+    {
+      "unit": 27,
+      "type": "translation_es_to_en",
+      "question": "Me muero de hambre.",
+      "answer": "Je meurs de faim.",
+      "alternatives": [
+        "Je crève de faim."
+      ]
+    },
+    {
+      "unit": 27,
+      "type": "translation_es_to_en",
+      "question": "No está mal.",
+      "answer": "Ce n'est pas mal.",
+      "alternatives": [
+        "C'est pas mal."
+      ]
+    },
+    {
+      "unit": 27,
+      "type": "translation_es_to_en",
+      "question": "No es muy inteligente.",
+      "answer": "Il n'est pas très malin.",
+      "alternatives": [
+        "Ce n'est pas une lumière."
+      ]
+    },
+    {
+      "unit": 27,
+      "type": "translation_es_to_en",
+      "question": "Te lo dije mil veces.",
+      "answer": "Je te l'ai dit mille fois.",
+      "alternatives": [
+        "Je te l'ai répété mille fois."
+      ]
+    },
+    {
+      "unit": 27,
+      "type": "translation_es_to_en",
+      "question": "Este tipo es genial.",
+      "answer": "Ce mec est génial.",
+      "alternatives": [
+        "Ce type est génial."
+      ]
+    },
+    {
+      "unit": 27,
+      "type": "translation_es_to_en",
+      "question": "Estoy muerto de cansancio.",
+      "answer": "Je suis mort de fatigue.",
+      "alternatives": [
+        "Je suis crevé."
+      ]
+    },
+    {
+      "unit": 27,
+      "type": "translation_es_to_en",
+      "question": "Bravo, ¡qué genio! (irónico)",
+      "answer": "Bravo, quel génie !",
+      "alternatives": []
+    },
+    {
+      "unit": 27,
+      "type": "translation_es_to_en",
+      "question": "No es que me encante.",
+      "answer": "Ce n'est pas que j'adore.",
+      "alternatives": [
+        "Je ne dirais pas que j'adore."
+      ]
+    },
+    {
+      "unit": 27,
+      "type": "translation_es_to_en",
+      "question": "Es un juego de palabras.",
+      "answer": "C'est un jeu de mots.",
+      "alternatives": []
+    },
+    {
+      "unit": 27,
+      "type": "correction",
+      "question": "Je meurs du faim.",
+      "answer": "Je meurs de faim.",
+      "explanation": "Mourir de faim, sin artículo."
+    },
+    {
+      "unit": 27,
+      "type": "correction",
+      "question": "C'est pas mal du tout pas.",
+      "answer": "Ce n'est pas mal du tout.",
+      "explanation": "La negación una sola vez: ne... pas du tout."
+    },
+    {
+      "unit": 27,
+      "type": "correction",
+      "question": "Je te l'ai dit mil fois.",
+      "answer": "Je te l'ai dit mille fois.",
+      "explanation": "Mil se escribe mille."
+    },
+    {
+      "unit": 27,
+      "type": "correction",
+      "question": "Il n'est pas une lumière très.",
+      "answer": "Ce n'est pas une lumière.",
+      "explanation": "La expresión fija es ce n'est pas une lumière."
+    },
+    {
+      "unit": 27,
+      "type": "correction",
+      "question": "Je suis mort du fatigue.",
+      "answer": "Je suis mort de fatigue.",
+      "explanation": "Mort de fatigue, sin artículo."
+    },
+    {
+      "unit": 27,
+      "type": "correction",
+      "question": "Le meuf est sympa.",
+      "answer": "La meuf est sympa.",
+      "explanation": "Meuf (verlan de femme) es femenino."
+    },
+    {
+      "unit": 27,
+      "type": "correction",
+      "question": "On a fait la fête toute le nuit.",
+      "answer": "On a fait la fête toute la nuit.",
+      "explanation": "Nuit es femenino: toute la nuit."
+    },
+    {
+      "unit": 27,
+      "type": "correction",
+      "question": "C'est un vrai jeu des mots.",
+      "answer": "C'est un vrai jeu de mots.",
+      "explanation": "La expresión es jeu de mots."
+    },
+    {
+      "unit": 27,
+      "type": "correction",
+      "question": "Il n'est pas bête pas.",
+      "answer": "Il n'est pas bête.",
+      "explanation": "La litote se hace con una sola negación."
+    },
+    {
+      "unit": 27,
+      "type": "correction",
+      "question": "Ça m'énerve grave beaucoup.",
+      "answer": "Ça m'énerve grave.",
+      "explanation": "Grave (familiar) ya intensifica: no se suma beaucoup."
+    },
+    {
+      "unit": 27,
+      "type": "fill_blank",
+      "question": "Il pleut des ___ ! (llueve a cántaros, expresión)",
+      "answer": "cordes",
+      "alternatives": []
+    },
+    {
+      "unit": 27,
+      "type": "fill_blank",
+      "question": "J'ai une faim de ___ . (tengo un hambre de lobo)",
+      "answer": "loup",
+      "alternatives": []
+    },
+    {
+      "unit": 27,
+      "type": "fill_blank",
+      "question": "Ce n'est pas ___ : c'est même très bien. (litote)",
+      "answer": "mal",
+      "alternatives": []
+    },
+    {
+      "unit": 27,
+      "type": "fill_blank",
+      "question": "Je ne te ___ pas. (litote de « te detesto »: no te...)",
+      "answer": "hais",
+      "alternatives": []
+    },
+    {
+      "unit": 27,
+      "type": "fill_blank",
+      "question": "« Laisse ___ » est le verlan de « laisse tomber ».",
+      "answer": "béton",
+      "alternatives": []
+    },
+    {
+      "unit": 27,
+      "type": "fill_blank",
+      "question": "« Ouf » est le verlan de ___ .",
+      "answer": "fou",
+      "alternatives": []
+    },
+    {
+      "unit": 27,
+      "type": "fill_blank",
+      "question": "« Relou » est le verlan de ___ .",
+      "answer": "lourd",
+      "alternatives": []
+    },
+    {
+      "unit": 27,
+      "type": "fill_blank",
+      "question": "C'est la ___ qui fait déborder le vase. (la gota)",
+      "answer": "goutte",
+      "alternatives": []
+    },
+    {
+      "unit": 27,
+      "type": "fill_blank",
+      "question": "Il a un poil dans la ___ . (es muy vago)",
+      "answer": "main",
+      "alternatives": []
+    },
+    {
+      "unit": 27,
+      "type": "fill_blank",
+      "question": "Quelle ___ idée de sortir sans parapluie ! (irónico: brillante)",
+      "answer": "brillante",
+      "alternatives": [
+        "bonne",
+        "excellente"
+      ]
+    },
+    {
+      "unit": 28,
+      "type": "translation_es_to_en",
+      "question": "Le adjunto el formulario completado.",
+      "answer": "Veuillez trouver ci-joint le formulaire rempli.",
+      "alternatives": [
+        "Vous trouverez ci-joint le formulaire rempli."
+      ]
+    },
+    {
+      "unit": 28,
+      "type": "translation_es_to_en",
+      "question": "Quedo a su disposición para cualquier información.",
+      "answer": "Je reste à votre disposition pour tout renseignement complémentaire.",
+      "alternatives": [
+        "Je reste à votre disposition pour toute information."
+      ]
+    },
+    {
+      "unit": 28,
+      "type": "translation_es_to_en",
+      "question": "El dispositivo debe desconectarse antes de limpiarlo.",
+      "answer": "L'appareil doit être débranché avant le nettoyage.",
+      "alternatives": [
+        "L'appareil doit être débranché avant d'être nettoyé."
+      ]
+    },
+    {
+      "unit": 28,
+      "type": "translation_es_to_en",
+      "question": "Estoy hecho polvo. (familiar)",
+      "answer": "Je suis crevé.",
+      "alternatives": [
+        "Je suis claqué."
+      ]
+    },
+    {
+      "unit": 28,
+      "type": "translation_es_to_en",
+      "question": "Lamentamos informarle que su solicitud fue rechazada.",
+      "answer": "Nous avons le regret de vous informer que votre demande a été refusée.",
+      "alternatives": [
+        "Nous regrettons de vous informer que votre demande a été rejetée."
+      ]
+    },
+    {
+      "unit": 28,
+      "type": "translation_es_to_en",
+      "question": "Tal vez podríamos considerar otra opción.",
+      "answer": "Peut-être pourrions-nous envisager une autre option.",
+      "alternatives": [
+        "Nous pourrions peut-être envisager une autre option."
+      ]
+    },
+    {
+      "unit": 28,
+      "type": "translation_es_to_en",
+      "question": "Sírvase completar este documento.",
+      "answer": "Veuillez remplir ce document.",
+      "alternatives": []
+    },
+    {
+      "unit": 28,
+      "type": "translation_es_to_en",
+      "question": "No es mi coche, ¿eh? (familiar)",
+      "answer": "C'est pas ma bagnole, hein ?",
+      "alternatives": [
+        "C'est pas ma voiture, hein ?"
+      ]
+    },
+    {
+      "unit": 28,
+      "type": "translation_es_to_en",
+      "question": "Comprendemos su posición, aunque no la compartimos.",
+      "answer": "Nous comprenons votre position, même si nous ne la partageons pas.",
+      "alternatives": []
+    },
+    {
+      "unit": 28,
+      "type": "translation_es_to_en",
+      "question": "Le saluda atentamente.",
+      "answer": "Je vous prie d'agréer mes salutations distinguées.",
+      "alternatives": [
+        "Veuillez agréer mes salutations distinguées.",
+        "Cordialement."
+      ]
+    },
+    {
+      "unit": 28,
+      "type": "correction",
+      "question": "Veuillez trouvez ci-joint mon CV.",
+      "answer": "Veuillez trouver ci-joint mon CV.",
+      "explanation": "Veuillez + infinitivo."
+    },
+    {
+      "unit": 28,
+      "type": "correction",
+      "question": "Je reste à votre dispo pour tout renseignement.",
+      "answer": "Je reste à votre disposition pour tout renseignement.",
+      "explanation": "En registro administrativo no se abrevia: disposition."
+    },
+    {
+      "unit": 28,
+      "type": "correction",
+      "question": "Salut monsieur le directeur, je vous écris pour...",
+      "answer": "Monsieur le Directeur, je vous écris pour...",
+      "explanation": "Una carta formal no empieza con salut."
+    },
+    {
+      "unit": 28,
+      "type": "correction",
+      "question": "La bagnole de monsieur le ministre est arrivée.",
+      "answer": "La voiture de monsieur le ministre est arrivée.",
+      "explanation": "Bagnole es familiar; en registro formal: voiture."
+    },
+    {
+      "unit": 28,
+      "type": "correction",
+      "question": "Votre demande a été refusé.",
+      "answer": "Votre demande a été refusée.",
+      "explanation": "Demande es femenino: refusée."
+    },
+    {
+      "unit": 28,
+      "type": "correction",
+      "question": "Nous avons le regret de vous informer qu'on peut pas.",
+      "answer": "Nous avons le regret de vous informer que cela n'est pas possible.",
+      "explanation": "No se mezcla registro formal con familiar (on peut pas)."
+    },
+    {
+      "unit": 28,
+      "type": "correction",
+      "question": "Il faut débrancher l'appareil avant que le nettoyer.",
+      "answer": "Il faut débrancher l'appareil avant de le nettoyer.",
+      "explanation": "Avant de + infinitivo."
+    },
+    {
+      "unit": 28,
+      "type": "correction",
+      "question": "Vous êtes nul, votre proposition est nulle.",
+      "answer": "Votre proposition ne nous semble pas pleinement satisfaisante.",
+      "explanation": "El registro diplomático atenúa la crítica."
+    },
+    {
+      "unit": 28,
+      "type": "correction",
+      "question": "Je vous prie d'agréer mes salutations distingués.",
+      "answer": "Je vous prie d'agréer mes salutations distinguées.",
+      "explanation": "Salutations es femenino: distinguées."
+    },
+    {
+      "unit": 28,
+      "type": "correction",
+      "question": "On pourrait peut-être, vous voyez, genre, envisager une autre option.",
+      "answer": "Nous pourrions peut-être envisager une autre option.",
+      "explanation": "Genre y vous voyez son muletillas familiares."
+    },
+    {
+      "unit": 28,
+      "type": "fill_blank",
+      "question": "Veuillez trouver ___ le document demandé. (adjunto)",
+      "answer": "ci-joint",
+      "alternatives": []
+    },
+    {
+      "unit": 28,
+      "type": "fill_blank",
+      "question": "Je vous ___ d'agréer mes salutations distinguées. (ruego)",
+      "answer": "prie",
+      "alternatives": []
+    },
+    {
+      "unit": 28,
+      "type": "fill_blank",
+      "question": "Nous avons le ___ de vous annoncer que... (lamentamos)",
+      "answer": "regret",
+      "alternatives": []
+    },
+    {
+      "unit": 28,
+      "type": "fill_blank",
+      "question": "Je reste à votre ___ .",
+      "answer": "disposition",
+      "alternatives": []
+    },
+    {
+      "unit": 28,
+      "type": "fill_blank",
+      "question": "Il ___ souhaitable de revoir ce point. (sería)",
+      "answer": "serait",
+      "alternatives": []
+    },
+    {
+      "unit": 28,
+      "type": "fill_blank",
+      "question": "« Bouffer » est familier ; en registre courant on dit ___ .",
+      "answer": "manger",
+      "alternatives": []
+    },
+    {
+      "unit": 28,
+      "type": "fill_blank",
+      "question": "« Le boulot » est familier ; en registre courant on dit ___ .",
+      "answer": "le travail",
+      "alternatives": [
+        "travail"
+      ]
+    },
+    {
+      "unit": 28,
+      "type": "fill_blank",
+      "question": "« Un flic » est familier ; en registre courant on dit un ___ .",
+      "answer": "policier",
+      "alternatives": []
+    },
+    {
+      "unit": 28,
+      "type": "fill_blank",
+      "question": "L'appareil doit être ___ (débrancher) avant usage.",
+      "answer": "débranché",
+      "alternatives": []
+    },
+    {
+      "unit": 28,
+      "type": "fill_blank",
+      "question": "Nous ___ (pouvoir) peut-être trouver un compromis. (condicional, atenuación)",
+      "answer": "pourrions",
+      "alternatives": []
+    },
+    {
+      "unit": 29,
+      "type": "translation_es_to_en",
+      "question": "Llueve a cántaros.",
+      "answer": "Il pleut des cordes.",
+      "alternatives": [
+        "Il pleut à verse."
+      ]
+    },
+    {
+      "unit": 29,
+      "type": "translation_es_to_en",
+      "question": "Me tomaron el pelo.",
+      "answer": "On s'est moqué de moi.",
+      "alternatives": [
+        "On m'a fait marcher.",
+        "On m'a mené en bateau."
+      ]
+    },
+    {
+      "unit": 29,
+      "type": "translation_es_to_en",
+      "question": "Depende de ti.",
+      "answer": "Ça dépend de toi.",
+      "alternatives": [
+        "Cela dépend de toi."
+      ]
+    },
+    {
+      "unit": 29,
+      "type": "translation_es_to_en",
+      "question": "Tomó una decisión.",
+      "answer": "Il a pris une décision.",
+      "alternatives": [
+        "Elle a pris une décision."
+      ]
+    },
+    {
+      "unit": 29,
+      "type": "translation_es_to_en",
+      "question": "Pienso en ti.",
+      "answer": "Je pense à toi.",
+      "alternatives": []
+    },
+    {
+      "unit": 29,
+      "type": "translation_es_to_en",
+      "question": "Me acuerdo de esa canción.",
+      "answer": "Je me souviens de cette chanson.",
+      "alternatives": []
+    },
+    {
+      "unit": 29,
+      "type": "translation_es_to_en",
+      "question": "Tiene mucha cara. (es un caradura)",
+      "answer": "Il a du culot.",
+      "alternatives": [
+        "Il ne manque pas de culot.",
+        "Il a un sacré culot."
+      ]
+    },
+    {
+      "unit": 29,
+      "type": "translation_es_to_en",
+      "question": "Hay que poner manos a la obra.",
+      "answer": "Il faut se mettre au travail.",
+      "alternatives": [
+        "Il faut s'y mettre."
+      ]
+    },
+    {
+      "unit": 29,
+      "type": "translation_es_to_en",
+      "question": "Esto no tiene ni pies ni cabeza.",
+      "answer": "Ça n'a ni queue ni tête.",
+      "alternatives": [
+        "Cela n'a ni queue ni tête."
+      ]
+    },
+    {
+      "unit": 29,
+      "type": "translation_es_to_en",
+      "question": "Cometió un error grave.",
+      "answer": "Il a commis une grave erreur.",
+      "alternatives": [
+        "Il a fait une grave erreur.",
+        "Il a commis une erreur grave."
+      ]
+    },
+    {
+      "unit": 29,
+      "type": "correction",
+      "question": "Je pense de toi.",
+      "answer": "Je pense à toi.",
+      "explanation": "Penser à quelqu'un."
+    },
+    {
+      "unit": 29,
+      "type": "correction",
+      "question": "Ça dépend à toi.",
+      "answer": "Ça dépend de toi.",
+      "explanation": "Dépendre de."
+    },
+    {
+      "unit": 29,
+      "type": "correction",
+      "question": "Il a fait une décision.",
+      "answer": "Il a pris une décision.",
+      "explanation": "La colocación es prendre une décision."
+    },
+    {
+      "unit": 29,
+      "type": "correction",
+      "question": "Je me souviens cette chanson.",
+      "answer": "Je me souviens de cette chanson.",
+      "explanation": "Se souvenir de."
+    },
+    {
+      "unit": 29,
+      "type": "correction",
+      "question": "Ça n'a ni tête ni pieds.",
+      "answer": "Ça n'a ni queue ni tête.",
+      "explanation": "La expresión fija es ni queue ni tête."
+    },
+    {
+      "unit": 29,
+      "type": "correction",
+      "question": "Il pleut des chats et des chiens.",
+      "answer": "Il pleut des cordes.",
+      "explanation": "En francés: il pleut des cordes (no se traduce del inglés)."
+    },
+    {
+      "unit": 29,
+      "type": "correction",
+      "question": "J'ai besoin que de toi.",
+      "answer": "J'ai besoin de toi.",
+      "explanation": "Avoir besoin de."
+    },
+    {
+      "unit": 29,
+      "type": "correction",
+      "question": "Il a commis un rapport.",
+      "answer": "Il a rédigé un rapport.",
+      "explanation": "Commettre va con faltas o delitos; un informe se rédige."
+    },
+    {
+      "unit": 29,
+      "type": "correction",
+      "question": "Elle a posé une question à lui.",
+      "answer": "Elle lui a posé une question.",
+      "explanation": "Poser une question à quelqu'un → lui, delante del verbo."
+    },
+    {
+      "unit": 29,
+      "type": "correction",
+      "question": "Il a le cafard de partir.",
+      "answer": "Il a hâte de partir.",
+      "explanation": "Avoir le cafard = estar bajoneado; tener ganas: avoir hâte."
+    },
+    {
+      "unit": 29,
+      "type": "fill_blank",
+      "question": "Il ___ des cordes. (llueve a cántaros)",
+      "answer": "pleut",
+      "alternatives": []
+    },
+    {
+      "unit": 29,
+      "type": "fill_blank",
+      "question": "J'ai ___ une décision difficile. (tomar)",
+      "answer": "pris",
+      "alternatives": []
+    },
+    {
+      "unit": 29,
+      "type": "fill_blank",
+      "question": "Il faut tenir ___ de ses conseils. (tener en cuenta)",
+      "answer": "compte",
+      "alternatives": []
+    },
+    {
+      "unit": 29,
+      "type": "fill_blank",
+      "question": "Je m'intéresse ___ la politique.",
+      "answer": "à",
+      "alternatives": []
+    },
+    {
+      "unit": 29,
+      "type": "fill_blank",
+      "question": "Elle a peur ___ chiens.",
+      "answer": "des",
+      "alternatives": []
+    },
+    {
+      "unit": 29,
+      "type": "fill_blank",
+      "question": "Il a ___ un crime. (cometer)",
+      "answer": "commis",
+      "alternatives": []
+    },
+    {
+      "unit": 29,
+      "type": "fill_blank",
+      "question": "Tu me casses les ___ ! (me tenés harto, familiar)",
+      "answer": "pieds",
+      "alternatives": []
+    },
+    {
+      "unit": 29,
+      "type": "fill_blank",
+      "question": "Coûter les yeux de la ___ . (costar un ojo de la cara)",
+      "answer": "tête",
+      "alternatives": []
+    },
+    {
+      "unit": 29,
+      "type": "fill_blank",
+      "question": "Avoir la ___ dans les nuages. (estar en las nubes)",
+      "answer": "tête",
+      "alternatives": []
+    },
+    {
+      "unit": 29,
+      "type": "fill_blank",
+      "question": "Il a réussi à faire d'une pierre deux ___ .",
+      "answer": "coups",
+      "alternatives": []
+    },
+    {
+      "unit": 30,
+      "type": "translation_es_to_en",
+      "question": "Dicho de otro modo, el proyecto fracasó.",
+      "answer": "Autrement dit, le projet a échoué.",
+      "alternatives": [
+        "En d'autres termes, le projet a échoué."
+      ]
+    },
+    {
+      "unit": 30,
+      "type": "translation_es_to_en",
+      "question": "En resumen, hay que actuar ya.",
+      "answer": "En résumé, il faut agir maintenant.",
+      "alternatives": [
+        "Bref, il faut agir maintenant.",
+        "En somme, il faut agir maintenant."
+      ]
+    },
+    {
+      "unit": 30,
+      "type": "translation_es_to_en",
+      "question": "Es decir, nada ha cambiado.",
+      "answer": "C'est-à-dire que rien n'a changé.",
+      "alternatives": [
+        "Autrement dit, rien n'a changé."
+      ]
+    },
+    {
+      "unit": 30,
+      "type": "translation_es_to_en",
+      "question": "El autor plantea que la educación es la clave.",
+      "answer": "L'auteur avance que l'éducation est la clé.",
+      "alternatives": [
+        "L'auteur soutient que l'éducation est la clé."
+      ]
+    },
+    {
+      "unit": 30,
+      "type": "translation_es_to_en",
+      "question": "En definitiva, ambos enfoques se complementan.",
+      "answer": "En définitive, les deux approches se complètent.",
+      "alternatives": [
+        "Finalement, les deux approches se complètent."
+      ]
+    },
+    {
+      "unit": 30,
+      "type": "translation_es_to_en",
+      "question": "Para resumir lo que dijo el ministro: no habrá aumento.",
+      "answer": "Pour résumer les propos du ministre : il n'y aura pas d'augmentation.",
+      "alternatives": []
+    },
+    {
+      "unit": 30,
+      "type": "translation_es_to_en",
+      "question": "Por un lado es caro; por otro, es duradero.",
+      "answer": "D'un côté, c'est cher ; de l'autre, c'est durable.",
+      "alternatives": [
+        "D'une part, c'est cher ; d'autre part, c'est durable."
+      ]
+    },
+    {
+      "unit": 30,
+      "type": "translation_es_to_en",
+      "question": "El texto pone de relieve las desigualdades.",
+      "answer": "Le texte met en évidence les inégalités.",
+      "alternatives": [
+        "Le texte met en lumière les inégalités.",
+        "Le texte souligne les inégalités."
+      ]
+    },
+    {
+      "unit": 30,
+      "type": "translation_es_to_en",
+      "question": "Le explico a mi abuelo lo que dice el médico.",
+      "answer": "J'explique à mon grand-père ce que dit le médecin.",
+      "alternatives": [
+        "J'explique à mon grand-père ce que le médecin dit."
+      ]
+    },
+    {
+      "unit": 30,
+      "type": "translation_es_to_en",
+      "question": "En suma, el francés no es solo una lengua: es una cultura.",
+      "answer": "En somme, le français n'est pas seulement une langue : c'est une culture.",
+      "alternatives": []
+    },
+    {
+      "unit": 30,
+      "type": "correction",
+      "question": "Autrement dire, il a échoué.",
+      "answer": "Autrement dit, il a échoué.",
+      "explanation": "La locución es autrement dit."
+    },
+    {
+      "unit": 30,
+      "type": "correction",
+      "question": "C'est-à-dire que rien a changé.",
+      "answer": "C'est-à-dire que rien n'a changé.",
+      "explanation": "Rien lleva ne."
+    },
+    {
+      "unit": 30,
+      "type": "correction",
+      "question": "D'une part c'est cher, d'une autre part c'est utile.",
+      "answer": "D'une part, c'est cher ; d'autre part, c'est utile.",
+      "explanation": "D'une part... d'autre part."
+    },
+    {
+      "unit": 30,
+      "type": "correction",
+      "question": "En résumé de, il faut agir.",
+      "answer": "En résumé, il faut agir.",
+      "explanation": "En résumé va solo."
+    },
+    {
+      "unit": 30,
+      "type": "correction",
+      "question": "L'auteur met en évident les problèmes.",
+      "answer": "L'auteur met en évidence les problèmes.",
+      "explanation": "La locución es mettre en évidence."
+    },
+    {
+      "unit": 30,
+      "type": "correction",
+      "question": "Bref, pour résumer en bref, c'est un succès.",
+      "answer": "Bref, c'est un succès.",
+      "explanation": "Bref ya resume: no se repite."
+    },
+    {
+      "unit": 30,
+      "type": "correction",
+      "question": "Il explique que le médecin dit qu'est-ce qu'il faut faire.",
+      "answer": "Il explique ce que le médecin dit qu'il faut faire.",
+      "explanation": "En la mediación se usa el estilo indirecto: ce que."
+    },
+    {
+      "unit": 30,
+      "type": "correction",
+      "question": "En définitif, les deux se complètent.",
+      "answer": "En définitive, les deux se complètent.",
+      "explanation": "La locución es en définitive."
+    },
+    {
+      "unit": 30,
+      "type": "correction",
+      "question": "Le texte souligne que les inégalités, elles augmentent elles.",
+      "answer": "Le texte souligne que les inégalités augmentent.",
+      "explanation": "En una síntesis escrita se evita la dislocación."
+    },
+    {
+      "unit": 30,
+      "type": "correction",
+      "question": "Pour conclure, en conclusion, je dirais que...",
+      "answer": "Pour conclure, je dirais que...",
+      "explanation": "Un solo conector de conclusión."
+    },
+    {
+      "unit": 30,
+      "type": "fill_blank",
+      "question": "___ dit, rien n'a changé. (dicho de otro modo)",
+      "answer": "Autrement",
+      "alternatives": []
+    },
+    {
+      "unit": 30,
+      "type": "fill_blank",
+      "question": "En d'autres ___ , c'est un échec.",
+      "answer": "termes",
+      "alternatives": []
+    },
+    {
+      "unit": 30,
+      "type": "fill_blank",
+      "question": "C'est-___-dire qu'il faut recommencer.",
+      "answer": "à",
+      "alternatives": []
+    },
+    {
+      "unit": 30,
+      "type": "fill_blank",
+      "question": "D'une ___ , c'est utile ; d'autre part, c'est cher.",
+      "answer": "part",
+      "alternatives": []
+    },
+    {
+      "unit": 30,
+      "type": "fill_blank",
+      "question": "___ , il faut agir. (en resumen, una palabra)",
+      "answer": "Bref",
+      "alternatives": []
+    },
+    {
+      "unit": 30,
+      "type": "fill_blank",
+      "question": "L'auteur met en ___ les contradictions du système. (pone de relieve)",
+      "answer": "évidence",
+      "alternatives": [
+        "lumière"
+      ]
+    },
+    {
+      "unit": 30,
+      "type": "fill_blank",
+      "question": "Le rapport ___ que la croissance ralentit. (señala)",
+      "answer": "indique",
+      "alternatives": [
+        "souligne",
+        "signale"
+      ]
+    },
+    {
+      "unit": 30,
+      "type": "fill_blank",
+      "question": "Pour ___ , je dirais que le bilan est positif. (concluir)",
+      "answer": "conclure",
+      "alternatives": []
+    },
+    {
+      "unit": 30,
+      "type": "fill_blank",
+      "question": "En ___ , les deux points de vue se rejoignent. (en suma)",
+      "answer": "somme",
+      "alternatives": []
+    },
+    {
+      "unit": 30,
+      "type": "fill_blank",
+      "question": "Je vais vous ___ ce que dit le texte. (resumir)",
+      "answer": "résumer",
+      "alternatives": []
+    }
+  ]
+}
