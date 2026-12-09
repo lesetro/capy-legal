@@ -96,7 +96,7 @@
       "unit": 4,
       "category": "city",
       "phonetic": "par-KING",
-      "en": "car park",
+      "en": "parking lot",
       "es": "estacionamiento"
     },
     {
@@ -105,7 +105,7 @@
       "unit": 4,
       "category": "city",
       "phonetic": "si-ne-MA",
-      "en": "cinema",
+      "en": "movie theater",
       "es": "cine"
     },
     {
@@ -114,7 +114,7 @@
       "unit": 4,
       "category": "city",
       "phonetic": "o-FIS-de-tu-RISM",
-      "en": "information centre",
+      "en": "information center",
       "es": "centro de información"
     },
     {
@@ -276,7 +276,7 @@
       "unit": 4,
       "category": "city",
       "phonetic": "ma-ga-SẼ",
-      "en": "shop",
+      "en": "store",
       "es": "tienda"
     },
     {
@@ -870,7 +870,7 @@
       "unit": 5,
       "category": "object",
       "phonetic": "ba-LÕ-de-FUT",
-      "en": "football",
+      "en": "soccer ball",
       "es": "pelota de fútbol"
     },
     {
@@ -1221,7 +1221,7 @@
       "unit": 6,
       "category": "general",
       "phonetic": "ki-lo-METR",
-      "en": "kilometre",
+      "en": "kilometer",
       "es": "kilómetro"
     },
     {
@@ -1986,7 +1986,7 @@
       "unit": 1,
       "category": "general",
       "phonetic": "por-TABL",
-      "en": "mobile",
+      "en": "cell phone",
       "es": "celular"
     },
     {
@@ -2193,7 +2193,7 @@
       "unit": 1,
       "category": "adjective",
       "phonetic": "pre-fe-RE",
-      "en": "favourite",
+      "en": "favorite",
       "es": "favorito"
     },
     {
@@ -2535,7 +2535,7 @@
       "unit": 2,
       "category": "general",
       "phonetic": "va-KÃS",
-      "en": "holiday",
+      "en": "vacation",
       "es": "vacaciones"
     },
     {
@@ -2616,7 +2616,7 @@
       "unit": 2,
       "category": "general",
       "phonetic": "ku-LÖR",
-      "en": "colour",
+      "en": "color",
       "es": "color"
     },
     {
@@ -3066,7 +3066,7 @@
       "unit": 3,
       "category": "general",
       "phonetic": "FILM",
-      "en": "film",
+      "en": "movie",
       "es": "película"
     },
     {
@@ -4344,7 +4344,7 @@
       "unit": 8,
       "category": "work",
       "phonetic": "se-VE",
-      "en": "CV / résumé",
+      "en": "résumé",
       "es": "currículum vitae"
     },
     {
@@ -6144,7 +6144,7 @@
       "unit": 13,
       "category": "society",
       "phonetic": "le-zhi-ti-ME",
-      "en": "legitimise",
+      "en": "legitimize",
       "es": "legitimar"
     },
     {
@@ -6378,7 +6378,7 @@
       "unit": 14,
       "category": "technology",
       "phonetic": "po-la-ri-sa-SYÕ",
-      "en": "polarisation",
+      "en": "polarization",
       "es": "polarización"
     },
     {
@@ -6558,7 +6558,7 @@
       "unit": 14,
       "category": "technology",
       "phonetic": "de-mo-kra-ti-SE",
-      "en": "democratise",
+      "en": "democratize",
       "es": "democratizar"
     },
     {
@@ -6675,7 +6675,7 @@
       "unit": 15,
       "category": "culture",
       "phonetic": "mõ-dya-li-sa-SYÕ",
-      "en": "globalisation",
+      "en": "globalization",
       "es": "globalización"
     },
     {
@@ -6684,7 +6684,7 @@
       "unit": 15,
       "category": "culture",
       "phonetic": "ü-ni-for-mi-sa-SYÕ",
-      "en": "homogenisation",
+      "en": "homogenization",
       "es": "homogeneización"
     },
     {
@@ -6855,7 +6855,7 @@
       "unit": 15,
       "category": "adjective",
       "phonetic": "mar-zhi-na-li-SE",
-      "en": "marginalised",
+      "en": "marginalized",
       "es": "marginado"
     },
     {
@@ -7467,7 +7467,7 @@
       "unit": 17,
       "category": "global",
       "phonetic": "mo-bi-li-SE",
-      "en": "mobilise",
+      "en": "mobilize",
       "es": "movilizar"
     },
     {
@@ -7728,7 +7728,7 @@
       "unit": 18,
       "category": "science",
       "phonetic": "med-SIN-per-so-na-li-SE",
-      "en": "personalised medicine",
+      "en": "personalized medicine",
       "es": "medicina personalizada"
     },
     {
@@ -8817,7 +8817,7 @@
       "unit": 21,
       "category": "research",
       "phonetic": "nor-ma-li-sa-SYÕ",
-      "en": "standardisation",
+      "en": "standardization",
       "es": "estandarización"
     },
     {
@@ -8844,7 +8844,7 @@
       "unit": 21,
       "category": "research",
       "phonetic": "rã-do-mi-SE",
-      "en": "randomised",
+      "en": "randomized",
       "es": "aleatorizado"
     },
     {
@@ -8898,7 +8898,7 @@
       "unit": 21,
       "category": "research",
       "phonetic": "zhe-ne-ra-li-sa-SYÕ",
-      "en": "generalisation",
+      "en": "generalization",
       "es": "generalización"
     },
     {
@@ -9231,7 +9231,7 @@
       "unit": 22,
       "category": "media",
       "phonetic": "po-la-ri-sa-SYÕ",
-      "en": "polarisation",
+      "en": "polarization",
       "es": "polarización mediática"
     },
     {
@@ -9438,7 +9438,7 @@
       "unit": 23,
       "category": "environment",
       "phonetic": "de-kar-bo-na-SYÕ",
-      "en": "decarbonisation",
+      "en": "decarbonization",
       "es": "descarbonización"
     },
     {
@@ -10176,7 +10176,7 @@
       "unit": 24,
       "category": "globalisation",
       "phonetic": "mõ-dya-li-sa-SYÕ",
-      "en": "globalisation",
+      "en": "globalization",
       "es": "globalización"
     },
     {
@@ -10905,7 +10905,7 @@
       "unit": 26,
       "category": "literature",
       "phonetic": "ka-rak-te-ri-sa-SYÕ",
-      "en": "characterisation",
+      "en": "characterization",
       "es": "caracterización (de personajes)"
     },
     {
@@ -11049,7 +11049,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "o-to-de-ri-SYÕ",
-      "en": "self-deprecating humour",
+      "en": "self-deprecating humor",
       "es": "humor autodespreciativo"
     },
     {
@@ -11058,7 +11058,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-NUAR",
-      "en": "black humour",
+      "en": "black humor",
       "es": "humor negro"
     },
     {
@@ -11067,7 +11067,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MU-rap-SÜRD",
-      "en": "absurdist humour",
+      "en": "absurdist humor",
       "es": "humor absurdo"
     },
     {
@@ -11157,7 +11157,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-NUAR-FA-sa-lad-ver-si-TE",
-      "en": "gallows humour",
+      "en": "gallows humor",
       "es": "humor de horca / humor ante la adversidad"
     },
     {
@@ -11202,7 +11202,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-süb-ver-SIF",
-      "en": "subversive humour",
+      "en": "subversive humor",
       "es": "humor subversivo"
     },
     {
@@ -11265,7 +11265,7 @@
       "unit": 28,
       "category": "registers",
       "phonetic": "re-ZHISTR-spe-sya-li-SE",
-      "en": "register (specialised)",
+      "en": "register (specialized)",
       "es": "registro (especializado)"
     },
     {
@@ -11373,7 +11373,7 @@
       "unit": 28,
       "category": "registers",
       "phonetic": "pa-si-va-SYÕ",
-      "en": "passivisation",
+      "en": "passivization",
       "es": "pasivización (uso de la voz pasiva)"
     },
     {
@@ -11382,7 +11382,7 @@
       "unit": 28,
       "category": "registers",
       "phonetic": "no-mi-na-li-sa-SYÕ",
-      "en": "nominalisation",
+      "en": "nominalization",
       "es": "nominalización"
     },
     {
@@ -11760,7 +11760,7 @@
       "unit": 29,
       "category": "idioms",
       "phonetic": "a-fi-SHE-kle-re-MÃ-se-kõ-vik-SYÕ",
-      "en": "to nail one's colours to the mast",
+      "en": "to nail one's colors to the mast",
       "es": "mostrar sus verdaderas intenciones / comprometerse públicamente"
     },
     {
@@ -11931,7 +11931,7 @@
       "unit": 30,
       "category": "mastery",
       "phonetic": "or-ga-ni-sa-SYÕ-dü-TEKST",
-      "en": "textual organisation",
+      "en": "textual organization",
       "es": "organización textual"
     },
     {
@@ -12723,7 +12723,7 @@
       "unit": 2,
       "category": "travel",
       "phonetic": "vua-ya-ZHÖR",
-      "en": "traveller",
+      "en": "traveler",
       "es": "viajero"
     },
     {
@@ -12867,7 +12867,7 @@
       "unit": 3,
       "category": "family",
       "phonetic": "vua-SẼ",
-      "en": "neighbour",
+      "en": "neighbor",
       "es": "vecino"
     },
     {
@@ -12885,7 +12885,7 @@
       "unit": 5,
       "category": "object",
       "phonetic": "LÃP-de-POSH",
-      "en": "torch",
+      "en": "flashlight",
       "es": "linterna"
     },
     {
@@ -13056,7 +13056,7 @@
       "unit": 6,
       "category": "food",
       "phonetic": "bis-KÜI",
-      "en": "biscuit",
+      "en": "cookie",
       "es": "galleta"
     },
     {
@@ -13272,7 +13272,7 @@
       "unit": 6,
       "category": "food",
       "phonetic": "o-me-LET",
-      "en": "omelette",
+      "en": "omelet",
       "es": "tortilla de huevo"
     },
     {
@@ -13641,7 +13641,7 @@
       "unit": 7,
       "category": "travel",
       "phonetic": "vua-YAZH-or-ga-ni-SE",
-      "en": "package holiday",
+      "en": "vacation package",
       "es": "paquete turístico"
     },
     {
@@ -13848,7 +13848,7 @@
       "unit": 7,
       "category": "travel",
       "phonetic": "SHEK-de-vua-YAZH",
-      "en": "traveller's cheque",
+      "en": "traveler's cheque",
       "es": "cheque de viajero"
     },
     {
@@ -14388,7 +14388,7 @@
       "unit": 8,
       "category": "work",
       "phonetic": "or-ga-ni-sa-SYÕ",
-      "en": "organisation",
+      "en": "organization",
       "es": "organización"
     },
     {
@@ -16746,7 +16746,7 @@
       "unit": 11,
       "category": "media",
       "phonetic": "rü-MÖR",
-      "en": "rumour",
+      "en": "rumor",
       "es": "rumor"
     },
     {
@@ -18375,7 +18375,7 @@
       "unit": 13,
       "category": "society",
       "phonetic": "po-pü-la-SYÕ-vye-yi-SÃT",
-      "en": "ageing population",
+      "en": "aging population",
       "es": "población envejecida"
     },
     {
@@ -18645,7 +18645,7 @@
       "unit": 13,
       "category": "society",
       "phonetic": "mar-SHE-dü-tra-VAY",
-      "en": "labour market",
+      "en": "labor market",
       "es": "mercado laboral"
     },
     {
@@ -18654,7 +18654,7 @@
       "unit": 13,
       "category": "society",
       "phonetic": "mar-zhi-na-li-sa-SYÕ",
-      "en": "marginalisation",
+      "en": "marginalization",
       "es": "marginación"
     },
     {
@@ -18942,7 +18942,7 @@
       "unit": 13,
       "category": "society",
       "phonetic": "ür-ba-ni-sa-SYÕ",
-      "en": "urbanisation",
+      "en": "urbanization",
       "es": "urbanización"
     },
     {
@@ -19239,7 +19239,7 @@
       "unit": 13,
       "category": "society",
       "phonetic": "or-ga-ni-sa-SYÕ-DED",
-      "en": "aid organisation",
+      "en": "aid organization",
       "es": "organización de ayuda"
     },
     {
@@ -19428,7 +19428,7 @@
       "unit": 13,
       "category": "society",
       "phonetic": "me-SÕ-de-kar-TYE",
-      "en": "community centre",
+      "en": "community center",
       "es": "centro comunitario"
     },
     {
@@ -20256,7 +20256,7 @@
       "unit": 14,
       "category": "technology",
       "phonetic": "FI-brop-TIK",
-      "en": "fibre optic",
+      "en": "fiber optic",
       "es": "fibra óptica"
     },
     {
@@ -21435,7 +21435,7 @@
       "unit": 15,
       "category": "culture",
       "phonetic": "ã-fi-te-ATR",
-      "en": "amphitheatre",
+      "en": "amphitheater",
       "es": "anfiteatro"
     },
     {
@@ -22362,7 +22362,7 @@
       "unit": 16,
       "category": "business",
       "phonetic": "pro-dük-ti-vi-TE-dü-tra-VAY",
-      "en": "labour productivity",
+      "en": "labor productivity",
       "es": "productividad laboral"
     },
     {
@@ -22434,7 +22434,7 @@
       "unit": 16,
       "category": "business",
       "phonetic": "ka-pi-ta-li-sa-SYÕ-bur-SYER",
-      "en": "market capitalisation",
+      "en": "market capitalization",
       "es": "capitalización de mercado"
     },
     {
@@ -23109,7 +23109,7 @@
       "unit": 17,
       "category": "global",
       "phonetic": "ko-lo-ni-sa-SYÕ",
-      "en": "colonisation",
+      "en": "colonization",
       "es": "colonización"
     },
     {
@@ -23163,7 +23163,7 @@
       "unit": 17,
       "category": "global",
       "phonetic": "de-ko-lo-ni-sa-SYÕ",
-      "en": "decolonisation",
+      "en": "decolonization",
       "es": "descolonización"
     },
     {
@@ -23172,7 +23172,7 @@
       "unit": 17,
       "category": "global",
       "phonetic": "SON-de-mi-li-ta-ri-SE",
-      "en": "demilitarised zone",
+      "en": "demilitarized zone",
       "es": "zona desmilitarizada"
     },
     {
@@ -23991,7 +23991,7 @@
       "unit": 17,
       "category": "global",
       "phonetic": "al-ter-mõ-dya-LISM",
-      "en": "anti-globalisation",
+      "en": "anti-globalization",
       "es": "antiglobalización"
     },
     {
@@ -24846,7 +24846,7 @@
       "unit": 18,
       "category": "science",
       "phonetic": "e-SE-rã-do-mi-SE",
-      "en": "randomised trial",
+      "en": "randomized trial",
       "es": "ensayo aleatorizado"
     },
     {
@@ -24981,7 +24981,7 @@
       "unit": 18,
       "category": "science",
       "phonetic": "kõ-por-te-MÃ-a-dap-ta-TIF",
-      "en": "adaptive behaviour",
+      "en": "adaptive behavior",
       "es": "comportamiento adaptativo"
     },
     {
@@ -25071,7 +25071,7 @@
       "unit": 18,
       "category": "science",
       "phonetic": "vi-süa-li-sa-SYÕ-de-do-NE",
-      "en": "data visualisation",
+      "en": "data visualization",
       "es": "visualización de datos"
     },
     {
@@ -25323,7 +25323,7 @@
       "unit": 18,
       "category": "science",
       "phonetic": "tü-MÖR-be-NIÑ",
-      "en": "benign tumour",
+      "en": "benign tumor",
       "es": "tumor benigno"
     },
     {
@@ -27528,7 +27528,7 @@
       "unit": 20,
       "category": "philosophy",
       "phonetic": "sep-ti-SISM",
-      "en": "scepticism",
+      "en": "skepticism",
       "es": "escepticismo"
     },
     {
@@ -27852,7 +27852,7 @@
       "unit": 20,
       "category": "philosophy",
       "phonetic": "sep-ti-SISM-ra-di-KAL",
-      "en": "radical scepticism",
+      "en": "radical skepticism",
       "es": "escepticismo radical"
     },
     {
@@ -28761,7 +28761,7 @@
       "unit": 21,
       "category": "research",
       "phonetic": "zhe-ne-ra-li-sa-bi-li-TE",
-      "en": "generalisability",
+      "en": "generalizability",
       "es": "generalizabilidad"
     },
     {
@@ -29364,7 +29364,7 @@
       "unit": 21,
       "category": "research",
       "phonetic": "e-SE-kõ-tro-LE-rã-do-mi-SE",
-      "en": "randomised controlled trial",
+      "en": "randomized controlled trial",
       "es": "ensayo controlado aleatorizado"
     },
     {
@@ -29661,7 +29661,7 @@
       "unit": 21,
       "category": "research",
       "phonetic": "mo-de-li-sa-SYÕ-pa-re-kua-SYÕ-strük-tü-REL",
-      "en": "structural equation modelling",
+      "en": "structural equation modeling",
       "es": "modelado de ecuaciones estructurales"
     },
     {
@@ -29895,7 +29895,7 @@
       "unit": 22,
       "category": "media",
       "phonetic": "mar-shã-di-sa-SYÕ-de-lẽ-for-ma-SYÕ",
-      "en": "commercialisation of news",
+      "en": "commercialization of news",
       "es": "comercialización de las noticias"
     },
     {
@@ -29958,7 +29958,7 @@
       "unit": 22,
       "category": "media",
       "phonetic": "kõ-por-te-MÃ-i-no-tã-TIK-ko-or-do-NE",
-      "en": "coordinated inauthentic behaviour",
+      "en": "coordinated inauthentic behavior",
       "es": "comportamiento inauténtico coordinado"
     },
     {
@@ -30165,7 +30165,7 @@
       "unit": 22,
       "category": "media",
       "phonetic": "or-ga-NISM-de-ve-ri-fi-ka-SYÕ-de-FE",
-      "en": "fact-checking organisation",
+      "en": "fact-checking organization",
       "es": "organización verificadora"
     },
     {
@@ -31281,7 +31281,7 @@
       "unit": 22,
       "category": "media",
       "phonetic": "e-di-to-rya-li-sa-SYÕ",
-      "en": "editorialising",
+      "en": "editorializing",
       "es": "opinar como si fuera noticia"
     },
     {
@@ -31551,7 +31551,7 @@
       "unit": 23,
       "category": "environment",
       "phonetic": "e-ko-no-MI-de-kar-bo-NE",
-      "en": "decarbonised economy",
+      "en": "decarbonized economy",
       "es": "economía descarbonizada"
     },
     {
@@ -32253,7 +32253,7 @@
       "unit": 23,
       "category": "language_identity",
       "phonetic": "re-vi-ta-li-sa-SYÕ-de-LÃ-go-tok-TON",
-      "en": "indigenous language revitalisation",
+      "en": "indigenous language revitalization",
       "es": "revitalización de lenguas indígenas"
     },
     {
@@ -32361,7 +32361,7 @@
       "unit": 23,
       "category": "language_identity",
       "phonetic": "re-vi-ta-li-sa-SYÕ-lẽ-güis-TIK",
-      "en": "language revitalisation",
+      "en": "language revitalization",
       "es": "revitalización lingüística"
     },
     {
@@ -32379,7 +32379,7 @@
       "unit": 23,
       "category": "language_identity",
       "phonetic": "so-sya-li-sa-SYÕ-lã-ga-ZHYER",
-      "en": "language socialisation",
+      "en": "language socialization",
       "es": "socialización lingüística"
     },
     {
@@ -32523,7 +32523,7 @@
       "unit": 23,
       "category": "language_identity",
       "phonetic": "dya-LEKT-stig-ma-ti-SE",
-      "en": "stigmatised dialect",
+      "en": "stigmatized dialect",
       "es": "dialecto estigmatizado"
     },
     {
@@ -32685,7 +32685,7 @@
       "unit": 23,
       "category": "language_identity",
       "phonetic": "ni-ve-le-MÃ-dya-lek-TAL",
-      "en": "dialectal levelling",
+      "en": "dialectal leveling",
       "es": "nivelación dialectal"
     },
     {
@@ -33846,7 +33846,7 @@
       "unit": 24,
       "category": "globalisation",
       "phonetic": "mõ-dya-li-sa-SYÕ-e-ko-no-MIK",
-      "en": "economic globalisation",
+      "en": "economic globalization",
       "es": "globalización económica"
     },
     {
@@ -33909,7 +33909,7 @@
       "unit": 24,
       "category": "globalisation",
       "phonetic": "mi-gra-SYÕ-de-tra-VAY",
-      "en": "labour migration",
+      "en": "labor migration",
       "es": "migración laboral"
     },
     {
@@ -33918,7 +33918,7 @@
       "unit": 24,
       "category": "globalisation",
       "phonetic": "li-be-ra-li-sa-SYÕ-dü-mar-SHE",
-      "en": "market liberalisation",
+      "en": "market liberalization",
       "es": "liberalización del mercado"
     },
     {
@@ -34008,7 +34008,7 @@
       "unit": 24,
       "category": "globalisation",
       "phonetic": "mõ-dya-li-sa-SYÕ-de-ze-SHÃZH",
-      "en": "trade globalisation",
+      "en": "trade globalization",
       "es": "globalización comercial"
     },
     {
@@ -34026,7 +34026,7 @@
       "unit": 24,
       "category": "globalisation",
       "phonetic": "or-ga-ni-sa-SYÕ-mõ-DYAL-dü-ko-MERS",
-      "en": "world trade organisation",
+      "en": "world trade organization",
       "es": "organización mundial del comercio"
     },
     {
@@ -34683,7 +34683,7 @@
       "unit": 25,
       "category": "rhetoric",
       "phonetic": "zhe-ne-ra-li-sa-SYÕ-a-TIV",
-      "en": "hasty generalisation",
+      "en": "hasty generalization",
       "es": "generalización apresurada"
     },
     {
@@ -35844,7 +35844,7 @@
       "unit": 25,
       "category": "rhetoric",
       "phonetic": "ü-MUR-pẽs-sã-RIR",
-      "en": "understated humour",
+      "en": "understated humor",
       "es": "humor sutil"
     },
     {
@@ -36177,7 +36177,7 @@
       "unit": 26,
       "category": "literature",
       "phonetic": "ka-rak-te-ri-sa-SYÕ-di-REKT",
-      "en": "direct characterisation",
+      "en": "direct characterization",
       "es": "caracterización directa"
     },
     {
@@ -36384,7 +36384,7 @@
       "unit": 26,
       "category": "literature",
       "phonetic": "fo-ka-li-sa-SYÕ",
-      "en": "focalisation",
+      "en": "focalization",
       "es": "focalización"
     },
     {
@@ -36537,7 +36537,7 @@
       "unit": 26,
       "category": "literature",
       "phonetic": "ka-rak-te-ri-sa-SYÕ-ẽ-di-REKT",
-      "en": "indirect characterisation",
+      "en": "indirect characterization",
       "es": "caracterización indirecta"
     },
     {
@@ -36960,7 +36960,7 @@
       "unit": 26,
       "category": "literature",
       "phonetic": "pe-ryo-di-sa-SYÕ",
-      "en": "periodisation (literary)",
+      "en": "periodization (literary)",
       "es": "periodización (literaria)"
     },
     {
@@ -37734,7 +37734,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MU-ra-nek-do-TIK",
-      "en": "anecdotal humour",
+      "en": "anecdotal humor",
       "es": "humor anecdótico"
     },
     {
@@ -37761,7 +37761,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-gri-VUA",
-      "en": "blue humour",
+      "en": "blue humor",
       "es": "humor subido de tono"
     },
     {
@@ -37797,7 +37797,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-KÃ",
-      "en": "camp humour",
+      "en": "camp humor",
       "es": "humor camp"
     },
     {
@@ -37824,7 +37824,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "pi-tre-RI",
-      "en": "clownish behaviour",
+      "en": "clownish behavior",
       "es": "comportamiento payasesco"
     },
     {
@@ -38022,7 +38022,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-pẽs-sã-RIR",
-      "en": "dry humour",
+      "en": "dry humor",
       "es": "humor seco"
     },
     {
@@ -38040,7 +38040,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-de-la-GAF",
-      "en": "faux pas humour",
+      "en": "faux pas humor",
       "es": "humor del traspié social"
     },
     {
@@ -38076,7 +38076,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MU-ri-per-bo-LIK",
-      "en": "hyperbolic humour",
+      "en": "hyperbolic humor",
       "es": "humor hiperbólico"
     },
     {
@@ -38094,7 +38094,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MU-ri-ro-NIK",
-      "en": "ironic humour",
+      "en": "ironic humor",
       "es": "humor irónico"
     },
     {
@@ -38112,7 +38112,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-de-zhük-sta-po-si-SYÕ",
-      "en": "juxtapositional humour",
+      "en": "juxtapositional humor",
       "es": "humor por yuxtaposición"
     },
     {
@@ -38184,7 +38184,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-dü-ko-ka-LAN",
-      "en": "non sequitur humour",
+      "en": "non sequitur humor",
       "es": "humor de non sequitur"
     },
     {
@@ -38211,7 +38211,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-pa-ro-DIK",
-      "en": "parodic humour",
+      "en": "parodic humor",
       "es": "humor paródico"
     },
     {
@@ -38256,7 +38256,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-pi-PI-ka-KA",
-      "en": "potty humour",
+      "en": "potty humor",
       "es": "humor escatológico"
     },
     {
@@ -38283,7 +38283,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MU-ra-ka-lã-BUR",
-      "en": "punning humour",
+      "en": "punning humor",
       "es": "humor de juegos de palabras"
     },
     {
@@ -38292,7 +38292,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-ra-be-SÃ",
-      "en": "put-down humour",
+      "en": "put-down humor",
       "es": "humor de menosprecio"
     },
     {
@@ -38346,7 +38346,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-sa-ti-RIK",
-      "en": "satirical humour",
+      "en": "satirical humor",
       "es": "humor satírico"
     },
     {
@@ -38355,7 +38355,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "tõ-sa-ti-RIK",
-      "en": "satirical tone (humour)",
+      "en": "satirical tone (humor)",
       "es": "tono satírico"
     },
     {
@@ -38400,7 +38400,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-BET",
-      "en": "silly humour",
+      "en": "silly humor",
       "es": "humor tonto"
     },
     {
@@ -38409,7 +38409,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-de-sit-KOM",
-      "en": "sitcom humour",
+      "en": "sitcom humor",
       "es": "humor de sitcom"
     },
     {
@@ -38436,7 +38436,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-ma-li-SYÖ",
-      "en": "sly humour",
+      "en": "sly humor",
       "es": "humor astuto"
     },
     {
@@ -38445,7 +38445,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MU-rẽ-te-li-ZHÃ",
-      "en": "smart humour",
+      "en": "smart humor",
       "es": "humor inteligente"
     },
     {
@@ -38454,7 +38454,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-ra-fi-NE",
-      "en": "sophisticated humour",
+      "en": "sophisticated humor",
       "es": "humor sofisticado"
     },
     {
@@ -38481,7 +38481,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-süp-TIL",
-      "en": "subtle humour",
+      "en": "subtle humor",
       "es": "humor sutil"
     },
     {
@@ -38490,7 +38490,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-sür-re-a-LIST",
-      "en": "surreal humour",
+      "en": "surreal humor",
       "es": "humor surrealista"
     },
     {
@@ -38508,7 +38508,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-ta-KẼ",
-      "en": "teasing humour",
+      "en": "teasing humor",
       "es": "humor de burla amistosa"
     },
     {
@@ -38535,7 +38535,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-dak-tüa-li-TE",
-      "en": "topical humour",
+      "en": "topical humor",
       "es": "humor de actualidad"
     },
     {
@@ -38544,7 +38544,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-tra-zhi-ko-MIK",
-      "en": "tragicomic humour",
+      "en": "tragicomic humor",
       "es": "humor tragicómico"
     },
     {
@@ -38580,7 +38580,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-vül-GUER",
-      "en": "vulgar humour",
+      "en": "vulgar humor",
       "es": "humor vulgar"
     },
     {
@@ -38589,7 +38589,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-fã-te-SIST",
-      "en": "whimsical humour",
+      "en": "whimsical humor",
       "es": "humor caprichoso"
     },
     {
@@ -38643,7 +38643,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-de-ZHÖ-de-MO",
-      "en": "wordplay humour",
+      "en": "wordplay humor",
       "es": "humor de juego de palabras"
     },
     {
@@ -38652,7 +38652,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-de-zhã-TE",
-      "en": "zany humour",
+      "en": "zany humor",
       "es": "humor disparatado"
     },
     {
@@ -38670,7 +38670,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ã-TI-ü-MUR",
-      "en": "anti-humour",
+      "en": "anti-humor",
       "es": "antihumor"
     },
     {
@@ -38724,7 +38724,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MU-rẽ-pa-SIBL",
-      "en": "deadpan humour",
+      "en": "deadpan humor",
       "es": "humor inexpresivo"
     },
     {
@@ -38796,7 +38796,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-de-ka-LE",
-      "en": "offbeat humour",
+      "en": "offbeat humor",
       "es": "humor peculiar"
     },
     {
@@ -38868,7 +38868,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-nar-KUA",
-      "en": "wry humour",
+      "en": "wry humor",
       "es": "humor sardónico"
     },
     {
@@ -38958,7 +38958,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-fa-SIL",
-      "en": "glib humour",
+      "en": "glib humor",
       "es": "humor de labia fácil"
     },
     {
@@ -38967,7 +38967,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MU-res-PYEGL",
-      "en": "impish humour",
+      "en": "impish humor",
       "es": "humor travieso"
     },
     {
@@ -38976,7 +38976,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MU-ri-re-ve-rã-SYÖ",
-      "en": "irreverent humour",
+      "en": "irreverent humor",
       "es": "humor irreverente"
     },
     {
@@ -38985,7 +38985,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-ko-KẼ",
-      "en": "mischievous humour",
+      "en": "mischievous humor",
       "es": "humor pícaro"
     },
     {
@@ -39003,7 +39003,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-pa-YAR",
-      "en": "ribald humour",
+      "en": "ribald humor",
       "es": "humor obsceno"
     },
     {
@@ -39039,7 +39039,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-sar-do-NIK",
-      "en": "sardonic humour",
+      "en": "sardonic humor",
       "es": "humor sardónico"
     },
     {
@@ -39093,7 +39093,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-de-re-PLIK-KÜLT",
-      "en": "catchphrase humour",
+      "en": "catchphrase humor",
       "es": "humor de frase pegadiza"
     },
     {
@@ -39120,7 +39120,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-de-be-DE",
-      "en": "comic book humour",
+      "en": "comic book humor",
       "es": "humor de cómic"
     },
     {
@@ -39183,7 +39183,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-fa-mi-LYAL",
-      "en": "family-friendly humour",
+      "en": "family-friendly humor",
       "es": "humor apto para toda la familia"
     },
     {
@@ -39228,7 +39228,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-kü-KÜ",
-      "en": "hokey humour",
+      "en": "hokey humor",
       "es": "humor cursi"
     },
     {
@@ -39300,7 +39300,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-de-FO-do-kü-mã-TER",
-      "en": "mockumentary humour",
+      "en": "mockumentary humor",
       "es": "humor de falso documental"
     },
     {
@@ -39309,7 +39309,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-dü-nõ-SÃS",
-      "en": "nonsensical humour",
+      "en": "nonsensical humor",
       "es": "humor sin sentido"
     },
     {
@@ -39345,7 +39345,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MU-ro-ri-zhi-NAL",
-      "en": "quirky humour",
+      "en": "quirky humor",
       "es": "humor peculiar"
     },
     {
@@ -39372,7 +39372,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "ü-MUR-mo-DEST",
-      "en": "self-effacing humour",
+      "en": "self-effacing humor",
       "es": "humor de autoborrado"
     },
     {
@@ -39408,7 +39408,7 @@
       "unit": 27,
       "category": "humour",
       "phonetic": "KLẼ-DÖY-ma-li-SYÖ",
-      "en": "sly wink (humour)",
+      "en": "sly wink (humor)",
       "es": "guiño pícaro (humor)"
     },
     {
@@ -40281,7 +40281,7 @@
       "unit": 28,
       "category": "registers",
       "phonetic": "ter-mi-no-lo-ZHI-spe-sya-li-SE",
-      "en": "specialised terminology",
+      "en": "specialized terminology",
       "es": "terminología especializada"
     },
     {
@@ -41910,7 +41910,7 @@
       "unit": 29,
       "category": "idioms",
       "phonetic": "re-ü-SIR-O-la-MẼ",
-      "en": "to pass with flying colours",
+      "en": "to pass with flying colors",
       "es": "aprobar con excelencia"
     },
     {
@@ -43755,7 +43755,7 @@
       "unit": 30,
       "category": "mastery",
       "phonetic": "fo-si-li-sa-SYÕ",
-      "en": "fossilisation (language)",
+      "en": "fossilization (language)",
       "es": "fosilización (lingüística)"
     },
     {
@@ -44367,7 +44367,7 @@
       "unit": 30,
       "category": "mastery",
       "phonetic": "TEST-stã-dar-di-SE",
-      "en": "standardised test",
+      "en": "standardized test",
       "es": "prueba estandarizada"
     },
     {
@@ -45186,7 +45186,7 @@
       "unit": 30,
       "category": "mastery",
       "phonetic": "par-KUR-da-prã-ti-SAZH-per-so-na-li-SE",
-      "en": "personalised learning path",
+      "en": "personalized learning path",
       "es": "ruta de aprendizaje personalizada"
     },
     {
@@ -45366,7 +45366,7 @@
       "unit": 2,
       "category": "colour",
       "phonetic": "GRI",
-      "en": "grey",
+      "en": "gray",
       "es": "gris"
     },
     {
@@ -46086,7 +46086,7 @@
       "unit": 5,
       "category": "house",
       "phonetic": "a-par-te-MÃ",
-      "en": "flat",
+      "en": "apartment",
       "es": "departamento"
     },
     {
@@ -46221,7 +46221,7 @@
       "unit": 5,
       "category": "house",
       "phonetic": "a-sã-SÖR",
-      "en": "lift",
+      "en": "elevator",
       "es": "ascensor"
     },
     {
@@ -46275,7 +46275,7 @@
       "unit": 5,
       "category": "house",
       "phonetic": "ar-MUAR",
-      "en": "wardrobe",
+      "en": "closet",
       "es": "placard / ropero"
     },
     {
@@ -46509,7 +46509,7 @@
       "unit": 6,
       "category": "kitchen",
       "phonetic": "ro-bi-NE",
-      "en": "tap",
+      "en": "faucet",
       "es": "canilla / grifo"
     },
     {
@@ -46527,7 +46527,7 @@
       "unit": 6,
       "category": "kitchen",
       "phonetic": "pu-BEL / or-DÜR",
-      "en": "rubbish",
+      "en": "trash",
       "es": "basura"
     },
     {
@@ -46941,7 +46941,7 @@
       "unit": 9,
       "category": "vehicle",
       "phonetic": "e-SÃS",
-      "en": "petrol",
+      "en": "gas",
       "es": "nafta / gasolina"
     },
     {
@@ -48057,7 +48057,7 @@
       "unit": 2,
       "category": "colour",
       "phonetic": "ko-lo-RE",
-      "en": "colourful",
+      "en": "colorful",
       "es": "colorido"
     }
   ]

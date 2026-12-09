@@ -1,0 +1,959 @@
+{
+  "_comentario": "Generado por tools/pack/armar_ingles.py: el inglés británico como capa (ver MotorIngles). Ortografía de VarCon (SCOWL), ver tools/pack/VARCON_COPYRIGHT.txt.",
+  "variantes": {
+    "US": {
+      "nombre": "English (US)",
+      "bandera": "🇺🇸",
+      "voces": [
+        "en-US"
+      ]
+    },
+    "GB": {
+      "nombre": "English (UK)",
+      "bandera": "🇬🇧",
+      "voces": [
+        "en-GB"
+      ]
+    }
+  },
+  "campos": {
+    "saltear": [
+      "_comentario",
+      "_comment",
+      "audio",
+      "audio_filename",
+      "category",
+      "check",
+      "cols",
+      "emoji",
+      "fonetica",
+      "format_version",
+      "group",
+      "id",
+      "kind",
+      "level_id",
+      "pair",
+      "parte_de",
+      "phonetic",
+      "role",
+      "stage",
+      "topic",
+      "type",
+      "unit",
+      "version"
+    ],
+    "ingles": [
+      "answer",
+      "bot",
+      "chorus",
+      "expected",
+      "item",
+      "keywords",
+      "meta",
+      "options",
+      "q",
+      "redirect",
+      "reply",
+      "rows",
+      "target",
+      "text",
+      "texto",
+      "title_target",
+      "vocabulary_keys"
+    ],
+    "castellano": [
+      "body",
+      "bot_native",
+      "description",
+      "hint",
+      "nativa"
+    ],
+    "tarjeta": [
+      "vocabulary_keys",
+      "item"
+    ]
+  },
+  "tambien_castellano": [
+    "color",
+    "colors",
+    "desfavorable",
+    "error",
+    "favor",
+    "favorable",
+    "favorables",
+    "favores",
+    "gas",
+    "honor",
+    "honorable",
+    "humor",
+    "labor",
+    "math",
+    "mom",
+    "movie",
+    "rigor",
+    "rumor",
+    "sabor",
+    "soccer",
+    "subway",
+    "trash",
+    "truck",
+    "tumor",
+    "tumores",
+    "valor",
+    "vigor"
+  ],
+  "tarjetas": {
+    "absurdist humor": "absurdist humour",
+    "academic rigor": "academic rigour",
+    "adaptive behavior": "adaptive behaviour",
+    "aid organization": "aid organisation",
+    "amphitheater": "amphitheatre",
+    "anecdotal humor": "anecdotal humour",
+    "anti-globalization": "anti-globalisation",
+    "anti-humor": "anti-humour",
+    "apartment": "flat",
+    "benign tumor": "benign tumour",
+    "black humor": "black humour",
+    "blue humor": "blue humour",
+    "camp humor": "camp humour",
+    "catchphrase humor": "catchphrase humour",
+    "cell phone": "mobile phone",
+    "characterization": "characterisation",
+    "closet": "wardrobe",
+    "clownish behavior": "clownish behaviour",
+    "colonization": "colonisation",
+    "color": "colour",
+    "colorful": "colourful",
+    "comic book humor": "comic book humour",
+    "commercialization of news": "commercialisation of news",
+    "community center": "community centre",
+    "cookie": "biscuit",
+    "coordinated inauthentic behavior": "coordinated inauthentic behaviour",
+    "data visualization": "data visualisation",
+    "deadpan humor": "deadpan humour",
+    "decarbonization": "decarbonisation",
+    "decarbonized economy": "decarbonised economy",
+    "decolonization": "decolonisation",
+    "demilitarized zone": "demilitarised zone",
+    "democratize": "democratise",
+    "dialectal leveling": "dialectal levelling",
+    "direct characterization": "direct characterisation",
+    "dry humor": "dry humour",
+    "economic globalization": "economic globalisation",
+    "editorializing": "editorialising",
+    "elevator": "lift",
+    "eraser": "rubber",
+    "fact-checking organization": "fact-checking organisation",
+    "family-friendly humor": "family-friendly humour",
+    "faucet": "tap",
+    "faux pas humor": "faux pas humour",
+    "favorite": "favourite",
+    "fiber optic": "fibre optic",
+    "finalize": "finalise",
+    "flashlight": "torch",
+    "focalization": "focalisation",
+    "fossilization (language)": "fossilisation (language)",
+    "gallows humor": "gallows humour",
+    "gas": "petrol",
+    "gas station": "petrol station",
+    "generalizability": "generalisability",
+    "generalization": "generalisation",
+    "glib humor": "glib humour",
+    "globalization": "globalisation",
+    "hasty generalization": "hasty generalisation",
+    "hokey humor": "hokey humour",
+    "homogenization": "homogenisation",
+    "hyperbolic humor": "hyperbolic humour",
+    "impish humor": "impish humour",
+    "indigenous language revitalization": "indigenous language revitalisation",
+    "indirect characterization": "indirect characterisation",
+    "information center": "information centre",
+    "ironic humor": "ironic humour",
+    "irreverent humor": "irreverent humour",
+    "juxtapositional humor": "juxtapositional humour",
+    "kilometer": "kilometre",
+    "labor market": "labour market",
+    "labor migration": "labour migration",
+    "labor productivity": "labour productivity",
+    "language revitalization": "language revitalisation",
+    "language socialization": "language socialisation",
+    "legitimize": "legitimise",
+    "marginalization": "marginalisation",
+    "marginalized": "marginalised",
+    "market capitalization": "market capitalisation",
+    "market liberalization": "market liberalisation",
+    "mischievous humor": "mischievous humour",
+    "mobilize": "mobilise",
+    "mockumentary humor": "mockumentary humour",
+    "movie": "film",
+    "movie theater": "cinema",
+    "neighbor": "neighbour",
+    "nominalization": "nominalisation",
+    "non sequitur humor": "non sequitur humour",
+    "nonsensical humor": "nonsensical humour",
+    "offbeat humor": "offbeat humour",
+    "organization": "organisation",
+    "organize": "organise",
+    "parking lot": "car park",
+    "parodic humor": "parodic humour",
+    "passivization": "passivisation",
+    "periodization (literary)": "periodisation (literary)",
+    "personalized learning path": "personalised learning path",
+    "personalized medicine": "personalised medicine",
+    "polarization": "polarisation",
+    "potty humor": "potty humour",
+    "prioritize": "prioritise",
+    "punning humor": "punning humour",
+    "put-down humor": "put-down humour",
+    "quirky humor": "quirky humour",
+    "randomized": "randomised",
+    "randomized controlled trial": "randomised controlled trial",
+    "randomized trial": "randomised trial",
+    "register (specialized)": "register (specialised)",
+    "ribald humor": "ribald humour",
+    "rumor": "rumour",
+    "résumé": "CV",
+    "sardonic humor": "sardonic humour",
+    "satirical humor": "satirical humour",
+    "satirical tone (humor)": "satirical tone (humour)",
+    "self-deprecating humor": "self-deprecating humour",
+    "self-effacing humor": "self-effacing humour",
+    "silly humor": "silly humour",
+    "sitcom humor": "sitcom humour",
+    "sly humor": "sly humour",
+    "sly wink (humor)": "sly wink (humour)",
+    "smart humor": "smart humour",
+    "soccer ball": "football",
+    "sophisticated humor": "sophisticated humour",
+    "specialized terminology": "specialised terminology",
+    "standardization": "standardisation",
+    "standardized test": "standardised test",
+    "stigmatized dialect": "stigmatised dialect",
+    "store": "shop",
+    "structural equation modeling": "structural equation modelling",
+    "subtle humor": "subtle humour",
+    "subversive humor": "subversive humour",
+    "subway": "underground",
+    "surreal humor": "surreal humour",
+    "teasing humor": "teasing humour",
+    "textual organization": "textual organisation",
+    "to nail one's colors to the mast": "to nail one's colours to the mast",
+    "to pass with flying colors": "to pass with flying colours",
+    "topical humor": "topical humour",
+    "trade globalization": "trade globalisation",
+    "tragicomic humor": "tragicomic humour",
+    "trash": "rubbish",
+    "traveler": "traveller",
+    "traveler's cheque": "traveller's cheque",
+    "truck": "lorry",
+    "understated humor": "understated humour",
+    "urbanization": "urbanisation",
+    "vacation": "holiday",
+    "vacation package": "package holiday",
+    "vulgar humor": "vulgar humour",
+    "whimsical humor": "whimsical humour",
+    "wordplay humor": "wordplay humour",
+    "world trade organization": "world trade organisation",
+    "wry humor": "wry humour",
+    "zany humor": "zany humour"
+  },
+  "fonetica": {
+    "aunt": "AANT",
+    "ballet": "BA-lei",
+    "basket": "BAAS-kit",
+    "bathroom": "BAAZ-rum",
+    "biscuit": "BIS-kut",
+    "café": "KA-fei",
+    "car park": "KAR-PARK",
+    "cinema": "SI-ne-ma",
+    "class": "KLAAS",
+    "classroom": "KLAAS-rum",
+    "craft": "KRAAFT",
+    "cv": "sii-VII",
+    "dance": "DAANS",
+    "dictionary": "DIK-sho-nri",
+    "documentary": "dok-iu-MEN-tri",
+    "draft": "DRAAFT",
+    "february": "FEB-ru-a-ri",
+    "film": "FILM",
+    "flat": "FLAT",
+    "football": "FUT-bol",
+    "garage": "GA-rash",
+    "glass": "GLAAS",
+    "grass": "GRAAS",
+    "half": "JAAF",
+    "holiday": "JO-li-dei",
+    "january": "YA-niu-a-ri",
+    "laboratory": "la-BO-ra-tri",
+    "library": "LAI-bra-ri",
+    "lift": "LIFT",
+    "lorry": "LO-ri",
+    "massage": "MA-saash",
+    "mobile phone": "MOU-bail-FOUN",
+    "package holiday": "PA-kach-JO-li-dei",
+    "passport": "PAAS-port",
+    "petrol": "PE-troul",
+    "petrol station": "PE-troul-STEI-shon",
+    "privacy": "PRI-va-si",
+    "progress": "PROU-gres",
+    "resource": "ri-SORS",
+    "rubber": "RA-ber",
+    "rubbish": "RA-bish",
+    "schedule": "SHE-diul",
+    "shop": "SHOP",
+    "staff": "STAAF",
+    "tap": "TAP",
+    "task": "TAASK",
+    "tomato": "to-MAA-tou",
+    "torch": "TORCH",
+    "underground": "AN-der-graund",
+    "vitamin": "VI-ta-min",
+    "wardrobe": "UOR-droub",
+    "weekend": "uii-KEND",
+    "yogurt": "IO-get"
+  },
+  "frases": [
+    [
+      "on the weekend",
+      "at the weekend"
+    ],
+    [
+      "on weekends",
+      "at weekends"
+    ],
+    [
+      "take a shower",
+      "have a shower"
+    ],
+    [
+      "took a shower",
+      "had a shower"
+    ],
+    [
+      "takes a shower",
+      "has a shower"
+    ],
+    [
+      "taking a shower",
+      "having a shower"
+    ],
+    [
+      "taken a shower",
+      "had a shower"
+    ],
+    [
+      "vacation package",
+      "package holiday"
+    ],
+    [
+      "on vacation",
+      "on holiday"
+    ],
+    [
+      "vacations",
+      "holidays"
+    ],
+    [
+      "vacation",
+      "holiday"
+    ],
+    [
+      "apartment building",
+      "block of flats"
+    ],
+    [
+      "an apartment",
+      "a flat"
+    ],
+    [
+      "apartments",
+      "flats"
+    ],
+    [
+      "apartment",
+      "flat"
+    ],
+    [
+      "an elevator",
+      "a lift"
+    ],
+    [
+      "elevators",
+      "lifts"
+    ],
+    [
+      "elevator",
+      "lift"
+    ],
+    [
+      "closet",
+      "wardrobe"
+    ],
+    [
+      "faucet",
+      "tap"
+    ],
+    [
+      "flashlight",
+      "torch"
+    ],
+    [
+      "give me a ride",
+      "give me a lift"
+    ],
+    [
+      "parking lots",
+      "car parks"
+    ],
+    [
+      "parking lot",
+      "car park"
+    ],
+    [
+      "cell phones",
+      "mobile phones"
+    ],
+    [
+      "cell phone",
+      "mobile phone"
+    ],
+    [
+      "cellphone",
+      "mobile phone"
+    ],
+    [
+      "sidewalks",
+      "pavements"
+    ],
+    [
+      "sidewalk",
+      "pavement"
+    ],
+    [
+      "round-trip ticket",
+      "return ticket"
+    ],
+    [
+      "take the subway",
+      "take the underground"
+    ],
+    [
+      "on the subway",
+      "on the underground"
+    ],
+    [
+      "subway station",
+      "underground station"
+    ],
+    [
+      "subway",
+      "underground"
+    ],
+    [
+      "on the highway",
+      "on the motorway"
+    ],
+    [
+      "on highways",
+      "on motorways"
+    ],
+    [
+      "gas station",
+      "petrol station"
+    ],
+    [
+      "gas-powered cars",
+      "petrol cars"
+    ],
+    [
+      "drugstore",
+      "chemist's"
+    ],
+    [
+      "by mail",
+      "by post"
+    ],
+    [
+      "zip codes",
+      "postcodes"
+    ],
+    [
+      "zip code",
+      "postcode"
+    ],
+    [
+      "trucks",
+      "lorries"
+    ],
+    [
+      "truck",
+      "lorry"
+    ],
+    [
+      "in the hospital",
+      "in hospital"
+    ],
+    [
+      "wait in line",
+      "queue"
+    ],
+    [
+      "stand in line",
+      "queue"
+    ],
+    [
+      "waiting in line",
+      "queuing"
+    ],
+    [
+      "trash cans",
+      "bins"
+    ],
+    [
+      "trash can",
+      "bin"
+    ],
+    [
+      "in the trash",
+      "in the bin"
+    ],
+    [
+      "trash",
+      "rubbish"
+    ],
+    [
+      "garbage",
+      "rubbish"
+    ],
+    [
+      "metric tons",
+      "tonnes"
+    ],
+    [
+      "metric ton",
+      "tonne"
+    ],
+    [
+      "potato chips",
+      "crisps"
+    ],
+    [
+      "french fries",
+      "chips"
+    ],
+    [
+      "fries",
+      "chips"
+    ],
+    [
+      "candies",
+      "sweets"
+    ],
+    [
+      "candy",
+      "sweets"
+    ],
+    [
+      "sweaters",
+      "jumpers"
+    ],
+    [
+      "sweater",
+      "jumper"
+    ],
+    [
+      "pants",
+      "trousers"
+    ],
+    [
+      "sneakers",
+      "trainers"
+    ],
+    [
+      "the check, please",
+      "the bill, please"
+    ],
+    [
+      "bring the check",
+      "bring the bill"
+    ],
+    [
+      "ask for the check",
+      "ask for the bill"
+    ],
+    [
+      "get the check",
+      "get the bill"
+    ],
+    [
+      "have the check",
+      "have the bill"
+    ],
+    [
+      "go to the movies",
+      "go to the cinema"
+    ],
+    [
+      "going to the movies",
+      "going to the cinema"
+    ],
+    [
+      "went to the movies",
+      "went to the cinema"
+    ],
+    [
+      "to the movies",
+      "to the cinema"
+    ],
+    [
+      "movie theaters",
+      "cinemas"
+    ],
+    [
+      "movie theater",
+      "cinema"
+    ],
+    [
+      "movies",
+      "films"
+    ],
+    [
+      "movie",
+      "film"
+    ],
+    [
+      "soccer ball",
+      "football"
+    ],
+    [
+      "soccer",
+      "football"
+    ],
+    [
+      "moms",
+      "mums"
+    ],
+    [
+      "mom",
+      "mum"
+    ],
+    [
+      "math",
+      "maths"
+    ],
+    [
+      "résumés",
+      "CVs"
+    ],
+    [
+      "résumé",
+      "CV"
+    ],
+    [
+      "eraser",
+      "rubber"
+    ],
+    [
+      "in the fall",
+      "in the autumn"
+    ],
+    [
+      "gotten",
+      "got"
+    ],
+    [
+      "like the movies",
+      "like the cinema"
+    ],
+    [
+      "have a shower; con she, takes",
+      "have a shower; con she, has"
+    ],
+    [
+      "have a shower, con he lleva -s",
+      "have a shower, con he: has"
+    ]
+  ],
+  "nombres": [
+    "World Health Organization",
+    "World Trade Organization",
+    "Great Pacific Garbage Patch",
+    "Pacific Garbage Patch",
+    "Sidewalk Labs",
+    "World Trade Center",
+    "Department of Defense",
+    "Labor Day",
+    "Pearl Harbor",
+    "Rockefeller Center",
+    "Lincoln Center"
+  ],
+  "ortografia": {
+    "amphitheater": "amphitheatre",
+    "apologize": "apologise",
+    "apologized": "apologised",
+    "atomization": "atomisation",
+    "authorization": "authorisation",
+    "authorized": "authorised",
+    "behavior": "behaviour",
+    "behavioral": "behavioural",
+    "behaviors": "behaviours",
+    "capitalization": "capitalisation",
+    "capitalize": "capitalise",
+    "capitalized": "capitalised",
+    "categorized": "categorised",
+    "center": "centre",
+    "centers": "centres",
+    "channeling": "channelling",
+    "characterization": "characterisation",
+    "characterize": "characterise",
+    "characterized": "characterised",
+    "characterizes": "characterises",
+    "chili": "chilli",
+    "civilization": "civilisation",
+    "civilizational": "civilisational",
+    "civilizations": "civilisations",
+    "colonization": "colonisation",
+    "color": "colour",
+    "colored": "coloured",
+    "colorful": "colourful",
+    "coloring": "colouring",
+    "colorless": "colourless",
+    "colors": "colours",
+    "commercialization": "commercialisation",
+    "conceptualizations": "conceptualisations",
+    "conceptualize": "conceptualise",
+    "conceptualized": "conceptualised",
+    "counseling": "counselling",
+    "counselor": "counsellor",
+    "criticize": "criticise",
+    "criticized": "criticised",
+    "criticizing": "criticising",
+    "crystallize": "crystallise",
+    "crystallized": "crystallised",
+    "decarbonization": "decarbonisation",
+    "decarbonized": "decarbonised",
+    "decolonization": "decolonisation",
+    "defense": "defence",
+    "defenseless": "defenceless",
+    "defenses": "defences",
+    "deindustrialization": "deindustrialisation",
+    "demilitarized": "demilitarised",
+    "democratization": "democratisation",
+    "democratize": "democratise",
+    "democratized": "democratised",
+    "democratizing": "democratising",
+    "destabilization": "destabilisation",
+    "destabilize": "destabilise",
+    "destabilized": "destabilised",
+    "destabilizing": "destabilising",
+    "digitization": "digitisation",
+    "editorializing": "editorialising",
+    "emphasize": "emphasise",
+    "emphasizes": "emphasises",
+    "emphasizing": "emphasising",
+    "energized": "energised",
+    "enroll": "enrol",
+    "equalized": "equalised",
+    "equalizing": "equalising",
+    "externalize": "externalise",
+    "externalized": "externalised",
+    "externalizes": "externalises",
+    "favor": "favour",
+    "favorable": "favourable",
+    "favored": "favoured",
+    "favoring": "favouring",
+    "favorite": "favourite",
+    "favorites": "favourites",
+    "favors": "favours",
+    "fertilization": "fertilisation",
+    "fertilizer": "fertiliser",
+    "fiber": "fibre",
+    "finalization": "finalisation",
+    "finalize": "finalise",
+    "finalized": "finalised",
+    "finalizing": "finalising",
+    "flavor": "flavour",
+    "focalization": "focalisation",
+    "formalize": "formalise",
+    "formalized": "formalised",
+    "formalizing": "formalising",
+    "fossilization": "fossilisation",
+    "fossilized": "fossilised",
+    "generalizability": "generalisability",
+    "generalization": "generalisation",
+    "generalizations": "generalisations",
+    "generalize": "generalise",
+    "generalized": "generalised",
+    "globalization": "globalisation",
+    "globalized": "globalised",
+    "homogenization": "homogenisation",
+    "honor": "honour",
+    "honorable": "honourable",
+    "humanize": "humanise",
+    "humor": "humour",
+    "hypothesizing": "hypothesising",
+    "idealized": "idealised",
+    "incentivize": "incentivise",
+    "institutionalize": "institutionalise",
+    "institutionalized": "institutionalised",
+    "instrumentalize": "instrumentalise",
+    "internalize": "internalise",
+    "internalized": "internalised",
+    "internalizing": "internalising",
+    "kilometer": "kilometre",
+    "kilometers": "kilometres",
+    "labeled": "labelled",
+    "labeling": "labelling",
+    "labor": "labour",
+    "labored": "laboured",
+    "legitimize": "legitimise",
+    "legitimized": "legitimised",
+    "legitimizes": "legitimises",
+    "legitimizing": "legitimising",
+    "leveled": "levelled",
+    "leveling": "levelling",
+    "liberalization": "liberalisation",
+    "liter": "litre",
+    "liters": "litres",
+    "localized": "localised",
+    "marginalization": "marginalisation",
+    "marginalize": "marginalise",
+    "marginalized": "marginalised",
+    "marshaled": "marshalled",
+    "marvelous": "marvellous",
+    "materialize": "materialise",
+    "maximization": "maximisation",
+    "maximize": "maximise",
+    "maximizes": "maximises",
+    "maximizing": "maximising",
+    "memorization": "memorisation",
+    "memorize": "memorise",
+    "memorized": "memorised",
+    "memorizing": "memorising",
+    "meters": "metres",
+    "militarization": "militarisation",
+    "minimize": "minimise",
+    "minimized": "minimised",
+    "minimizes": "minimises",
+    "minimizing": "minimising",
+    "mobilization": "mobilisation",
+    "mobilize": "mobilise",
+    "mobilizes": "mobilises",
+    "mobilizing": "mobilising",
+    "modeling": "modelling",
+    "motorized": "motorised",
+    "nationalized": "nationalised",
+    "naturalize": "naturalise",
+    "naturalized": "naturalised",
+    "neighbor": "neighbour",
+    "neighborhood": "neighbourhood",
+    "neighboring": "neighbouring",
+    "neighbors": "neighbours",
+    "neutralize": "neutralise",
+    "nominalization": "nominalisation",
+    "nominalizations": "nominalisations",
+    "nominalize": "nominalise",
+    "nominalized": "nominalised",
+    "nominalizing": "nominalising",
+    "normalized": "normalised",
+    "offense": "offence",
+    "offenses": "offences",
+    "operationalize": "operationalise",
+    "optimization": "optimisation",
+    "optimize": "optimise",
+    "optimized": "optimised",
+    "optimizes": "optimises",
+    "optimizing": "optimising",
+    "organization": "organisation",
+    "organizational": "organisational",
+    "organizations": "organisations",
+    "organize": "organise",
+    "organized": "organised",
+    "organizes": "organises",
+    "organizing": "organising",
+    "panelist": "panellist",
+    "passivization": "passivisation",
+    "periodization": "periodisation",
+    "personalization": "personalisation",
+    "personalized": "personalised",
+    "personalizes": "personalises",
+    "personalizing": "personalising",
+    "pluralized": "pluralised",
+    "pluralizes": "pluralises",
+    "polarization": "polarisation",
+    "polarizing": "polarising",
+    "prioritize": "prioritise",
+    "prioritized": "prioritised",
+    "prioritizes": "prioritises",
+    "prioritizing": "prioritising",
+    "privatization": "privatisation",
+    "randomization": "randomisation",
+    "randomized": "randomised",
+    "rationalization": "rationalisation",
+    "realization": "realisation",
+    "realize": "realise",
+    "realized": "realised",
+    "realizes": "realises",
+    "recognizable": "recognisable",
+    "recognizably": "recognisably",
+    "recognize": "recognise",
+    "recognized": "recognised",
+    "recognizes": "recognises",
+    "recognizing": "recognising",
+    "reorganize": "reorganise",
+    "reorganized": "reorganised",
+    "reorganizing": "reorganising",
+    "revitalization": "revitalisation",
+    "rigor": "rigour",
+    "rumor": "rumour",
+    "satirizes": "satirises",
+    "savory": "savoury",
+    "scandalization": "scandalisation",
+    "scrutinize": "scrutinise",
+    "scrutinized": "scrutinised",
+    "scrutinizes": "scrutinises",
+    "signaled": "signalled",
+    "signaling": "signalling",
+    "skillfully": "skilfully",
+    "socialization": "socialisation",
+    "socialize": "socialise",
+    "socializing": "socialising",
+    "specialization": "specialisation",
+    "specialize": "specialise",
+    "specialized": "specialised",
+    "specialty": "speciality",
+    "stabilize": "stabilise",
+    "stabilized": "stabilised",
+    "standardization": "standardisation",
+    "standardize": "standardise",
+    "standardized": "standardised",
+    "stigmatized": "stigmatised",
+    "stylized": "stylised",
+    "subsidize": "subsidise",
+    "subsidizing": "subsidising",
+    "summarize": "summarise",
+    "summarizes": "summarises",
+    "summarizing": "summarising",
+    "synthesize": "synthesise",
+    "synthesizes": "synthesises",
+    "synthesizing": "synthesising",
+    "theater": "theatre",
+    "theorized": "theorised",
+    "totalizing": "totalising",
+    "traveled": "travelled",
+    "traveler": "traveller",
+    "travelers": "travellers",
+    "traveling": "travelling",
+    "trivializing": "trivialising",
+    "tumor": "tumour",
+    "tumors": "tumours",
+    "unauthorized": "unauthorised",
+    "underemphasize": "underemphasise",
+    "underemphasized": "underemphasised",
+    "unfavorable": "unfavourable",
+    "urbanization": "urbanisation",
+    "valor": "valour",
+    "visualization": "visualisation",
+    "worshiped": "worshipped"
+  }
+}

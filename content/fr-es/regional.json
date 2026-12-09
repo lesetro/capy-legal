@@ -393,12 +393,15 @@
     "apretá": "aprieta",
     "aprobá": "aprueba",
     "apurás": "apuras",
+    "argumentá": "argumenta",
     "armá": "arma",
     "armás": "armas",
     "arrancás": "arrancas",
     "arreglás": "arreglas",
     "arrepentís": "arrepientes",
     "asigná": "asigna",
+    "atendelo": "atiéndelo",
+    "atendé": "atiende",
     "atendés": "atiendes",
     "averiguá": "averigua",
     "avisale": "avísale",
@@ -442,6 +445,7 @@
     "cerrás": "cierras",
     "charlá": "charla",
     "citá": "cita",
+    "cobrá": "cobra",
     "cobrás": "cobras",
     "cocinás": "cocinas",
     "colgala": "cuélgala",
@@ -487,6 +491,7 @@
     "controlás": "controlas",
     "contá": "cuenta",
     "contás": "cuentas",
+    "coordiná": "coordina",
     "corregila": "corrígela",
     "corregilo": "corrígelo",
     "corregís": "corriges",
@@ -524,6 +529,8 @@
     "dejate": "déjate",
     "dejá": "deja",
     "dejás": "dejas",
+    "deletreale": "deletréale",
+    "deletreá": "deletrea",
     "deletreás": "deletreas",
     "desarmá": "desarma",
     "desayunás": "desayunas",
@@ -566,6 +573,7 @@
     "enfocá": "enfoca",
     "entendé": "entiende",
     "entendés": "entiendes",
+    "entregá": "entrega",
     "entregás": "entregas",
     "entrevistame": "entrevístame",
     "entrevistá": "entrevista",
@@ -591,6 +599,7 @@
     "estudiás": "estudias",
     "evaluá": "evalúa",
     "evitá": "evita",
+    "examiná": "examina",
     "explicale": "explícale",
     "explicalo": "explícalo",
     "explicame": "explícame",
@@ -633,6 +642,9 @@
     "imaginate": "imagínate",
     "imaginá": "imagina",
     "imaginás": "imaginas",
+    "indicá": "indica",
+    "informales": "infórmales",
+    "informá": "informa",
     "ingresá": "ingresa",
     "iniciá": "inicia",
     "insistís": "insistes",
@@ -673,7 +685,6 @@
     "mandalo": "mándalo",
     "mandalos": "mándalos",
     "mandame": "mándame",
-    "mandamela": "mándamela",
     "mandanos": "mándanos",
     "mandá": "manda",
     "mandás": "mandas",
@@ -714,6 +725,9 @@
     "organizalo": "organízalo",
     "organizá": "organiza",
     "oís": "oyes",
+    "pagala": "págala",
+    "pagame": "págame",
+    "pagá": "paga",
     "pagás": "pagas",
     "parafraseá": "parafrasea",
     "parecés": "pareces",
@@ -765,7 +779,6 @@
     "presentá": "presenta",
     "presentás": "presentas",
     "prestá": "presta",
-    "prevé": "prevé",
     "probá": "prueba",
     "probás": "pruebas",
     "prometele": "prométele",
@@ -855,7 +868,9 @@
     "subila": "súbela",
     "subís": "subes",
     "sugerís": "sugieres",
+    "sumalo": "súmalo",
     "sumá": "suma",
+    "sumás": "sumas",
     "suponé": "supón",
     "tendés": "tiendes",
     "tené": "ten",
@@ -872,12 +887,16 @@
     "trabajás": "trabajas",
     "trabás": "trabas",
     "traducís": "traduces",
+    "traeme": "tráeme",
     "tragás": "tragas",
     "tranquilizás": "tranquilizas",
     "tratá": "trata",
+    "traé": "trae",
     "traés": "traes",
+    "ubicá": "ubica",
     "ubicás": "ubicas",
     "unís": "unes",
+    "usalo": "úsalo",
     "usá": "usa",
     "usás": "usas",
     "vaciá": "vacía",
@@ -1029,7 +1048,10 @@
         "cool": "copado / genial",
         "job": "trabajo / laburo",
         "friend": "amigo",
-        "hangover": "resaca"
+        "hangover": "resaca",
+        "gas": "nafta",
+        "faucet": "canilla",
+        "closet": "placard / ropero"
       }
     },
     "UY": {
@@ -1249,7 +1271,10 @@
         "cool": "copado / genial",
         "job": "trabajo / laburo",
         "friend": "amigo",
-        "hangover": "resaca"
+        "hangover": "resaca",
+        "gas": "nafta",
+        "faucet": "canilla",
+        "closet": "placard / ropero"
       }
     },
     "PY": {
@@ -1441,7 +1466,10 @@
         "cool": "copado / genial",
         "job": "trabajo / laburo",
         "friend": "amigo",
-        "hangover": "resaca"
+        "hangover": "resaca",
+        "gas": "nafta",
+        "faucet": "canilla",
+        "closet": "placard / ropero"
       }
     },
     "CL": {
@@ -2011,7 +2039,10 @@
         "cool": "bacán",
         "job": "trabajo / pega",
         "friend": "amigo / compadre",
-        "hangover": "caña"
+        "hangover": "caña",
+        "gas": "bencina",
+        "faucet": "llave",
+        "closet": "clóset"
       }
     },
     "BO": {
@@ -2595,7 +2626,10 @@
         "cool": "chévere",
         "job": "trabajo",
         "friend": "amigo",
-        "hangover": "chaqui"
+        "hangover": "chaqui",
+        "gas": "gasolina",
+        "faucet": "llave",
+        "closet": "clóset"
       }
     },
     "PE": {
@@ -3179,7 +3213,10 @@
         "cool": "bacán",
         "job": "trabajo / chamba",
         "friend": "amigo / pata",
-        "hangover": "resaca"
+        "hangover": "resaca",
+        "gas": "gasolina",
+        "faucet": "caño",
+        "closet": "clóset"
       }
     },
     "EC": {
@@ -3805,7 +3842,10 @@
         "cool": "chévere",
         "job": "trabajo",
         "friend": "amigo / pana",
-        "hangover": "chuchaqui"
+        "hangover": "chuchaqui",
+        "gas": "gasolina",
+        "faucet": "llave",
+        "closet": "clóset"
       }
     },
     "CO": {
@@ -4559,7 +4599,10 @@
         "cool": "bacano / chévere",
         "job": "trabajo / camello",
         "friend": "amigo / parce",
-        "hangover": "guayabo"
+        "hangover": "guayabo",
+        "gas": "gasolina",
+        "faucet": "llave",
+        "closet": "clóset"
       }
     },
     "VE": {
@@ -5241,7 +5284,10 @@
         "cool": "chévere",
         "job": "trabajo / chamba",
         "friend": "amigo / pana",
-        "hangover": "ratón"
+        "hangover": "ratón",
+        "gas": "gasolina",
+        "faucet": "grifo",
+        "closet": "clóset"
       }
     },
     "PA": {
@@ -5977,7 +6023,10 @@
         "cool": "chivo",
         "job": "trabajo",
         "friend": "amigo / fren",
-        "hangover": "resaca"
+        "hangover": "resaca",
+        "gas": "gasolina",
+        "faucet": "pluma",
+        "closet": "clóset"
       }
     },
     "CR": {
@@ -6659,7 +6708,10 @@
         "cool": "tuanis",
         "job": "trabajo / brete",
         "friend": "amigo / mae",
-        "hangover": "goma"
+        "hangover": "goma",
+        "gas": "gasolina",
+        "faucet": "llave",
+        "closet": "clóset"
       }
     },
     "NI": {
@@ -7341,7 +7393,10 @@
         "cool": "tuanis",
         "job": "trabajo",
         "friend": "amigo",
-        "hangover": "goma"
+        "hangover": "goma",
+        "gas": "gasolina",
+        "faucet": "llave",
+        "closet": "clóset"
       }
     },
     "HN": {
@@ -8037,7 +8092,10 @@
         "cool": "chivo",
         "job": "trabajo",
         "friend": "amigo",
-        "hangover": "goma"
+        "hangover": "goma",
+        "gas": "gasolina",
+        "faucet": "llave",
+        "closet": "clóset"
       }
     },
     "SV": {
@@ -8733,7 +8791,10 @@
         "cool": "chivo",
         "job": "trabajo",
         "friend": "amigo",
-        "hangover": "goma"
+        "hangover": "goma",
+        "gas": "gasolina",
+        "faucet": "chorro",
+        "closet": "clóset"
       }
     },
     "GT": {
@@ -9429,7 +9490,10 @@
         "cool": "chilero",
         "job": "trabajo",
         "friend": "amigo",
-        "hangover": "goma"
+        "hangover": "goma",
+        "gas": "gasolina",
+        "faucet": "chorro",
+        "closet": "clóset"
       }
     },
     "MX": {
@@ -10139,7 +10203,10 @@
         "cool": "chido / padre",
         "job": "trabajo / chamba",
         "friend": "amigo / cuate",
-        "hangover": "cruda"
+        "hangover": "cruda",
+        "gas": "gasolina",
+        "faucet": "llave",
+        "closet": "clóset"
       }
     },
     "CU": {
@@ -10889,7 +10956,10 @@
         "cool": "chévere",
         "job": "trabajo / pincha",
         "friend": "amigo / asere",
-        "hangover": "resaca"
+        "hangover": "resaca",
+        "gas": "gasolina",
+        "faucet": "pila",
+        "closet": "clóset"
       }
     },
     "DO": {
@@ -11625,7 +11695,10 @@
         "cool": "jevi",
         "job": "trabajo",
         "friend": "amigo / pana",
-        "hangover": "resaca"
+        "hangover": "resaca",
+        "gas": "gasolina",
+        "faucet": "llave",
+        "closet": "clóset"
       }
     },
     "PR": {
@@ -12361,7 +12434,10 @@
         "cool": "brutal",
         "job": "trabajo",
         "friend": "amigo / pana",
-        "hangover": "resaca"
+        "hangover": "resaca",
+        "gas": "gasolina",
+        "faucet": "pluma",
+        "closet": "clóset"
       }
     },
     "ES": {
@@ -13317,7 +13393,10 @@
         "cool": "guay",
         "job": "trabajo / curro",
         "friend": "amigo / colega",
-        "hangover": "resaca"
+        "hangover": "resaca",
+        "gas": "gasolina",
+        "faucet": "grifo",
+        "closet": "armario"
       }
     },
     "US": {
@@ -13506,14 +13585,14 @@
         ],
         [
           "campera",
-          "chamarra",
+          "chaqueta",
           "f",
           "f",
           0
         ],
         [
           "camperas",
-          "chamarras",
+          "chaquetas",
           "f",
           "f",
           0
@@ -13590,30 +13669,30 @@
         ],
         [
           "birome",
-          "pluma",
+          "bolígrafo",
           "f",
-          "f",
+          "m",
           0
         ],
         [
           "biromes",
-          "plumas",
+          "bolígrafos",
           "f",
-          "f",
+          "m",
           0
         ],
         [
           "lapicera",
-          "pluma",
+          "bolígrafo",
           "f",
-          "f",
+          "m",
           0
         ],
         [
           "lapiceras",
-          "plumas",
+          "bolígrafos",
           "f",
-          "f",
+          "m",
           0
         ],
         [
@@ -13646,16 +13725,16 @@
         ],
         [
           "choclo",
-          "elote",
+          "mazorca",
           "m",
-          "m",
+          "f",
           0
         ],
         [
           "choclos",
-          "elotes",
+          "mazorcas",
           "m",
-          "m",
+          "f",
           0
         ],
         [
@@ -13715,20 +13794,6 @@
           0
         ],
         [
-          "maní",
-          "cacahuate",
-          "m",
-          "m",
-          0
-        ],
-        [
-          "maníes",
-          "cacahuates",
-          "m",
-          "m",
-          0
-        ],
-        [
           "manteca",
           "mantequilla",
           "f",
@@ -13744,14 +13809,14 @@
         ],
         [
           "chancho",
-          "puerco",
+          "cerdo",
           "m",
           "m",
           0
         ],
         [
           "chanchos",
-          "puercos",
+          "cerdos",
           "m",
           "m",
           0
@@ -13814,56 +13879,56 @@
         ],
         [
           "laburo",
-          "chamba",
+          "trabajo",
           "m",
-          "f",
+          "m",
           0
         ],
         [
           "laburos",
-          "chambas",
+          "trabajos",
           "m",
-          "f",
+          "m",
           0
         ],
         [
           "pibe",
-          "chavo",
+          "chico",
           "m",
           "m",
           0
         ],
         [
           "pibes",
-          "chavos",
+          "chicos",
           "m",
           "m",
           0
         ],
         [
           "piba",
-          "chava",
+          "chica",
           "f",
           "f",
           0
         ],
         [
           "pibas",
-          "chavas",
+          "chicas",
           "f",
           "f",
           0
         ],
         [
           "quilombo",
-          "relajo",
+          "lío",
           "m",
           "m",
           0
         ],
         [
           "quilombos",
-          "relajos",
+          "líos",
           "m",
           "m",
           0
@@ -13872,19 +13937,19 @@
       "formas": [
         [
           "copado",
-          "chido"
+          "genial"
         ],
         [
           "copada",
-          "chida"
+          "genial"
         ],
         [
           "copados",
-          "chidos"
+          "geniales"
         ],
         [
           "copadas",
-          "chidas"
+          "geniales"
         ],
         [
           "laburar",
@@ -13985,8 +14050,8 @@
       ],
       "muletillas": {
         "che": "oye",
-        "dale": "okey",
-        "chau": "bye",
+        "dale": "bueno",
+        "chau": "adiós",
         "buen_dia": "Buenos días",
         "barbaro": "excelente",
         "re": "súper"
@@ -13999,7 +14064,7 @@
         "lift": "ascensor",
         "elevator": "ascensor",
         "blanket": "cobija",
-        "sink": "lavaplatos",
+        "sink": "fregadero",
         "tap": "llave",
         "fridge": "refrigerador",
         "kettle": "tetera",
@@ -14026,7 +14091,7 @@
         "corn": "maíz",
         "beans": "frijoles",
         "popcorn": "palomitas",
-        "peanut": "cacahuate",
+        "peanut": "maní",
         "pineapple": "piña",
         "pork": "cerdo",
         "pig": "cerdo",
@@ -14040,7 +14105,7 @@
         "cell phone": "celular",
         "computer": "computadora",
         "t-shirt": "camiseta",
-        "jacket": "chamarra",
+        "jacket": "chaqueta",
         "sweatshirt": "suéter",
         "skirt": "falda",
         "trainers": "tenis",
@@ -14056,18 +14121,21 @@
         "gasoline": "gasolina",
         "underground": "metro",
         "subway": "metro",
-        "straw": "pajilla",
+        "straw": "pajita",
         "internship": "pasantía",
         "accountant": "contador",
         "mug": "taza grande",
         "sandwich": "sándwich",
         "pancake": "panqueque",
-        "kid": "chavo",
+        "kid": "niño / chico",
         "money": "dinero",
-        "cool": "chido",
+        "cool": "genial",
         "job": "trabajo",
         "friend": "amigo",
-        "hangover": "resaca"
+        "hangover": "resaca",
+        "gas": "gasolina",
+        "faucet": "llave",
+        "closet": "clóset"
       }
     },
     "GQ": {
@@ -15023,7 +15091,10 @@
         "cool": "guay",
         "job": "trabajo / curro",
         "friend": "amigo / colega",
-        "hangover": "resaca"
+        "hangover": "resaca",
+        "gas": "gasolina",
+        "faucet": "grifo",
+        "closet": "armario"
       }
     }
   },
@@ -15953,68 +16024,70 @@
       "Informal: 'zarpado' (slang) means 'outrageous/over the top'.": "Informal: 'una pasada' means 'over the top' and '¡qué fuerte!' means 'unbelievable!' in Spain."
     },
     "US": {
-      "¡Hola! ¿Cómo andás?": "¡Hola! ¿Qué onda?",
-      "Informal: casual greeting using voseo, common in Argentina.": "Informal: '¿qué onda?' is the classic Mexican 'what's up?'.",
+      "¡Hola! ¿Cómo andás?": "¡Hola! ¿Cómo estás?",
+      "Informal: casual greeting using voseo, common in Argentina.": "Neutral Latin American Spanish: '¿cómo estás?' works with anyone, anywhere.",
       "Che, ¿todo bien?": "Oye, ¿todo bien?",
-      "Informal: 'che' is a very casual filler word used to address someone.": "Informal: 'oye' ('hey') is the casual way to call someone in Mexico.",
-      "Mi vieja te manda saludos.": "Mi jefa te manda saludos.",
-      "Informal: 'mi vieja' is slang for 'my mom', very colloquial.": "Informal: 'mi jefa' ('my boss') is Mexican slang for 'my mom'.",
+      "Informal: 'che' is a very casual filler word used to address someone.": "Informal: 'oye' ('hey') is the neutral way to get someone's attention.",
+      "Mi vieja te manda saludos.": "Mi mamá te manda saludos.",
+      "Informal: 'mi vieja' is slang for 'my mom', very colloquial.": "Neutral: 'mi mamá' is understood everywhere; slang words for 'mom' change from country to country.",
       "Che, ¿sabés a qué hora abre esto?": "Oye, ¿sabes a qué hora abren?",
-      "Informal: casual question using 'che' and voseo.": "Informal: 'oye' + a question is the casual Mexican way to ask.",
-      "¿Dónde queda la parada del bondi?": "¿Dónde queda la parada del camión?",
-      "Informal: 'bondi' is Argentine slang for 'bus'.": "Informal: in Mexico the city bus is 'el camión'.",
-      "¿Cuánto sale esto?": "¿A cómo está esto?",
-      "Informal: 'salir' used colloquially to mean 'to cost'.": "Informal: '¿a cómo?' is the casual Mexican way to ask a price.",
-      "Está carísimo, ¡ni loco lo compro!": "Está carísimo, ¡ni de chiste lo compro!",
-      "Informal: exaggerated, casual complaint about price.": "Informal: '¡ni de chiste!' means 'no way!' in Mexico.",
-      "Dale, te lo dejo más barato.": "Sale, te lo dejo más barato.",
-      "Informal: 'dale' is a very common casual filler meaning 'okay/sure'.": "Informal: 'sale' means 'okay/deal' in Mexico.",
-      "Me re gusta este lugar.": "Me late un buen este lugar.",
-      "Informal: 're' as an intensifier prefix is very colloquial.": "Informal: 'me late' (I like it) and 'un buen' (a lot) are very Mexican.",
-      "¿Te copa venir con nosotros?": "¿Te late venir con nosotros?",
-      "Informal: 'copar' (slang) means 'to like/be into something'.": "Informal: '¿te late?' means 'are you up for it?' in Mexico.",
-      "Nunca falla, siempre re bueno.": "Nunca falla, siempre bien bueno.",
-      "Informal: casual, repetitive emphatic phrasing.": "Informal: 'bien' before an adjective means 'really' in Mexico.",
-      "Es un embole, la verdad.": "Qué flojera, la neta.",
-      "Informal: 'embole' (Argentine slang) means 'boring/annoying'.": "Informal: 'qué flojera' (how boring) and 'la neta' (honestly) are very Mexican.",
+      "Informal: casual question using 'che' and voseo.": "Informal: 'oye' + a question is a casual, neutral way to ask.",
+      "¿Dónde queda la parada del bondi?": "¿Dónde queda la parada del autobús?",
+      "Informal: 'bondi' is Argentine slang for 'bus'.": "Neutral: 'autobús' is the word every Spanish speaker understands.",
+      "¿Cuánto sale esto?": "¿Cuánto cuesta esto?",
+      "Informal: 'salir' used colloquially to mean 'to cost'.": "Neutral: '¿cuánto cuesta?' is the standard way to ask a price.",
+      "Está carísimo, ¡ni loco lo compro!": "Está carísimo, ¡de ninguna manera lo compro!",
+      "Informal: exaggerated, casual complaint about price.": "Neutral: '¡de ninguna manera!' means 'no way!'.",
+      "Dale, te lo dejo más barato.": "Bueno, te lo dejo más barato.",
+      "Informal: 'dale' is a very common casual filler meaning 'okay/sure'.": "Informal: 'bueno' works as 'okay/deal' everywhere.",
+      "Me re gusta este lugar.": "Me gusta mucho este lugar.",
+      "Informal: 're' as an intensifier prefix is very colloquial.": "Neutral: 'mucho' is the standard intensifier.",
+      "¿Te copa venir con nosotros?": "¿Quieres venir con nosotros?",
+      "Informal: 'copar' (slang) means 'to like/be into something'.": "Neutral: '¿quieres venir?' is the plain way to invite someone.",
+      "Nunca falla, siempre re bueno.": "Nunca falla, siempre está muy bueno.",
+      "Informal: casual, repetitive emphatic phrasing.": "Neutral: 'muy bueno' is understood everywhere.",
+      "Es un embole, la verdad.": "Es muy aburrido, la verdad.",
+      "Informal: 'embole' (Argentine slang) means 'boring/annoying'.": "Neutral: 'aburrido' means 'boring'; 'la verdad' means 'honestly'.",
       "¡Ya estoy armando las valijas!": "¡Ya estoy haciendo las maletas!",
-      "Informal: enthusiastic, casual way to say 'packing my bags'.": "Informal: 'hacer las maletas' means 'to pack your bags'.",
-      "El vuelo salió recontra tarde.": "El vuelo salió bien tarde.",
-      "Informal: 'recontra' is a slang intensifier meaning 'really/super'.": "Informal: 'bien' + adjective means 'really' in Mexico.",
-      "Estoy hasta las manos con el laburo.": "Estoy hasta el gorro de chamba.",
-      "Informal: 'laburo' (slang) means 'work/job', very Argentine.": "Informal: 'chamba' means 'work' and 'hasta el gorro' means 'swamped/fed up' in Mexico.",
-      "¿Me tirás una mano con esto?": "¿Me echas la mano con esto?",
-      "Informal: 'tirar una mano' means 'to lend a hand'.": "Informal: 'echar la mano' means 'to lend a hand' in Mexico.",
-      "Cuidate mucho, ¡mandate a cambiar del laburo si estás mal!": "Cuídate mucho, ¡búscate otra chamba si estás mal!",
-      "Informal: casual, caring advice with slang 'mandate a cambiar'.": "Informal: 'chamba' means 'job' in Mexico.",
+      "Informal: enthusiastic, casual way to say 'packing my bags'.": "Neutral: 'hacer las maletas' means 'to pack your bags'.",
+      "El vuelo salió recontra tarde.": "El vuelo salió muy tarde.",
+      "Informal: 'recontra' is a slang intensifier meaning 'really/super'.": "Neutral: 'muy tarde' means 'really late'.",
+      "Estoy hasta las manos con el laburo.": "Estoy muy ocupado con el trabajo.",
+      "Informal: 'laburo' (slang) means 'work/job', very Argentine.": "Neutral: 'estar muy ocupado' means 'to be swamped'.",
+      "¿Me tirás una mano con esto?": "¿Me ayudas con esto?",
+      "Informal: 'tirar una mano' means 'to lend a hand'.": "Neutral: '¿me ayudas?' is the plain way to ask for help.",
+      "Cuidate mucho, ¡mandate a cambiar del laburo si estás mal!": "Cuídate mucho, ¡busca otro trabajo si estás mal!",
+      "Informal: casual, caring advice with slang 'mandate a cambiar'.": "Neutral: 'buscar otro trabajo' means 'to look for another job'.",
       "Hay que cuidar el planeta, ¡no es joda!": "Hay que cuidar el planeta, ¡no es broma!",
       "Informal: 'no es joda' means 'it's no joke', very colloquial.": "Informal: '¡no es broma!' means 'it's no joke!'.",
-      "Reciclo todo lo que puedo, posta.": "Reciclo todo lo que puedo, neta.",
-      "Informal: 'posta' (slang) means 'seriously/for real'.": "Informal: 'neta' means 'seriously / for real' in Mexico.",
-      "Ni loco creo eso, es puro chamuyo.": "Ni de chiste me creo eso, es puro choro.",
-      "Informal: 'chamuyo' (slang) means 'nonsense/sweet talk'.": "Informal: 'choro' means 'empty talk / BS' in Mexico.",
-      "Dale que sí, ¡nos vemos ahí!": "¡Órale, va! ¡Nos vemos ahí!",
-      "Informal: enthusiastic casual confirmation.": "Informal: '¡órale!' and 'va' mean 'okay, deal!' in Mexico.",
-      "Está todo re difícil para la gente ahora.": "Está todo bien difícil para la gente ahorita.",
-      "Informal: 'está todo re difícil' is casual, emphatic phrasing.": "Informal: 'bien' means 'really' and 'ahorita' means 'right now' in Mexico.",
-      "El gobierno no hace ni un pomo.": "El gobierno no hace nada de nada.",
-      "Informal: 'no hacer ni un pomo' means 'to do absolutely nothing'.": "Informal: 'nada de nada' means 'absolutely nothing'.",
-      "Hay que bancarse esta situación como se pueda.": "Hay que aguantarse esta situación como se pueda.",
-      "Informal: 'bancarse' (slang) means 'to put up with/endure'.": "Informal: 'aguantarse' means 'to put up with'.",
-      "Se colgó la app de nuevo, ¡qué bronca!": "Se trabó la app otra vez, ¡qué coraje!",
-      "Informal: 'colgarse' (slang) means 'to freeze/crash' (for software).": "Informal: 'trabarse' means 'to freeze' and '¡qué coraje!' means 'how annoying!' in Mexico.",
-      "Ando re enganchado con esta tecnología nueva.": "Ando bien clavado con esta tecnología nueva.",
-      "Informal: 'estar enganchado' means 'to be hooked/into something'.": "Informal: 'clavado' means 'hooked' in Mexico.",
-      "Estamos remando para juntar la plata.": "Le estamos chambeando duro para juntar la lana.",
-      "Informal: 'remar' (slang) means 'to struggle/work hard'.": "Informal: 'chambear' means 'to work' and 'lana' means 'money' in Mexico.",
-      "Ni loco voto por ese.": "Ni de chiste voto por ese.",
-      "Informal: 'ni loco' means 'no way', very colloquial.": "Informal: 'ni de chiste' means 'no way' in Mexico.",
-      "Puro choreo de palabras, nada más.": "Puro choro, nada más.",
-      "Informal: 'choreo de palabras' (slang) means 'empty rhetoric'.": "Informal: 'choro' means 'empty talk' in Mexico.",
-      "Sos un capo con los chistes, ¡me mataste de risa!": "Eres un crack para los chistes, ¡me mataste de risa!",
-      "Informal: 'sos un capo' means 'you're the best/great at it'.": "Informal: 'un crack' means 'a star' in Mexico.",
-      "Estaba re en pedo lo que dijo, ¡qué zarpado!": "Lo que dijo estuvo bien fuera de lugar, ¡qué mala onda!",
-      "Informal: 'zarpado' (slang) means 'outrageous/over the top'.": "Informal: '¡qué mala onda!' means 'how uncool!' in Mexico."
+      "Reciclo todo lo que puedo, posta.": "Reciclo todo lo que puedo, en serio.",
+      "Informal: 'posta' (slang) means 'seriously/for real'.": "Neutral: 'en serio' means 'seriously / for real'.",
+      "Ni loco creo eso, es puro chamuyo.": "No me creo eso, son puras mentiras.",
+      "Informal: 'chamuyo' (slang) means 'nonsense/sweet talk'.": "Neutral: 'puras mentiras' means 'all lies'.",
+      "Dale que sí, ¡nos vemos ahí!": "¡Claro que sí! ¡Nos vemos ahí!",
+      "Informal: enthusiastic casual confirmation.": "Neutral: '¡claro que sí!' means 'of course!'.",
+      "Está todo re difícil para la gente ahora.": "Está todo muy difícil para la gente ahora.",
+      "Informal: 'está todo re difícil' is casual, emphatic phrasing.": "Neutral: 'muy difícil' means 'really hard'.",
+      "El gobierno no hace ni un pomo.": "El gobierno no hace nada.",
+      "Informal: 'no hacer ni un pomo' means 'to do absolutely nothing'.": "Neutral: 'no hace nada' means 'does nothing'.",
+      "Hay que bancarse esta situación como se pueda.": "Hay que aguantar esta situación como se pueda.",
+      "Informal: 'bancarse' (slang) means 'to put up with/endure'.": "Neutral: 'aguantar' means 'to put up with'.",
+      "Se colgó la app de nuevo, ¡qué bronca!": "Se trabó la app otra vez, ¡qué molestia!",
+      "Informal: 'colgarse' (slang) means 'to freeze/crash' (for software).": "Neutral: '¡qué molestia!' means 'how annoying!'.",
+      "Ando re enganchado con esta tecnología nueva.": "Estoy muy entusiasmado con esta tecnología nueva.",
+      "Informal: 'estar enganchado' means 'to be hooked/into something'.": "Neutral: 'entusiasmado' means 'excited / hooked'.",
+      "Estamos remando para juntar la plata.": "Estamos trabajando duro para juntar el dinero.",
+      "Informal: 'remar' (slang) means 'to struggle/work hard'.": "Neutral: 'dinero' is the standard word for money.",
+      "Al final, ¿qué onda con el tratado?": "Al final, ¿qué pasó con el tratado?",
+      "Informal: '¿qué onda?' means 'what's the deal/what's up'.": "Neutral: '¿qué pasó con...?' means 'what happened with...?'.",
+      "Ni loco voto por ese.": "De ninguna manera voto por ese.",
+      "Informal: 'ni loco' means 'no way', very colloquial.": "Neutral: 'de ninguna manera' means 'no way'.",
+      "Puro choreo de palabras, nada más.": "Pura palabrería, nada más.",
+      "Informal: 'choreo de palabras' (slang) means 'empty rhetoric'.": "Neutral: 'palabrería' means 'empty talk'.",
+      "Sos un capo con los chistes, ¡me mataste de risa!": "Eres muy bueno con los chistes, ¡me mataste de risa!",
+      "Informal: 'sos un capo' means 'you're the best/great at it'.": "Neutral: 'ser muy bueno con algo' means 'to be great at something'.",
+      "Estaba re en pedo lo que dijo, ¡qué zarpado!": "Lo que dijo estuvo fuera de lugar, ¡qué falta de respeto!",
+      "Informal: 'zarpado' (slang) means 'outrageous/over the top'.": "Neutral: '¡qué falta de respeto!' means 'how disrespectful!'."
     },
     "GQ": {
       "¡Hola! ¿Cómo andás?": "¡Hola! ¿Qué tal?",
@@ -16125,7 +16198,6 @@
       "GT"
     ],
     "dale": [
-      "US",
       "BO",
       "GT"
     ],

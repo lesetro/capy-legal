@@ -246,7 +246,7 @@
       "unit": 2,
       "type": "translation_es_to_en",
       "question": "Voy de vacaciones a la playa.",
-      "answer": "I am going on holiday to the beach.",
+      "answer": "I am going on vacation to the beach.",
       "alternatives": [
         "I'm going on vacation to the beach."
       ]
@@ -298,9 +298,9 @@
       "unit": 2,
       "type": "translation_es_to_en",
       "question": "¿Adónde vas de vacaciones?",
-      "answer": "Where are you going on holiday?",
+      "answer": "Where are you going on vacation?",
       "alternatives": [
-        "Where are you going on vacation?"
+        "Where are you going on holiday?"
       ]
     },
     {
@@ -463,7 +463,7 @@
     {
       "unit": 2,
       "type": "fill_blank",
-      "question": "___ do you go on holiday?",
+      "question": "___ do you go on vacation?",
       "answer": "Where",
       "alternatives": []
     },
@@ -714,7 +714,7 @@
       "unit": 4,
       "type": "translation_es_to_en",
       "question": "El banco está en el centro.",
-      "answer": "The bank is in the city centre.",
+      "answer": "The bank is in the city center.",
       "alternatives": [
         "The bank is in the center."
       ]
@@ -804,8 +804,8 @@
     {
       "unit": 4,
       "type": "correction",
-      "question": "The museum are in the city centre.",
-      "answer": "The museum is in the city centre.",
+      "question": "The museum are in the city center.",
+      "answer": "The museum is in the city center.",
       "explanation": "Sujeto singular → 'is'"
     },
     {
@@ -874,7 +874,7 @@
     {
       "unit": 4,
       "type": "fill_blank",
-      "question": "The museum is ___ the city centre.",
+      "question": "The museum is ___ the city center.",
       "answer": "in",
       "alternatives": []
     },
@@ -999,9 +999,9 @@
       "unit": 5,
       "type": "translation_es_to_en",
       "question": "Esta es mi silla favorita.",
-      "answer": "This is my favourite chair.",
+      "answer": "This is my favorite chair.",
       "alternatives": [
-        "This is my favorite chair."
+        "This is my favourite chair."
       ]
     },
     {
@@ -1140,9 +1140,9 @@
       "unit": 5,
       "type": "fill_blank",
       "question": "This is my ___ chair.",
-      "answer": "favourite",
+      "answer": "favorite",
       "alternatives": [
-        "favorite"
+        "favourite"
       ]
     },
     {
@@ -1179,9 +1179,9 @@
       "unit": 6,
       "type": "translation_es_to_en",
       "question": "A mí me encanta el fútbol.",
-      "answer": "I love football.",
+      "answer": "I love soccer.",
       "alternatives": [
-        "I love soccer."
+        "I love football."
       ]
     },
     {
@@ -1494,8 +1494,8 @@
     {
       "unit": 6,
       "type": "correction",
-      "question": "They sometimes goes to the cinema.",
-      "answer": "They sometimes go to the cinema.",
+      "question": "They sometimes goes to the movies.",
+      "answer": "They sometimes go to the movies.",
       "explanation": "Con 'they' el verbo no lleva -s: 'go'"
     },
     {
@@ -1529,7 +1529,7 @@
     {
       "unit": 6,
       "type": "fill_blank",
-      "question": "I love ___ new recipes at the weekend.",
+      "question": "I love ___ new recipes on the weekend.",
       "answer": "trying",
       "alternatives": [
         "cooking"
@@ -1815,7 +1815,7 @@
       "unit": 8,
       "type": "translation_es_to_en",
       "question": "Tenés que enviar tu CV antes del viernes.",
-      "answer": "You have to send your CV by Friday.",
+      "answer": "You have to send your résumé by Friday.",
       "alternatives": [
         "You must send your CV by Friday."
       ]
@@ -1945,8 +1945,8 @@
     {
       "unit": 8,
       "type": "correction",
-      "question": "She told that the meeting was cancelled.",
-      "answer": "She said that the meeting was cancelled.",
+      "question": "She told that the meeting was canceled.",
+      "answer": "She said that the meeting was canceled.",
       "explanation": "'Say' no lleva objeto de persona directamente"
     },
     {
@@ -2466,7 +2466,7 @@
     {
       "unit": 10,
       "type": "fill_blank",
-      "question": "The organisation ___ goal is to protect wildlife needs funding.",
+      "question": "The organization ___ goal is to protect wildlife needs funding.",
       "answer": "whose",
       "alternatives": []
     },
@@ -2771,7 +2771,7 @@
       "unit": 12,
       "type": "translation_es_to_en",
       "question": "Creo que los autos eléctricos van a reemplazar a los de nafta.",
-      "answer": "I think electric cars will replace petrol cars.",
+      "answer": "I think electric cars will replace gas-powered cars.",
       "alternatives": []
     },
     {
@@ -2991,7 +2991,7 @@
       "unit": 13,
       "type": "translation_es_to_en",
       "question": "La meritocracia como ideología puede legitimar la desigualdad.",
-      "answer": "Meritocracy as an ideology can legitimise inequality.",
+      "answer": "Meritocracy as an ideology can legitimize inequality.",
       "alternatives": [
         "Meritocracy as an ideology may legitimise inequality."
       ]
@@ -3251,7 +3251,7 @@
       "unit": 14,
       "type": "translation_es_to_en",
       "question": "El efecto inhibidor sobre el comportamiento es difícil de cuantificar.",
-      "answer": "The chilling effect on behaviour is difficult to quantify.",
+      "answer": "The chilling effect on behavior is difficult to quantify.",
       "alternatives": []
     },
     {
@@ -3343,7 +3343,7 @@
     {
       "unit": 14,
       "type": "fill_blank",
-      "question": "The algorithm, ___ logic was opaque even to its creators, was widely criticised.",
+      "question": "The algorithm, ___ logic was opaque even to its creators, was widely criticized.",
       "answer": "whose",
       "alternatives": []
     },
@@ -3540,7 +3540,7 @@
     {
       "unit": 15,
       "type": "fill_blank",
-      "question": "It ___ that the museum will return the artefacts next year.",
+      "question": "It ___ that the museum will return the artifacts next year.",
       "answer": "is believed",
       "alternatives": [
         "is expected"
@@ -3913,7 +3913,7 @@
       "unit": 17,
       "type": "translation_es_to_en",
       "question": "Lamentamos informarle que no podemos satisfacer su solicitud.",
-      "answer": "We regret to inform you that we are unable to fulfil your request.",
+      "answer": "We regret to inform you that we are unable to fulfill your request.",
       "alternatives": []
     },
     {
@@ -4253,7 +4253,7 @@
     {
       "unit": 18,
       "type": "fill_blank",
-      "question": "By the end of the century, sea levels ___ (rise) by over a metre.",
+      "question": "By the end of the century, sea levels ___ (rise) by over a meter.",
       "answer": "will have risen",
       "alternatives": []
     },
@@ -4409,8 +4409,8 @@
     {
       "unit": 19,
       "type": "correction",
-      "question": "Had I have realised the implications, I would never have supported the legislation.",
-      "answer": "Had I realised the implications, I would never have supported the legislation.",
+      "question": "Had I have realized the implications, I would never have supported the legislation.",
+      "answer": "Had I realized the implications, I would never have supported the legislation.",
       "alternatives": [],
       "explanation": "'Had + subject + pp': sin 'have' extra después de 'Had I'."
     },
@@ -4425,8 +4425,8 @@
     {
       "unit": 19,
       "type": "correction",
-      "question": "It is time that the electorate scrutinises politicians more carefully before voting.",
-      "answer": "It is time that the electorate scrutinised politicians more carefully before voting.",
+      "question": "It is time that the electorate scrutinizes politicians more carefully before voting.",
+      "answer": "It is time that the electorate scrutinized politicians more carefully before voting.",
       "alternatives": [],
       "explanation": "'It is time that + past simple' para expresar urgencia crítica."
     },
@@ -4714,7 +4714,7 @@
     {
       "unit": 20,
       "type": "fill_blank",
-      "question": "He stopped ___ (question) the premises when he realised the entire framework was inconsistent.",
+      "question": "He stopped ___ (question) the premises when he realized the entire framework was inconsistent.",
       "answer": "questioning",
       "alternatives": []
     },
@@ -4756,7 +4756,7 @@
     {
       "unit": 20,
       "type": "fill_blank",
-      "question": "The doctrine is thought ___ (originate) in the medieval period before being formalised during the Renaissance.",
+      "question": "The doctrine is thought ___ (originate) in the medieval period before being formalized during the Renaissance.",
       "answer": "to have originated",
       "alternatives": []
     },
@@ -4976,7 +4976,7 @@
     {
       "unit": 21,
       "type": "fill_blank",
-      "question": "The results are significant ___ as the sample size is sufficiently large to permit generalisation.",
+      "question": "The results are significant ___ as the sample size is sufficiently large to permit generalization.",
       "answer": "insofar",
       "alternatives": []
     },
@@ -5337,8 +5337,8 @@
     {
       "unit": 23,
       "type": "correction",
-      "question": "She had the laboratory to analyse the water samples taken from the contaminated site.",
-      "answer": "She had the laboratory analyse the water samples taken from the contaminated site.",
+      "question": "She had the laboratory to analyze the water samples taken from the contaminated site.",
+      "answer": "She had the laboratory analyze the water samples taken from the contaminated site.",
       "alternatives": [],
       "explanation": "Causative 'have + object + base verb': sin 'to' antes del infinitivo."
     },
@@ -5480,7 +5480,7 @@
       "unit": 24,
       "type": "translation_es_to_en",
       "question": "El acuerdo se mantendrá en la medida en que todos los signatarios honren sus obligaciones bajo el derecho internacional.",
-      "answer": "The agreement will hold as long as all signatories honour their obligations under international law.",
+      "answer": "The agreement will hold as long as all signatories honor their obligations under international law.",
       "alternatives": []
     },
     {
@@ -5541,8 +5541,8 @@
     {
       "unit": 24,
       "type": "correction",
-      "question": "The agreement will hold providing to that both governments honour their original commitments.",
-      "answer": "The agreement will hold providing that both governments honour their original commitments.",
+      "question": "The agreement will hold providing to that both governments honor their original commitments.",
+      "answer": "The agreement will hold providing that both governments honor their original commitments.",
       "alternatives": [],
       "explanation": "La expresión es 'providing that', no 'providing to that'."
     },
@@ -5587,7 +5587,7 @@
     {
       "unit": 24,
       "type": "fill_blank",
-      "question": "___ negotiations collapse, the international community has signalled it will increase economic pressure.",
+      "question": "___ negotiations collapse, the international community has signaled it will increase economic pressure.",
       "answer": "Should",
       "alternatives": []
     },
@@ -5758,14 +5758,14 @@
       "unit": 25,
       "type": "correction",
       "question": "Hedging language in an academic argument signals intellectual weakness and should be avoided.",
-      "answer": "Hedging language in an academic argument signals intellectual rigour — it accurately represents the level of certainty the evidence supports.",
+      "answer": "Hedging language in an academic argument signals intellectual rigor — it accurately represents the level of certainty the evidence supports.",
       "alternatives": [],
       "explanation": "El lenguaje de atenuación en la academia es precisión, no debilidad."
     },
     {
       "unit": 25,
       "type": "correction",
-      "question": "A loaded term like 'freedom fighter' is more objective than 'guerrilla' because it avoids judgement.",
+      "question": "A loaded term like 'freedom fighter' is more objective than 'guerrilla' because it avoids judgment.",
       "answer": "A loaded term like 'freedom fighter' is less objective than a neutral descriptor because it embeds a positive evaluation in the label itself.",
       "alternatives": [],
       "explanation": "'Freedom fighter' está cargado de connotaciones positivas; no es objetivo."
@@ -5917,7 +5917,7 @@
       "unit": 26,
       "type": "translation_es_to_en",
       "question": "El presagio narrativo sembraba desde las primeras páginas las semillas de un desenlace que el lector solo reconoce a posteriori.",
-      "answer": "The narrative foreshadowing planted from the first pages the seeds of a denouement that the reader only recognises in retrospect.",
+      "answer": "The narrative foreshadowing planted from the first pages the seeds of a denouement that the reader only recognizes in retrospect.",
       "alternatives": []
     },
     {
@@ -5986,7 +5986,7 @@
       "unit": 26,
       "type": "correction",
       "question": "Foreshadowing is a device used to create surprise by revealing information the reader had no hint of.",
-      "answer": "Foreshadowing prepares the reader for later events by planting subtle hints — it reduces pure surprise in favour of dramatic anticipation.",
+      "answer": "Foreshadowing prepares the reader for later events by planting subtle hints — it reduces pure surprise in favor of dramatic anticipation.",
       "alternatives": [],
       "explanation": "El presagio prepara para eventos futuros; la sorpresa total requiere la ausencia de pistas previas."
     },
@@ -6095,7 +6095,7 @@
       "unit": 27,
       "type": "translation_es_to_en",
       "question": "El humor deadpan no pide la risa del público; la risa llega precisamente porque no se pide.",
-      "answer": "Deadpan humour does not ask for the audience's laughter; the laughter comes precisely because it is not asked for.",
+      "answer": "Deadpan humor does not ask for the audience's laughter; the laughter comes precisely because it is not asked for.",
       "alternatives": []
     },
     {
@@ -6109,7 +6109,7 @@
       "unit": 27,
       "type": "translation_es_to_en",
       "question": "El humor negro reconoce la monstruosidad de la realidad y la rodea de chistes en lugar de mirarla de frente.",
-      "answer": "Black humour acknowledges the monstrousness of reality and surrounds it with jokes rather than facing it directly.",
+      "answer": "Black humor acknowledges the monstrousness of reality and surrounds it with jokes rather than facing it directly.",
       "alternatives": []
     },
     {
@@ -6130,14 +6130,14 @@
       "unit": 27,
       "type": "translation_es_to_en",
       "question": "La teoría de la incongruencia del humor sostiene que la risa es la respuesta cognitiva a una expectativa violada.",
-      "answer": "The incongruity theory of humour holds that laughter is the cognitive response to a violated expectation.",
+      "answer": "The incongruity theory of humor holds that laughter is the cognitive response to a violated expectation.",
       "alternatives": []
     },
     {
       "unit": 27,
       "type": "translation_es_to_en",
       "question": "El humor autodespreciativo desactiva la hostilidad del público al anticiparse a la crítica y convertirla en espectáculo.",
-      "answer": "Self-deprecating humour disarms audience hostility by anticipating the criticism and turning it into performance.",
+      "answer": "Self-deprecating humor disarms audience hostility by anticipating the criticism and turning it into performance.",
       "alternatives": []
     },
     {
@@ -6189,8 +6189,8 @@
     {
       "unit": 27,
       "type": "correction",
-      "question": "Black humour is humorous because it avoids any engagement with dark or disturbing subject matter.",
-      "answer": "Black humour is humorous precisely because it engages directly with dark or taboo subjects, using comedy as a way of processing them.",
+      "question": "Black humor is humorous because it avoids any engagement with dark or disturbing subject matter.",
+      "answer": "Black humor is humorous precisely because it engages directly with dark or taboo subjects, using comedy as a way of processing them.",
       "alternatives": [],
       "explanation": "El humor negro trata temas oscuros de forma cómica, no los evita."
     },
@@ -6205,8 +6205,8 @@
     {
       "unit": 27,
       "type": "correction",
-      "question": "The incongruity theory of humour holds that laughter arises from the satisfaction of confirmed expectations.",
-      "answer": "The incongruity theory of humour holds that laughter arises from violated expectations — the gap between what we expect and what actually occurs.",
+      "question": "The incongruity theory of humor holds that laughter arises from the satisfaction of confirmed expectations.",
+      "answer": "The incongruity theory of humor holds that laughter arises from violated expectations — the gap between what we expect and what actually occurs.",
       "alternatives": [],
       "explanation": "La incongruencia viola, no confirma, las expectativas."
     },
@@ -6229,15 +6229,15 @@
     {
       "unit": 27,
       "type": "correction",
-      "question": "Gallows humour is a form of humour that celebrates death and disaster as positive events.",
-      "answer": "Gallows humour acknowledges death and disaster but uses comedy as a coping mechanism — it finds laughter in adversity without celebrating it.",
+      "question": "Gallows humor is a form of humor that celebrates death and disaster as positive events.",
+      "answer": "Gallows humor acknowledges death and disaster but uses comedy as a coping mechanism — it finds laughter in adversity without celebrating it.",
       "alternatives": [],
       "explanation": "El humor de horca afronta las tragedias cómicamente sin glorificarlas."
     },
     {
       "unit": 27,
       "type": "fill_blank",
-      "question": "A comedian who delivers absurd observations with a completely flat, expressionless face is using ___ humour.",
+      "question": "A comedian who delivers absurd observations with a completely flat, expressionless face is using ___ humor.",
       "answer": "deadpan",
       "alternatives": []
     },
@@ -6272,7 +6272,7 @@
     {
       "unit": 27,
       "type": "fill_blank",
-      "question": "Jokes about mortality used as a psychological coping mechanism are categorised as ___ humour.",
+      "question": "Jokes about mortality used as a psychological coping mechanism are categorized as ___ humor.",
       "answer": "black",
       "alternatives": [
         "gallows"
@@ -6310,7 +6310,7 @@
       "unit": 28,
       "type": "translation_es_to_en",
       "question": "El lenguaje jurídico utiliza la nominalización y la voz pasiva para crear un efecto de objetividad e impersonalidad.",
-      "answer": "Legal language uses nominalisation and the passive voice to create an effect of objectivity and impersonality.",
+      "answer": "Legal language uses nominalization and the passive voice to create an effect of objectivity and impersonality.",
       "alternatives": []
     },
     {
@@ -6331,7 +6331,7 @@
       "unit": 28,
       "type": "translation_es_to_en",
       "question": "Convertir un verbo en sustantivo —'investigar' en 'la investigación de'— es la nominalización característica del registro formal.",
-      "answer": "Converting a verb into a noun — 'to investigate' into 'the investigation of' — is the nominalisation characteristic of formal register.",
+      "answer": "Converting a verb into a noun — 'to investigate' into 'the investigation of' — is the nominalization characteristic of formal register.",
       "alternatives": []
     },
     {
@@ -6352,7 +6352,7 @@
       "unit": 28,
       "type": "translation_es_to_en",
       "question": "Las cláusulas tipo en los contratos estandarizan la relación entre las partes para reducir la incertidumbre jurídica.",
-      "answer": "Boilerplate clauses in contracts standardise the relationship between parties to reduce legal uncertainty.",
+      "answer": "Boilerplate clauses in contracts standardize the relationship between parties to reduce legal uncertainty.",
       "alternatives": []
     },
     {
@@ -6379,8 +6379,8 @@
     {
       "unit": 28,
       "type": "correction",
-      "question": "Nominalisation should always be avoided because it is a sign of poor writing.",
-      "answer": "Nominalisation is appropriate in formal and academic writing, where it adds precision and creates the required impersonal tone; it becomes problematic only when used to the point of obscuring meaning.",
+      "question": "Nominalization should always be avoided because it is a sign of poor writing.",
+      "answer": "Nominalization is appropriate in formal and academic writing, where it adds precision and creates the required impersonal tone; it becomes problematic only when used to the point of obscuring meaning.",
       "alternatives": [],
       "explanation": "La nominalización es una herramienta válida en el registro formal; el exceso es el problema."
     },
@@ -6412,7 +6412,7 @@
       "unit": 28,
       "type": "correction",
       "question": "An executive summary should reproduce the most important sections of a report verbatim for accuracy.",
-      "answer": "An executive summary should distil the key findings and recommendations in the writer's own words — verbatim reproduction defeats the purpose.",
+      "answer": "An executive summary should distill the key findings and recommendations in the writer's own words — verbatim reproduction defeats the purpose.",
       "alternatives": [],
       "explanation": "El resumen ejecutivo condensa y sintetiza; no copia."
     },
@@ -6420,7 +6420,7 @@
       "unit": 28,
       "type": "correction",
       "question": "Diplomatic language is maximally direct to avoid misunderstanding in high-stakes negotiations.",
-      "answer": "Diplomatic language is deliberately indirect and hedged to preserve deniability, avoid offence, and maintain space for negotiation.",
+      "answer": "Diplomatic language is deliberately indirect and hedged to preserve deniability, avoid offense, and maintain space for negotiation.",
       "alternatives": [],
       "explanation": "La diplomacia requiere atenuación para proteger las relaciones y preservar salidas negociadas."
     },
@@ -6473,7 +6473,7 @@
     {
       "unit": 28,
       "type": "fill_blank",
-      "question": "Corporate phrases like 'operationalise synergies' and 'leverage core competencies' are examples of ___ that obscure rather than communicate.",
+      "question": "Corporate phrases like 'operationalize synergies' and 'leverage core competencies' are examples of ___ that obscure rather than communicate.",
       "answer": "jargon",
       "alternatives": []
     },
@@ -6495,13 +6495,13 @@
       "unit": 28,
       "type": "fill_blank",
       "question": "Converting 'to fail' into 'the failure of', or 'to decide' into 'the decision regarding' is called ___.",
-      "answer": "nominalisation",
+      "answer": "nominalization",
       "alternatives": []
     },
     {
       "unit": 28,
       "type": "fill_blank",
-      "question": "The brief section at the beginning of a business report that summarises key findings for senior readers is called an ___ summary.",
+      "question": "The brief section at the beginning of a business report that summarizes key findings for senior readers is called an ___ summary.",
       "answer": "executive",
       "alternatives": []
     },
@@ -6522,7 +6522,7 @@
     {
       "unit": 28,
       "type": "fill_blank",
-      "question": "The ability to recognise which level of formality is appropriate for a given audience and purpose is called ___ awareness.",
+      "question": "The ability to recognize which level of formality is appropriate for a given audience and purpose is called ___ awareness.",
       "answer": "register",
       "alternatives": []
     },
@@ -6675,7 +6675,7 @@
     {
       "unit": 29,
       "type": "correction",
-      "question": "'Getting the ball rolling' is best used to describe concluding or summarising a meeting or event.",
+      "question": "'Getting the ball rolling' is best used to describe concluding or summarizing a meeting or event.",
       "answer": "'Getting the ball rolling' describes initiating or starting a process — not concluding it.",
       "alternatives": [],
       "explanation": "Poner la pelota en movimiento = empezar/arrancar, no concluir."
@@ -6771,7 +6771,7 @@
       "unit": 30,
       "type": "translation_es_to_en",
       "question": "La paráfrasis efectiva no reorganiza las palabras del original; las reemplaza con otras que expresen el mismo significado de forma diferente.",
-      "answer": "An effective paraphrase does not reorganise the original's words; it replaces them with others that express the same meaning differently.",
+      "answer": "An effective paraphrase does not reorganize the original's words; it replaces them with others that express the same meaning differently.",
       "alternatives": []
     },
     {
@@ -6835,7 +6835,7 @@
       "unit": 30,
       "type": "correction",
       "question": "Linguistic mediation is simply a synonym for translation from one language to another.",
-      "answer": "Linguistic mediation encompasses a broader range of tasks than translation — including summarising, paraphrasing, adapting register, and explaining cultural references, often within a single language.",
+      "answer": "Linguistic mediation encompasses a broader range of tasks than translation — including summarizing, paraphrasing, adapting register, and explaining cultural references, often within a single language.",
       "alternatives": [],
       "explanation": "La mediación lingüística es más amplia que la traducción interlingüística."
     },
@@ -6883,7 +6883,7 @@
       "unit": 30,
       "type": "correction",
       "question": "A critical evaluation should conclude with a clear statement of whether the source is 'good' or 'bad'.",
-      "answer": "A critical evaluation should assess the source's strengths and limitations with respect to specific criteria — purpose, methodology, evidence, and assumptions — rather than reduce it to a binary judgement.",
+      "answer": "A critical evaluation should assess the source's strengths and limitations with respect to specific criteria — purpose, methodology, evidence, and assumptions — rather than reduce it to a binary judgment.",
       "alternatives": [],
       "explanation": "La evaluación crítica es matizada; no reduce los textos a categorías binarias."
     },
@@ -6950,7 +6950,7 @@
     {
       "unit": 30,
       "type": "fill_blank",
-      "question": "Recognising that 'I'll bear your suggestion in mind' probably means 'no' in a formal meeting demonstrates ___ competence.",
+      "question": "Recognizing that 'I'll bear your suggestion in mind' probably means 'no' in a formal meeting demonstrates ___ competence.",
       "answer": "pragmatic",
       "alternatives": [
         "sociolinguistic"

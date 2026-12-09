@@ -215,15 +215,15 @@
     {
       "unit": 1,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Greetings and saying your name",
       "moves": [
         {
           "kind": "SAY",
           "target": "Bienvenido de vuelta. Hoy practicamos.",
-          "native": "Welcome back. Today we practise.",
+          "native": "Welcome back. Today we practice.",
           "en": "Bienvenido de vuelta. Hoy practicamos.",
-          "es": "Welcome back. Today we practise."
+          "es": "Welcome back. Today we practice."
         },
         {
           "kind": "SAY",
@@ -687,7 +687,7 @@
     {
       "unit": 1,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Greetings and saying your name",
       "moves": [
         {
@@ -1199,15 +1199,15 @@
     {
       "unit": 2,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Family and where you're from",
       "moves": [
         {
           "kind": "SAY",
           "target": "Hoy practicamos la familia y sumamos tener.",
-          "native": "Today we practise family and add the verb tener.",
+          "native": "Today we practice family and add the verb tener.",
           "en": "Hoy practicamos la familia y sumamos tener.",
-          "es": "Today we practise family and add the verb tener."
+          "es": "Today we practice family and add the verb tener."
         },
         {
           "kind": "SHOW",
@@ -1643,15 +1643,15 @@
     {
       "unit": 2,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Family and where you're from",
       "moves": [
         {
           "kind": "SAY",
           "target": "Practicamos el origen y sumamos el trabajo.",
-          "native": "We practise origin and add work.",
+          "native": "We practice origin and add work.",
           "en": "Practicamos el origen y sumamos el trabajo.",
-          "es": "We practise origin and add work."
+          "es": "We practice origin and add work."
         },
         {
           "kind": "SHOW",
@@ -2094,7 +2094,7 @@
     {
       "unit": 3,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Your day and where things are",
       "moves": [
         {
@@ -2231,9 +2231,9 @@
             "kind": "SUBSTITUTE",
             "expected": "hay",
             "target": "¿Qué hay en tu barrio?",
-            "native": "What is there in your neighbourhood?",
+            "native": "What is there in your neighborhood?",
             "en": "¿Qué hay en tu barrio?",
-            "es": "What is there in your neighbourhood?"
+            "es": "What is there in your neighborhood?"
           }
         ],
         [
@@ -2251,9 +2251,9 @@
             "kind": "SUBSTITUTE",
             "expected": "cerca de",
             "target": "¿Vivís cerca del centro?",
-            "native": "Do you live near the centre?",
+            "native": "Do you live near the center?",
             "en": "¿Vivís cerca del centro?",
-            "es": "Do you live near the centre?"
+            "es": "Do you live near the center?"
           }
         ],
         [
@@ -2616,15 +2616,15 @@
     {
       "unit": 3,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Your day and where things are",
       "moves": [
         {
           "kind": "SAY",
           "target": "Practicamos la rutina y vemos las tres familias de verbos.",
-          "native": "We practise the routine and look at the three verb families.",
+          "native": "We practice the routine and look at the three verb families.",
           "en": "Practicamos la rutina y vemos las tres familias de verbos.",
-          "es": "We practise the routine and look at the three verb families."
+          "es": "We practice the routine and look at the three verb families."
         },
         {
           "kind": "SHOW",
@@ -3090,7 +3090,7 @@
     {
       "unit": 4,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Getting around and shopping",
       "moves": [
         {
@@ -3416,9 +3416,9 @@
             "kind": "PRODUCE",
             "expected": "¿podés?",
             "target": "Pedime un favor con podés.",
-            "native": "Ask me a favour using podés.",
+            "native": "Ask me a favor using podés.",
             "en": "Pedime un favor con podés.",
-            "es": "Ask me a favour using podés."
+            "es": "Ask me a favor using podés."
           }
         ]
       ]
@@ -3612,15 +3612,15 @@
     {
       "unit": 4,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Getting around and shopping",
       "moves": [
         {
           "kind": "SAY",
           "target": "Practicamos la compra y sumamos pagar.",
-          "native": "We practise shopping and add paying.",
+          "native": "We practice shopping and add paying.",
           "en": "Practicamos la compra y sumamos pagar.",
-          "es": "We practise shopping and add paying."
+          "es": "We practice shopping and add paying."
         },
         {
           "kind": "SHOW",
@@ -4086,7 +4086,7 @@
     {
       "unit": 5,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Saying what you like",
       "moves": [
         {
@@ -4578,7 +4578,7 @@
     {
       "unit": 5,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Saying what you like",
       "moves": [
         {
@@ -5052,7 +5052,7 @@
     {
       "unit": 6,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Describing and comparing",
       "moves": [
         {
@@ -5544,15 +5544,15 @@
     {
       "unit": 6,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Describing and comparing",
       "moves": [
         {
           "kind": "SAY",
           "target": "Practicamos y llegamos al superlativo.",
-          "native": "We practise and get to the superlative.",
+          "native": "We practice and get to the superlative.",
           "en": "Practicamos y llegamos al superlativo.",
-          "es": "We practise and get to the superlative."
+          "es": "We practice and get to the superlative."
         },
         {
           "kind": "SHOW",
@@ -5995,7 +5995,7 @@
     {
       "unit": 7,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Talking about yesterday",
       "moves": [
         {
@@ -6132,9 +6132,9 @@
             "kind": "SUBSTITUTE",
             "expected": "fui",
             "target": "¿Adónde fuiste el fin de semana?",
-            "native": "Where did you go at the weekend?",
+            "native": "Where did you go on the weekend?",
             "en": "¿Adónde fuiste el fin de semana?",
-            "es": "Where did you go at the weekend?"
+            "es": "Where did you go on the weekend?"
           }
         ],
         [
@@ -6438,9 +6438,9 @@
           "item": "el fin de semana",
           "phonetic": "ehl feen deh seh-MAH-nah",
           "target": "El fin de semana.",
-          "native": "At the weekend.",
+          "native": "On the weekend.",
           "en": "El fin de semana.",
-          "es": "At the weekend."
+          "es": "On the weekend."
         },
         {
           "kind": "MODEL",
@@ -6517,7 +6517,7 @@
     {
       "unit": 7,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Talking about yesterday",
       "moves": [
         {
@@ -7021,7 +7021,7 @@
     {
       "unit": 8,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "How things used to be",
       "moves": [
         {
@@ -7495,7 +7495,7 @@
     {
       "unit": 8,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "How things used to be",
       "moves": [
         {
@@ -7999,7 +7999,7 @@
     {
       "unit": 9,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Instructions and how you feel",
       "moves": [
         {
@@ -8521,7 +8521,7 @@
     {
       "unit": 9,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Instructions and how you feel",
       "moves": [
         {
@@ -9002,7 +9002,7 @@
     {
       "unit": 10,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Plans and possibilities",
       "moves": [
         {
@@ -9492,7 +9492,7 @@
     {
       "unit": 10,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Plans and possibilities",
       "moves": [
         {
@@ -10010,7 +10010,7 @@
     {
       "unit": 11,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "The media: press, platforms and how news is told",
       "moves": [
         {
@@ -10413,7 +10413,7 @@
     {
       "unit": 11,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "The media: press, platforms and how news is told",
       "moves": [
         {
@@ -10478,9 +10478,9 @@
         {
           "kind": "RECAP",
           "target": "Ya reconocés cuándo el español pide subjuntivo.",
-          "native": "You can recognise when Spanish asks for the subjunctive.",
+          "native": "You can recognize when Spanish asks for the subjunctive.",
           "en": "Ya reconocés cuándo el español pide subjuntivo.",
-          "es": "You can recognise when Spanish asks for the subjunctive."
+          "es": "You can recognize when Spanish asks for the subjunctive."
         }
       ],
       "practice": [
@@ -10791,7 +10791,7 @@
     {
       "unit": 12,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Plans, goals and the future",
       "moves": [
         {
@@ -11163,7 +11163,7 @@
     {
       "unit": 12,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Plans, goals and the future",
       "moves": [
         {
@@ -11521,7 +11521,7 @@
     {
       "unit": 13,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Society, relationships and what could have been",
       "moves": [
         {
@@ -11664,9 +11664,9 @@
         {
           "kind": "SAY",
           "target": "Ojalá viniera a pedir perdón. Un deseo difícil, casi imposible.",
-          "native": "'Ojalá viniera a pedir perdón' — I wish he'd come to apologise. A hard, unlikely wish.",
+          "native": "'Ojalá viniera a pedir perdón' — I wish he'd come to apologize. A hard, unlikely wish.",
           "en": "Ojalá viniera a pedir perdón. Un deseo difícil, casi imposible.",
-          "es": "'Ojalá viniera a pedir perdón' — I wish he'd come to apologise. A hard, unlikely wish."
+          "es": "'Ojalá viniera a pedir perdón' — I wish he'd come to apologize. A hard, unlikely wish."
         },
         {
           "kind": "CHORUS",
@@ -11864,7 +11864,7 @@
     {
       "unit": 13,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Society, relationships and what could have been",
       "moves": [
         {
@@ -12199,7 +12199,7 @@
     {
       "unit": 14,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Technology: what changes and how to talk about it",
       "moves": [
         {
@@ -12421,9 +12421,9 @@
           "item": "polarización",
           "phonetic": "poh-lah-ree-sah-SYON",
           "target": "Polarización.",
-          "native": "Polarisation — people splitting into angry camps.",
+          "native": "Polarization — people splitting into angry camps.",
           "en": "Polarización.",
-          "es": "Polarisation — people splitting into angry camps."
+          "es": "Polarization — people splitting into angry camps."
         },
         {
           "kind": "MODEL",
@@ -12522,9 +12522,9 @@
             "kind": "SUBSTITUTE",
             "expected": "polarización",
             "target": "Decí una causa de la polarización en línea.",
-            "native": "Say one cause of polarisation online: 'La polarización viene de...'.",
+            "native": "Say one cause of polarization online: 'La polarización viene de...'.",
             "en": "Decí una causa de la polarización en línea.",
-            "es": "Say one cause of polarisation online: 'La polarización viene de...'."
+            "es": "Say one cause of polarization online: 'La polarización viene de...'."
           }
         ],
         [
@@ -12542,15 +12542,15 @@
     {
       "unit": 14,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Technology: what changes and how to talk about it",
       "moves": [
         {
           "kind": "SAY",
           "target": "Hoy, dos herramientas del español formal: el gerundio y la nominalización.",
-          "native": "Today, two tools of formal Spanish: the gerund and nominalisation.",
+          "native": "Today, two tools of formal Spanish: the gerund and nominalization.",
           "en": "Hoy, dos herramientas del español formal: el gerundio y la nominalización.",
-          "es": "Today, two tools of formal Spanish: the gerund and nominalisation."
+          "es": "Today, two tools of formal Spanish: the gerund and nominalization."
         },
         {
           "kind": "SAY",
@@ -12574,9 +12574,9 @@
         {
           "kind": "SAY",
           "target": "Nominalizar: convertir el verbo en sustantivo. 'Implementar' se vuelve 'la implementación'.",
-          "native": "Nominalising: turning the verb into a noun. 'Implementar' becomes 'la implementación'.",
+          "native": "Nominalizing: turning the verb into a noun. 'Implementar' becomes 'la implementación'.",
           "en": "Nominalizar: convertir el verbo en sustantivo. 'Implementar' se vuelve 'la implementación'.",
-          "es": "Nominalising: turning the verb into a noun. 'Implementar' becomes 'la implementación'."
+          "es": "Nominalizing: turning the verb into a noun. 'Implementar' becomes 'la implementación'."
         },
         {
           "kind": "SAY",
@@ -12600,16 +12600,16 @@
         {
           "kind": "SAY",
           "target": "El gerundio dinamiza; la nominalización formaliza. Dos registros distintos.",
-          "native": "The gerund adds motion; nominalisation adds formality. Two different registers.",
+          "native": "The gerund adds motion; nominalization adds formality. Two different registers.",
           "en": "El gerundio dinamiza; la nominalización formaliza. Dos registros distintos.",
-          "es": "The gerund adds motion; nominalisation adds formality. Two different registers."
+          "es": "The gerund adds motion; nominalization adds formality. Two different registers."
         },
         {
           "kind": "RECAP",
           "target": "Ya manejás el gerundio y la nominalización.",
-          "native": "You can handle the gerund and nominalisation.",
+          "native": "You can handle the gerund and nominalization.",
           "en": "Ya manejás el gerundio y la nominalización.",
-          "es": "You can handle the gerund and nominalisation."
+          "es": "You can handle the gerund and nominalization."
         }
       ],
       "practice": [
@@ -12877,7 +12877,7 @@
     {
       "unit": 15,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Culture, identity and how it is told",
       "moves": [
         {
@@ -12892,9 +12892,9 @@
           "item": "globalización",
           "phonetic": "gloh-bah-lee-sah-SYON",
           "target": "Globalización.",
-          "native": "Globalisation — the world into one connected market.",
+          "native": "Globalization — the world into one connected market.",
           "en": "Globalización.",
-          "es": "Globalisation — the world into one connected market."
+          "es": "Globalization — the world into one connected market."
         },
         {
           "kind": "MODEL",
@@ -13177,9 +13177,9 @@
             "kind": "SUBSTITUTE",
             "expected": "mi género favorito",
             "target": "Nombrá tu género favorito de música o cine.",
-            "native": "Name your favourite genre: 'Mi género favorito es...'.",
+            "native": "Name your favorite genre: 'Mi género favorito es...'.",
             "en": "Nombrá tu género favorito de música o cine.",
-            "es": "Name your favourite genre: 'Mi género favorito es...'."
+            "es": "Name your favorite genre: 'Mi género favorito es...'."
           }
         ],
         [
@@ -13197,7 +13197,7 @@
     {
       "unit": 15,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Culture, identity and how it is told",
       "moves": [
         {
@@ -13262,9 +13262,9 @@
         {
           "kind": "RECAP",
           "target": "Ya reconocés la emoción como disparador del subjuntivo.",
-          "native": "You can recognise emotion as a subjunctive trigger.",
+          "native": "You can recognize emotion as a subjunctive trigger.",
           "en": "Ya reconocés la emoción como disparador del subjuntivo.",
-          "es": "You can recognise emotion as a subjunctive trigger."
+          "es": "You can recognize emotion as a subjunctive trigger."
         }
       ],
       "practice": [
@@ -13555,7 +13555,7 @@
     {
       "unit": 16,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Business: money, deals and risk",
       "moves": [
         {
@@ -13896,7 +13896,7 @@
     {
       "unit": 16,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Business: money, deals and risk",
       "moves": [
         {
@@ -14228,7 +14228,7 @@
     {
       "unit": 17,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "The planet and power: climate and geopolitics",
       "moves": [
         {
@@ -14562,7 +14562,7 @@
     {
       "unit": 17,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "The planet and power: climate and geopolitics",
       "moves": [
         {
@@ -14899,7 +14899,7 @@
     {
       "unit": 18,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Science: the mind, life and evidence",
       "moves": [
         {
@@ -15123,9 +15123,9 @@
           "item": "senescencia",
           "phonetic": "seh-neh-SEN-syah",
           "target": "Senescencia.",
-          "native": "Senescence — the biology of ageing.",
+          "native": "Senescence — the biology of aging.",
           "en": "Senescencia.",
-          "es": "Senescence — the biology of ageing."
+          "es": "Senescence — the biology of aging."
         },
         {
           "kind": "MODEL",
@@ -15221,7 +15221,7 @@
     {
       "unit": 18,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Science: the mind, life and evidence",
       "moves": [
         {
@@ -15421,9 +15421,9 @@
         {
           "kind": "SAY",
           "target": "Unidad diecinueve. Cómo se organiza el poder, y cómo se abusa de él.",
-          "native": "Unit nineteen. How power is organised, and how it's abused.",
+          "native": "Unit nineteen. How power is organized, and how it's abused.",
           "en": "Unidad diecinueve. Cómo se organiza el poder, y cómo se abusa de él.",
-          "es": "Unit nineteen. How power is organised, and how it's abused."
+          "es": "Unit nineteen. How power is organized, and how it's abused."
         },
         {
           "kind": "SHOW",
@@ -15558,7 +15558,7 @@
     {
       "unit": 19,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Politics: power, rule and rhetoric",
       "moves": [
         {
@@ -15892,7 +15892,7 @@
     {
       "unit": 19,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Politics: power, rule and rhetoric",
       "moves": [
         {
@@ -16229,7 +16229,7 @@
     {
       "unit": 20,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Philosophy: knowing, being and meaning",
       "moves": [
         {
@@ -16570,7 +16570,7 @@
     {
       "unit": 20,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Philosophy: knowing, being and meaning",
       "moves": [
         {
@@ -16911,7 +16911,7 @@
     {
       "unit": 21,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Research: how knowledge is built and checked",
       "moves": [
         {
@@ -17245,7 +17245,7 @@
     {
       "unit": 21,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Research: how knowledge is built and checked",
       "moves": [
         {
@@ -17300,9 +17300,9 @@
         {
           "kind": "SAY",
           "target": "Y la nominalización: no 'analizar los datos', sino 'el análisis de los datos'.",
-          "native": "And nominalisation: not 'analizar los datos' but 'el análisis de los datos'.",
+          "native": "And nominalization: not 'analizar los datos' but 'el análisis de los datos'.",
           "en": "Y la nominalización: no 'analizar los datos', sino 'el análisis de los datos'.",
-          "es": "And nominalisation: not 'analizar los datos' but 'el análisis de los datos'."
+          "es": "And nominalization: not 'analizar los datos' but 'el análisis de los datos'."
         },
         {
           "kind": "CHORUS",
@@ -17586,7 +17586,7 @@
     {
       "unit": 22,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Media and discourse: who shapes what we think",
       "moves": [
         {
@@ -17920,7 +17920,7 @@
     {
       "unit": 22,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Media and discourse: who shapes what we think",
       "moves": [
         {
@@ -18257,7 +18257,7 @@
     {
       "unit": 23,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "The climate crisis at close range",
       "moves": [
         {
@@ -18591,7 +18591,7 @@
     {
       "unit": 23,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "The climate crisis at close range",
       "moves": [
         {
@@ -18932,7 +18932,7 @@
     {
       "unit": 24,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "International law: rules between nations",
       "moves": [
         {
@@ -19266,7 +19266,7 @@
     {
       "unit": 24,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "International law: rules between nations",
       "moves": [
         {
@@ -19606,7 +19606,7 @@
     {
       "unit": 25,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Rhetoric: the craft of persuasion",
       "moves": [
         {
@@ -19940,7 +19940,7 @@
     {
       "unit": 25,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Rhetoric: the craft of persuasion",
       "moves": [
         {
@@ -20281,7 +20281,7 @@
     {
       "unit": 26,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Literature: how a story is built and read",
       "moves": [
         {
@@ -20599,7 +20599,7 @@
     {
       "unit": 26,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Literature: how a story is built and read",
       "moves": [
         {
@@ -20766,9 +20766,9 @@
         {
           "kind": "RECAP",
           "target": "Ya podés analizar literatura en español. Eso ya es terreno C2.",
-          "native": "You can analyse literature in Spanish. That's C2 territory.",
+          "native": "You can analyze literature in Spanish. That's C2 territory.",
           "en": "Ya podés analizar literatura en español. Eso ya es terreno C2.",
-          "es": "You can analyse literature in Spanish. That's C2 territory."
+          "es": "You can analyze literature in Spanish. That's C2 territory."
         }
       ],
       "practice": [
@@ -20798,7 +20798,7 @@
       "unit": 27,
       "day": 1,
       "role": "PRESENT",
-      "focus": "Humour: irony, wit and the art of saying less",
+      "focus": "Humor: irony, wit and the art of saying less",
       "moves": [
         {
           "kind": "SAY",
@@ -20865,9 +20865,9 @@
           "item": "ingenio",
           "phonetic": "een-HEH-nyoh",
           "target": "Ingenio.",
-          "native": "Wit — quick, clever humour.",
+          "native": "Wit — quick, clever humor.",
           "en": "Ingenio.",
-          "es": "Wit — quick, clever humour."
+          "es": "Wit — quick, clever humor."
         },
         {
           "kind": "MODEL",
@@ -20909,9 +20909,9 @@
         {
           "kind": "RECAP",
           "target": "Ya podés nombrar el núcleo del humor.",
-          "native": "You can name the core of humour.",
+          "native": "You can name the core of humor.",
           "en": "Ya podés nombrar el núcleo del humor.",
-          "es": "You can name the core of humour."
+          "es": "You can name the core of humor."
         }
       ],
       "practice": [
@@ -20940,15 +20940,15 @@
     {
       "unit": 27,
       "day": 3,
-      "role": "PRACTISE",
-      "focus": "Humour: irony, wit and the art of saying less",
+      "role": "PRACTICE",
+      "focus": "Humor: irony, wit and the art of saying less",
       "moves": [
         {
           "kind": "SAY",
           "target": "Hoy, el humor bien argentino: el diminutivo irónico.",
-          "native": "Today, a very Argentine kind of humour: the ironic diminutive.",
+          "native": "Today, a very Argentine kind of humor: the ironic diminutive.",
           "en": "Hoy, el humor bien argentino: el diminutivo irónico.",
-          "es": "Today, a very Argentine kind of humour: the ironic diminutive."
+          "es": "Today, a very Argentine kind of humor: the ironic diminutive."
         },
         {
           "kind": "SHOW",
@@ -20988,9 +20988,9 @@
             "gracias por el regalito"
           ],
           "target": "El diminutivo irónico, conmigo.",
-          "native": "The ironic diminutive, with me: what a 'little' favour, nice 'little' touch, thanks for the 'little' gift.",
+          "native": "The ironic diminutive, with me: what a 'little' favor, nice 'little' touch, thanks for the 'little' gift.",
           "en": "El diminutivo irónico, conmigo.",
-          "es": "The ironic diminutive, with me: what a 'little' favour, nice 'little' touch, thanks for the 'little' gift."
+          "es": "The ironic diminutive, with me: what a 'little' favor, nice 'little' touch, thanks for the 'little' gift."
         },
         {
           "kind": "SAY",
@@ -21007,9 +21007,9 @@
             "justo lo que faltaba"
           ],
           "target": "La ironía plana, conmigo.",
-          "native": "The flat irony, with me: oh, wonderful, how marvellous, just what we needed.",
+          "native": "The flat irony, with me: oh, wonderful, how marvelous, just what we needed.",
           "en": "La ironía plana, conmigo.",
-          "es": "The flat irony, with me: oh, wonderful, how marvellous, just what we needed."
+          "es": "The flat irony, with me: oh, wonderful, how marvelous, just what we needed."
         },
         {
           "kind": "RECAP",
@@ -21046,7 +21046,7 @@
       "unit": 27,
       "day": 6,
       "role": "COMBINE",
-      "focus": "Humour: irony, wit and the art of saying less",
+      "focus": "Humor: irony, wit and the art of saying less",
       "moves": [
         {
           "kind": "SAY",
@@ -21139,23 +21139,23 @@
       "unit": 27,
       "day": 8,
       "role": "PRESENT",
-      "focus": "Humour: irony, wit and the art of saying less",
+      "focus": "Humor: irony, wit and the art of saying less",
       "moves": [
         {
           "kind": "SAY",
           "target": "El humor tiene rincones oscuros e ingeniosos. Vamos a nombrarlos.",
-          "native": "Humour has its dark and clever corners. Let's name them.",
+          "native": "Humor has its dark and clever corners. Let's name them.",
           "en": "El humor tiene rincones oscuros e ingeniosos. Vamos a nombrarlos.",
-          "es": "Humour has its dark and clever corners. Let's name them."
+          "es": "Humor has its dark and clever corners. Let's name them."
         },
         {
           "kind": "SHOW",
           "item": "humor negro",
           "phonetic": "oo-MOR NEH-groh",
           "target": "Humor negro.",
-          "native": "Black humour — finding comedy in the grim.",
+          "native": "Black humor — finding comedy in the grim.",
           "en": "Humor negro.",
-          "es": "Black humour — finding comedy in the grim."
+          "es": "Black humor — finding comedy in the grim."
         },
         {
           "kind": "MODEL",
@@ -21254,9 +21254,9 @@
             "kind": "SUBSTITUTE",
             "expected": "el humor negro",
             "target": "Decí de qué se ríe el humor negro.",
-            "native": "Say what black humour laughs at.",
+            "native": "Say what black humor laughs at.",
             "en": "Decí de qué se ríe el humor negro.",
-            "es": "Say what black humour laughs at."
+            "es": "Say what black humor laughs at."
           }
         ],
         [
@@ -21274,24 +21274,24 @@
     {
       "unit": 27,
       "day": 11,
-      "role": "PRACTISE",
-      "focus": "Humour: irony, wit and the art of saying less",
+      "role": "PRACTICE",
+      "focus": "Humor: irony, wit and the art of saying less",
       "moves": [
         {
           "kind": "SAY",
           "target": "Hoy, la pregunta que se ríe sola: la retórica en el humor.",
-          "native": "Today, the question that laughs at itself: the rhetorical one in humour.",
+          "native": "Today, the question that laughs at itself: the rhetorical one in humor.",
           "en": "Hoy, la pregunta que se ríe sola: la retórica en el humor.",
-          "es": "Today, the question that laughs at itself: the rhetorical one in humour."
+          "es": "Today, the question that laughs at itself: the rhetorical one in humor."
         },
         {
           "kind": "SHOW",
           "item": "mordacidad",
           "phonetic": "mor-dah-see-DAHD",
           "target": "Mordacidad.",
-          "native": "Mordancy — biting, sharp humour.",
+          "native": "Mordancy — biting, sharp humor.",
           "en": "Mordacidad.",
-          "es": "Mordancy — biting, sharp humour."
+          "es": "Mordancy — biting, sharp humor."
         },
         {
           "kind": "MODEL",
@@ -21329,9 +21329,9 @@
         {
           "kind": "SAY",
           "target": "La pregunta retórica más el tono seco: humor sin decir un chiste.",
-          "native": "The rhetorical question plus a dry tone: humour without telling a joke.",
+          "native": "The rhetorical question plus a dry tone: humor without telling a joke.",
           "en": "La pregunta retórica más el tono seco: humor sin decir un chiste.",
-          "es": "The rhetorical question plus a dry tone: humour without telling a joke."
+          "es": "The rhetorical question plus a dry tone: humor without telling a joke."
         },
         {
           "kind": "CHORUS",
@@ -21348,9 +21348,9 @@
         {
           "kind": "RECAP",
           "target": "Ya podés hacer humor con una pregunta y un tono seco.",
-          "native": "You can make humour with a question and a dry tone.",
+          "native": "You can make humor with a question and a dry tone.",
           "en": "Ya podés hacer humor con una pregunta y un tono seco.",
-          "es": "You can make humour with a question and a dry tone."
+          "es": "You can make humor with a question and a dry tone."
         }
       ],
       "practice": [
@@ -21380,7 +21380,7 @@
       "unit": 27,
       "day": 13,
       "role": "COMBINE",
-      "focus": "Humour: irony, wit and the art of saying less",
+      "focus": "Humor: irony, wit and the art of saying less",
       "moves": [
         {
           "kind": "SAY",
@@ -21615,7 +21615,7 @@
     {
       "unit": 28,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Register: matching your words to the room",
       "moves": [
         {
@@ -21682,9 +21682,9 @@
             "usar, emplear"
           ],
           "target": "Más escaleras, conmigo.",
-          "native": "More ladders, with me: end/finalise, help/assist, use/employ.",
+          "native": "More ladders, with me: end/finalize, help/assist, use/employ.",
           "en": "Más escaleras, conmigo.",
-          "es": "More ladders, with me: end/finalise, help/assist, use/employ."
+          "es": "More ladders, with me: end/finalize, help/assist, use/employ."
         },
         {
           "kind": "RECAP",
@@ -21726,18 +21726,18 @@
         {
           "kind": "SAY",
           "target": "Ahora la maquinaria de lo formal: la nominalización.",
-          "native": "Now the machinery of the formal: nominalisation.",
+          "native": "Now the machinery of the formal: nominalization.",
           "en": "Ahora la maquinaria de lo formal: la nominalización.",
-          "es": "Now the machinery of the formal: nominalisation."
+          "es": "Now the machinery of the formal: nominalization."
         },
         {
           "kind": "SHOW",
           "item": "nominalización",
           "phonetic": "noh-mee-nah-lee-sah-SYON",
           "target": "Nominalización.",
-          "native": "Nominalisation — turning a verb into a noun.",
+          "native": "Nominalization — turning a verb into a noun.",
           "en": "Nominalización.",
-          "es": "Nominalisation — turning a verb into a noun."
+          "es": "Nominalization — turning a verb into a noun."
         },
         {
           "kind": "MODEL",
@@ -21768,9 +21768,9 @@
             "se dio consideración"
           ],
           "target": "Las frases nominalizadas, conmigo.",
-          "native": "The nominalised phrases, with me: a decision was made, an analysis was carried out, consideration was given.",
+          "native": "The nominalized phrases, with me: a decision was made, an analysis was carried out, consideration was given.",
           "en": "Las frases nominalizadas, conmigo.",
-          "es": "The nominalised phrases, with me: a decision was made, an analysis was carried out, consideration was given."
+          "es": "The nominalized phrases, with me: a decision was made, an analysis was carried out, consideration was given."
         },
         {
           "kind": "SAY",
@@ -21793,9 +21793,9 @@
             "kind": "SUBSTITUTE",
             "expected": "se tomó una decisión",
             "target": "Nominalizá 'decidieron'.",
-            "native": "Nominalise 'decidieron'.",
+            "native": "Nominalize 'decidieron'.",
             "en": "Nominalizá 'decidieron'.",
-            "es": "Nominalise 'decidieron'."
+            "es": "Nominalize 'decidieron'."
           }
         ],
         [
@@ -21803,9 +21803,9 @@
             "kind": "PRODUCE",
             "expected": "se realizó",
             "target": "Enunciá una acción de la manera formal y nominalizada.",
-            "native": "State an action the formal, nominalised way.",
+            "native": "State an action the formal, nominalized way.",
             "en": "Enunciá una acción de la manera formal y nominalizada.",
-            "es": "State an action the formal, nominalised way."
+            "es": "State an action the formal, nominalized way."
           }
         ]
       ]
@@ -21828,9 +21828,9 @@
           "item": "lenguaje diplomático",
           "phonetic": "len-GWAH-heh dee-ploh-MAH-tee-koh",
           "target": "Lenguaje diplomático.",
-          "native": "Diplomatic language — careful words that avoid offence.",
+          "native": "Diplomatic language — careful words that avoid offense.",
           "en": "Lenguaje diplomático.",
-          "es": "Diplomatic language — careful words that avoid offence."
+          "es": "Diplomatic language — careful words that avoid offense."
         },
         {
           "kind": "MODEL",
@@ -21949,7 +21949,7 @@
     {
       "unit": 28,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Register: matching your words to the room",
       "moves": [
         {
@@ -22012,16 +22012,16 @@
             "sin ánimo de ofender"
           ],
           "target": "El matiz que baja la guardia, conmigo.",
-          "native": "The hedge that lowers the guard, with me: I may be wrong, I'm not sure it's wise, no offence meant.",
+          "native": "The hedge that lowers the guard, with me: I may be wrong, I'm not sure it's wise, no offense meant.",
           "en": "El matiz que baja la guardia, conmigo.",
-          "es": "The hedge that lowers the guard, with me: I may be wrong, I'm not sure it's wise, no offence meant."
+          "es": "The hedge that lowers the guard, with me: I may be wrong, I'm not sure it's wise, no offense meant."
         },
         {
           "kind": "RECAP",
           "target": "Ya podés discrepar y corregir sin ofender.",
-          "native": "You can disagree and correct without giving offence.",
+          "native": "You can disagree and correct without giving offense.",
           "en": "Ya podés discrepar y corregir sin ofender.",
-          "es": "You can disagree and correct without giving offence."
+          "es": "You can disagree and correct without giving offense."
         }
       ],
       "practice": [
@@ -22056,9 +22056,9 @@
         {
           "kind": "SAY",
           "target": "Último día. Movamos el registro a voluntad: escalera, nominalizar, matizar.",
-          "native": "Last day. Let's flex register at will: ladder, nominalise, hedge.",
+          "native": "Last day. Let's flex register at will: ladder, nominalize, hedge.",
           "en": "Último día. Movamos el registro a voluntad: escalera, nominalizar, matizar.",
-          "es": "Last day. Let's flex register at will: ladder, nominalise, hedge."
+          "es": "Last day. Let's flex register at will: ladder, nominalize, hedge."
         },
         {
           "kind": "SHOW",
@@ -22263,7 +22263,7 @@
     {
       "unit": 29,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Idioms: saying it the way a native would",
       "moves": [
         {
@@ -22416,9 +22416,9 @@
             "dejar de"
           ],
           "target": "Las perífrasis, conmigo.",
-          "native": "The periphrases, with me: to start to, to realise, to stop.",
+          "native": "The periphrases, with me: to start to, to realize, to stop.",
           "en": "Las perífrasis, conmigo.",
-          "es": "The periphrases, with me: to start to, to realise, to stop."
+          "es": "The periphrases, with me: to start to, to realize, to stop."
         },
         {
           "kind": "SAY",
@@ -22441,9 +22441,9 @@
             "kind": "SUBSTITUTE",
             "expected": "darse cuenta",
             "target": "Decí algo de lo que te diste cuenta hace poco.",
-            "native": "Say something you realised recently: 'Me di cuenta de...'.",
+            "native": "Say something you realized recently: 'Me di cuenta de...'.",
             "en": "Decí algo de lo que te diste cuenta hace poco.",
-            "es": "Say something you realised recently: 'Me di cuenta de...'."
+            "es": "Say something you realized recently: 'Me di cuenta de...'."
           }
         ],
         [
@@ -22597,7 +22597,7 @@
     {
       "unit": 29,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Idioms: saying it the way a native would",
       "moves": [
         {
@@ -22915,7 +22915,7 @@
     {
       "unit": 30,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Mastery: doing anything with the language",
       "moves": [
         {
@@ -23249,7 +23249,7 @@
     {
       "unit": 30,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Mastery: doing anything with the language",
       "moves": [
         {
@@ -23390,9 +23390,9 @@
         {
           "kind": "SAY",
           "target": "Podés parafrasear, sintetizar, mediar y cambiar de registro a voluntad.",
-          "native": "You can paraphrase, synthesise, mediate, and shift register at will.",
+          "native": "You can paraphrase, synthesize, mediate, and shift register at will.",
           "en": "Podés parafrasear, sintetizar, mediar y cambiar de registro a voluntad.",
-          "es": "You can paraphrase, synthesise, mediate, and shift register at will."
+          "es": "You can paraphrase, synthesize, mediate, and shift register at will."
         },
         {
           "kind": "CHORUS",

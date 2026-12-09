@@ -21956,7 +21956,7 @@
       "topic": "emphatic_fronting",
       "unit": 25,
       "type": "choose",
-      "question": "Mucho se habla de persuasión, pero pocos la _____ dominan de verdad. (maîtrisent vraiment)",
+      "question": "Mucho se habla de persuasión, pero pocos la _____ de verdad. (maîtrisent vraiment)",
       "options": [
         "dominan",
         "dominen",
@@ -23937,7 +23937,7 @@
       "topic": "rhetorical_questions_humor",
       "unit": 27,
       "type": "choose",
-      "question": "¿_____ te imaginas la cara que puso? (te)",
+      "question": "¿_____ imaginas la cara que puso? (te)",
       "options": [
         "Te",
         "Se",

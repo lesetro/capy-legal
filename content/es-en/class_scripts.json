@@ -263,9 +263,9 @@
           {
             "kind": "SUBSTITUTE",
             "expected": "her name is",
-            "target": "Now introduce your mum.",
+            "target": "Now introduce your mom.",
             "native": "Presentá a tu mamá: «her name is» y su nombre.",
-            "en": "Now introduce your mum.",
+            "en": "Now introduce your mom.",
             "es": "Presentá a tu mamá: «her name is» y su nombre."
           }
         ],
@@ -304,14 +304,14 @@
     {
       "unit": 1,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Presentarse y deletrear",
       "moves": [
         {
           "kind": "SAY",
-          "target": "Welcome back. Today we practise.",
+          "target": "Welcome back. Today we practice.",
           "native": "Bienvenido de vuelta. Hoy practicamos lo de ayer.",
-          "en": "Welcome back. Today we practise.",
+          "en": "Welcome back. Today we practice.",
           "es": "Bienvenido de vuelta. Hoy practicamos lo de ayer."
         },
         {
@@ -720,7 +720,7 @@
     {
       "unit": 1,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Presentarse y deletrear",
       "moves": [
         {
@@ -1191,7 +1191,7 @@
     {
       "unit": 2,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Los números",
       "moves": [
         {
@@ -1778,7 +1778,7 @@
     {
       "unit": 2,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Los números",
       "moves": [
         {
@@ -2188,7 +2188,7 @@
     {
       "unit": 3,
       "day": 7,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Días, meses y la hora",
       "moves": [
         {
@@ -2653,7 +2653,7 @@
     {
       "unit": 4,
       "day": 7,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "El verbo to be",
       "moves": [
         {
@@ -2921,10 +2921,10 @@
           "kind": "SHOW",
           "item": "mother",
           "phonetic": "MO-der",
-          "target": "Mother. Mum.",
-          "native": "Madre. En el día a día se dice «mum».",
-          "en": "Mother. Mum.",
-          "es": "Madre. En el día a día se dice «mum»."
+          "target": "Mother. Mom.",
+          "native": "Madre. En el día a día se dice «mom».",
+          "en": "Mother. Mom.",
+          "es": "Madre. En el día a día se dice «mom»."
         },
         {
           "kind": "MODEL",
@@ -3059,7 +3059,7 @@
     {
       "unit": 5,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Familia y oraciones propias",
       "moves": [
         {
@@ -3393,7 +3393,7 @@
     {
       "unit": 5,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Familia y oraciones propias",
       "moves": [
         {
@@ -3638,18 +3638,18 @@
         {
           "kind": "SAY",
           "target": "You already know how to introduce yourself. Now you can talk about your day.",
-          "native": "Ya sabes presentarte. Ahora vas a poder contar tu dia.",
+          "native": "Ya sabés presentarte. Ahora vas a poder contar tu día.",
           "en": "You already know how to introduce yourself. Now you can talk about your day.",
-          "es": "Ya sabes presentarte. Ahora vas a poder contar tu dia."
+          "es": "Ya sabés presentarte. Ahora vas a poder contar tu día."
         },
         {
           "kind": "SHOW",
           "item": "breakfast",
           "phonetic": "BREK-fast",
           "target": "The first meal of the day.",
-          "native": "La primera comida del dia.",
+          "native": "La primera comida del día.",
           "en": "The first meal of the day.",
-          "es": "La primera comida del dia."
+          "es": "La primera comida del día."
         },
         {
           "kind": "MODEL",
@@ -3670,9 +3670,9 @@
           "item": "lunch",
           "phonetic": "LANCH",
           "target": "The meal in the middle of the day.",
-          "native": "La comida del mediodia.",
+          "native": "La comida del mediodía.",
           "en": "The meal in the middle of the day.",
-          "es": "La comida del mediodia."
+          "es": "La comida del mediodía."
         },
         {
           "kind": "MODEL",
@@ -3813,9 +3813,9 @@
         {
           "kind": "RECAP",
           "target": "Now you can name your meals.",
-          "native": "Ya podes nombrar lo que comes. En los proximos dias lo vas a describir.",
+          "native": "Ya podés nombrar lo que comés. En los próximos días lo vas a describir.",
           "en": "Now you can name your meals.",
-          "es": "Ya podes nombrar lo que comes. En los proximos dias lo vas a describir."
+          "es": "Ya podés nombrar lo que comés. En los próximos días lo vas a describir."
         }
       ],
       "practice": [
@@ -3824,9 +3824,9 @@
             "kind": "SUBSTITUTE",
             "expected": "for breakfast",
             "target": "What do you have for breakfast?",
-            "native": "Que desayunas? Decilo con «for breakfast».",
+            "native": "¿Qué desayunás? Decilo con «for breakfast».",
             "en": "What do you have for breakfast?",
-            "es": "Que desayunas? Decilo con «for breakfast»."
+            "es": "¿Qué desayunás? Decilo con «for breakfast»."
           }
         ],
         [
@@ -3834,9 +3834,9 @@
             "kind": "SUBSTITUTE",
             "expected": "for lunch",
             "target": "And for lunch?",
-            "native": "Y al mediodia? Usa «for lunch».",
+            "native": "¿Y al mediodía? Usá «for lunch».",
             "en": "And for lunch?",
-            "es": "Y al mediodia? Usa «for lunch»."
+            "es": "¿Y al mediodía? Usá «for lunch»."
           }
         ],
         [
@@ -3854,9 +3854,9 @@
             "kind": "PRODUCE",
             "expected": "breakfast",
             "target": "Tell me about your day of food.",
-            "native": "Contame que comes en un dia entero.",
+            "native": "Contame qué comés en un día entero.",
             "en": "Tell me about your day of food.",
-            "es": "Contame que comes en un dia entero."
+            "es": "Contame qué comés en un día entero."
           }
         ]
       ]
@@ -3864,7 +3864,7 @@
     {
       "unit": 6,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Comida, gustos y tiempo libre",
       "moves": [
         {
@@ -4032,10 +4032,10 @@
           {
             "kind": "SUBSTITUTE",
             "expected": "is",
-            "target": "Describe your favourite food.",
-            "native": "Describi tu comida favorita usando «is».",
-            "en": "Describe your favourite food.",
-            "es": "Describi tu comida favorita usando «is»."
+            "target": "Describe your favorite food.",
+            "native": "Describí tu comida favorita usando «is».",
+            "en": "Describe your favorite food.",
+            "es": "Describí tu comida favorita usando «is»."
           }
         ],
         [
@@ -4043,9 +4043,9 @@
             "kind": "SUBSTITUTE",
             "expected": "is",
             "target": "Is your food spicy or sweet?",
-            "native": "Tu comida es picante o dulce? Contesta entero.",
+            "native": "¿Tu comida es picante o dulce? Contestá entero.",
             "en": "Is your food spicy or sweet?",
-            "es": "Tu comida es picante o dulce? Contesta entero."
+            "es": "¿Tu comida es picante o dulce? Contestá entero."
           }
         ],
         [
@@ -4063,9 +4063,9 @@
             "kind": "PRODUCE",
             "expected": "is",
             "target": "What did you eat today? How was it?",
-            "native": "Que comiste hoy y como estaba?",
+            "native": "¿Qué comiste hoy y cómo estaba?",
             "en": "What did you eat today? How was it?",
-            "es": "Que comiste hoy y como estaba?"
+            "es": "¿Qué comiste hoy y cómo estaba?"
           }
         ]
       ]
@@ -4155,16 +4155,16 @@
         {
           "kind": "SAY",
           "target": "My name is Capy and I have fruit for breakfast.",
-          "native": "Escucha: «My name is Capy and I have fruit for breakfast». Te presentas y contas.",
+          "native": "Escuchá: «My name is Capy and I have fruit for breakfast». Te presentás y contás.",
           "en": "My name is Capy and I have fruit for breakfast.",
-          "es": "Escucha: «My name is Capy and I have fruit for breakfast». Te presentas y contas."
+          "es": "Escuchá: «My name is Capy and I have fruit for breakfast». Te presentás y contás."
         },
         {
           "kind": "RECAP",
           "target": "You can introduce yourself and talk about your food.",
-          "native": "Ya podes presentarte y contar que comes. Eso ya es una conversacion.",
+          "native": "Ya podés presentarte y contar qué comés. Eso ya es una conversación.",
           "en": "You can introduce yourself and talk about your food.",
-          "es": "Ya podes presentarte y contar que comes. Eso ya es una conversacion."
+          "es": "Ya podés presentarte y contar qué comés. Eso ya es una conversación."
         }
       ],
       "practice": [
@@ -4173,9 +4173,9 @@
             "kind": "SUBSTITUTE",
             "expected": "my name is",
             "target": "Introduce yourself and say what you eat.",
-            "native": "Presentate y conta que comes: «My name is... and I have...».",
+            "native": "Presentate y contá qué comés: «My name is... and I have...».",
             "en": "Introduce yourself and say what you eat.",
-            "es": "Presentate y conta que comes: «My name is... and I have...»."
+            "es": "Presentate y contá qué comés: «My name is... and I have...»."
           }
         ],
         [
@@ -4183,9 +4183,9 @@
             "kind": "SUBSTITUTE",
             "expected": "she has",
             "target": "Say what your mother has for breakfast.",
-            "native": "Conta que desayuna tu mama: «She has...».",
+            "native": "Contá qué desayuna tu mamá: «She has...».",
             "en": "Say what your mother has for breakfast.",
-            "es": "Conta que desayuna tu mama: «She has...»."
+            "es": "Contá qué desayuna tu mamá: «She has...»."
           }
         ],
         [
@@ -4193,9 +4193,9 @@
             "kind": "PRODUCE",
             "expected": "has",
             "target": "Introduce a friend and say what they eat.",
-            "native": "Presenta a un amigo y conta que come.",
+            "native": "Presentá a un amigo y contá qué come.",
             "en": "Introduce a friend and say what they eat.",
-            "es": "Presenta a un amigo y conta que come."
+            "es": "Presentá a un amigo y contá qué come."
           }
         ]
       ]
@@ -4218,9 +4218,9 @@
           "item": "swimming",
           "phonetic": "SUI-ming",
           "target": "I like swimming.",
-          "native": "Natacion, nadar.",
+          "native": "Natación, nadar.",
           "en": "I like swimming.",
-          "es": "Natacion, nadar."
+          "es": "Natación, nadar."
         },
         {
           "kind": "MODEL",
@@ -4285,9 +4285,9 @@
         {
           "kind": "SAY",
           "target": "Careful: after like, the verb takes -ing. I like swimming, not I like swim.",
-          "native": "Ojo con esto: despues de «like» el verbo lleva -ing. Se dice «I like swimming», nunca «I like swim».",
+          "native": "Ojo con esto: después de «like» el verbo lleva -ing. Se dice «I like swimming», nunca «I like swim».",
           "en": "Careful: after like, the verb takes -ing. I like swimming, not I like swim.",
-          "es": "Ojo con esto: despues de «like» el verbo lleva -ing. Se dice «I like swimming», nunca «I like swim»."
+          "es": "Ojo con esto: después de «like» el verbo lleva -ing. Se dice «I like swimming», nunca «I like swim»."
         },
         {
           "kind": "SHOW",
@@ -4372,9 +4372,9 @@
             "kind": "SUBSTITUTE",
             "expected": "like",
             "target": "Do you like swimming?",
-            "native": "Te gusta nadar? Contesta con «I like» o «I don't like».",
+            "native": "¿Te gusta nadar? Contestá con «I like» o «I don't like».",
             "en": "Do you like swimming?",
-            "es": "Te gusta nadar? Contesta con «I like» o «I don't like»."
+            "es": "¿Te gusta nadar? Contestá con «I like» o «I don't like»."
           }
         ],
         [
@@ -4382,9 +4382,9 @@
             "kind": "SUBSTITUTE",
             "expected": "i love",
             "target": "Say something you love.",
-            "native": "Deci algo que te encanta: «I love ...ing».",
+            "native": "Decí algo que te encanta: «I love ...ing».",
             "en": "Say something you love.",
-            "es": "Deci algo que te encanta: «I love ...ing»."
+            "es": "Decí algo que te encanta: «I love ...ing»."
           }
         ],
         [
@@ -4392,9 +4392,9 @@
             "kind": "SUBSTITUTE",
             "expected": "like",
             "target": "Say something you don't like.",
-            "native": "Deci algo que no te gusta.",
+            "native": "Decí algo que no te gusta.",
             "en": "Say something you don't like.",
-            "es": "Deci algo que no te gusta."
+            "es": "Decí algo que no te gusta."
           }
         ],
         [
@@ -4412,15 +4412,15 @@
     {
       "unit": 6,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Comida, gustos y tiempo libre",
       "moves": [
         {
           "kind": "SAY",
           "target": "More things to like: your free time.",
-          "native": "Mas cosas para que te gusten: el tiempo libre.",
+          "native": "Más cosas para que te gusten: el tiempo libre.",
           "en": "More things to like: your free time.",
-          "es": "Mas cosas para que te gusten: el tiempo libre."
+          "es": "Más cosas para que te gusten: el tiempo libre."
         },
         {
           "kind": "SHOW",
@@ -4570,9 +4570,9 @@
         {
           "kind": "RECAP",
           "target": "You can ask, not only answer.",
-          "native": "Ya podes preguntar, no solo contestar. Una conversacion va para los dos lados.",
+          "native": "Ya podés preguntar, no solo contestar. Una conversación va para los dos lados.",
           "en": "You can ask, not only answer.",
-          "es": "Ya podes preguntar, no solo contestar. Una conversacion va para los dos lados."
+          "es": "Ya podés preguntar, no solo contestar. Una conversación va para los dos lados."
         }
       ],
       "practice": [
@@ -4601,9 +4601,9 @@
             "kind": "SUBSTITUTE",
             "expected": "like",
             "target": "What is your hobby?",
-            "native": "Cual es tu pasatiempo? Contesta con -ing.",
+            "native": "¿Cuál es tu pasatiempo? Contestá con -ing.",
             "en": "What is your hobby?",
-            "es": "Cual es tu pasatiempo? Contesta con -ing."
+            "es": "¿Cuál es tu pasatiempo? Contestá con -ing."
           }
         ],
         [
@@ -4627,9 +4627,9 @@
         {
           "kind": "SAY",
           "target": "Last new day of the unit. Everything together.",
-          "native": "Ultimo dia con material nuevo de la unidad. Ahora va todo junto.",
+          "native": "Último día con material nuevo de la unidad. Ahora va todo junto.",
           "en": "Last new day of the unit. Everything together.",
-          "es": "Ultimo dia con material nuevo de la unidad. Ahora va todo junto."
+          "es": "Último día con material nuevo de la unidad. Ahora va todo junto."
         },
         {
           "kind": "SHOW",
@@ -4710,9 +4710,9 @@
         {
           "kind": "RECAP",
           "target": "Food, likes and free time. That is unit six.",
-          "native": "Comida, gustos y tiempo libre: eso es la unidad seis. De aca en adelante, a practicarlo.",
+          "native": "Comida, gustos y tiempo libre: eso es la unidad seis. De acá en adelante, a practicarlo.",
           "en": "Food, likes and free time. That is unit six.",
-          "es": "Comida, gustos y tiempo libre: eso es la unidad seis. De aca en adelante, a practicarlo."
+          "es": "Comida, gustos y tiempo libre: eso es la unidad seis. De acá en adelante, a practicarlo."
         }
       ],
       "practice": [
@@ -4731,9 +4731,9 @@
             "kind": "PRODUCE",
             "expected": "like",
             "target": "What do you eat and what do you like doing?",
-            "native": "Que comes y que te gusta hacer? Todo en una.",
+            "native": "¿Qué comés y qué te gusta hacer? Todo en una.",
             "en": "What do you eat and what do you like doing?",
-            "es": "Que comes y que te gusta hacer? Todo en una."
+            "es": "¿Qué comés y qué te gusta hacer? Todo en una."
           }
         ],
         [
@@ -4741,9 +4741,9 @@
             "kind": "SUBSTITUTE",
             "expected": "always",
             "target": "Say what you always do on Sunday.",
-            "native": "Deci que haces siempre los domingos.",
+            "native": "Decí qué hacés siempre los domingos.",
             "en": "Say what you always do on Sunday.",
-            "es": "Deci que haces siempre los domingos."
+            "es": "Decí qué hacés siempre los domingos."
           }
         ],
         [
@@ -4751,9 +4751,9 @@
             "kind": "SUBSTITUTE",
             "expected": "love",
             "target": "Say what you love and what you don't like.",
-            "native": "Deci una cosa que te encanta y una que no te gusta.",
+            "native": "Decí una cosa que te encanta y una que no te gusta.",
             "en": "Say what you love and what you don't like.",
-            "es": "Deci una cosa que te encanta y una que no te gusta."
+            "es": "Decí una cosa que te encanta y una que no te gusta."
           }
         ]
       ]
@@ -4774,9 +4774,9 @@
         {
           "kind": "SAY",
           "target": "You can already talk about your day. Now you can go somewhere.",
-          "native": "Ya podes hablar de tu dia. Ahora vas a poder moverte.",
+          "native": "Ya podés hablar de tu día. Ahora vas a poder moverte.",
           "en": "You can already talk about your day. Now you can go somewhere.",
-          "es": "Ya podes hablar de tu dia. Ahora vas a poder moverte."
+          "es": "Ya podés hablar de tu día. Ahora vas a poder moverte."
         },
         {
           "kind": "SHOW",
@@ -4875,9 +4875,9 @@
           "item": "to book",
           "phonetic": "tu BUK",
           "target": "To book: to reserve.",
-          "native": "Reservar. Ojo: «book» tambien es libro.",
+          "native": "Reservar. Ojo: «book» también es libro.",
           "en": "To book: to reserve.",
-          "es": "Reservar. Ojo: «book» tambien es libro."
+          "es": "Reservar. Ojo: «book» también es libro."
         },
         {
           "kind": "MODEL",
@@ -4909,9 +4909,9 @@
         {
           "kind": "RECAP",
           "target": "Four words and you can start a trip.",
-          "native": "Con cuatro palabras ya arrancas un viaje. Manana las usamos.",
+          "native": "Con cuatro palabras ya arrancás un viaje. Mañana las usamos.",
           "en": "Four words and you can start a trip.",
-          "es": "Con cuatro palabras ya arrancas un viaje. Manana las usamos."
+          "es": "Con cuatro palabras ya arrancás un viaje. Mañana las usamos."
         }
       ],
       "practice": [
@@ -4920,17 +4920,17 @@
             "kind": "SUBSTITUTE",
             "expected": "airport",
             "target": "Say airport.",
-            "native": "Deci «aeropuerto» en ingles.",
+            "native": "Decí «aeropuerto» en inglés.",
             "en": "Say airport.",
-            "es": "Deci «aeropuerto» en ingles."
+            "es": "Decí «aeropuerto» en inglés."
           },
           {
             "kind": "SUBSTITUTE",
             "expected": "flight",
             "target": "Say flight.",
-            "native": "Deci «vuelo».",
+            "native": "Decí «vuelo».",
             "en": "Say flight.",
-            "es": "Deci «vuelo»."
+            "es": "Decí «vuelo»."
           }
         ],
         [
@@ -4938,9 +4938,9 @@
             "kind": "SUBSTITUTE",
             "expected": "book",
             "target": "How do you say «reservar»?",
-            "native": "Como se dice «reservar»?",
+            "native": "¿Cómo se dice «reservar»?",
             "en": "How do you say «reservar»?",
-            "es": "Como se dice «reservar»?"
+            "es": "¿Cómo se dice «reservar»?"
           }
         ]
       ]
@@ -4948,7 +4948,7 @@
     {
       "unit": 7,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Viajes y transporte",
       "moves": [
         {
@@ -4963,9 +4963,9 @@
           "item": "Where is the gate?",
           "phonetic": "uer is de GUEIT",
           "target": "Where is the gate?",
-          "native": "«Where is the gate?»: donde esta la puerta de embarque.",
+          "native": "«Where is the gate?»: dónde está la puerta de embarque.",
           "en": "Where is the gate?",
-          "es": "«Where is the gate?»: donde esta la puerta de embarque."
+          "es": "«Where is the gate?»: dónde está la puerta de embarque."
         },
         {
           "kind": "MODEL",
@@ -5052,24 +5052,24 @@
         },
         {
           "kind": "SHOW",
-          "item": "A return ticket to Madrid, please.",
+          "item": "A round-trip ticket to Madrid, please.",
           "phonetic": "a ri-TERN TI-ket tu ma-DRID pliis",
-          "target": "A return ticket to Madrid, please.",
+          "target": "A round-trip ticket to Madrid, please.",
           "native": "Un pasaje de ida y vuelta a Madrid, por favor.",
-          "en": "A return ticket to Madrid, please.",
+          "en": "A round-trip ticket to Madrid, please.",
           "es": "Un pasaje de ida y vuelta a Madrid, por favor."
         },
         {
           "kind": "MODEL",
-          "item": "A return ticket to Madrid, please.",
+          "item": "A round-trip ticket to Madrid, please.",
           "phonetic": "a ri-TERN TI-ket tu ma-DRID pliis"
         },
         {
           "kind": "RECAP",
           "target": "You can buy a ticket now.",
-          "native": "Ya podes comprar un pasaje. Manana lo juntamos con lo anterior.",
+          "native": "Ya podés comprar un pasaje. Mañana lo juntamos con lo anterior.",
           "en": "You can buy a ticket now.",
-          "es": "Ya podes comprar un pasaje. Manana lo juntamos con lo anterior."
+          "es": "Ya podés comprar un pasaje. Mañana lo juntamos con lo anterior."
         }
       ],
       "practice": [
@@ -5078,17 +5078,17 @@
             "kind": "SUBSTITUTE",
             "expected": "where is the gate",
             "target": "Ask where the gate is.",
-            "native": "Pregunta donde esta la puerta.",
+            "native": "Preguntá dónde está la puerta.",
             "en": "Ask where the gate is.",
-            "es": "Pregunta donde esta la puerta."
+            "es": "Preguntá dónde está la puerta."
           },
           {
             "kind": "SUBSTITUTE",
             "expected": "delayed",
             "target": "Say «demorado».",
-            "native": "Deci «demorado».",
+            "native": "Decí «demorado».",
             "en": "Say «demorado».",
-            "es": "Deci «demorado»."
+            "es": "Decí «demorado»."
           }
         ]
       ]
@@ -5125,9 +5125,9 @@
           "item": "My name is Ana. Here is my ticket.",
           "phonetic": "mai NEIM is A-na jir is mai TI-ket",
           "target": "My name is Ana. Here is my ticket.",
-          "native": "Me llamo Ana. Aca esta mi pasaje.",
+          "native": "Me llamo Ana. Acá está mi pasaje.",
           "en": "My name is Ana. Here is my ticket.",
-          "es": "Me llamo Ana. Aca esta mi pasaje."
+          "es": "Me llamo Ana. Acá está mi pasaje."
         },
         {
           "kind": "MODEL",
@@ -5160,9 +5160,9 @@
         {
           "kind": "SAY",
           "target": "Numbers, time, your name and now a ticket. Eso es un viaje entero.",
-          "native": "Numeros, hora, tu nombre y ahora un pasaje: eso es un viaje entero.",
+          "native": "Números, hora, tu nombre y ahora un pasaje: eso es un viaje entero.",
           "en": "Numbers, time, your name and now a ticket. Eso es un viaje entero.",
-          "es": "Numeros, hora, tu nombre y ahora un pasaje: eso es un viaje entero."
+          "es": "Números, hora, tu nombre y ahora un pasaje: eso es un viaje entero."
         },
         {
           "kind": "RECAP",
@@ -5178,9 +5178,9 @@
             "kind": "PRODUCE",
             "expected": "I have a flight at eight",
             "target": "Tell me you have a flight at eight.",
-            "native": "Deci que tenes un vuelo a las ocho.",
+            "native": "Decí que tenés un vuelo a las ocho.",
             "en": "Tell me you have a flight at eight.",
-            "es": "Deci que tenes un vuelo a las ocho."
+            "es": "Decí que tenés un vuelo a las ocho."
           }
         ]
       ]
@@ -5304,17 +5304,17 @@
             "kind": "SUBSTITUTE",
             "expected": "platform",
             "target": "Say platform.",
-            "native": "Deci «anden».",
+            "native": "Decí «andén».",
             "en": "Say platform.",
-            "es": "Deci «anden»."
+            "es": "Decí «andén»."
           },
           {
             "kind": "SUBSTITUTE",
             "expected": "on time",
             "target": "Say on time.",
-            "native": "Deci «a horario».",
+            "native": "Decí «a horario».",
             "en": "Say on time.",
-            "es": "Deci «a horario»."
+            "es": "Decí «a horario»."
           }
         ]
       ]
@@ -5322,24 +5322,24 @@
     {
       "unit": 7,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Viajes y transporte",
       "moves": [
         {
           "kind": "SAY",
           "target": "Today: what went wrong on the trip.",
-          "native": "Hoy: lo que salio mal en el viaje.",
+          "native": "Hoy: lo que salió mal en el viaje.",
           "en": "Today: what went wrong on the trip.",
-          "es": "Hoy: lo que salio mal en el viaje."
+          "es": "Hoy: lo que salió mal en el viaje."
         },
         {
           "kind": "SHOW",
           "item": "I missed my train.",
           "phonetic": "ai MIST mai TREIN",
           "target": "I missed my train.",
-          "native": "Perdi el tren. Fijate el pasado: «missed».",
+          "native": "Perdí el tren. Fijate el pasado: «missed».",
           "en": "I missed my train.",
-          "es": "Perdi el tren. Fijate el pasado: «missed»."
+          "es": "Perdí el tren. Fijate el pasado: «missed»."
         },
         {
           "kind": "MODEL",
@@ -5386,9 +5386,9 @@
         {
           "kind": "RECAP",
           "target": "Things go wrong and now you can say so.",
-          "native": "Las cosas salen mal, y ahora sabes decirlo.",
+          "native": "Las cosas salen mal, y ahora sabés decirlo.",
           "en": "Things go wrong and now you can say so.",
-          "es": "Las cosas salen mal, y ahora sabes decirlo."
+          "es": "Las cosas salen mal, y ahora sabés decirlo."
         }
       ],
       "practice": [
@@ -5397,9 +5397,9 @@
             "kind": "PRODUCE",
             "expected": "the flight was delayed",
             "target": "Tell me your flight was delayed.",
-            "native": "Deci que tu vuelo estuvo demorado.",
+            "native": "Decí que tu vuelo estuvo demorado.",
             "en": "Tell me your flight was delayed.",
-            "es": "Deci que tu vuelo estuvo demorado."
+            "es": "Decí que tu vuelo estuvo demorado."
           }
         ]
       ]
@@ -5413,18 +5413,18 @@
         {
           "kind": "SAY",
           "target": "Last day of unit seven. All together.",
-          "native": "Ultimo dia de la unidad siete. Todo junto.",
+          "native": "Último día de la unidad siete. Todo junto.",
           "en": "Last day of unit seven. All together.",
-          "es": "Ultimo dia de la unidad siete. Todo junto."
+          "es": "Último día de la unidad siete. Todo junto."
         },
         {
           "kind": "SHOW",
           "item": "Excuse me, where is platform four?",
           "phonetic": "eks-KIUS mi uer is PLAT-form FOR",
           "target": "Excuse me, where is platform four?",
-          "native": "Disculpe, donde esta el anden cuatro?",
+          "native": "Disculpe, ¿dónde está el andén cuatro?",
           "en": "Excuse me, where is platform four?",
-          "es": "Disculpe, donde esta el anden cuatro?"
+          "es": "Disculpe, ¿dónde está el andén cuatro?"
         },
         {
           "kind": "MODEL",
@@ -5436,9 +5436,9 @@
           "item": "My train was late and it was crowded.",
           "phonetic": "mai TREIN uas LEIT and it uas CRAU-ded",
           "target": "My train was late and it was crowded.",
-          "native": "Mi tren llego tarde y venia lleno.",
+          "native": "Mi tren llegó tarde y venía lleno.",
           "en": "My train was late and it was crowded.",
-          "es": "Mi tren llego tarde y venia lleno."
+          "es": "Mi tren llegó tarde y venía lleno."
         },
         {
           "kind": "MODEL",
@@ -5480,9 +5480,9 @@
         {
           "kind": "RECAP",
           "target": "You can travel and complain about it. Next: work.",
-          "native": "Ya podes viajar y quejarte del viaje. Lo que sigue: el trabajo.",
+          "native": "Ya podés viajar y quejarte del viaje. Lo que sigue: el trabajo.",
           "en": "You can travel and complain about it. Next: work.",
-          "es": "Ya podes viajar y quejarte del viaje. Lo que sigue: el trabajo."
+          "es": "Ya podés viajar y quejarte del viaje. Lo que sigue: el trabajo."
         }
       ],
       "practice": [
@@ -5491,9 +5491,9 @@
             "kind": "PRODUCE",
             "expected": "where is platform two",
             "target": "Ask where platform two is.",
-            "native": "Pregunta donde esta el anden dos.",
+            "native": "Preguntá dónde está el andén dos.",
             "en": "Ask where platform two is.",
-            "es": "Pregunta donde esta el anden dos."
+            "es": "Preguntá dónde está el andén dos."
           }
         ]
       ]
@@ -5514,9 +5514,9 @@
         {
           "kind": "SAY",
           "target": "You can say what you do. Now you can say where and how.",
-          "native": "Ya sabes decir a que te dedicas. Ahora vas a decir donde y como.",
+          "native": "Ya sabés decir a qué te dedicás. Ahora vas a decir dónde y cómo.",
           "en": "You can say what you do. Now you can say where and how.",
-          "es": "Ya sabes decir a que te dedicas. Ahora vas a decir donde y como."
+          "es": "Ya sabés decir a qué te dedicás. Ahora vas a decir dónde y cómo."
         },
         {
           "kind": "SHOW",
@@ -5592,9 +5592,9 @@
           "item": "meeting",
           "phonetic": "MII-ting",
           "target": "A meeting.",
-          "native": "Una reunion.",
+          "native": "Una reunión.",
           "en": "A meeting.",
-          "es": "Una reunion."
+          "es": "Una reunión."
         },
         {
           "kind": "MODEL",
@@ -5650,9 +5650,9 @@
         {
           "kind": "RECAP",
           "target": "Five words about work.",
-          "native": "Cinco palabras del trabajo. Manana las usamos.",
+          "native": "Cinco palabras del trabajo. Mañana las usamos.",
           "en": "Five words about work.",
-          "es": "Cinco palabras del trabajo. Manana las usamos."
+          "es": "Cinco palabras del trabajo. Mañana las usamos."
         }
       ],
       "practice": [
@@ -5661,17 +5661,17 @@
             "kind": "SUBSTITUTE",
             "expected": "office",
             "target": "Say office.",
-            "native": "Deci «oficina».",
+            "native": "Decí «oficina».",
             "en": "Say office.",
-            "es": "Deci «oficina»."
+            "es": "Decí «oficina»."
           },
           {
             "kind": "SUBSTITUTE",
             "expected": "meeting",
             "target": "Say meeting.",
-            "native": "Deci «reunion».",
+            "native": "Decí «reunión».",
             "en": "Say meeting.",
-            "es": "Deci «reunion»."
+            "es": "Decí «reunión»."
           }
         ],
         [
@@ -5689,7 +5689,7 @@
     {
       "unit": 8,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Trabajo y oficios",
       "moves": [
         {
@@ -5764,9 +5764,9 @@
           "item": "I have a meeting at three.",
           "phonetic": "ai jav a MII-ting at ZRII",
           "target": "I have a meeting at three.",
-          "native": "Tengo una reunion a las tres.",
+          "native": "Tengo una reunión a las tres.",
           "en": "I have a meeting at three.",
-          "es": "Tengo una reunion a las tres."
+          "es": "Tengo una reunión a las tres."
         },
         {
           "kind": "MODEL",
@@ -5776,9 +5776,9 @@
         {
           "kind": "RECAP",
           "target": "Your whole day, in English.",
-          "native": "Tu jornada entera, en ingles.",
+          "native": "Tu jornada entera, en inglés.",
           "en": "Your whole day, in English.",
-          "es": "Tu jornada entera, en ingles."
+          "es": "Tu jornada entera, en inglés."
         }
       ],
       "practice": [
@@ -5787,9 +5787,9 @@
             "kind": "PRODUCE",
             "expected": "I start at nine",
             "target": "Tell me you start at nine.",
-            "native": "Deci que empezas a las nueve.",
+            "native": "Decí que empezás a las nueve.",
             "en": "Tell me you start at nine.",
-            "es": "Deci que empezas a las nueve."
+            "es": "Decí que empezás a las nueve."
           }
         ]
       ]
@@ -5803,9 +5803,9 @@
         {
           "kind": "SAY",
           "target": "Work plus everything you know.",
-          "native": "El trabajo, mas todo lo que ya sabes.",
+          "native": "El trabajo, más todo lo que ya sabés.",
           "en": "Work plus everything you know.",
-          "es": "El trabajo, mas todo lo que ya sabes."
+          "es": "El trabajo, más todo lo que ya sabés."
         },
         {
           "kind": "SHOW",
@@ -5847,9 +5847,9 @@
         {
           "kind": "SAY",
           "target": "Name, job, city and schedule. That is a real introduction.",
-          "native": "Nombre, trabajo, ciudad y horario: esa es una presentacion de verdad.",
+          "native": "Nombre, trabajo, ciudad y horario: esa es una presentación de verdad.",
           "en": "Name, job, city and schedule. That is a real introduction.",
-          "es": "Nombre, trabajo, ciudad y horario: esa es una presentacion de verdad."
+          "es": "Nombre, trabajo, ciudad y horario: esa es una presentación de verdad."
         },
         {
           "kind": "RECAP",
@@ -5865,9 +5865,9 @@
             "kind": "PRODUCE",
             "expected": "I work in",
             "target": "Tell me where you work.",
-            "native": "Deci donde trabajas.",
+            "native": "Decí dónde trabajás.",
             "en": "Tell me where you work.",
-            "es": "Deci donde trabajas."
+            "es": "Decí dónde trabajás."
           }
         ]
       ]
@@ -5980,9 +5980,9 @@
         {
           "kind": "RECAP",
           "target": "Now you can look for a job.",
-          "native": "Ahora podes buscar trabajo.",
+          "native": "Ahora podés buscar trabajo.",
           "en": "Now you can look for a job.",
-          "es": "Ahora podes buscar trabajo."
+          "es": "Ahora podés buscar trabajo."
         }
       ],
       "practice": [
@@ -5991,17 +5991,17 @@
             "kind": "SUBSTITUTE",
             "expected": "interview",
             "target": "Say interview.",
-            "native": "Deci «entrevista».",
+            "native": "Decí «entrevista».",
             "en": "Say interview.",
-            "es": "Deci «entrevista»."
+            "es": "Decí «entrevista»."
           },
           {
             "kind": "SUBSTITUTE",
             "expected": "skill",
             "target": "Say skill.",
-            "native": "Deci «habilidad».",
+            "native": "Decí «habilidad».",
             "en": "Say skill.",
-            "es": "Deci «habilidad»."
+            "es": "Decí «habilidad»."
           }
         ]
       ]
@@ -6009,24 +6009,24 @@
     {
       "unit": 8,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Trabajo y oficios",
       "moves": [
         {
           "kind": "SAY",
           "target": "Today: what you can do.",
-          "native": "Hoy: lo que sabes hacer.",
+          "native": "Hoy: lo que sabés hacer.",
           "en": "Today: what you can do.",
-          "es": "Hoy: lo que sabes hacer."
+          "es": "Hoy: lo que sabés hacer."
         },
         {
           "kind": "SHOW",
           "item": "I can use a computer.",
           "phonetic": "ai KAN ius a com-PIU-ter",
           "target": "I can use a computer.",
-          "native": "Se usar una computadora. «Can» no lleva «to» detras.",
+          "native": "Sé usar una computadora. «Can» no lleva «to» detrás.",
           "en": "I can use a computer.",
-          "es": "Se usar una computadora. «Can» no lleva «to» detras."
+          "es": "Sé usar una computadora. «Can» no lleva «to» detrás."
         },
         {
           "kind": "MODEL",
@@ -6038,9 +6038,9 @@
           "item": "I have five years of experience.",
           "phonetic": "ai jav FAIV IIRS of eks-PI-riens",
           "target": "I have five years of experience.",
-          "native": "Tengo cinco anos de experiencia.",
+          "native": "Tengo cinco años de experiencia.",
           "en": "I have five years of experience.",
-          "es": "Tengo cinco anos de experiencia."
+          "es": "Tengo cinco años de experiencia."
         },
         {
           "kind": "MODEL",
@@ -6052,9 +6052,9 @@
           "item": "I would like to",
           "phonetic": "ai uud LAIK tu",
           "target": "I would like to work here.",
-          "native": "Me gustaria trabajar aca. Mas cortes que «I want».",
+          "native": "Me gustaría trabajar acá. Más cortés que «I want».",
           "en": "I would like to work here.",
-          "es": "Me gustaria trabajar aca. Mas cortes que «I want»."
+          "es": "Me gustaría trabajar acá. Más cortés que «I want»."
         },
         {
           "kind": "MODEL",
@@ -6084,9 +6084,9 @@
             "kind": "PRODUCE",
             "expected": "I can use a computer",
             "target": "Tell me you can use a computer.",
-            "native": "Deci que sabes usar una computadora.",
+            "native": "Decí que sabés usar una computadora.",
             "en": "Tell me you can use a computer.",
-            "es": "Deci que sabes usar una computadora."
+            "es": "Decí que sabés usar una computadora."
           }
         ]
       ]
@@ -6100,18 +6100,18 @@
         {
           "kind": "SAY",
           "target": "Last day. A whole interview.",
-          "native": "Ultimo dia. Una entrevista entera.",
+          "native": "Último día. Una entrevista entera.",
           "en": "Last day. A whole interview.",
-          "es": "Ultimo dia. Una entrevista entera."
+          "es": "Último día. Una entrevista entera."
         },
         {
           "kind": "SHOW",
           "item": "Good morning. My name is Ana.",
           "phonetic": "gud MOR-ning mai NEIM is A-na",
           "target": "Good morning. My name is Ana.",
-          "native": "Buenos dias. Me llamo Ana.",
+          "native": "Buenos días. Me llamo Ana.",
           "en": "Good morning. My name is Ana.",
-          "es": "Buenos dias. Me llamo Ana."
+          "es": "Buenos días. Me llamo Ana."
         },
         {
           "kind": "MODEL",
@@ -6123,9 +6123,9 @@
           "item": "I have three years of experience and I can speak English.",
           "phonetic": "ai jav ZRII IIRS of eks-PI-riens and ai KAN spiik IN-glish",
           "target": "I have three years of experience and I can speak English.",
-          "native": "Tengo tres anos de experiencia y hablo ingles.",
+          "native": "Tengo tres años de experiencia y hablo inglés.",
           "en": "I have three years of experience and I can speak English.",
-          "es": "Tengo tres anos de experiencia y hablo ingles."
+          "es": "Tengo tres años de experiencia y hablo inglés."
         },
         {
           "kind": "MODEL",
@@ -6178,9 +6178,9 @@
             "kind": "PRODUCE",
             "expected": "I can",
             "target": "Tell me what you can do.",
-            "native": "Deci algo que sepas hacer.",
+            "native": "Decí algo que sepas hacer.",
             "en": "Tell me what you can do.",
-            "es": "Deci algo que sepas hacer."
+            "es": "Decí algo que sepas hacer."
           }
         ]
       ]
@@ -6189,7 +6189,7 @@
       "unit": 9,
       "day": 1,
       "role": "PRESENT",
-      "focus": "Salud y habitos",
+      "focus": "Salud y hábitos",
       "moves": [
         {
           "kind": "SAY",
@@ -6329,9 +6329,9 @@
         {
           "kind": "RECAP",
           "target": "Now you can say what is wrong.",
-          "native": "Ahora podes decir que te pasa. Manana vamos al medico.",
+          "native": "Ahora podés decir qué te pasa. Mañana vamos al médico.",
           "en": "Now you can say what is wrong.",
-          "es": "Ahora podes decir que te pasa. Manana vamos al medico."
+          "es": "Ahora podés decir qué te pasa. Mañana vamos al médico."
         }
       ],
       "practice": [
@@ -6340,17 +6340,17 @@
             "kind": "SUBSTITUTE",
             "expected": "headache",
             "target": "Say headache.",
-            "native": "Deci «dolor de cabeza».",
+            "native": "Decí «dolor de cabeza».",
             "en": "Say headache.",
-            "es": "Deci «dolor de cabeza»."
+            "es": "Decí «dolor de cabeza»."
           },
           {
             "kind": "SUBSTITUTE",
             "expected": "fever",
             "target": "Say fever.",
-            "native": "Deci «fiebre».",
+            "native": "Decí «fiebre».",
             "en": "Say fever.",
-            "es": "Deci «fiebre»."
+            "es": "Decí «fiebre»."
           }
         ]
       ]
@@ -6358,24 +6358,24 @@
     {
       "unit": 9,
       "day": 3,
-      "role": "PRACTISE",
-      "focus": "Salud y habitos",
+      "role": "PRACTICE",
+      "focus": "Salud y hábitos",
       "moves": [
         {
           "kind": "SAY",
           "target": "Today: at the doctor.",
-          "native": "Hoy: en el medico.",
+          "native": "Hoy: en el médico.",
           "en": "Today: at the doctor.",
-          "es": "Hoy: en el medico."
+          "es": "Hoy: en el médico."
         },
         {
           "kind": "SHOW",
           "item": "I have a headache.",
           "phonetic": "ai jav a JED-eik",
           "target": "I have a headache.",
-          "native": "Me duele la cabeza. En ingles el dolor se TIENE, no duele.",
+          "native": "Me duele la cabeza. En inglés el dolor se TIENE, no duele.",
           "en": "I have a headache.",
-          "es": "Me duele la cabeza. En ingles el dolor se TIENE, no duele."
+          "es": "Me duele la cabeza. En inglés el dolor se TIENE, no duele."
         },
         {
           "kind": "MODEL",
@@ -6445,9 +6445,9 @@
         {
           "kind": "RECAP",
           "target": "You can describe a symptom now.",
-          "native": "Ya podes describir un sintoma.",
+          "native": "Ya podés describir un síntoma.",
           "en": "You can describe a symptom now.",
-          "es": "Ya podes describir un sintoma."
+          "es": "Ya podés describir un síntoma."
         }
       ],
       "practice": [
@@ -6456,9 +6456,9 @@
             "kind": "PRODUCE",
             "expected": "I have a sore throat",
             "target": "Tell me you have a sore throat.",
-            "native": "Deci que te duele la garganta.",
+            "native": "Decí que te duele la garganta.",
             "en": "Tell me you have a sore throat.",
-            "es": "Deci que te duele la garganta."
+            "es": "Decí que te duele la garganta."
           }
         ]
       ]
@@ -6467,14 +6467,14 @@
       "unit": 9,
       "day": 6,
       "role": "COMBINE",
-      "focus": "Salud y habitos",
+      "focus": "Salud y hábitos",
       "moves": [
         {
           "kind": "SAY",
           "target": "Health plus what you already know.",
-          "native": "La salud, mas lo que ya sabes.",
+          "native": "La salud, más lo que ya sabés.",
           "en": "Health plus what you already know.",
-          "es": "La salud, mas lo que ya sabes."
+          "es": "La salud, más lo que ya sabés."
         },
         {
           "kind": "SHOW",
@@ -6550,9 +6550,9 @@
             "kind": "PRODUCE",
             "expected": "I can't go to work today",
             "target": "Say you can't go to work today.",
-            "native": "Deci que hoy no podes ir a trabajar.",
+            "native": "Decí que hoy no podés ir a trabajar.",
             "en": "Say you can't go to work today.",
-            "es": "Deci que hoy no podes ir a trabajar."
+            "es": "Decí que hoy no podés ir a trabajar."
           }
         ]
       ]
@@ -6561,14 +6561,14 @@
       "unit": 9,
       "day": 8,
       "role": "PRESENT",
-      "focus": "Salud y habitos",
+      "focus": "Salud y hábitos",
       "moves": [
         {
           "kind": "SAY",
           "target": "Back to health: habits this time.",
-          "native": "Volvemos a la salud, ahora los habitos.",
+          "native": "Volvemos a la salud, ahora los hábitos.",
           "en": "Back to health: habits this time.",
-          "es": "Volvemos a la salud, ahora los habitos."
+          "es": "Volvemos a la salud, ahora los hábitos."
         },
         {
           "kind": "SHOW",
@@ -6665,9 +6665,9 @@
         {
           "kind": "RECAP",
           "target": "Habits, not just symptoms.",
-          "native": "Habitos, no solo sintomas.",
+          "native": "Hábitos, no solo síntomas.",
           "en": "Habits, not just symptoms.",
-          "es": "Habitos, no solo sintomas."
+          "es": "Hábitos, no solo síntomas."
         }
       ],
       "practice": [
@@ -6676,17 +6676,17 @@
             "kind": "SUBSTITUTE",
             "expected": "healthy",
             "target": "Say healthy.",
-            "native": "Deci «saludable».",
+            "native": "Decí «saludable».",
             "en": "Say healthy.",
-            "es": "Deci «saludable»."
+            "es": "Decí «saludable»."
           },
           {
             "kind": "SUBSTITUTE",
             "expected": "enough",
             "target": "Say enough.",
-            "native": "Deci «suficiente».",
+            "native": "Decí «suficiente».",
             "en": "Say enough.",
-            "es": "Deci «suficiente»."
+            "es": "Decí «suficiente»."
           }
         ]
       ]
@@ -6694,8 +6694,8 @@
     {
       "unit": 9,
       "day": 11,
-      "role": "PRACTISE",
-      "focus": "Salud y habitos",
+      "role": "PRACTICE",
+      "focus": "Salud y hábitos",
       "moves": [
         {
           "kind": "SAY",
@@ -6709,9 +6709,9 @@
           "item": "You should sleep more.",
           "phonetic": "iu SHUD sliip MOR",
           "target": "You should sleep more.",
-          "native": "Deberias dormir mas. «Should» va sin «to».",
+          "native": "Deberías dormir más. «Should» va sin «to».",
           "en": "You should sleep more.",
-          "es": "Deberias dormir mas. «Should» va sin «to»."
+          "es": "Deberías dormir más. «Should» va sin «to»."
         },
         {
           "kind": "MODEL",
@@ -6723,9 +6723,9 @@
           "item": "You shouldn't eat so late.",
           "phonetic": "iu SHU-dent iit sou LEIT",
           "target": "You shouldn't eat so late.",
-          "native": "No deberias comer tan tarde.",
+          "native": "No deberías comer tan tarde.",
           "en": "You shouldn't eat so late.",
-          "es": "No deberias comer tan tarde."
+          "es": "No deberías comer tan tarde."
         },
         {
           "kind": "MODEL",
@@ -6758,9 +6758,9 @@
         {
           "kind": "RECAP",
           "target": "You can give advice now.",
-          "native": "Ya podes dar un consejo.",
+          "native": "Ya podés dar un consejo.",
           "en": "You can give advice now.",
-          "es": "Ya podes dar un consejo."
+          "es": "Ya podés dar un consejo."
         }
       ],
       "practice": [
@@ -6769,9 +6769,9 @@
             "kind": "PRODUCE",
             "expected": "you should sleep more",
             "target": "Give me advice: tell me to sleep more.",
-            "native": "Aconsejame dormir mas.",
+            "native": "Aconsejame dormir más.",
             "en": "Give me advice: tell me to sleep more.",
-            "es": "Aconsejame dormir mas."
+            "es": "Aconsejame dormir más."
           }
         ]
       ]
@@ -6780,23 +6780,23 @@
       "unit": 9,
       "day": 13,
       "role": "COMBINE",
-      "focus": "Salud y habitos",
+      "focus": "Salud y hábitos",
       "moves": [
         {
           "kind": "SAY",
           "target": "Last day of unit nine.",
-          "native": "Ultimo dia de la unidad nueve.",
+          "native": "Último día de la unidad nueve.",
           "en": "Last day of unit nine.",
-          "es": "Ultimo dia de la unidad nueve."
+          "es": "Último día de la unidad nueve."
         },
         {
           "kind": "SHOW",
           "item": "I don't feel well. I have a headache and I didn't sleep enough.",
           "phonetic": "ai dount FIIL uel ai jav a JED-eik and ai DI-dent sliip i-NAF",
           "target": "I don't feel well. I have a headache and I didn't sleep enough.",
-          "native": "No me siento bien. Me duele la cabeza y no dormi lo suficiente.",
+          "native": "No me siento bien. Me duele la cabeza y no dormí lo suficiente.",
           "en": "I don't feel well. I have a headache and I didn't sleep enough.",
-          "es": "No me siento bien. Me duele la cabeza y no dormi lo suficiente."
+          "es": "No me siento bien. Me duele la cabeza y no dormí lo suficiente."
         },
         {
           "kind": "MODEL",
@@ -6808,9 +6808,9 @@
           "item": "You should rest today.",
           "phonetic": "iu SHUD rest tu-DEI",
           "target": "You should rest today.",
-          "native": "Deberias descansar hoy.",
+          "native": "Deberías descansar hoy.",
           "en": "You should rest today.",
-          "es": "Deberias descansar hoy."
+          "es": "Deberías descansar hoy."
         },
         {
           "kind": "MODEL",
@@ -6863,9 +6863,9 @@
             "kind": "PRODUCE",
             "expected": "I don't feel well",
             "target": "Tell me you don't feel well.",
-            "native": "Deci que no te sentis bien.",
+            "native": "Decí que no te sentís bien.",
             "en": "Tell me you don't feel well.",
-            "es": "Deci que no te sentis bien."
+            "es": "Decí que no te sentís bien."
           }
         ]
       ]
@@ -6908,21 +6908,21 @@
         },
         {
           "kind": "SHOW",
-          "item": "rubbish",
+          "item": "trash",
           "phonetic": "RA-bish",
-          "target": "Rubbish: what you throw away.",
+          "target": "Trash: what you throw away.",
           "native": "La basura. En Estados Unidos se dice «trash».",
-          "en": "Rubbish: what you throw away.",
+          "en": "Trash: what you throw away.",
           "es": "La basura. En Estados Unidos se dice «trash»."
         },
         {
           "kind": "MODEL",
-          "item": "rubbish",
+          "item": "trash",
           "phonetic": "RA-bish"
         },
         {
           "kind": "REPEAT",
-          "item": "rubbish",
+          "item": "trash",
           "phonetic": "RA-bish",
           "target": "Now you.",
           "native": "Ahora vos.",
@@ -6957,9 +6957,9 @@
           "item": "plastic",
           "phonetic": "PLAS-tic",
           "target": "Plastic.",
-          "native": "Plastico.",
+          "native": "Plástico.",
           "en": "Plastic.",
-          "es": "Plastico."
+          "es": "Plástico."
         },
         {
           "kind": "MODEL",
@@ -7025,17 +7025,17 @@
             "kind": "SUBSTITUTE",
             "expected": "recycle",
             "target": "Say recycle.",
-            "native": "Deci «reciclar».",
+            "native": "Decí «reciclar».",
             "en": "Say recycle.",
-            "es": "Deci «reciclar»."
+            "es": "Decí «reciclar»."
           },
           {
             "kind": "SUBSTITUTE",
             "expected": "plastic",
             "target": "Say plastic.",
-            "native": "Deci «plastico».",
+            "native": "Decí «plástico».",
             "en": "Say plastic.",
-            "es": "Deci «plastico»."
+            "es": "Decí «plástico»."
           }
         ]
       ]
@@ -7043,24 +7043,24 @@
     {
       "unit": 10,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "El medio ambiente",
       "moves": [
         {
           "kind": "SAY",
           "target": "Today: what we should do.",
-          "native": "Hoy: lo que deberiamos hacer.",
+          "native": "Hoy: lo que deberíamos hacer.",
           "en": "Today: what we should do.",
-          "es": "Hoy: lo que deberiamos hacer."
+          "es": "Hoy: lo que deberíamos hacer."
         },
         {
           "kind": "SHOW",
           "item": "We should recycle more.",
           "phonetic": "ui SHUD ri-SAI-cal MOR",
           "target": "We should recycle more.",
-          "native": "Deberiamos reciclar mas.",
+          "native": "Deberíamos reciclar más.",
           "en": "We should recycle more.",
-          "es": "Deberiamos reciclar mas."
+          "es": "Deberíamos reciclar más."
         },
         {
           "kind": "MODEL",
@@ -7072,9 +7072,9 @@
           "item": "We must reduce plastic.",
           "phonetic": "ui MAST ri-DIUS PLAS-tic",
           "target": "We must reduce plastic.",
-          "native": "Tenemos que reducir el plastico. «Must» es mas fuerte que «should».",
+          "native": "Tenemos que reducir el plástico. «Must» es más fuerte que «should».",
           "en": "We must reduce plastic.",
-          "es": "Tenemos que reducir el plastico. «Must» es mas fuerte que «should»."
+          "es": "Tenemos que reducir el plástico. «Must» es más fuerte que «should»."
         },
         {
           "kind": "MODEL",
@@ -7086,9 +7086,9 @@
           "item": "You mustn't",
           "phonetic": "iu MA-sent",
           "target": "You mustn't throw that away.",
-          "native": "No debes: eso es prohibicion, no falta de obligacion.",
+          "native": "No debés: eso es prohibición, no falta de obligación.",
           "en": "You mustn't throw that away.",
-          "es": "No debes: eso es prohibicion, no falta de obligacion."
+          "es": "No debés: eso es prohibición, no falta de obligación."
         },
         {
           "kind": "MODEL",
@@ -7118,9 +7118,9 @@
             "kind": "PRODUCE",
             "expected": "we should recycle more",
             "target": "Say we should recycle more.",
-            "native": "Deci que deberiamos reciclar mas.",
+            "native": "Decí que deberíamos reciclar más.",
             "en": "Say we should recycle more.",
-            "es": "Deci que deberiamos reciclar mas."
+            "es": "Decí que deberíamos reciclar más."
           }
         ]
       ]
@@ -7134,9 +7134,9 @@
         {
           "kind": "SAY",
           "target": "The planet plus everything else.",
-          "native": "El planeta, mas todo lo demas.",
+          "native": "El planeta, más todo lo demás.",
           "en": "The planet plus everything else.",
-          "es": "El planeta, mas todo lo demas."
+          "es": "El planeta, más todo lo demás."
         },
         {
           "kind": "SHOW",
@@ -7157,9 +7157,9 @@
           "item": "Plastic is recycled in this city.",
           "phonetic": "PLAS-tic is ri-SAI-cald in dis SI-ti",
           "target": "Plastic is recycled in this city.",
-          "native": "El plastico se recicla en esta ciudad. Esa es la pasiva de la unidad.",
+          "native": "El plástico se recicla en esta ciudad. Esa es la pasiva de la unidad.",
           "en": "Plastic is recycled in this city.",
-          "es": "El plastico se recicla en esta ciudad. Esa es la pasiva de la unidad."
+          "es": "El plástico se recicla en esta ciudad. Esa es la pasiva de la unidad."
         },
         {
           "kind": "MODEL",
@@ -7180,9 +7180,9 @@
           "item": "It's worth it",
           "phonetic": "its UERZ it",
           "target": "It's worth it.",
-          "native": "Vale la pena. Util para cerrar cualquier argumento.",
+          "native": "Vale la pena. Útil para cerrar cualquier argumento.",
           "en": "It's worth it.",
-          "es": "Vale la pena. Util para cerrar cualquier argumento."
+          "es": "Vale la pena. Útil para cerrar cualquier argumento."
         },
         {
           "kind": "MODEL",
@@ -7212,9 +7212,9 @@
             "kind": "PRODUCE",
             "expected": "I go to work by",
             "target": "Tell me how you go to work.",
-            "native": "Deci como vas a trabajar.",
+            "native": "Decí cómo vas a trabajar.",
             "en": "Tell me how you go to work.",
-            "es": "Deci como vas a trabajar."
+            "es": "Decí cómo vas a trabajar."
           }
         ]
       ]
@@ -7237,9 +7237,9 @@
           "item": "climate change",
           "phonetic": "CLAI-mat CHEINCH",
           "target": "Climate change.",
-          "native": "El cambio climatico.",
+          "native": "El cambio climático.",
           "en": "Climate change.",
-          "es": "El cambio climatico."
+          "es": "El cambio climático."
         },
         {
           "kind": "MODEL",
@@ -7260,9 +7260,9 @@
           "item": "pollution",
           "phonetic": "po-LU-shon",
           "target": "Pollution.",
-          "native": "La contaminacion.",
+          "native": "La contaminación.",
           "en": "Pollution.",
-          "es": "La contaminacion."
+          "es": "La contaminación."
         },
         {
           "kind": "MODEL",
@@ -7283,9 +7283,9 @@
           "item": "energy",
           "phonetic": "E-ner-yi",
           "target": "Energy.",
-          "native": "La energia.",
+          "native": "La energía.",
           "en": "Energy.",
-          "es": "La energia."
+          "es": "La energía."
         },
         {
           "kind": "MODEL",
@@ -7306,9 +7306,9 @@
           "item": "to save",
           "phonetic": "tu SEIV",
           "target": "To save water.",
-          "native": "Ahorrar. Tambien es «salvar».",
+          "native": "Ahorrar. También es «salvar».",
           "en": "To save water.",
-          "es": "Ahorrar. Tambien es «salvar»."
+          "es": "Ahorrar. También es «salvar»."
         },
         {
           "kind": "MODEL",
@@ -7338,17 +7338,17 @@
             "kind": "SUBSTITUTE",
             "expected": "pollution",
             "target": "Say pollution.",
-            "native": "Deci «contaminacion».",
+            "native": "Decí «contaminación».",
             "en": "Say pollution.",
-            "es": "Deci «contaminacion»."
+            "es": "Decí «contaminación»."
           },
           {
             "kind": "SUBSTITUTE",
             "expected": "energy",
             "target": "Say energy.",
-            "native": "Deci «energia».",
+            "native": "Decí «energía».",
             "en": "Say energy.",
-            "es": "Deci «energia»."
+            "es": "Decí «energía»."
           }
         ]
       ]
@@ -7356,28 +7356,28 @@
     {
       "unit": 10,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "El medio ambiente",
       "moves": [
         {
           "kind": "SAY",
           "target": "Today: if we did things differently.",
-          "native": "Hoy: que pasaria si hicieramos las cosas distinto.",
+          "native": "Hoy: qué pasaría si hiciéramos las cosas distinto.",
           "en": "Today: if we did things differently.",
-          "es": "Hoy: que pasaria si hicieramos las cosas distinto."
+          "es": "Hoy: qué pasaría si hiciéramos las cosas distinto."
         },
         {
           "kind": "SHOW",
-          "item": "If we recycled more, we would produce less rubbish.",
+          "item": "If we recycled more, we would produce less trash.",
           "phonetic": "if ui ri-SAI-cald MOR ui uud pro-DIUS LES RA-bish",
-          "target": "If we recycled more, we would produce less rubbish.",
-          "native": "Si reciclaramos mas, produciriamos menos basura.",
-          "en": "If we recycled more, we would produce less rubbish.",
-          "es": "Si reciclaramos mas, produciriamos menos basura."
+          "target": "If we recycled more, we would produce less trash.",
+          "native": "Si recicláramos más, produciríamos menos basura.",
+          "en": "If we recycled more, we would produce less trash.",
+          "es": "Si recicláramos más, produciríamos menos basura."
         },
         {
           "kind": "MODEL",
-          "item": "If we recycled more, we would produce less rubbish.",
+          "item": "If we recycled more, we would produce less trash.",
           "phonetic": "if ui ri-SAI-cald MOR ui uud pro-DIUS LES RA-bish"
         },
         {
@@ -7385,9 +7385,9 @@
           "item": "The air would be cleaner.",
           "phonetic": "de ER uud bi CLII-ner",
           "target": "The air would be cleaner.",
-          "native": "El aire seria mas limpio.",
+          "native": "El aire sería más limpio.",
           "en": "The air would be cleaner.",
-          "es": "El aire seria mas limpio."
+          "es": "El aire sería más limpio."
         },
         {
           "kind": "MODEL",
@@ -7413,9 +7413,9 @@
         {
           "kind": "RECAP",
           "target": "You can argue now.",
-          "native": "Ya podes argumentar.",
+          "native": "Ya podés argumentar.",
           "en": "You can argue now.",
-          "es": "Ya podes argumentar."
+          "es": "Ya podés argumentar."
         }
       ],
       "practice": [
@@ -7424,9 +7424,9 @@
             "kind": "PRODUCE",
             "expected": "the air would be cleaner",
             "target": "Say the air would be cleaner.",
-            "native": "Deci que el aire seria mas limpio.",
+            "native": "Decí que el aire sería más limpio.",
             "en": "Say the air would be cleaner.",
-            "es": "Deci que el aire seria mas limpio."
+            "es": "Decí que el aire sería más limpio."
           }
         ]
       ]
@@ -7440,9 +7440,9 @@
         {
           "kind": "SAY",
           "target": "Last day of A2. Everything together.",
-          "native": "Ultimo dia de A2. Todo junto.",
+          "native": "Último día de A2. Todo junto.",
           "en": "Last day of A2. Everything together.",
-          "es": "Ultimo dia de A2. Todo junto."
+          "es": "Último día de A2. Todo junto."
         },
         {
           "kind": "SHOW",
@@ -7463,9 +7463,9 @@
           "item": "If everyone did that, there would be less pollution.",
           "phonetic": "if EV-ri-uan DID dat der uud bi LES po-LU-shon",
           "target": "If everyone did that, there would be less pollution.",
-          "native": "Si todos hicieran eso, habria menos contaminacion.",
+          "native": "Si todos hicieran eso, habría menos contaminación.",
           "en": "If everyone did that, there would be less pollution.",
-          "es": "Si todos hicieran eso, habria menos contaminacion."
+          "es": "Si todos hicieran eso, habría menos contaminación."
         },
         {
           "kind": "MODEL",
@@ -7484,16 +7484,16 @@
         {
           "kind": "SAY",
           "target": "Ten units ago you could not say hello. Now you can hold an opinion.",
-          "native": "Hace diez unidades no sabias decir «hola». Ahora podes sostener una opinion.",
+          "native": "Hace diez unidades no sabías decir «hola». Ahora podés sostener una opinión.",
           "en": "Ten units ago you could not say hello. Now you can hold an opinion.",
-          "es": "Hace diez unidades no sabias decir «hola». Ahora podes sostener una opinion."
+          "es": "Hace diez unidades no sabías decir «hola». Ahora podés sostener una opinión."
         },
         {
           "kind": "RECAP",
           "target": "This is the end of A2.",
-          "native": "Aca termina A2. Lo que sigue son frases mas largas y mas sueltas.",
+          "native": "Acá termina A2. Lo que sigue son frases más largas y más sueltas.",
           "en": "This is the end of A2.",
-          "es": "Aca termina A2. Lo que sigue son frases mas largas y mas sueltas."
+          "es": "Acá termina A2. Lo que sigue son frases más largas y más sueltas."
         }
       ],
       "practice": [
@@ -7502,9 +7502,9 @@
             "kind": "PRODUCE",
             "expected": "I recycle",
             "target": "Tell me one thing you do for the planet.",
-            "native": "Deci una cosa que hagas por el planeta.",
+            "native": "Decí una cosa que hagas por el planeta.",
             "en": "Tell me one thing you do for the planet.",
-            "es": "Deci una cosa que hagas por el planeta."
+            "es": "Decí una cosa que hagas por el planeta."
           }
         ]
       ]
@@ -7739,7 +7739,7 @@
     {
       "unit": 11,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Los medios: prensa, plataformas y cómo se cuenta",
       "moves": [
         {
@@ -8216,7 +8216,7 @@
     {
       "unit": 11,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Los medios: prensa, plataformas y cómo se cuenta",
       "moves": [
         {
@@ -8609,7 +8609,7 @@
     {
       "unit": 12,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Planes, metas y el futuro",
       "moves": [
         {
@@ -9015,7 +9015,7 @@
     {
       "unit": 12,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Planes, metas y el futuro",
       "moves": [
         {
@@ -9396,7 +9396,7 @@
     {
       "unit": 13,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Sociedad, relaciones y lo que pudo ser",
       "moves": [
         {
@@ -9709,7 +9709,7 @@
     {
       "unit": 13,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Sociedad, relaciones y lo que pudo ser",
       "moves": [
         {
@@ -10038,7 +10038,7 @@
     {
       "unit": 14,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Tecnología: lo que cambia y cómo hablar de eso",
       "moves": [
         {
@@ -10236,7 +10236,7 @@
         },
         {
           "kind": "SHOW",
-          "item": "polarisation",
+          "item": "polarization",
           "phonetic": "pou-ler-a-SEI-shen",
           "target": "People splitting into opposite, angry camps.",
           "native": "polarización",
@@ -10245,12 +10245,12 @@
         },
         {
           "kind": "MODEL",
-          "item": "polarisation",
+          "item": "polarization",
           "phonetic": "pou-ler-a-SEI-shen"
         },
         {
           "kind": "REPEAT",
-          "item": "polarisation",
+          "item": "polarization",
           "phonetic": "pou-ler-a-SEI-shen",
           "target": "Now you.",
           "native": "Ahora vos.",
@@ -10338,11 +10338,11 @@
         [
           {
             "kind": "SUBSTITUTE",
-            "expected": "polarisation",
-            "target": "Say one cause of polarisation online.",
-            "native": "Decí una causa de la polarización en línea: «Polarisation comes from...».",
-            "en": "Say one cause of polarisation online.",
-            "es": "Decí una causa de la polarización en línea: «Polarisation comes from...»."
+            "expected": "polarization",
+            "target": "Say one cause of polarization online.",
+            "native": "Decí una causa de la polarización en línea: «Polarization comes from...».",
+            "en": "Say one cause of polarization online.",
+            "es": "Decí una causa de la polarización en línea: «Polarization comes from...»."
           }
         ],
         [
@@ -10360,7 +10360,7 @@
     {
       "unit": 14,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Tecnología: lo que cambia y cómo hablar de eso",
       "moves": [
         {
@@ -10689,7 +10689,7 @@
     {
       "unit": 15,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Cultura, identidad y cómo se cuenta",
       "moves": [
         {
@@ -10701,7 +10701,7 @@
         },
         {
           "kind": "SHOW",
-          "item": "globalisation",
+          "item": "globalization",
           "phonetic": "glou-ba-li-SEI-shen",
           "target": "The world growing into one connected market and culture.",
           "native": "globalización",
@@ -10710,12 +10710,12 @@
         },
         {
           "kind": "MODEL",
-          "item": "globalisation",
+          "item": "globalization",
           "phonetic": "glou-ba-li-SEI-shen"
         },
         {
           "kind": "REPEAT",
-          "item": "globalisation",
+          "item": "globalization",
           "phonetic": "glou-ba-li-SEI-shen",
           "target": "Now you.",
           "native": "Ahora vos.",
@@ -10724,10 +10724,10 @@
         },
         {
           "kind": "SAY",
-          "target": "It is said that globalisation erodes local culture. It is believed to be unstoppable.",
-          "native": "«It is said that globalisation erodes local culture». «It is believed to be unstoppable».",
-          "en": "It is said that globalisation erodes local culture. It is believed to be unstoppable.",
-          "es": "«It is said that globalisation erodes local culture». «It is believed to be unstoppable»."
+          "target": "It is said that globalization erodes local culture. It is believed to be unstoppable.",
+          "native": "«It is said that globalization erodes local culture». «It is believed to be unstoppable».",
+          "en": "It is said that globalization erodes local culture. It is believed to be unstoppable.",
+          "es": "«It is said that globalization erodes local culture». «It is believed to be unstoppable»."
         },
         {
           "kind": "SAY",
@@ -10973,11 +10973,11 @@
         [
           {
             "kind": "SUBSTITUTE",
-            "expected": "my favourite genre",
-            "target": "Name your favourite genre of music or film.",
-            "native": "Nombrá tu género favorito de música o cine: «My favourite genre is...».",
-            "en": "Name your favourite genre of music or film.",
-            "es": "Nombrá tu género favorito de música o cine: «My favourite genre is...»."
+            "expected": "my favorite genre",
+            "target": "Name your favorite genre of music or film.",
+            "native": "Nombrá tu género favorito de música o cine: «My favorite genre is...».",
+            "en": "Name your favorite genre of music or film.",
+            "es": "Nombrá tu género favorito de música o cine: «My favorite genre is...»."
           }
         ],
         [
@@ -10995,7 +10995,7 @@
     {
       "unit": 15,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Cultura, identidad y cómo se cuenta",
       "moves": [
         {
@@ -11100,7 +11100,7 @@
         },
         {
           "kind": "SHOW",
-          "item": "globalisation",
+          "item": "globalization",
           "phonetic": "glou-ba-li-SEI-shen",
           "target": "The world growing into one connected market and culture.",
           "native": "globalización",
@@ -11109,12 +11109,12 @@
         },
         {
           "kind": "MODEL",
-          "item": "globalisation",
+          "item": "globalization",
           "phonetic": "glou-ba-li-SEI-shen"
         },
         {
           "kind": "REPEAT",
-          "item": "globalisation",
+          "item": "globalization",
           "phonetic": "glou-ba-li-SEI-shen",
           "target": "Now you.",
           "native": "Ahora vos.",
@@ -11123,10 +11123,10 @@
         },
         {
           "kind": "SAY",
-          "target": "It is said that globalisation unites us; however, it could have erased much on the way.",
-          "native": "«It is said that globalisation unites us; however, it could have erased much on the way».",
-          "en": "It is said that globalisation unites us; however, it could have erased much on the way.",
-          "es": "«It is said that globalisation unites us; however, it could have erased much on the way»."
+          "target": "It is said that globalization unites us; however, it could have erased much on the way.",
+          "native": "«It is said that globalization unites us; however, it could have erased much on the way».",
+          "en": "It is said that globalization unites us; however, it could have erased much on the way.",
+          "es": "«It is said that globalization unites us; however, it could have erased much on the way»."
         },
         {
           "kind": "CHORUS",
@@ -11347,7 +11347,7 @@
     {
       "unit": 16,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Business: money, deals and risk",
       "moves": [
         {
@@ -11692,7 +11692,7 @@
     {
       "unit": 16,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Business: money, deals and risk",
       "moves": [
         {
@@ -12033,7 +12033,7 @@
     {
       "unit": 17,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "The planet and power: climate and geopolitics",
       "moves": [
         {
@@ -12378,7 +12378,7 @@
     {
       "unit": 17,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "The planet and power: climate and geopolitics",
       "moves": [
         {
@@ -12719,7 +12719,7 @@
     {
       "unit": 18,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Science: the mind, life and evidence",
       "moves": [
         {
@@ -13041,7 +13041,7 @@
     {
       "unit": 18,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Science: the mind, life and evidence",
       "moves": [
         {
@@ -13244,9 +13244,9 @@
       "moves": [
         {
           "kind": "SAY",
-          "target": "Unit nineteen. How power is organised, and how it's abused.",
+          "target": "Unit nineteen. How power is organized, and how it's abused.",
           "native": "Unidad diecinueve. Cómo se organiza el poder, y cómo se abusa de él.",
-          "en": "Unit nineteen. How power is organised, and how it's abused.",
+          "en": "Unit nineteen. How power is organized, and how it's abused.",
           "es": "Unidad diecinueve. Cómo se organiza el poder, y cómo se abusa de él."
         },
         {
@@ -13382,7 +13382,7 @@
     {
       "unit": 19,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Politics: power, rule and rhetoric",
       "moves": [
         {
@@ -13704,7 +13704,7 @@
     {
       "unit": 19,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Politics: power, rule and rhetoric",
       "moves": [
         {
@@ -14045,7 +14045,7 @@
     {
       "unit": 20,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Philosophy: knowing, being and meaning",
       "moves": [
         {
@@ -14379,7 +14379,7 @@
     {
       "unit": 20,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Philosophy: knowing, being and meaning",
       "moves": [
         {
@@ -14727,7 +14727,7 @@
     {
       "unit": 21,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Research: how knowledge is built and checked",
       "moves": [
         {
@@ -15061,7 +15061,7 @@
     {
       "unit": 21,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Research: how knowledge is built and checked",
       "moves": [
         {
@@ -15402,7 +15402,7 @@
     {
       "unit": 22,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Media and discourse: who shapes what we think",
       "moves": [
         {
@@ -15736,7 +15736,7 @@
     {
       "unit": 22,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Media and discourse: who shapes what we think",
       "moves": [
         {
@@ -16077,7 +16077,7 @@
     {
       "unit": 23,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "The climate crisis at close range",
       "moves": [
         {
@@ -16411,7 +16411,7 @@
     {
       "unit": 23,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "The climate crisis at close range",
       "moves": [
         {
@@ -16752,7 +16752,7 @@
     {
       "unit": 24,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "International law: rules between nations",
       "moves": [
         {
@@ -17086,7 +17086,7 @@
     {
       "unit": 24,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "International law: rules between nations",
       "moves": [
         {
@@ -17427,7 +17427,7 @@
     {
       "unit": 25,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Rhetoric: the craft of persuasion",
       "moves": [
         {
@@ -17759,7 +17759,7 @@
     {
       "unit": 25,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Rhetoric: the craft of persuasion",
       "moves": [
         {
@@ -18100,7 +18100,7 @@
     {
       "unit": 26,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Literature: how a story is built and read",
       "moves": [
         {
@@ -18434,7 +18434,7 @@
     {
       "unit": 26,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Literature: how a story is built and read",
       "moves": [
         {
@@ -18600,9 +18600,9 @@
         },
         {
           "kind": "RECAP",
-          "target": "You can analyse literature in English. That's C2 territory.",
+          "target": "You can analyze literature in English. That's C2 territory.",
           "native": "Ya podés analizar literatura en inglés. Eso ya es terreno C2.",
-          "en": "You can analyse literature in English. That's C2 territory.",
+          "en": "You can analyze literature in English. That's C2 territory.",
           "es": "Ya podés analizar literatura en inglés. Eso ya es terreno C2."
         }
       ],
@@ -18633,7 +18633,7 @@
       "unit": 27,
       "day": 1,
       "role": "PRESENT",
-      "focus": "Humour: irony, wit and the art of saying less",
+      "focus": "Humor: irony, wit and the art of saying less",
       "moves": [
         {
           "kind": "SAY",
@@ -18699,9 +18699,9 @@
           "kind": "SHOW",
           "item": "wit",
           "phonetic": "UIT",
-          "target": "Quick, clever humour.",
+          "target": "Quick, clever humor.",
           "native": "agudeza / ingenio",
-          "en": "Quick, clever humour.",
+          "en": "Quick, clever humor.",
           "es": "agudeza / ingenio"
         },
         {
@@ -18743,9 +18743,9 @@
         },
         {
           "kind": "RECAP",
-          "target": "You can name the core of English humour.",
+          "target": "You can name the core of English humor.",
           "native": "Ya podés nombrar el núcleo del humor inglés.",
-          "en": "You can name the core of English humour.",
+          "en": "You can name the core of English humor.",
           "es": "Ya podés nombrar el núcleo del humor inglés."
         }
       ],
@@ -18775,8 +18775,8 @@
     {
       "unit": 27,
       "day": 3,
-      "role": "PRACTISE",
-      "focus": "Humour: irony, wit and the art of saying less",
+      "role": "PRACTICE",
+      "focus": "Humor: irony, wit and the art of saying less",
       "moves": [
         {
           "kind": "SAY",
@@ -18881,7 +18881,7 @@
       "unit": 27,
       "day": 6,
       "role": "COMBINE",
-      "focus": "Humour: irony, wit and the art of saying less",
+      "focus": "Humor: irony, wit and the art of saying less",
       "moves": [
         {
           "kind": "SAY",
@@ -18974,18 +18974,18 @@
       "unit": 27,
       "day": 8,
       "role": "PRESENT",
-      "focus": "Humour: irony, wit and the art of saying less",
+      "focus": "Humor: irony, wit and the art of saying less",
       "moves": [
         {
           "kind": "SAY",
-          "target": "Humour has its darker and cleverer corners. Let's name them.",
+          "target": "Humor has its darker and cleverer corners. Let's name them.",
           "native": "El humor tiene sus rincones más oscuros e ingeniosos. Vamos a nombrarlos.",
-          "en": "Humour has its darker and cleverer corners. Let's name them.",
+          "en": "Humor has its darker and cleverer corners. Let's name them.",
           "es": "El humor tiene sus rincones más oscuros e ingeniosos. Vamos a nombrarlos."
         },
         {
           "kind": "SHOW",
-          "item": "black humour",
+          "item": "black humor",
           "phonetic": "BLAK-JIU-mor",
           "target": "Finding comedy in the grim.",
           "native": "humor negro",
@@ -18994,12 +18994,12 @@
         },
         {
           "kind": "MODEL",
-          "item": "black humour",
+          "item": "black humor",
           "phonetic": "BLAK-JIU-mor"
         },
         {
           "kind": "REPEAT",
-          "item": "black humour",
+          "item": "black humor",
           "phonetic": "BLAK-JIU-mor",
           "target": "Now you.",
           "native": "Ahora vos.",
@@ -19054,7 +19054,7 @@
         },
         {
           "kind": "SHOW",
-          "item": "self-deprecating humour",
+          "item": "self-deprecating humor",
           "phonetic": "self-DE-pre-kei-ting-JIU-mor",
           "target": "Laughing at yourself.",
           "native": "humor autodespreciativo",
@@ -19063,12 +19063,12 @@
         },
         {
           "kind": "MODEL",
-          "item": "self-deprecating humour",
+          "item": "self-deprecating humor",
           "phonetic": "self-DE-pre-kei-ting-JIU-mor"
         },
         {
           "kind": "REPEAT",
-          "item": "self-deprecating humour",
+          "item": "self-deprecating humor",
           "phonetic": "self-DE-pre-kei-ting-JIU-mor",
           "target": "Now you.",
           "native": "Ahora vos.",
@@ -19087,20 +19087,20 @@
         [
           {
             "kind": "SUBSTITUTE",
-            "expected": "black humour",
-            "target": "Say what black humour laughs at.",
+            "expected": "black humor",
+            "target": "Say what black humor laughs at.",
             "native": "Decí de qué se ríe el humor negro.",
-            "en": "Say what black humour laughs at.",
+            "en": "Say what black humor laughs at.",
             "es": "Decí de qué se ríe el humor negro."
           }
         ],
         [
           {
             "kind": "PRODUCE",
-            "expected": "self-deprecating humour",
-            "target": "Tell me why self-deprecating humour works.",
+            "expected": "self-deprecating humor",
+            "target": "Tell me why self-deprecating humor works.",
             "native": "Contame por qué funciona el humor autocrítico.",
-            "en": "Tell me why self-deprecating humour works.",
+            "en": "Tell me why self-deprecating humor works.",
             "es": "Contame por qué funciona el humor autocrítico."
           }
         ]
@@ -19109,8 +19109,8 @@
     {
       "unit": 27,
       "day": 11,
-      "role": "PRACTISE",
-      "focus": "Humour: irony, wit and the art of saying less",
+      "role": "PRACTICE",
+      "focus": "Humor: irony, wit and the art of saying less",
       "moves": [
         {
           "kind": "SAY",
@@ -19123,9 +19123,9 @@
           "kind": "SHOW",
           "item": "wit",
           "phonetic": "UIT",
-          "target": "Quick, clever humour.",
+          "target": "Quick, clever humor.",
           "native": "agudeza / ingenio",
-          "en": "Quick, clever humour.",
+          "en": "Quick, clever humor.",
           "es": "agudeza / ingenio"
         },
         {
@@ -19171,7 +19171,7 @@
         {
           "kind": "CHORUS",
           "chorus": [
-            "marvellous",
+            "marvelous",
             "what a treat",
             "lucky me"
           ],
@@ -19215,7 +19215,7 @@
       "unit": 27,
       "day": 13,
       "role": "COMBINE",
-      "focus": "Humour: irony, wit and the art of saying less",
+      "focus": "Humor: irony, wit and the art of saying less",
       "moves": [
         {
           "kind": "SAY",
@@ -19226,7 +19226,7 @@
         },
         {
           "kind": "SHOW",
-          "item": "black humour",
+          "item": "black humor",
           "phonetic": "BLAK-JIU-mor",
           "target": "Finding comedy in the grim.",
           "native": "humor negro",
@@ -19235,12 +19235,12 @@
         },
         {
           "kind": "MODEL",
-          "item": "black humour",
+          "item": "black humor",
           "phonetic": "BLAK-JIU-mor"
         },
         {
           "kind": "REPEAT",
-          "item": "black humour",
+          "item": "black humor",
           "phonetic": "BLAK-JIU-mor",
           "target": "Now you.",
           "native": "Ahora vos.",
@@ -19450,7 +19450,7 @@
     {
       "unit": 28,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Register: matching your words to the room",
       "moves": [
         {
@@ -19462,7 +19462,7 @@
         },
         {
           "kind": "SHOW",
-          "item": "register (specialised)",
+          "item": "register (specialized)",
           "phonetic": "RE-yi-ster-spe-sha-laisd",
           "target": "The level of formality you pick.",
           "native": "registro (especializado)",
@@ -19471,12 +19471,12 @@
         },
         {
           "kind": "MODEL",
-          "item": "register (specialised)",
+          "item": "register (specialized)",
           "phonetic": "RE-yi-ster-spe-sha-laisd"
         },
         {
           "kind": "REPEAT",
-          "item": "register (specialised)",
+          "item": "register (specialized)",
           "phonetic": "RE-yi-ster-spe-sha-laisd",
           "target": "Now you.",
           "native": "Ahora vos.",
@@ -19560,14 +19560,14 @@
       "moves": [
         {
           "kind": "SAY",
-          "target": "Now the machinery of formal writing: nominalisation and hedging.",
+          "target": "Now the machinery of formal writing: nominalization and hedging.",
           "native": "Ahora la maquinaria de la escritura formal: nominalización y hedging.",
-          "en": "Now the machinery of formal writing: nominalisation and hedging.",
+          "en": "Now the machinery of formal writing: nominalization and hedging.",
           "es": "Ahora la maquinaria de la escritura formal: nominalización y hedging."
         },
         {
           "kind": "SHOW",
-          "item": "nominalisation",
+          "item": "nominalization",
           "phonetic": "no-mi-na-lai-SEI-shen",
           "target": "Turning a verb into a noun to sound formal.",
           "native": "nominalización",
@@ -19576,12 +19576,12 @@
         },
         {
           "kind": "MODEL",
-          "item": "nominalisation",
+          "item": "nominalization",
           "phonetic": "no-mi-na-lai-SEI-shen"
         },
         {
           "kind": "REPEAT",
-          "item": "nominalisation",
+          "item": "nominalization",
           "phonetic": "no-mi-na-lai-SEI-shen",
           "target": "Now you.",
           "native": "Ahora vos.",
@@ -19602,9 +19602,9 @@
             "an assessment was made",
             "consideration was given"
           ],
-          "target": "The nominalised phrases, with me.",
+          "target": "The nominalized phrases, with me.",
           "native": "Las frases nominalizadas, conmigo.",
-          "en": "The nominalised phrases, with me.",
+          "en": "The nominalized phrases, with me.",
           "es": "Las frases nominalizadas, conmigo."
         },
         {
@@ -19627,9 +19627,9 @@
           {
             "kind": "SUBSTITUTE",
             "expected": "a decision was",
-            "target": "Nominalise 'they decided'.",
+            "target": "Nominalize 'they decided'.",
             "native": "Nominalizá «they decided».",
-            "en": "Nominalise 'they decided'.",
+            "en": "Nominalize 'they decided'.",
             "es": "Nominalizá «they decided»."
           }
         ],
@@ -19637,9 +19637,9 @@
           {
             "kind": "PRODUCE",
             "expected": "assessment",
-            "target": "State an opinion the formal, nominalised way.",
+            "target": "State an opinion the formal, nominalized way.",
             "native": "Enunciá una opinión de la manera formal y nominalizada.",
-            "en": "State an opinion the formal, nominalised way.",
+            "en": "State an opinion the formal, nominalized way.",
             "es": "Enunciá una opinión de la manera formal y nominalizada."
           }
         ]
@@ -19662,9 +19662,9 @@
           "kind": "SHOW",
           "item": "diplomatic language",
           "phonetic": "di-plo-MA-tik-LANGG-uuch",
-          "target": "Careful words that avoid giving offence.",
+          "target": "Careful words that avoid giving offense.",
           "native": "lenguaje diplomático",
-          "en": "Careful words that avoid giving offence.",
+          "en": "Careful words that avoid giving offense.",
           "es": "lenguaje diplomático"
         },
         {
@@ -19784,7 +19784,7 @@
     {
       "unit": 28,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Register: matching your words to the room",
       "moves": [
         {
@@ -19848,9 +19848,9 @@
         },
         {
           "kind": "RECAP",
-          "target": "You can disagree and correct without giving offence.",
+          "target": "You can disagree and correct without giving offense.",
           "native": "Ya podés discrepar y corregir sin ofender.",
-          "en": "You can disagree and correct without giving offence.",
+          "en": "You can disagree and correct without giving offense.",
           "es": "Ya podés discrepar y corregir sin ofender."
         }
       ],
@@ -19885,9 +19885,9 @@
       "moves": [
         {
           "kind": "SAY",
-          "target": "Last day. Let's flex register at will: ladder, nominalise, hedge.",
+          "target": "Last day. Let's flex register at will: ladder, nominalize, hedge.",
           "native": "Último día. Movamos el registro a voluntad: escalera, nominalizar, matizar.",
-          "en": "Last day. Let's flex register at will: ladder, nominalise, hedge.",
+          "en": "Last day. Let's flex register at will: ladder, nominalize, hedge.",
           "es": "Último día. Movamos el registro a voluntad: escalera, nominalizar, matizar."
         },
         {
@@ -20116,7 +20116,7 @@
     {
       "unit": 29,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Idioms: saying it the way a native would",
       "moves": [
         {
@@ -20450,7 +20450,7 @@
     {
       "unit": 29,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Idioms: saying it the way a native would",
       "moves": [
         {
@@ -20791,7 +20791,7 @@
     {
       "unit": 30,
       "day": 3,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Mastery: doing anything with the language",
       "moves": [
         {
@@ -21125,7 +21125,7 @@
     {
       "unit": 30,
       "day": 11,
-      "role": "PRACTISE",
+      "role": "PRACTICE",
       "focus": "Mastery: doing anything with the language",
       "moves": [
         {
@@ -21265,9 +21265,9 @@
         },
         {
           "kind": "SAY",
-          "target": "You can paraphrase, synthesise, mediate, and shift register at will.",
+          "target": "You can paraphrase, synthesize, mediate, and shift register at will.",
           "native": "Podés parafrasear, sintetizar, mediar y cambiar de registro a voluntad.",
-          "en": "You can paraphrase, synthesise, mediate, and shift register at will.",
+          "en": "You can paraphrase, synthesize, mediate, and shift register at will.",
           "es": "Podés parafrasear, sintetizar, mediar y cambiar de registro a voluntad."
         },
         {

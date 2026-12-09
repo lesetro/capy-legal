@@ -85,7 +85,7 @@
       "native": "parking",
       "unit": 4,
       "category": "city",
-      "en": "car park",
+      "en": "parking lot",
       "es": "parking"
     },
     {
@@ -93,7 +93,7 @@
       "native": "cinéma",
       "unit": 4,
       "category": "city",
-      "en": "cinema",
+      "en": "movie theater",
       "es": "cinéma"
     },
     {
@@ -101,7 +101,7 @@
       "native": "office de tourisme",
       "unit": 4,
       "category": "city",
-      "en": "information centre",
+      "en": "information center",
       "es": "office de tourisme"
     },
     {
@@ -245,7 +245,7 @@
       "native": "magasin",
       "unit": 4,
       "category": "city",
-      "en": "shop",
+      "en": "store",
       "es": "magasin"
     },
     {
@@ -773,7 +773,7 @@
       "native": "ballon de foot",
       "unit": 5,
       "category": "object",
-      "en": "football",
+      "en": "soccer ball",
       "es": "ballon de foot"
     },
     {
@@ -1085,7 +1085,7 @@
       "native": "kilomètre",
       "unit": 6,
       "category": "general",
-      "en": "kilometre",
+      "en": "kilometer",
       "es": "kilomètre"
     },
     {
@@ -1765,7 +1765,7 @@
       "native": "portable",
       "unit": 1,
       "category": "general",
-      "en": "mobile",
+      "en": "cell phone",
       "es": "portable"
     },
     {
@@ -1949,7 +1949,7 @@
       "native": "préféré",
       "unit": 1,
       "category": "adjective",
-      "en": "favourite",
+      "en": "favorite",
       "es": "préféré"
     },
     {
@@ -2253,7 +2253,7 @@
       "native": "vacances",
       "unit": 2,
       "category": "general",
-      "en": "holiday",
+      "en": "vacation",
       "es": "vacances"
     },
     {
@@ -2325,7 +2325,7 @@
       "native": "couleur",
       "unit": 2,
       "category": "general",
-      "en": "colour",
+      "en": "color",
       "es": "couleur"
     },
     {
@@ -2725,7 +2725,7 @@
       "native": "film",
       "unit": 3,
       "category": "general",
-      "en": "film",
+      "en": "movie",
       "es": "film"
     },
     {
@@ -3861,7 +3861,7 @@
       "native": "CV",
       "unit": 8,
       "category": "work",
-      "en": "CV / résumé",
+      "en": "résumé",
       "es": "CV"
     },
     {
@@ -5461,7 +5461,7 @@
       "native": "légitimer",
       "unit": 13,
       "category": "society",
-      "en": "legitimise",
+      "en": "legitimize",
       "es": "légitimer"
     },
     {
@@ -5669,7 +5669,7 @@
       "native": "polarisation",
       "unit": 14,
       "category": "technology",
-      "en": "polarisation",
+      "en": "polarization",
       "es": "polarisation"
     },
     {
@@ -5829,7 +5829,7 @@
       "native": "démocratiser",
       "unit": 14,
       "category": "technology",
-      "en": "democratise",
+      "en": "democratize",
       "es": "démocratiser"
     },
     {
@@ -5933,7 +5933,7 @@
       "native": "mondialisation",
       "unit": 15,
       "category": "culture",
-      "en": "globalisation",
+      "en": "globalization",
       "es": "mondialisation"
     },
     {
@@ -5941,7 +5941,7 @@
       "native": "uniformisation",
       "unit": 15,
       "category": "culture",
-      "en": "homogenisation",
+      "en": "homogenization",
       "es": "uniformisation"
     },
     {
@@ -6093,7 +6093,7 @@
       "native": "marginalisé",
       "unit": 15,
       "category": "adjective",
-      "en": "marginalised",
+      "en": "marginalized",
       "es": "marginalisé"
     },
     {
@@ -6637,7 +6637,7 @@
       "native": "mobiliser",
       "unit": 17,
       "category": "global",
-      "en": "mobilise",
+      "en": "mobilize",
       "es": "mobiliser"
     },
     {
@@ -6869,7 +6869,7 @@
       "native": "médecine personnalisée",
       "unit": 18,
       "category": "science",
-      "en": "personalised medicine",
+      "en": "personalized medicine",
       "es": "médecine personnalisée"
     },
     {
@@ -7837,7 +7837,7 @@
       "native": "normalisation",
       "unit": 21,
       "category": "research",
-      "en": "standardisation",
+      "en": "standardization",
       "es": "normalisation"
     },
     {
@@ -7861,7 +7861,7 @@
       "native": "randomisé",
       "unit": 21,
       "category": "research",
-      "en": "randomised",
+      "en": "randomized",
       "es": "randomisé"
     },
     {
@@ -7909,7 +7909,7 @@
       "native": "généralisation",
       "unit": 21,
       "category": "research",
-      "en": "generalisation",
+      "en": "generalization",
       "es": "généralisation"
     },
     {
@@ -8205,7 +8205,7 @@
       "native": "polarisation",
       "unit": 22,
       "category": "media",
-      "en": "polarisation",
+      "en": "polarization",
       "es": "polarisation"
     },
     {
@@ -8389,7 +8389,7 @@
       "native": "décarbonation",
       "unit": 23,
       "category": "environment",
-      "en": "decarbonisation",
+      "en": "decarbonization",
       "es": "décarbonation"
     },
     {
@@ -9045,7 +9045,7 @@
       "native": "mondialisation",
       "unit": 24,
       "category": "globalisation",
-      "en": "globalisation",
+      "en": "globalization",
       "es": "mondialisation"
     },
     {
@@ -9693,7 +9693,7 @@
       "native": "caractérisation",
       "unit": 26,
       "category": "literature",
-      "en": "characterisation",
+      "en": "characterization",
       "es": "caractérisation"
     },
     {
@@ -9821,7 +9821,7 @@
       "native": "autodérision",
       "unit": 27,
       "category": "humour",
-      "en": "self-deprecating humour",
+      "en": "self-deprecating humor",
       "es": "autodérision"
     },
     {
@@ -9829,7 +9829,7 @@
       "native": "humour noir",
       "unit": 27,
       "category": "humour",
-      "en": "black humour",
+      "en": "black humor",
       "es": "humour noir"
     },
     {
@@ -9837,7 +9837,7 @@
       "native": "humour absurde",
       "unit": 27,
       "category": "humour",
-      "en": "absurdist humour",
+      "en": "absurdist humor",
       "es": "humour absurde"
     },
     {
@@ -9917,7 +9917,7 @@
       "native": "humour noir face à l'adversité",
       "unit": 27,
       "category": "humour",
-      "en": "gallows humour",
+      "en": "gallows humor",
       "es": "humour noir face à l'adversité"
     },
     {
@@ -9957,7 +9957,7 @@
       "native": "humour subversif",
       "unit": 27,
       "category": "humour",
-      "en": "subversive humour",
+      "en": "subversive humor",
       "es": "humour subversif"
     },
     {
@@ -10013,7 +10013,7 @@
       "native": "registre spécialisé",
       "unit": 28,
       "category": "registers",
-      "en": "register (specialised)",
+      "en": "register (specialized)",
       "es": "registre spécialisé"
     },
     {
@@ -10109,7 +10109,7 @@
       "native": "passivation",
       "unit": 28,
       "category": "registers",
-      "en": "passivisation",
+      "en": "passivization",
       "es": "passivation"
     },
     {
@@ -10117,7 +10117,7 @@
       "native": "nominalisation",
       "unit": 28,
       "category": "registers",
-      "en": "nominalisation",
+      "en": "nominalization",
       "es": "nominalisation"
     },
     {
@@ -10453,7 +10453,7 @@
       "native": "afficher clairement ses convictions",
       "unit": 29,
       "category": "idioms",
-      "en": "to nail one's colours to the mast",
+      "en": "to nail one's colors to the mast",
       "es": "afficher clairement ses convictions"
     },
     {
@@ -10605,7 +10605,7 @@
       "native": "organisation du texte",
       "unit": 30,
       "category": "mastery",
-      "en": "textual organisation",
+      "en": "textual organization",
       "es": "organisation du texte"
     },
     {
@@ -11309,7 +11309,7 @@
       "native": "voyageur",
       "unit": 2,
       "category": "travel",
-      "en": "traveller",
+      "en": "traveler",
       "es": "voyageur"
     },
     {
@@ -11437,7 +11437,7 @@
       "native": "voisin",
       "unit": 3,
       "category": "family",
-      "en": "neighbour",
+      "en": "neighbor",
       "es": "voisin"
     },
     {
@@ -11453,7 +11453,7 @@
       "native": "lampe de poche",
       "unit": 5,
       "category": "object",
-      "en": "torch",
+      "en": "flashlight",
       "es": "lampe de poche"
     },
     {
@@ -11605,7 +11605,7 @@
       "native": "biscuit",
       "unit": 6,
       "category": "food",
-      "en": "biscuit",
+      "en": "cookie",
       "es": "biscuit"
     },
     {
@@ -11797,7 +11797,7 @@
       "native": "omelette",
       "unit": 6,
       "category": "food",
-      "en": "omelette",
+      "en": "omelet",
       "es": "omelette"
     },
     {
@@ -12125,7 +12125,7 @@
       "native": "voyage organisé",
       "unit": 7,
       "category": "travel",
-      "en": "package holiday",
+      "en": "vacation package",
       "es": "voyage organisé"
     },
     {
@@ -12309,7 +12309,7 @@
       "native": "chèque de voyage",
       "unit": 7,
       "category": "travel",
-      "en": "traveller's cheque",
+      "en": "traveler's cheque",
       "es": "chèque de voyage"
     },
     {
@@ -12789,7 +12789,7 @@
       "native": "organisation",
       "unit": 8,
       "category": "work",
-      "en": "organisation",
+      "en": "organization",
       "es": "organisation"
     },
     {
@@ -14885,7 +14885,7 @@
       "native": "rumeur",
       "unit": 11,
       "category": "media",
-      "en": "rumour",
+      "en": "rumor",
       "es": "rumeur"
     },
     {
@@ -16333,7 +16333,7 @@
       "native": "population vieillissante",
       "unit": 13,
       "category": "society",
-      "en": "ageing population",
+      "en": "aging population",
       "es": "population vieillissante"
     },
     {
@@ -16573,7 +16573,7 @@
       "native": "marché du travail",
       "unit": 13,
       "category": "society",
-      "en": "labour market",
+      "en": "labor market",
       "es": "marché du travail"
     },
     {
@@ -16581,7 +16581,7 @@
       "native": "marginalisation",
       "unit": 13,
       "category": "society",
-      "en": "marginalisation",
+      "en": "marginalization",
       "es": "marginalisation"
     },
     {
@@ -16837,7 +16837,7 @@
       "native": "urbanisation",
       "unit": 13,
       "category": "society",
-      "en": "urbanisation",
+      "en": "urbanization",
       "es": "urbanisation"
     },
     {
@@ -17101,7 +17101,7 @@
       "native": "organisation d'aide",
       "unit": 13,
       "category": "society",
-      "en": "aid organisation",
+      "en": "aid organization",
       "es": "organisation d'aide"
     },
     {
@@ -17269,7 +17269,7 @@
       "native": "maison de quartier",
       "unit": 13,
       "category": "society",
-      "en": "community centre",
+      "en": "community center",
       "es": "maison de quartier"
     },
     {
@@ -18005,7 +18005,7 @@
       "native": "fibre optique",
       "unit": 14,
       "category": "technology",
-      "en": "fibre optic",
+      "en": "fiber optic",
       "es": "fibre optique"
     },
     {
@@ -19053,7 +19053,7 @@
       "native": "amphithéâtre",
       "unit": 15,
       "category": "culture",
-      "en": "amphitheatre",
+      "en": "amphitheater",
       "es": "amphithéâtre"
     },
     {
@@ -19877,7 +19877,7 @@
       "native": "productivité du travail",
       "unit": 16,
       "category": "business",
-      "en": "labour productivity",
+      "en": "labor productivity",
       "es": "productivité du travail"
     },
     {
@@ -19941,7 +19941,7 @@
       "native": "capitalisation boursière",
       "unit": 16,
       "category": "business",
-      "en": "market capitalisation",
+      "en": "market capitalization",
       "es": "capitalisation boursière"
     },
     {
@@ -20541,7 +20541,7 @@
       "native": "colonisation",
       "unit": 17,
       "category": "global",
-      "en": "colonisation",
+      "en": "colonization",
       "es": "colonisation"
     },
     {
@@ -20589,7 +20589,7 @@
       "native": "décolonisation",
       "unit": 17,
       "category": "global",
-      "en": "decolonisation",
+      "en": "decolonization",
       "es": "décolonisation"
     },
     {
@@ -20597,7 +20597,7 @@
       "native": "zone démilitarisée",
       "unit": 17,
       "category": "global",
-      "en": "demilitarised zone",
+      "en": "demilitarized zone",
       "es": "zone démilitarisée"
     },
     {
@@ -21325,7 +21325,7 @@
       "native": "altermondialisme",
       "unit": 17,
       "category": "global",
-      "en": "anti-globalisation",
+      "en": "anti-globalization",
       "es": "altermondialisme"
     },
     {
@@ -22085,7 +22085,7 @@
       "native": "essai randomisé",
       "unit": 18,
       "category": "science",
-      "en": "randomised trial",
+      "en": "randomized trial",
       "es": "essai randomisé"
     },
     {
@@ -22205,7 +22205,7 @@
       "native": "comportement adaptatif",
       "unit": 18,
       "category": "science",
-      "en": "adaptive behaviour",
+      "en": "adaptive behavior",
       "es": "comportement adaptatif"
     },
     {
@@ -22285,7 +22285,7 @@
       "native": "visualisation de données",
       "unit": 18,
       "category": "science",
-      "en": "data visualisation",
+      "en": "data visualization",
       "es": "visualisation de données"
     },
     {
@@ -22509,7 +22509,7 @@
       "native": "tumeur bénigne",
       "unit": 18,
       "category": "science",
-      "en": "benign tumour",
+      "en": "benign tumor",
       "es": "tumeur bénigne"
     },
     {
@@ -24469,7 +24469,7 @@
       "native": "scepticisme",
       "unit": 20,
       "category": "philosophy",
-      "en": "scepticism",
+      "en": "skepticism",
       "es": "scepticisme"
     },
     {
@@ -24757,7 +24757,7 @@
       "native": "scepticisme radical",
       "unit": 20,
       "category": "philosophy",
-      "en": "radical scepticism",
+      "en": "radical skepticism",
       "es": "scepticisme radical"
     },
     {
@@ -25565,7 +25565,7 @@
       "native": "généralisabilité",
       "unit": 21,
       "category": "research",
-      "en": "generalisability",
+      "en": "generalizability",
       "es": "généralisabilité"
     },
     {
@@ -26101,7 +26101,7 @@
       "native": "essai contrôlé randomisé",
       "unit": 21,
       "category": "research",
-      "en": "randomised controlled trial",
+      "en": "randomized controlled trial",
       "es": "essai contrôlé randomisé"
     },
     {
@@ -26365,7 +26365,7 @@
       "native": "modélisation par équations structurelles",
       "unit": 21,
       "category": "research",
-      "en": "structural equation modelling",
+      "en": "structural equation modeling",
       "es": "modélisation par équations structurelles"
     },
     {
@@ -26573,7 +26573,7 @@
       "native": "marchandisation de l'information",
       "unit": 22,
       "category": "media",
-      "en": "commercialisation of news",
+      "en": "commercialization of news",
       "es": "marchandisation de l'information"
     },
     {
@@ -26629,7 +26629,7 @@
       "native": "comportement inauthentique coordonné",
       "unit": 22,
       "category": "media",
-      "en": "coordinated inauthentic behaviour",
+      "en": "coordinated inauthentic behavior",
       "es": "comportement inauthentique coordonné"
     },
     {
@@ -26813,7 +26813,7 @@
       "native": "organisme de vérification des faits",
       "unit": 22,
       "category": "media",
-      "en": "fact-checking organisation",
+      "en": "fact-checking organization",
       "es": "organisme de vérification des faits"
     },
     {
@@ -27805,7 +27805,7 @@
       "native": "éditorialisation",
       "unit": 22,
       "category": "media",
-      "en": "editorialising",
+      "en": "editorializing",
       "es": "éditorialisation"
     },
     {
@@ -28045,7 +28045,7 @@
       "native": "économie décarbonée",
       "unit": 23,
       "category": "environment",
-      "en": "decarbonised economy",
+      "en": "decarbonized economy",
       "es": "économie décarbonée"
     },
     {
@@ -28669,7 +28669,7 @@
       "native": "revitalisation des langues autochtones",
       "unit": 23,
       "category": "language_identity",
-      "en": "indigenous language revitalisation",
+      "en": "indigenous language revitalization",
       "es": "revitalisation des langues autochtones"
     },
     {
@@ -28765,7 +28765,7 @@
       "native": "revitalisation linguistique",
       "unit": 23,
       "category": "language_identity",
-      "en": "language revitalisation",
+      "en": "language revitalization",
       "es": "revitalisation linguistique"
     },
     {
@@ -28781,7 +28781,7 @@
       "native": "socialisation langagière",
       "unit": 23,
       "category": "language_identity",
-      "en": "language socialisation",
+      "en": "language socialization",
       "es": "socialisation langagière"
     },
     {
@@ -28909,7 +28909,7 @@
       "native": "dialecte stigmatisé",
       "unit": 23,
       "category": "language_identity",
-      "en": "stigmatised dialect",
+      "en": "stigmatized dialect",
       "es": "dialecte stigmatisé"
     },
     {
@@ -29053,7 +29053,7 @@
       "native": "nivellement dialectal",
       "unit": 23,
       "category": "language_identity",
-      "en": "dialectal levelling",
+      "en": "dialectal leveling",
       "es": "nivellement dialectal"
     },
     {
@@ -30085,7 +30085,7 @@
       "native": "mondialisation économique",
       "unit": 24,
       "category": "globalisation",
-      "en": "economic globalisation",
+      "en": "economic globalization",
       "es": "mondialisation économique"
     },
     {
@@ -30141,7 +30141,7 @@
       "native": "migration de travail",
       "unit": 24,
       "category": "globalisation",
-      "en": "labour migration",
+      "en": "labor migration",
       "es": "migration de travail"
     },
     {
@@ -30149,7 +30149,7 @@
       "native": "libéralisation du marché",
       "unit": 24,
       "category": "globalisation",
-      "en": "market liberalisation",
+      "en": "market liberalization",
       "es": "libéralisation du marché"
     },
     {
@@ -30229,7 +30229,7 @@
       "native": "mondialisation des échanges",
       "unit": 24,
       "category": "globalisation",
-      "en": "trade globalisation",
+      "en": "trade globalization",
       "es": "mondialisation des échanges"
     },
     {
@@ -30245,7 +30245,7 @@
       "native": "Organisation mondiale du commerce",
       "unit": 24,
       "category": "globalisation",
-      "en": "world trade organisation",
+      "en": "world trade organization",
       "es": "Organisation mondiale du commerce"
     },
     {
@@ -30829,7 +30829,7 @@
       "native": "généralisation hâtive",
       "unit": 25,
       "category": "rhetoric",
-      "en": "hasty generalisation",
+      "en": "hasty generalization",
       "es": "généralisation hâtive"
     },
     {
@@ -31861,7 +31861,7 @@
       "native": "humour pince-sans-rire",
       "unit": 25,
       "category": "rhetoric",
-      "en": "understated humour",
+      "en": "understated humor",
       "es": "humour pince-sans-rire"
     },
     {
@@ -32157,7 +32157,7 @@
       "native": "caractérisation directe",
       "unit": 26,
       "category": "literature",
-      "en": "direct characterisation",
+      "en": "direct characterization",
       "es": "caractérisation directe"
     },
     {
@@ -32341,7 +32341,7 @@
       "native": "focalisation",
       "unit": 26,
       "category": "literature",
-      "en": "focalisation",
+      "en": "focalization",
       "es": "focalisation"
     },
     {
@@ -32477,7 +32477,7 @@
       "native": "caractérisation indirecte",
       "unit": 26,
       "category": "literature",
-      "en": "indirect characterisation",
+      "en": "indirect characterization",
       "es": "caractérisation indirecte"
     },
     {
@@ -32853,7 +32853,7 @@
       "native": "périodisation",
       "unit": 26,
       "category": "literature",
-      "en": "periodisation (literary)",
+      "en": "periodization (literary)",
       "es": "périodisation"
     },
     {
@@ -33541,7 +33541,7 @@
       "native": "humour anecdotique",
       "unit": 27,
       "category": "humour",
-      "en": "anecdotal humour",
+      "en": "anecdotal humor",
       "es": "humour anecdotique"
     },
     {
@@ -33565,7 +33565,7 @@
       "native": "humour grivois",
       "unit": 27,
       "category": "humour",
-      "en": "blue humour",
+      "en": "blue humor",
       "es": "humour grivois"
     },
     {
@@ -33597,7 +33597,7 @@
       "native": "humour camp",
       "unit": 27,
       "category": "humour",
-      "en": "camp humour",
+      "en": "camp humor",
       "es": "humour camp"
     },
     {
@@ -33621,7 +33621,7 @@
       "native": "pitreries",
       "unit": 27,
       "category": "humour",
-      "en": "clownish behaviour",
+      "en": "clownish behavior",
       "es": "pitreries"
     },
     {
@@ -33797,7 +33797,7 @@
       "native": "humour pince-sans-rire",
       "unit": 27,
       "category": "humour",
-      "en": "dry humour",
+      "en": "dry humor",
       "es": "humour pince-sans-rire"
     },
     {
@@ -33813,7 +33813,7 @@
       "native": "humour de la gaffe",
       "unit": 27,
       "category": "humour",
-      "en": "faux pas humour",
+      "en": "faux pas humor",
       "es": "humour de la gaffe"
     },
     {
@@ -33845,7 +33845,7 @@
       "native": "humour hyperbolique",
       "unit": 27,
       "category": "humour",
-      "en": "hyperbolic humour",
+      "en": "hyperbolic humor",
       "es": "humour hyperbolique"
     },
     {
@@ -33861,7 +33861,7 @@
       "native": "humour ironique",
       "unit": 27,
       "category": "humour",
-      "en": "ironic humour",
+      "en": "ironic humor",
       "es": "humour ironique"
     },
     {
@@ -33877,7 +33877,7 @@
       "native": "humour de juxtaposition",
       "unit": 27,
       "category": "humour",
-      "en": "juxtapositional humour",
+      "en": "juxtapositional humor",
       "es": "humour de juxtaposition"
     },
     {
@@ -33941,7 +33941,7 @@
       "native": "humour du coq-à-l'âne",
       "unit": 27,
       "category": "humour",
-      "en": "non sequitur humour",
+      "en": "non sequitur humor",
       "es": "humour du coq-à-l'âne"
     },
     {
@@ -33965,7 +33965,7 @@
       "native": "humour parodique",
       "unit": 27,
       "category": "humour",
-      "en": "parodic humour",
+      "en": "parodic humor",
       "es": "humour parodique"
     },
     {
@@ -34005,7 +34005,7 @@
       "native": "humour pipi-caca",
       "unit": 27,
       "category": "humour",
-      "en": "potty humour",
+      "en": "potty humor",
       "es": "humour pipi-caca"
     },
     {
@@ -34029,7 +34029,7 @@
       "native": "humour à calembours",
       "unit": 27,
       "category": "humour",
-      "en": "punning humour",
+      "en": "punning humor",
       "es": "humour à calembours"
     },
     {
@@ -34037,7 +34037,7 @@
       "native": "humour rabaissant",
       "unit": 27,
       "category": "humour",
-      "en": "put-down humour",
+      "en": "put-down humor",
       "es": "humour rabaissant"
     },
     {
@@ -34085,7 +34085,7 @@
       "native": "humour satirique",
       "unit": 27,
       "category": "humour",
-      "en": "satirical humour",
+      "en": "satirical humor",
       "es": "humour satirique"
     },
     {
@@ -34093,7 +34093,7 @@
       "native": "ton satirique",
       "unit": 27,
       "category": "humour",
-      "en": "satirical tone (humour)",
+      "en": "satirical tone (humor)",
       "es": "ton satirique"
     },
     {
@@ -34133,7 +34133,7 @@
       "native": "humour bête",
       "unit": 27,
       "category": "humour",
-      "en": "silly humour",
+      "en": "silly humor",
       "es": "humour bête"
     },
     {
@@ -34141,7 +34141,7 @@
       "native": "humour de sitcom",
       "unit": 27,
       "category": "humour",
-      "en": "sitcom humour",
+      "en": "sitcom humor",
       "es": "humour de sitcom"
     },
     {
@@ -34165,7 +34165,7 @@
       "native": "humour malicieux",
       "unit": 27,
       "category": "humour",
-      "en": "sly humour",
+      "en": "sly humor",
       "es": "humour malicieux"
     },
     {
@@ -34173,7 +34173,7 @@
       "native": "humour intelligent",
       "unit": 27,
       "category": "humour",
-      "en": "smart humour",
+      "en": "smart humor",
       "es": "humour intelligent"
     },
     {
@@ -34181,7 +34181,7 @@
       "native": "humour raffiné",
       "unit": 27,
       "category": "humour",
-      "en": "sophisticated humour",
+      "en": "sophisticated humor",
       "es": "humour raffiné"
     },
     {
@@ -34205,7 +34205,7 @@
       "native": "humour subtil",
       "unit": 27,
       "category": "humour",
-      "en": "subtle humour",
+      "en": "subtle humor",
       "es": "humour subtil"
     },
     {
@@ -34213,7 +34213,7 @@
       "native": "humour surréaliste",
       "unit": 27,
       "category": "humour",
-      "en": "surreal humour",
+      "en": "surreal humor",
       "es": "humour surréaliste"
     },
     {
@@ -34229,7 +34229,7 @@
       "native": "humour taquin",
       "unit": 27,
       "category": "humour",
-      "en": "teasing humour",
+      "en": "teasing humor",
       "es": "humour taquin"
     },
     {
@@ -34253,7 +34253,7 @@
       "native": "humour d'actualité",
       "unit": 27,
       "category": "humour",
-      "en": "topical humour",
+      "en": "topical humor",
       "es": "humour d'actualité"
     },
     {
@@ -34261,7 +34261,7 @@
       "native": "humour tragi-comique",
       "unit": 27,
       "category": "humour",
-      "en": "tragicomic humour",
+      "en": "tragicomic humor",
       "es": "humour tragi-comique"
     },
     {
@@ -34293,7 +34293,7 @@
       "native": "humour vulgaire",
       "unit": 27,
       "category": "humour",
-      "en": "vulgar humour",
+      "en": "vulgar humor",
       "es": "humour vulgaire"
     },
     {
@@ -34301,7 +34301,7 @@
       "native": "humour fantaisiste",
       "unit": 27,
       "category": "humour",
-      "en": "whimsical humour",
+      "en": "whimsical humor",
       "es": "humour fantaisiste"
     },
     {
@@ -34349,7 +34349,7 @@
       "native": "humour de jeux de mots",
       "unit": 27,
       "category": "humour",
-      "en": "wordplay humour",
+      "en": "wordplay humor",
       "es": "humour de jeux de mots"
     },
     {
@@ -34357,7 +34357,7 @@
       "native": "humour déjanté",
       "unit": 27,
       "category": "humour",
-      "en": "zany humour",
+      "en": "zany humor",
       "es": "humour déjanté"
     },
     {
@@ -34373,7 +34373,7 @@
       "native": "anti-humour",
       "unit": 27,
       "category": "humour",
-      "en": "anti-humour",
+      "en": "anti-humor",
       "es": "anti-humour"
     },
     {
@@ -34421,7 +34421,7 @@
       "native": "humour impassible",
       "unit": 27,
       "category": "humour",
-      "en": "deadpan humour",
+      "en": "deadpan humor",
       "es": "humour impassible"
     },
     {
@@ -34485,7 +34485,7 @@
       "native": "humour décalé",
       "unit": 27,
       "category": "humour",
-      "en": "offbeat humour",
+      "en": "offbeat humor",
       "es": "humour décalé"
     },
     {
@@ -34549,7 +34549,7 @@
       "native": "humour narquois",
       "unit": 27,
       "category": "humour",
-      "en": "wry humour",
+      "en": "wry humor",
       "es": "humour narquois"
     },
     {
@@ -34629,7 +34629,7 @@
       "native": "humour facile",
       "unit": 27,
       "category": "humour",
-      "en": "glib humour",
+      "en": "glib humor",
       "es": "humour facile"
     },
     {
@@ -34637,7 +34637,7 @@
       "native": "humour espiègle",
       "unit": 27,
       "category": "humour",
-      "en": "impish humour",
+      "en": "impish humor",
       "es": "humour espiègle"
     },
     {
@@ -34645,7 +34645,7 @@
       "native": "humour irrévérencieux",
       "unit": 27,
       "category": "humour",
-      "en": "irreverent humour",
+      "en": "irreverent humor",
       "es": "humour irrévérencieux"
     },
     {
@@ -34653,7 +34653,7 @@
       "native": "humour coquin",
       "unit": 27,
       "category": "humour",
-      "en": "mischievous humour",
+      "en": "mischievous humor",
       "es": "humour coquin"
     },
     {
@@ -34669,7 +34669,7 @@
       "native": "humour paillard",
       "unit": 27,
       "category": "humour",
-      "en": "ribald humour",
+      "en": "ribald humor",
       "es": "humour paillard"
     },
     {
@@ -34701,7 +34701,7 @@
       "native": "humour sardonique",
       "unit": 27,
       "category": "humour",
-      "en": "sardonic humour",
+      "en": "sardonic humor",
       "es": "humour sardonique"
     },
     {
@@ -34749,7 +34749,7 @@
       "native": "humour de réplique culte",
       "unit": 27,
       "category": "humour",
-      "en": "catchphrase humour",
+      "en": "catchphrase humor",
       "es": "humour de réplique culte"
     },
     {
@@ -34773,7 +34773,7 @@
       "native": "humour de BD",
       "unit": 27,
       "category": "humour",
-      "en": "comic book humour",
+      "en": "comic book humor",
       "es": "humour de BD"
     },
     {
@@ -34829,7 +34829,7 @@
       "native": "humour familial",
       "unit": 27,
       "category": "humour",
-      "en": "family-friendly humour",
+      "en": "family-friendly humor",
       "es": "humour familial"
     },
     {
@@ -34869,7 +34869,7 @@
       "native": "humour cucul",
       "unit": 27,
       "category": "humour",
-      "en": "hokey humour",
+      "en": "hokey humor",
       "es": "humour cucul"
     },
     {
@@ -34933,7 +34933,7 @@
       "native": "humour de faux documentaire",
       "unit": 27,
       "category": "humour",
-      "en": "mockumentary humour",
+      "en": "mockumentary humor",
       "es": "humour de faux documentaire"
     },
     {
@@ -34941,7 +34941,7 @@
       "native": "humour du non-sens",
       "unit": 27,
       "category": "humour",
-      "en": "nonsensical humour",
+      "en": "nonsensical humor",
       "es": "humour du non-sens"
     },
     {
@@ -34973,7 +34973,7 @@
       "native": "humour original",
       "unit": 27,
       "category": "humour",
-      "en": "quirky humour",
+      "en": "quirky humor",
       "es": "humour original"
     },
     {
@@ -34997,7 +34997,7 @@
       "native": "humour modeste",
       "unit": 27,
       "category": "humour",
-      "en": "self-effacing humour",
+      "en": "self-effacing humor",
       "es": "humour modeste"
     },
     {
@@ -35029,7 +35029,7 @@
       "native": "clin d'œil malicieux",
       "unit": 27,
       "category": "humour",
-      "en": "sly wink (humour)",
+      "en": "sly wink (humor)",
       "es": "clin d'œil malicieux"
     },
     {
@@ -35805,7 +35805,7 @@
       "native": "terminologie spécialisée",
       "unit": 28,
       "category": "registers",
-      "en": "specialised terminology",
+      "en": "specialized terminology",
       "es": "terminologie spécialisée"
     },
     {
@@ -37253,7 +37253,7 @@
       "native": "réussir haut la main",
       "unit": 29,
       "category": "idioms",
-      "en": "to pass with flying colours",
+      "en": "to pass with flying colors",
       "es": "réussir haut la main"
     },
     {
@@ -38893,7 +38893,7 @@
       "native": "fossilisation",
       "unit": 30,
       "category": "mastery",
-      "en": "fossilisation (language)",
+      "en": "fossilization (language)",
       "es": "fossilisation"
     },
     {
@@ -39437,7 +39437,7 @@
       "native": "test standardisé",
       "unit": 30,
       "category": "mastery",
-      "en": "standardised test",
+      "en": "standardized test",
       "es": "test standardisé"
     },
     {
@@ -40165,7 +40165,7 @@
       "native": "parcours d'apprentissage personnalisé",
       "unit": 30,
       "category": "mastery",
-      "en": "personalised learning path",
+      "en": "personalized learning path",
       "es": "parcours d'apprentissage personnalisé"
     },
     {
@@ -40325,7 +40325,7 @@
       "native": "gris",
       "unit": 2,
       "category": "colour",
-      "en": "grey",
+      "en": "gray",
       "es": "gris"
     },
     {
@@ -40965,7 +40965,7 @@
       "native": "appartement",
       "unit": 5,
       "category": "house",
-      "en": "flat",
+      "en": "apartment",
       "es": "appartement"
     },
     {
@@ -41085,7 +41085,7 @@
       "native": "ascenseur",
       "unit": 5,
       "category": "house",
-      "en": "lift",
+      "en": "elevator",
       "es": "ascenseur"
     },
     {
@@ -41133,7 +41133,7 @@
       "native": "armoire",
       "unit": 5,
       "category": "house",
-      "en": "wardrobe",
+      "en": "closet",
       "es": "armoire"
     },
     {
@@ -41341,7 +41341,7 @@
       "native": "robinet",
       "unit": 6,
       "category": "kitchen",
-      "en": "tap",
+      "en": "faucet",
       "es": "robinet"
     },
     {
@@ -41357,7 +41357,7 @@
       "native": "poubelle / ordures",
       "unit": 6,
       "category": "kitchen",
-      "en": "rubbish",
+      "en": "trash",
       "es": "poubelle / ordures"
     },
     {
@@ -41725,7 +41725,7 @@
       "native": "essence",
       "unit": 9,
       "category": "vehicle",
-      "en": "petrol",
+      "en": "gas",
       "es": "essence"
     },
     {
@@ -42717,7 +42717,7 @@
       "native": "coloré",
       "unit": 2,
       "category": "colour",
-      "en": "colourful",
+      "en": "colorful",
       "es": "coloré"
     }
   ]

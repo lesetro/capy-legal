@@ -8386,12 +8386,12 @@
     {
       "id": "reading_u17_s039",
       "target": "La reunión fue cancelada por el mal clima.",
-      "native": "The meeting was cancelled due to bad weather.",
+      "native": "The meeting was canceled due to bad weather.",
       "unit": 17,
       "level": 4,
       "topic": "passive_voice_full",
       "en": "La reunión fue cancelada por el mal clima.",
-      "es": "The meeting was cancelled due to bad weather."
+      "es": "The meeting was canceled due to bad weather."
     },
     {
       "id": "reading_u17_s040",
@@ -12896,12 +12896,12 @@
     {
       "id": "reading_u26_s040",
       "target": "Ese señorón me cae muy bien; es todo un caballero.",
-      "native": "That fine gentleman is very likeable; he's quite the gentleman.",
+      "native": "That fine gentleman is very likable; he's quite the gentleman.",
       "unit": 26,
       "level": 6,
       "topic": "diminutives_augmentatives_connotation",
       "en": "Ese señorón me cae muy bien; es todo un caballero.",
-      "es": "That fine gentleman is very likeable; he's quite the gentleman."
+      "es": "That fine gentleman is very likable; he's quite the gentleman."
     },
     {
       "id": "reading_u26_s041",
@@ -13056,12 +13056,12 @@
     {
       "id": "reading_u27_s006",
       "target": "¡No faltaba más que se cancelara la reunión!",
-      "native": "That's all we needed, for the meeting to be cancelled!",
+      "native": "That's all we needed, for the meeting to be canceled!",
       "unit": 27,
       "level": 6,
       "topic": "irony_markers_context",
       "en": "¡No faltaba más que se cancelara la reunión!",
-      "es": "That's all we needed, for the meeting to be cancelled!"
+      "es": "That's all we needed, for the meeting to be canceled!"
     },
     {
       "id": "reading_u27_s007",
@@ -13766,12 +13766,12 @@
     {
       "id": "reading_u28_s027",
       "target": "Total que perdimos el partido, se canceló la fiesta, y encima llovió.",
-      "native": "Long story short, we lost the game, the party got cancelled, and on top of that it rained.",
+      "native": "Long story short, we lost the game, the party got canceled, and on top of that it rained.",
       "unit": 28,
       "level": 6,
       "topic": "colloquial_register_markers",
       "en": "Total que perdimos el partido, se canceló la fiesta, y encima llovió.",
-      "es": "Long story short, we lost the game, the party got cancelled, and on top of that it rained."
+      "es": "Long story short, we lost the game, the party got canceled, and on top of that it rained."
     },
     {
       "id": "reading_u28_s028",
@@ -14506,12 +14506,12 @@
     {
       "id": "reading_u30_s001",
       "target": "El proyecto fue cancelado, es decir, ya no continuaremos con él.",
-      "native": "The project was cancelled, that is to say, we won't continue with it.",
+      "native": "The project was canceled, that is to say, we won't continue with it.",
       "unit": 30,
       "level": 6,
       "topic": "paraphrase_markers",
       "en": "El proyecto fue cancelado, es decir, ya no continuaremos con él.",
-      "es": "The project was cancelled, that is to say, we won't continue with it."
+      "es": "The project was canceled, that is to say, we won't continue with it."
     },
     {
       "id": "reading_u30_s002",

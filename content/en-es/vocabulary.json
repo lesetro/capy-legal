@@ -82,27 +82,27 @@
     },
     {
       "target": "estacionamiento",
-      "native": "car park",
+      "native": "parking lot",
       "unit": 4,
       "category": "city",
       "en": "estacionamiento",
-      "es": "car park"
+      "es": "parking lot"
     },
     {
       "target": "cine",
-      "native": "cinema",
+      "native": "movie theater",
       "unit": 4,
       "category": "city",
       "en": "cine",
-      "es": "cinema"
+      "es": "movie theater"
     },
     {
       "target": "centro de información",
-      "native": "information centre",
+      "native": "information center",
       "unit": 4,
       "category": "city",
       "en": "centro de información",
-      "es": "information centre"
+      "es": "information center"
     },
     {
       "target": "mercado",
@@ -242,11 +242,11 @@
     },
     {
       "target": "tienda",
-      "native": "shop",
+      "native": "store",
       "unit": 4,
       "category": "city",
       "en": "tienda",
-      "es": "shop"
+      "es": "store"
     },
     {
       "target": "manzana",
@@ -770,11 +770,11 @@
     },
     {
       "target": "pelota de fútbol",
-      "native": "football",
+      "native": "soccer ball",
       "unit": 5,
       "category": "object",
       "en": "pelota de fútbol",
-      "es": "football"
+      "es": "soccer ball"
     },
     {
       "target": "anteojos",
@@ -1082,11 +1082,11 @@
     },
     {
       "target": "kilómetro",
-      "native": "kilometre",
+      "native": "kilometer",
       "unit": 6,
       "category": "general",
       "en": "kilómetro",
-      "es": "kilometre"
+      "es": "kilometer"
     },
     {
       "target": "correr",
@@ -1762,11 +1762,11 @@
     },
     {
       "target": "celular",
-      "native": "mobile",
+      "native": "cell phone",
       "unit": 1,
       "category": "general",
       "en": "celular",
-      "es": "mobile"
+      "es": "cell phone"
     },
     {
       "target": "número de teléfono",
@@ -1946,11 +1946,11 @@
     },
     {
       "target": "favorito",
-      "native": "favourite",
+      "native": "favorite",
       "unit": 1,
       "category": "adjective",
       "en": "favorito",
-      "es": "favourite"
+      "es": "favorite"
     },
     {
       "target": "americano",
@@ -2250,11 +2250,11 @@
     },
     {
       "target": "vacaciones",
-      "native": "holiday",
+      "native": "vacation",
       "unit": 2,
       "category": "general",
       "en": "vacaciones",
-      "es": "holiday"
+      "es": "vacation"
     },
     {
       "target": "lunes",
@@ -2322,11 +2322,11 @@
     },
     {
       "target": "color",
-      "native": "colour",
+      "native": "color",
       "unit": 2,
       "category": "general",
       "en": "color",
-      "es": "colour"
+      "es": "color"
     },
     {
       "target": "dirección",
@@ -2722,11 +2722,11 @@
     },
     {
       "target": "película",
-      "native": "film",
+      "native": "movie",
       "unit": 3,
       "category": "general",
       "en": "película",
-      "es": "film"
+      "es": "movie"
     },
     {
       "target": "Halloween",
@@ -3858,11 +3858,11 @@
     },
     {
       "target": "currículum vitae",
-      "native": "CV / résumé",
+      "native": "résumé",
       "unit": 8,
       "category": "work",
       "en": "currículum vitae",
-      "es": "CV / résumé"
+      "es": "résumé"
     },
     {
       "target": "referencia / carta de recomendación",
@@ -5458,11 +5458,11 @@
     },
     {
       "target": "legitimar",
-      "native": "legitimise",
+      "native": "legitimize",
       "unit": 13,
       "category": "society",
       "en": "legitimar",
-      "es": "legitimise"
+      "es": "legitimize"
     },
     {
       "target": "estructural",
@@ -5666,11 +5666,11 @@
     },
     {
       "target": "polarización",
-      "native": "polarisation",
+      "native": "polarization",
       "unit": 14,
       "category": "technology",
       "en": "polarización",
-      "es": "polarisation"
+      "es": "polarization"
     },
     {
       "target": "diagnóstico",
@@ -5826,11 +5826,11 @@
     },
     {
       "target": "democratizar",
-      "native": "democratise",
+      "native": "democratize",
       "unit": 14,
       "category": "technology",
       "en": "democratizar",
-      "es": "democratise"
+      "es": "democratize"
     },
     {
       "target": "curar / seleccionar cuidadosamente",
@@ -5930,27 +5930,27 @@
     },
     {
       "target": "globalización",
-      "native": "globalisation",
+      "native": "globalization",
       "unit": 15,
       "category": "culture",
       "en": "globalización",
-      "es": "globalisation"
+      "es": "globalization"
     },
     {
       "target": "homogeneización",
-      "native": "homogenisation",
+      "native": "homogenization",
       "unit": 15,
       "category": "culture",
       "en": "homogeneización",
-      "es": "homogenisation"
+      "es": "homogenization"
     },
     {
       "target": "glocalización",
-      "native": "glocalisation",
+      "native": "glocalization",
       "unit": 15,
       "category": "culture",
       "en": "glocalización",
-      "es": "glocalisation"
+      "es": "glocalization"
     },
     {
       "target": "erosión",
@@ -6090,11 +6090,11 @@
     },
     {
       "target": "marginado",
-      "native": "marginalised",
+      "native": "marginalized",
       "unit": 15,
       "category": "adjective",
       "en": "marginado",
-      "es": "marginalised"
+      "es": "marginalized"
     },
     {
       "target": "controvertido / polémico",
@@ -6634,11 +6634,11 @@
     },
     {
       "target": "movilizar",
-      "native": "mobilise",
+      "native": "mobilize",
       "unit": 17,
       "category": "global",
       "en": "movilizar",
-      "es": "mobilise"
+      "es": "mobilize"
     },
     {
       "target": "transfronterizo",
@@ -6866,11 +6866,11 @@
     },
     {
       "target": "medicina personalizada",
-      "native": "personalised medicine",
+      "native": "personalized medicine",
       "unit": 18,
       "category": "science",
       "en": "medicina personalizada",
-      "es": "personalised medicine"
+      "es": "personalized medicine"
     },
     {
       "target": "inmutable",
@@ -7834,11 +7834,11 @@
     },
     {
       "target": "estandarización",
-      "native": "standardisation",
+      "native": "standardization",
       "unit": 21,
       "category": "research",
       "en": "estandarización",
-      "es": "standardisation"
+      "es": "standardization"
     },
     {
       "target": "triangulación metodológica",
@@ -7858,11 +7858,11 @@
     },
     {
       "target": "aleatorizado",
-      "native": "randomised",
+      "native": "randomized",
       "unit": 21,
       "category": "research",
       "en": "aleatorizado",
-      "es": "randomised"
+      "es": "randomized"
     },
     {
       "target": "estudio observacional",
@@ -7906,11 +7906,11 @@
     },
     {
       "target": "generalización",
-      "native": "generalisation",
+      "native": "generalization",
       "unit": 21,
       "category": "research",
       "en": "generalización",
-      "es": "generalisation"
+      "es": "generalization"
     },
     {
       "target": "estadística inferencial",
@@ -8202,11 +8202,11 @@
     },
     {
       "target": "polarización mediática",
-      "native": "polarisation",
+      "native": "polarization",
       "unit": 22,
       "category": "media",
       "en": "polarización mediática",
-      "es": "polarisation"
+      "es": "polarization"
     },
     {
       "target": "transparencia informativa",
@@ -8386,11 +8386,11 @@
     },
     {
       "target": "descarbonización",
-      "native": "decarbonisation",
+      "native": "decarbonization",
       "unit": 23,
       "category": "environment",
       "en": "descarbonización",
-      "es": "decarbonisation"
+      "es": "decarbonization"
     },
     {
       "target": "monocultivo",
@@ -9042,11 +9042,11 @@
     },
     {
       "target": "globalización",
-      "native": "globalisation",
+      "native": "globalization",
       "unit": 24,
       "category": "globalisation",
       "en": "globalización",
-      "es": "globalisation"
+      "es": "globalization"
     },
     {
       "target": "cadena de suministro",
@@ -9690,11 +9690,11 @@
     },
     {
       "target": "caracterización (de personajes)",
-      "native": "characterisation",
+      "native": "characterization",
       "unit": 26,
       "category": "literature",
       "en": "caracterización (de personajes)",
-      "es": "characterisation"
+      "es": "characterization"
     },
     {
       "target": "foil (personaje contrastante)",
@@ -9818,27 +9818,27 @@
     },
     {
       "target": "humor autodespreciativo",
-      "native": "self-deprecating humour",
+      "native": "self-deprecating humor",
       "unit": 27,
       "category": "humour",
       "en": "humor autodespreciativo",
-      "es": "self-deprecating humour"
+      "es": "self-deprecating humor"
     },
     {
       "target": "humor negro",
-      "native": "black humour",
+      "native": "black humor",
       "unit": 27,
       "category": "humour",
       "en": "humor negro",
-      "es": "black humour"
+      "es": "black humor"
     },
     {
       "target": "humor absurdo",
-      "native": "absurdist humour",
+      "native": "absurdist humor",
       "unit": 27,
       "category": "humour",
       "en": "humor absurdo",
-      "es": "absurdist humour"
+      "es": "absurdist humor"
     },
     {
       "target": "con ironía / en broma",
@@ -9914,11 +9914,11 @@
     },
     {
       "target": "humor de horca / humor ante la adversidad",
-      "native": "gallows humour",
+      "native": "gallows humor",
       "unit": 27,
       "category": "humour",
       "en": "humor de horca / humor ante la adversidad",
-      "es": "gallows humour"
+      "es": "gallows humor"
     },
     {
       "target": "farsa",
@@ -9954,11 +9954,11 @@
     },
     {
       "target": "humor subversivo",
-      "native": "subversive humour",
+      "native": "subversive humor",
       "unit": 27,
       "category": "humour",
       "en": "humor subversivo",
-      "es": "subversive humour"
+      "es": "subversive humor"
     },
     {
       "target": "fantasía caprichosa / extravagancia",
@@ -10010,11 +10010,11 @@
     },
     {
       "target": "registro (especializado)",
-      "native": "register (specialised)",
+      "native": "register (specialized)",
       "unit": 28,
       "category": "registers",
       "en": "registro (especializado)",
-      "es": "register (specialised)"
+      "es": "register (specialized)"
     },
     {
       "target": "jerga / terminología especializada",
@@ -10106,19 +10106,19 @@
     },
     {
       "target": "pasivización (uso de la voz pasiva)",
-      "native": "passivisation",
+      "native": "passivization",
       "unit": 28,
       "category": "registers",
       "en": "pasivización (uso de la voz pasiva)",
-      "es": "passivisation"
+      "es": "passivization"
     },
     {
       "target": "nominalización",
-      "native": "nominalisation",
+      "native": "nominalization",
       "unit": 28,
       "category": "registers",
       "en": "nominalización",
-      "es": "nominalisation"
+      "es": "nominalization"
     },
     {
       "target": "atenuación (académica)",
@@ -10450,11 +10450,11 @@
     },
     {
       "target": "mostrar sus verdaderas intenciones / comprometerse públicamente",
-      "native": "to nail one's colours to the mast",
+      "native": "to nail one's colors to the mast",
       "unit": 29,
       "category": "idioms",
       "en": "mostrar sus verdaderas intenciones / comprometerse públicamente",
-      "es": "to nail one's colours to the mast"
+      "es": "to nail one's colors to the mast"
     },
     {
       "target": "capear el temporal / superar una crisis",
@@ -10602,11 +10602,11 @@
     },
     {
       "target": "organización textual",
-      "native": "textual organisation",
+      "native": "textual organization",
       "unit": 30,
       "category": "mastery",
       "en": "organización textual",
-      "es": "textual organisation"
+      "es": "textual organization"
     },
     {
       "target": "mapeo de argumentos",
@@ -11314,11 +11314,11 @@
     },
     {
       "target": "viajero",
-      "native": "traveller",
+      "native": "traveler",
       "unit": 2,
       "category": "travel",
       "en": "viajero",
-      "es": "traveller"
+      "es": "traveler"
     },
     {
       "target": "hamaca",
@@ -11442,11 +11442,11 @@
     },
     {
       "target": "vecino",
-      "native": "neighbour",
+      "native": "neighbor",
       "unit": 3,
       "category": "family",
       "en": "vecino",
-      "es": "neighbour"
+      "es": "neighbor"
     },
     {
       "target": "bolso / bolsa",
@@ -11458,11 +11458,11 @@
     },
     {
       "target": "linterna",
-      "native": "torch",
+      "native": "flashlight",
       "unit": 5,
       "category": "object",
       "en": "linterna",
-      "es": "torch"
+      "es": "flashlight"
     },
     {
       "target": "paraguas",
@@ -11610,11 +11610,11 @@
     },
     {
       "target": "galleta",
-      "native": "biscuit",
+      "native": "cookie",
       "unit": 6,
       "category": "food",
       "en": "galleta",
-      "es": "biscuit"
+      "es": "cookie"
     },
     {
       "target": "chocolate",
@@ -11802,11 +11802,11 @@
     },
     {
       "target": "tortilla de huevo",
-      "native": "omelette",
+      "native": "omelet",
       "unit": 6,
       "category": "food",
       "en": "tortilla de huevo",
-      "es": "omelette"
+      "es": "omelet"
     },
     {
       "target": "mariscos",
@@ -12138,11 +12138,11 @@
     },
     {
       "target": "paquete turístico",
-      "native": "package holiday",
+      "native": "vacation package",
       "unit": 7,
       "category": "travel",
       "en": "paquete turístico",
-      "es": "package holiday"
+      "es": "vacation package"
     },
     {
       "target": "control de pasaportes",
@@ -12330,11 +12330,11 @@
     },
     {
       "target": "cheque de viajero",
-      "native": "traveller's cheque",
+      "native": "traveler's cheque",
       "unit": 7,
       "category": "travel",
       "en": "cheque de viajero",
-      "es": "traveller's cheque"
+      "es": "traveler's cheque"
     },
     {
       "target": "caminata larga",
@@ -12810,11 +12810,11 @@
     },
     {
       "target": "organización",
-      "native": "organisation",
+      "native": "organization",
       "unit": 8,
       "category": "work",
       "en": "organización",
-      "es": "organisation"
+      "es": "organization"
     },
     {
       "target": "tercerizar",
@@ -14690,11 +14690,11 @@
     },
     {
       "target": "licencia",
-      "native": "licence",
+      "native": "license",
       "unit": 11,
       "category": "media",
       "en": "licencia",
-      "es": "licence"
+      "es": "license"
     },
     {
       "target": "transmisión en vivo",
@@ -14946,11 +14946,11 @@
     },
     {
       "target": "rumor",
-      "native": "rumour",
+      "native": "rumor",
       "unit": 11,
       "category": "media",
       "en": "rumor",
-      "es": "rumour"
+      "es": "rumor"
     },
     {
       "target": "primicia",
@@ -16402,11 +16402,11 @@
     },
     {
       "target": "población envejecida",
-      "native": "ageing population",
+      "native": "aging population",
       "unit": 13,
       "category": "society",
       "en": "población envejecida",
-      "es": "ageing population"
+      "es": "aging population"
     },
     {
       "target": "asimilación",
@@ -16642,19 +16642,19 @@
     },
     {
       "target": "mercado laboral",
-      "native": "labour market",
+      "native": "labor market",
       "unit": 13,
       "category": "society",
       "en": "mercado laboral",
-      "es": "labour market"
+      "es": "labor market"
     },
     {
       "target": "marginación",
-      "native": "marginalisation",
+      "native": "marginalization",
       "unit": 13,
       "category": "society",
       "en": "marginación",
-      "es": "marginalisation"
+      "es": "marginalization"
     },
     {
       "target": "migración",
@@ -16914,11 +16914,11 @@
     },
     {
       "target": "urbanización",
-      "native": "urbanisation",
+      "native": "urbanization",
       "unit": 13,
       "category": "society",
       "en": "urbanización",
-      "es": "urbanisation"
+      "es": "urbanization"
     },
     {
       "target": "valores",
@@ -17178,11 +17178,11 @@
     },
     {
       "target": "organización de ayuda",
-      "native": "aid organisation",
+      "native": "aid organization",
       "unit": 13,
       "category": "society",
       "en": "organización de ayuda",
-      "es": "aid organisation"
+      "es": "aid organization"
     },
     {
       "target": "alienación",
@@ -17346,11 +17346,11 @@
     },
     {
       "target": "centro comunitario",
-      "native": "community centre",
+      "native": "community center",
       "unit": 13,
       "category": "society",
       "en": "centro comunitario",
-      "es": "community centre"
+      "es": "community center"
     },
     {
       "target": "líder comunitario",
@@ -18082,11 +18082,11 @@
     },
     {
       "target": "fibra óptica",
-      "native": "fibre optic",
+      "native": "fiber optic",
       "unit": 14,
       "category": "technology",
       "en": "fibra óptica",
-      "es": "fibre optic"
+      "es": "fiber optic"
     },
     {
       "target": "GPU",
@@ -19130,11 +19130,11 @@
     },
     {
       "target": "anfiteatro",
-      "native": "amphitheatre",
+      "native": "amphitheater",
       "unit": 15,
       "category": "culture",
       "en": "anfiteatro",
-      "es": "amphitheatre"
+      "es": "amphitheater"
     },
     {
       "target": "antigüedad (objeto)",
@@ -19954,11 +19954,11 @@
     },
     {
       "target": "productividad laboral",
-      "native": "labour productivity",
+      "native": "labor productivity",
       "unit": 16,
       "category": "business",
       "en": "productividad laboral",
-      "es": "labour productivity"
+      "es": "labor productivity"
     },
     {
       "target": "ratio de apalancamiento",
@@ -20018,11 +20018,11 @@
     },
     {
       "target": "capitalización de mercado",
-      "native": "market capitalisation",
+      "native": "market capitalization",
       "unit": 16,
       "category": "business",
       "en": "capitalización de mercado",
-      "es": "market capitalisation"
+      "es": "market capitalization"
     },
     {
       "target": "saturación del mercado",
@@ -20618,11 +20618,11 @@
     },
     {
       "target": "colonización",
-      "native": "colonisation",
+      "native": "colonization",
       "unit": 17,
       "category": "global",
       "en": "colonización",
-      "es": "colonisation"
+      "es": "colonization"
     },
     {
       "target": "zona de conflicto",
@@ -20666,19 +20666,19 @@
     },
     {
       "target": "descolonización",
-      "native": "decolonisation",
+      "native": "decolonization",
       "unit": 17,
       "category": "global",
       "en": "descolonización",
-      "es": "decolonisation"
+      "es": "decolonization"
     },
     {
       "target": "zona desmilitarizada",
-      "native": "demilitarised zone",
+      "native": "demilitarized zone",
       "unit": 17,
       "category": "global",
       "en": "zona desmilitarizada",
-      "es": "demilitarised zone"
+      "es": "demilitarized zone"
     },
     {
       "target": "diáspora",
@@ -21402,11 +21402,11 @@
     },
     {
       "target": "antiglobalización",
-      "native": "anti-globalisation",
+      "native": "anti-globalization",
       "unit": 17,
       "category": "global",
       "en": "antiglobalización",
-      "es": "anti-globalisation"
+      "es": "anti-globalization"
     },
     {
       "target": "control de armamentos",
@@ -22162,11 +22162,11 @@
     },
     {
       "target": "ensayo aleatorizado",
-      "native": "randomised trial",
+      "native": "randomized trial",
       "unit": 18,
       "category": "science",
       "en": "ensayo aleatorizado",
-      "es": "randomised trial"
+      "es": "randomized trial"
     },
     {
       "target": "medicina regenerativa",
@@ -22282,11 +22282,11 @@
     },
     {
       "target": "comportamiento adaptativo",
-      "native": "adaptive behaviour",
+      "native": "adaptive behavior",
       "unit": 18,
       "category": "science",
       "en": "comportamiento adaptativo",
-      "es": "adaptive behaviour"
+      "es": "adaptive behavior"
     },
     {
       "target": "sesgo algorítmico",
@@ -22362,11 +22362,11 @@
     },
     {
       "target": "visualización de datos",
-      "native": "data visualisation",
+      "native": "data visualization",
       "unit": 18,
       "category": "science",
       "en": "visualización de datos",
-      "es": "data visualisation"
+      "es": "data visualization"
     },
     {
       "target": "materia oscura",
@@ -22586,11 +22586,11 @@
     },
     {
       "target": "tumor benigno",
-      "native": "benign tumour",
+      "native": "benign tumor",
       "unit": 18,
       "category": "science",
       "en": "tumor benigno",
-      "es": "benign tumour"
+      "es": "benign tumor"
     },
     {
       "target": "proceso bioquímico",
@@ -24546,11 +24546,11 @@
     },
     {
       "target": "escepticismo",
-      "native": "scepticism",
+      "native": "skepticism",
       "unit": 20,
       "category": "philosophy",
       "en": "escepticismo",
-      "es": "scepticism"
+      "es": "skepticism"
     },
     {
       "target": "autoconciencia",
@@ -24834,11 +24834,11 @@
     },
     {
       "target": "escepticismo radical",
-      "native": "radical scepticism",
+      "native": "radical skepticism",
       "unit": 20,
       "category": "philosophy",
       "en": "escepticismo radical",
-      "es": "radical scepticism"
+      "es": "radical skepticism"
     },
     {
       "target": "epistemología social",
@@ -25642,11 +25642,11 @@
     },
     {
       "target": "generalizabilidad",
-      "native": "generalisability",
+      "native": "generalizability",
       "unit": 21,
       "category": "research",
       "en": "generalizabilidad",
-      "es": "generalisability"
+      "es": "generalizability"
     },
     {
       "target": "verdad de referencia",
@@ -26178,11 +26178,11 @@
     },
     {
       "target": "ensayo controlado aleatorizado",
-      "native": "randomised controlled trial",
+      "native": "randomized controlled trial",
       "unit": 21,
       "category": "research",
       "en": "ensayo controlado aleatorizado",
-      "es": "randomised controlled trial"
+      "es": "randomized controlled trial"
     },
     {
       "target": "revisión rápida",
@@ -26442,11 +26442,11 @@
     },
     {
       "target": "modelado de ecuaciones estructurales",
-      "native": "structural equation modelling",
+      "native": "structural equation modeling",
       "unit": 21,
       "category": "research",
       "en": "modelado de ecuaciones estructurales",
-      "es": "structural equation modelling"
+      "es": "structural equation modeling"
     },
     {
       "target": "entrevista estructurada",
@@ -26650,11 +26650,11 @@
     },
     {
       "target": "comercialización de las noticias",
-      "native": "commercialisation of news",
+      "native": "commercialization of news",
       "unit": 22,
       "category": "media",
       "en": "comercialización de las noticias",
-      "es": "commercialisation of news"
+      "es": "commercialization of news"
     },
     {
       "target": "racionalidad comunicativa",
@@ -26706,11 +26706,11 @@
     },
     {
       "target": "comportamiento inauténtico coordinado",
-      "native": "coordinated inauthentic behaviour",
+      "native": "coordinated inauthentic behavior",
       "unit": 22,
       "category": "media",
       "en": "comportamiento inauténtico coordinado",
-      "es": "coordinated inauthentic behaviour"
+      "es": "coordinated inauthentic behavior"
     },
     {
       "target": "consolidación mediática corporativa",
@@ -26890,11 +26890,11 @@
     },
     {
       "target": "organización verificadora",
-      "native": "fact-checking organisation",
+      "native": "fact-checking organization",
       "unit": 22,
       "category": "media",
       "en": "organización verificadora",
-      "es": "fact-checking organisation"
+      "es": "fact-checking organization"
     },
     {
       "target": "cuenta falsa",
@@ -27746,11 +27746,11 @@
     },
     {
       "target": "información como arma",
-      "native": "weaponised information",
+      "native": "weaponized information",
       "unit": 22,
       "category": "media",
       "en": "información como arma",
-      "es": "weaponised information"
+      "es": "weaponized information"
     },
     {
       "target": "periodismo amarillista",
@@ -27882,11 +27882,11 @@
     },
     {
       "target": "opinar como si fuera noticia",
-      "native": "editorialising",
+      "native": "editorializing",
       "unit": 22,
       "category": "media",
       "en": "opinar como si fuera noticia",
-      "es": "editorialising"
+      "es": "editorializing"
     },
     {
       "target": "narrativa falsa",
@@ -28122,11 +28122,11 @@
     },
     {
       "target": "economía descarbonizada",
-      "native": "decarbonised economy",
+      "native": "decarbonized economy",
       "unit": 23,
       "category": "environment",
       "en": "economía descarbonizada",
-      "es": "decarbonised economy"
+      "es": "decarbonized economy"
     },
     {
       "target": "ecología profunda",
@@ -28746,11 +28746,11 @@
     },
     {
       "target": "revitalización de lenguas indígenas",
-      "native": "indigenous language revitalisation",
+      "native": "indigenous language revitalization",
       "unit": 23,
       "category": "language_identity",
       "en": "revitalización de lenguas indígenas",
-      "es": "indigenous language revitalisation"
+      "es": "indigenous language revitalization"
     },
     {
       "target": "comunicación intercultural",
@@ -28842,11 +28842,11 @@
     },
     {
       "target": "revitalización lingüística",
-      "native": "language revitalisation",
+      "native": "language revitalization",
       "unit": 23,
       "category": "language_identity",
       "en": "revitalización lingüística",
-      "es": "language revitalisation"
+      "es": "language revitalization"
     },
     {
       "target": "cambio de lengua",
@@ -28858,11 +28858,11 @@
     },
     {
       "target": "socialización lingüística",
-      "native": "language socialisation",
+      "native": "language socialization",
       "unit": 23,
       "category": "language_identity",
       "en": "socialización lingüística",
-      "es": "language socialisation"
+      "es": "language socialization"
     },
     {
       "target": "diversidad lingüística",
@@ -28986,11 +28986,11 @@
     },
     {
       "target": "dialecto estigmatizado",
-      "native": "stigmatised dialect",
+      "native": "stigmatized dialect",
       "unit": 23,
       "category": "language_identity",
       "en": "dialecto estigmatizado",
-      "es": "stigmatised dialect"
+      "es": "stigmatized dialect"
     },
     {
       "target": "superdiversidad",
@@ -29130,11 +29130,11 @@
     },
     {
       "target": "nivelación dialectal",
-      "native": "dialectal levelling",
+      "native": "dialectal leveling",
       "unit": 23,
       "category": "language_identity",
       "en": "nivelación dialectal",
-      "es": "dialectal levelling"
+      "es": "dialectal leveling"
     },
     {
       "target": "etnografía del habla",
@@ -30162,11 +30162,11 @@
     },
     {
       "target": "globalización económica",
-      "native": "economic globalisation",
+      "native": "economic globalization",
       "unit": 24,
       "category": "globalisation",
       "en": "globalización económica",
-      "es": "economic globalisation"
+      "es": "economic globalization"
     },
     {
       "target": "integración económica",
@@ -30218,19 +30218,19 @@
     },
     {
       "target": "migración laboral",
-      "native": "labour migration",
+      "native": "labor migration",
       "unit": 24,
       "category": "globalisation",
       "en": "migración laboral",
-      "es": "labour migration"
+      "es": "labor migration"
     },
     {
       "target": "liberalización del mercado",
-      "native": "market liberalisation",
+      "native": "market liberalization",
       "unit": 24,
       "category": "globalisation",
       "en": "liberalización del mercado",
-      "es": "market liberalisation"
+      "es": "market liberalization"
     },
     {
       "target": "corporación multinacional",
@@ -30298,19 +30298,19 @@
     },
     {
       "target": "programa de ajuste estructural",
-      "native": "structural adjustment programme",
+      "native": "structural adjustment program",
       "unit": 24,
       "category": "globalisation",
       "en": "programa de ajuste estructural",
-      "es": "structural adjustment programme"
+      "es": "structural adjustment program"
     },
     {
       "target": "globalización comercial",
-      "native": "trade globalisation",
+      "native": "trade globalization",
       "unit": 24,
       "category": "globalisation",
       "en": "globalización comercial",
-      "es": "trade globalisation"
+      "es": "trade globalization"
     },
     {
       "target": "corporación transnacional",
@@ -30322,11 +30322,11 @@
     },
     {
       "target": "organización mundial del comercio",
-      "native": "world trade organisation",
+      "native": "world trade organization",
       "unit": 24,
       "category": "globalisation",
       "en": "organización mundial del comercio",
-      "es": "world trade organisation"
+      "es": "world trade organization"
     },
     {
       "target": "fluctuación cambiaria",
@@ -30906,11 +30906,11 @@
     },
     {
       "target": "generalización apresurada",
-      "native": "hasty generalisation",
+      "native": "hasty generalization",
       "unit": 25,
       "category": "rhetoric",
       "en": "generalización apresurada",
-      "es": "hasty generalisation"
+      "es": "hasty generalization"
     },
     {
       "target": "retórica exhortativa",
@@ -31938,11 +31938,11 @@
     },
     {
       "target": "humor sutil",
-      "native": "understated humour",
+      "native": "understated humor",
       "unit": 25,
       "category": "rhetoric",
       "en": "humor sutil",
-      "es": "understated humour"
+      "es": "understated humor"
     },
     {
       "target": "canon académico",
@@ -32234,11 +32234,11 @@
     },
     {
       "target": "caracterización directa",
-      "native": "direct characterisation",
+      "native": "direct characterization",
       "unit": 26,
       "category": "literature",
       "en": "caracterización directa",
-      "es": "direct characterisation"
+      "es": "direct characterization"
     },
     {
       "target": "discurso (narrativo)",
@@ -32418,11 +32418,11 @@
     },
     {
       "target": "focalización",
-      "native": "focalisation",
+      "native": "focalization",
       "unit": 26,
       "category": "literature",
       "en": "focalización",
-      "es": "focalisation"
+      "es": "focalization"
     },
     {
       "target": "cuento popular (literario)",
@@ -32554,11 +32554,11 @@
     },
     {
       "target": "caracterización indirecta",
-      "native": "indirect characterisation",
+      "native": "indirect characterization",
       "unit": 26,
       "category": "literature",
       "en": "caracterización indirecta",
-      "es": "indirect characterisation"
+      "es": "indirect characterization"
     },
     {
       "target": "monólogo interior",
@@ -32930,11 +32930,11 @@
     },
     {
       "target": "periodización (literaria)",
-      "native": "periodisation (literary)",
+      "native": "periodization (literary)",
       "unit": 26,
       "category": "literature",
       "en": "periodización (literaria)",
-      "es": "periodisation (literary)"
+      "es": "periodization (literary)"
     },
     {
       "target": "persona (literaria)",
@@ -33618,11 +33618,11 @@
     },
     {
       "target": "humor anecdótico",
-      "native": "anecdotal humour",
+      "native": "anecdotal humor",
       "unit": 27,
       "category": "humour",
       "en": "humor anecdótico",
-      "es": "anecdotal humour"
+      "es": "anecdotal humor"
     },
     {
       "target": "chanza / intercambio jocoso",
@@ -33642,11 +33642,11 @@
     },
     {
       "target": "humor subido de tono",
-      "native": "blue humour",
+      "native": "blue humor",
       "unit": 27,
       "category": "humour",
       "en": "humor subido de tono",
-      "es": "blue humour"
+      "es": "blue humor"
     },
     {
       "target": "bufonería",
@@ -33674,11 +33674,11 @@
     },
     {
       "target": "humor camp",
-      "native": "camp humour",
+      "native": "camp humor",
       "unit": 27,
       "category": "humour",
       "en": "humor camp",
-      "es": "camp humour"
+      "es": "camp humor"
     },
     {
       "target": "retrato caricaturesco",
@@ -33698,11 +33698,11 @@
     },
     {
       "target": "comportamiento payasesco",
-      "native": "clownish behaviour",
+      "native": "clownish behavior",
       "unit": 27,
       "category": "humour",
       "en": "comportamiento payasesco",
-      "es": "clownish behaviour"
+      "es": "clownish behavior"
     },
     {
       "target": "pausa cómica",
@@ -33874,11 +33874,11 @@
     },
     {
       "target": "humor seco",
-      "native": "dry humour",
+      "native": "dry humor",
       "unit": 27,
       "category": "humour",
       "en": "humor seco",
-      "es": "dry humour"
+      "es": "dry humor"
     },
     {
       "target": "situación de farsa",
@@ -33890,11 +33890,11 @@
     },
     {
       "target": "humor del traspié social",
-      "native": "faux pas humour",
+      "native": "faux pas humor",
       "unit": 27,
       "category": "humour",
       "en": "humor del traspié social",
-      "es": "faux pas humour"
+      "es": "faux pas humor"
     },
     {
       "target": "chiste visual / gag",
@@ -33922,11 +33922,11 @@
     },
     {
       "target": "humor hiperbólico",
-      "native": "hyperbolic humour",
+      "native": "hyperbolic humor",
       "unit": 27,
       "category": "humour",
       "en": "humor hiperbólico",
-      "es": "hyperbolic humour"
+      "es": "hyperbolic humor"
     },
     {
       "target": "comedia de improvisación",
@@ -33938,11 +33938,11 @@
     },
     {
       "target": "humor irónico",
-      "native": "ironic humour",
+      "native": "ironic humor",
       "unit": 27,
       "category": "humour",
       "en": "humor irónico",
-      "es": "ironic humour"
+      "es": "ironic humor"
     },
     {
       "target": "estructura del chiste",
@@ -33954,11 +33954,11 @@
     },
     {
       "target": "humor por yuxtaposición",
-      "native": "juxtapositional humour",
+      "native": "juxtapositional humor",
       "unit": 27,
       "category": "humour",
       "en": "humor por yuxtaposición",
-      "es": "juxtapositional humour"
+      "es": "juxtapositional humor"
     },
     {
       "target": "chiste de toc-toc",
@@ -34018,11 +34018,11 @@
     },
     {
       "target": "humor de non sequitur",
-      "native": "non sequitur humour",
+      "native": "non sequitur humor",
       "unit": 27,
       "category": "humour",
       "en": "humor de non sequitur",
-      "es": "non sequitur humour"
+      "es": "non sequitur humor"
     },
     {
       "target": "comedia observacional",
@@ -34042,11 +34042,11 @@
     },
     {
       "target": "humor paródico",
-      "native": "parodic humour",
+      "native": "parodic humor",
       "unit": 27,
       "category": "humour",
       "en": "humor paródico",
-      "es": "parodic humour"
+      "es": "parodic humor"
     },
     {
       "target": "comedia física",
@@ -34082,11 +34082,11 @@
     },
     {
       "target": "humor escatológico",
-      "native": "potty humour",
+      "native": "potty humor",
       "unit": 27,
       "category": "humour",
       "en": "humor escatológico",
-      "es": "potty humour"
+      "es": "potty humor"
     },
     {
       "target": "broma pesada",
@@ -34106,19 +34106,19 @@
     },
     {
       "target": "humor de juegos de palabras",
-      "native": "punning humour",
+      "native": "punning humor",
       "unit": 27,
       "category": "humour",
       "en": "humor de juegos de palabras",
-      "es": "punning humour"
+      "es": "punning humor"
     },
     {
       "target": "humor de menosprecio",
-      "native": "put-down humour",
+      "native": "put-down humor",
       "unit": 27,
       "category": "humour",
       "en": "humor de menosprecio",
-      "es": "put-down humour"
+      "es": "put-down humor"
     },
     {
       "target": "ingenio rápido",
@@ -34162,19 +34162,19 @@
     },
     {
       "target": "humor satírico",
-      "native": "satirical humour",
+      "native": "satirical humor",
       "unit": 27,
       "category": "humour",
       "en": "humor satírico",
-      "es": "satirical humour"
+      "es": "satirical humor"
     },
     {
       "target": "tono satírico",
-      "native": "satirical tone (humour)",
+      "native": "satirical tone (humor)",
       "unit": 27,
       "category": "humour",
       "en": "tono satírico",
-      "es": "satirical tone (humour)"
+      "es": "satirical tone (humor)"
     },
     {
       "target": "comedia disparatada",
@@ -34210,19 +34210,19 @@
     },
     {
       "target": "humor tonto",
-      "native": "silly humour",
+      "native": "silly humor",
       "unit": 27,
       "category": "humour",
       "en": "humor tonto",
-      "es": "silly humour"
+      "es": "silly humor"
     },
     {
       "target": "humor de sitcom",
-      "native": "sitcom humour",
+      "native": "sitcom humor",
       "unit": 27,
       "category": "humour",
       "en": "humor de sitcom",
-      "es": "sitcom humour"
+      "es": "sitcom humor"
     },
     {
       "target": "comedia situacional",
@@ -34242,27 +34242,27 @@
     },
     {
       "target": "humor astuto",
-      "native": "sly humour",
+      "native": "sly humor",
       "unit": 27,
       "category": "humour",
       "en": "humor astuto",
-      "es": "sly humour"
+      "es": "sly humor"
     },
     {
       "target": "humor inteligente",
-      "native": "smart humour",
+      "native": "smart humor",
       "unit": 27,
       "category": "humour",
       "en": "humor inteligente",
-      "es": "smart humour"
+      "es": "smart humor"
     },
     {
       "target": "humor sofisticado",
-      "native": "sophisticated humour",
+      "native": "sophisticated humor",
       "unit": 27,
       "category": "humour",
       "en": "humor sofisticado",
-      "es": "sophisticated humour"
+      "es": "sophisticated humor"
     },
     {
       "target": "parodia",
@@ -34282,19 +34282,19 @@
     },
     {
       "target": "humor sutil",
-      "native": "subtle humour",
+      "native": "subtle humor",
       "unit": 27,
       "category": "humour",
       "en": "humor sutil",
-      "es": "subtle humour"
+      "es": "subtle humor"
     },
     {
       "target": "humor surrealista",
-      "native": "surreal humour",
+      "native": "surreal humor",
       "unit": 27,
       "category": "humour",
       "en": "humor surrealista",
-      "es": "surreal humour"
+      "es": "surreal humor"
     },
     {
       "target": "cuento exagerado",
@@ -34306,11 +34306,11 @@
     },
     {
       "target": "humor de burla amistosa",
-      "native": "teasing humour",
+      "native": "teasing humor",
       "unit": 27,
       "category": "humour",
       "en": "humor de burla amistosa",
-      "es": "teasing humour"
+      "es": "teasing humor"
     },
     {
       "target": "timing (comedia)",
@@ -34330,19 +34330,19 @@
     },
     {
       "target": "humor de actualidad",
-      "native": "topical humour",
+      "native": "topical humor",
       "unit": 27,
       "category": "humour",
       "en": "humor de actualidad",
-      "es": "topical humour"
+      "es": "topical humor"
     },
     {
       "target": "humor tragicómico",
-      "native": "tragicomic humour",
+      "native": "tragicomic humor",
       "unit": 27,
       "category": "humour",
       "en": "humor tragicómico",
-      "es": "tragicomic humour"
+      "es": "tragicomic humor"
     },
     {
       "target": "ingenio comedido",
@@ -34370,19 +34370,19 @@
     },
     {
       "target": "humor vulgar",
-      "native": "vulgar humour",
+      "native": "vulgar humor",
       "unit": 27,
       "category": "humour",
       "en": "humor vulgar",
-      "es": "vulgar humour"
+      "es": "vulgar humor"
     },
     {
       "target": "humor caprichoso",
-      "native": "whimsical humour",
+      "native": "whimsical humor",
       "unit": 27,
       "category": "humour",
       "en": "humor caprichoso",
-      "es": "whimsical humour"
+      "es": "whimsical humor"
     },
     {
       "target": "ocurrencia ingeniosa",
@@ -34426,19 +34426,19 @@
     },
     {
       "target": "humor de juego de palabras",
-      "native": "wordplay humour",
+      "native": "wordplay humor",
       "unit": 27,
       "category": "humour",
       "en": "humor de juego de palabras",
-      "es": "wordplay humour"
+      "es": "wordplay humor"
     },
     {
       "target": "humor disparatado",
-      "native": "zany humour",
+      "native": "zany humor",
       "unit": 27,
       "category": "humour",
       "en": "humor disparatado",
-      "es": "zany humour"
+      "es": "zany humor"
     },
     {
       "target": "escenario absurdista",
@@ -34450,11 +34450,11 @@
     },
     {
       "target": "antihumor",
-      "native": "anti-humour",
+      "native": "anti-humor",
       "unit": 27,
       "category": "humour",
       "en": "antihumor",
-      "es": "anti-humour"
+      "es": "anti-humor"
     },
     {
       "target": "risas enlatadas",
@@ -34498,11 +34498,11 @@
     },
     {
       "target": "humor inexpresivo",
-      "native": "deadpan humour",
+      "native": "deadpan humor",
       "unit": 27,
       "category": "humour",
       "en": "humor inexpresivo",
-      "es": "deadpan humour"
+      "es": "deadpan humor"
     },
     {
       "target": "ingenio seco",
@@ -34562,11 +34562,11 @@
     },
     {
       "target": "humor peculiar",
-      "native": "offbeat humour",
+      "native": "offbeat humor",
       "unit": 27,
       "category": "humour",
       "en": "humor peculiar",
-      "es": "offbeat humour"
+      "es": "offbeat humor"
     },
     {
       "target": "burla juguetona",
@@ -34626,11 +34626,11 @@
     },
     {
       "target": "humor sardónico",
-      "native": "wry humour",
+      "native": "wry humor",
       "unit": 27,
       "category": "humour",
       "en": "humor sardónico",
-      "es": "wry humour"
+      "es": "wry humor"
     },
     {
       "target": "observación sardónica",
@@ -34706,35 +34706,35 @@
     },
     {
       "target": "humor de labia fácil",
-      "native": "glib humour",
+      "native": "glib humor",
       "unit": 27,
       "category": "humour",
       "en": "humor de labia fácil",
-      "es": "glib humour"
+      "es": "glib humor"
     },
     {
       "target": "humor travieso",
-      "native": "impish humour",
+      "native": "impish humor",
       "unit": 27,
       "category": "humour",
       "en": "humor travieso",
-      "es": "impish humour"
+      "es": "impish humor"
     },
     {
       "target": "humor irreverente",
-      "native": "irreverent humour",
+      "native": "irreverent humor",
       "unit": 27,
       "category": "humour",
       "en": "humor irreverente",
-      "es": "irreverent humour"
+      "es": "irreverent humor"
     },
     {
       "target": "humor pícaro",
-      "native": "mischievous humour",
+      "native": "mischievous humor",
       "unit": 27,
       "category": "humour",
       "en": "humor pícaro",
-      "es": "mischievous humour"
+      "es": "mischievous humor"
     },
     {
       "target": "sarcasmo juguetón",
@@ -34746,11 +34746,11 @@
     },
     {
       "target": "humor obsceno",
-      "native": "ribald humour",
+      "native": "ribald humor",
       "unit": 27,
       "category": "humour",
       "en": "humor obsceno",
-      "es": "ribald humour"
+      "es": "ribald humor"
     },
     {
       "target": "chiste atrevido",
@@ -34778,11 +34778,11 @@
     },
     {
       "target": "humor sardónico",
-      "native": "sardonic humour",
+      "native": "sardonic humor",
       "unit": 27,
       "category": "humour",
       "en": "humor sardónico",
-      "es": "sardonic humour"
+      "es": "sardonic humor"
     },
     {
       "target": "ingenio sardónico",
@@ -34826,11 +34826,11 @@
     },
     {
       "target": "humor de frase pegadiza",
-      "native": "catchphrase humour",
+      "native": "catchphrase humor",
       "unit": 27,
       "category": "humour",
       "en": "humor de frase pegadiza",
-      "es": "catchphrase humour"
+      "es": "catchphrase humor"
     },
     {
       "target": "que da risita",
@@ -34850,11 +34850,11 @@
     },
     {
       "target": "humor de cómic",
-      "native": "comic book humour",
+      "native": "comic book humor",
       "unit": 27,
       "category": "humour",
       "en": "humor de cómic",
-      "es": "comic book humour"
+      "es": "comic book humor"
     },
     {
       "target": "tropo del villano cómico",
@@ -34906,11 +34906,11 @@
     },
     {
       "target": "humor apto para toda la familia",
-      "native": "family-friendly humour",
+      "native": "family-friendly humor",
       "unit": 27,
       "category": "humour",
       "en": "humor apto para toda la familia",
-      "es": "family-friendly humour"
+      "es": "family-friendly humor"
     },
     {
       "target": "comedia reconfortante",
@@ -34946,11 +34946,11 @@
     },
     {
       "target": "humor cursi",
-      "native": "hokey humour",
+      "native": "hokey humor",
       "unit": 27,
       "category": "humour",
       "en": "humor cursi",
-      "es": "hokey humour"
+      "es": "hokey humor"
     },
     {
       "target": "risa histérica",
@@ -35010,19 +35010,19 @@
     },
     {
       "target": "humor de falso documental",
-      "native": "mockumentary humour",
+      "native": "mockumentary humor",
       "unit": 27,
       "category": "humour",
       "en": "humor de falso documental",
-      "es": "mockumentary humour"
+      "es": "mockumentary humor"
     },
     {
       "target": "humor sin sentido",
-      "native": "nonsensical humour",
+      "native": "nonsensical humor",
       "unit": 27,
       "category": "humour",
       "en": "humor sin sentido",
-      "es": "nonsensical humour"
+      "es": "nonsensical humor"
     },
     {
       "target": "comedia exagerada",
@@ -35050,11 +35050,11 @@
     },
     {
       "target": "humor peculiar",
-      "native": "quirky humour",
+      "native": "quirky humor",
       "unit": 27,
       "category": "humour",
       "en": "humor peculiar",
-      "es": "quirky humour"
+      "es": "quirky humor"
     },
     {
       "target": "ridiculez",
@@ -35074,11 +35074,11 @@
     },
     {
       "target": "humor de autoborrado",
-      "native": "self-effacing humour",
+      "native": "self-effacing humor",
       "unit": 27,
       "category": "humour",
       "en": "humor de autoborrado",
-      "es": "self-effacing humour"
+      "es": "self-effacing humor"
     },
     {
       "target": "juego de palabras tonto",
@@ -35106,11 +35106,11 @@
     },
     {
       "target": "guiño pícaro (humor)",
-      "native": "sly wink (humour)",
+      "native": "sly wink (humor)",
       "unit": 27,
       "category": "humour",
       "en": "guiño pícaro (humor)",
-      "es": "sly wink (humour)"
+      "es": "sly wink (humor)"
     },
     {
       "target": "que hace resoplar de risa",
@@ -35882,11 +35882,11 @@
     },
     {
       "target": "terminología especializada",
-      "native": "specialised terminology",
+      "native": "specialized terminology",
       "unit": 28,
       "category": "registers",
       "en": "terminología especializada",
-      "es": "specialised terminology"
+      "es": "specialized terminology"
     },
     {
       "target": "registro estándar",
@@ -37330,11 +37330,11 @@
     },
     {
       "target": "aprobar con excelencia",
-      "native": "to pass with flying colours",
+      "native": "to pass with flying colors",
       "unit": 29,
       "category": "idioms",
       "en": "aprobar con excelencia",
-      "es": "to pass with flying colours"
+      "es": "to pass with flying colors"
     },
     {
       "target": "recomponerse",
@@ -38970,11 +38970,11 @@
     },
     {
       "target": "fosilización (lingüística)",
-      "native": "fossilisation (language)",
+      "native": "fossilization (language)",
       "unit": 30,
       "category": "mastery",
       "en": "fosilización (lingüística)",
-      "es": "fossilisation (language)"
+      "es": "fossilization (language)"
     },
     {
       "target": "competencia funcional",
@@ -39514,11 +39514,11 @@
     },
     {
       "target": "prueba estandarizada",
-      "native": "standardised test",
+      "native": "standardized test",
       "unit": 30,
       "category": "mastery",
       "en": "prueba estandarizada",
-      "es": "standardised test"
+      "es": "standardized test"
     },
     {
       "target": "uso estratégico del idioma",
@@ -40242,11 +40242,11 @@
     },
     {
       "target": "ruta de aprendizaje personalizada",
-      "native": "personalised learning path",
+      "native": "personalized learning path",
       "unit": 30,
       "category": "mastery",
       "en": "ruta de aprendizaje personalizada",
-      "es": "personalised learning path"
+      "es": "personalized learning path"
     },
     {
       "target": "continuo de competencia",
@@ -40402,11 +40402,11 @@
     },
     {
       "target": "gris",
-      "native": "grey",
+      "native": "gray",
       "unit": 2,
       "category": "colour",
       "en": "gris",
-      "es": "grey"
+      "es": "gray"
     },
     {
       "target": "beige",
@@ -41042,11 +41042,11 @@
     },
     {
       "target": "departamento",
-      "native": "flat",
+      "native": "apartment",
       "unit": 5,
       "category": "house",
       "en": "departamento",
-      "es": "flat"
+      "es": "apartment"
     },
     {
       "target": "habitación / cuarto",
@@ -41162,11 +41162,11 @@
     },
     {
       "target": "ascensor",
-      "native": "lift",
+      "native": "elevator",
       "unit": 5,
       "category": "house",
       "en": "ascensor",
-      "es": "lift"
+      "es": "elevator"
     },
     {
       "target": "cerradura",
@@ -41210,11 +41210,11 @@
     },
     {
       "target": "placard / ropero",
-      "native": "wardrobe",
+      "native": "closet",
       "unit": 5,
       "category": "house",
       "en": "placard / ropero",
-      "es": "wardrobe"
+      "es": "closet"
     },
     {
       "target": "cortina",
@@ -41418,11 +41418,11 @@
     },
     {
       "target": "canilla / grifo",
-      "native": "tap",
+      "native": "faucet",
       "unit": 6,
       "category": "kitchen",
       "en": "canilla / grifo",
-      "es": "tap"
+      "es": "faucet"
     },
     {
       "target": "esponja",
@@ -41434,11 +41434,11 @@
     },
     {
       "target": "basura",
-      "native": "rubbish",
+      "native": "trash",
       "unit": 6,
       "category": "kitchen",
       "en": "basura",
-      "es": "rubbish"
+      "es": "trash"
     },
     {
       "target": "delantal",
@@ -41802,11 +41802,11 @@
     },
     {
       "target": "nafta / gasolina",
-      "native": "petrol",
+      "native": "gas",
       "unit": 9,
       "category": "vehicle",
       "en": "nafta / gasolina",
-      "es": "petrol"
+      "es": "gas"
     },
     {
       "target": "conductor",
@@ -42818,11 +42818,11 @@
     },
     {
       "target": "colorido",
-      "native": "colourful",
+      "native": "colorful",
       "unit": 2,
       "category": "colour",
       "en": "colorido",
-      "es": "colourful"
+      "es": "colorful"
     }
   ]
 }

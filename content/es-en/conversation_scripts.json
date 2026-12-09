@@ -1581,7 +1581,7 @@
           "bot_es": "Tu inglés es bueno. ¿Hace cuánto estudiás?"
         },
         {
-          "bot": "Do you practise every day?",
+          "bot": "Do you practice every day?",
           "bot_native": "¿Practicás todos los días?",
           "example_responses": [
             {
@@ -1611,14 +1611,14 @@
             "every",
             "day",
             "app",
-            "practise",
+            "practice",
             "practice",
             "try",
             "morning"
           ],
           "min_length": 2,
           "hint": "Contá cómo practicás",
-          "redirect": "Sorry! Do you practise often?",
+          "redirect": "Sorry! Do you practice often?",
           "branches": [
             {
               "keywords": [
@@ -1890,9 +1890,9 @@
           "bot_native": "Estaba pensando en hacer algo. ¿Alguna idea?",
           "example_responses": [
             {
-              "target": "We could go to the cinema.",
+              "target": "We could go to the movies.",
               "native": "Podríamos ir al cine.",
-              "en": "We could go to the cinema.",
+              "en": "We could go to the movies.",
               "es": "Podríamos ir al cine."
             },
             {
@@ -1903,7 +1903,7 @@
             }
           ],
           "keywords": [
-            "cinema",
+            "movie theater",
             "park",
             "walk",
             "eat",
@@ -1919,7 +1919,7 @@
           "branches": [
             {
               "keywords": [
-                "cinema",
+                "movie theater",
                 "museum"
               ],
               "reply": "Indoors. Good, in case it rains.",
@@ -2151,7 +2151,7 @@
                 "just",
                 "fine"
               ],
-              "reply": "Agreed, it's easier to organise.",
+              "reply": "Agreed, it's easier to organize.",
               "reply_native": "De acuerdo, es más fácil de organizar."
             },
             {
@@ -2389,7 +2389,7 @@
                 "car",
                 "taxi"
               ],
-              "reply": "Could you give me a lift?",
+              "reply": "Could you give me a ride?",
               "reply_native": "¿Me podrías llevar?"
             },
             {
@@ -2988,9 +2988,9 @@
           "bot_native": "¿Cuál dirías que es tu mayor fortaleza?",
           "example_responses": [
             {
-              "target": "I'm very organised.",
+              "target": "I'm very organized.",
               "native": "Soy muy organizado/a.",
-              "en": "I'm very organised.",
+              "en": "I'm very organized.",
               "es": "Soy muy organizado/a."
             },
             {
@@ -3001,7 +3001,7 @@
             }
           ],
           "keywords": [
-            "organised",
+            "organized",
             "organized",
             "team",
             "fast",
@@ -3023,7 +3023,7 @@
             },
             {
               "keywords": [
-                "organised",
+                "organized",
                 "organized",
                 "fast",
                 "patient",
@@ -3102,9 +3102,9 @@
               "es": "Perdimos un cliente y tuve que arreglarlo."
             },
             {
-              "target": "A project was late and I reorganised the team.",
+              "target": "A project was late and I reorganized the team.",
               "native": "Un proyecto se atrasó y reorganicé el equipo.",
-              "en": "A project was late and I reorganised the team.",
+              "en": "A project was late and I reorganized the team.",
               "es": "Un proyecto se atrasó y reorganicé el equipo."
             }
           ],
@@ -3206,9 +3206,9 @@
           "bot_native": "El puesto requiere viajar un poco. ¿Es un problema para vos?",
           "example_responses": [
             {
-              "target": "No, I like travelling.",
+              "target": "No, I like traveling.",
               "native": "No, me gusta viajar.",
-              "en": "No, I like travelling.",
+              "en": "No, I like traveling.",
               "es": "No, me gusta viajar."
             },
             {
@@ -3231,7 +3231,7 @@
             "didn't",
             "don't",
             "travel",
-            "travelling",
+            "traveling",
             "problem",
             "children",
             "little",
@@ -3255,7 +3255,7 @@
               "keywords": [
                 "no",
                 "travel",
-                "travelling",
+                "traveling",
                 "fine"
               ],
               "reply": "Perfect, that helps a lot.",
@@ -4412,7 +4412,7 @@
           "keywords": [
             "patient",
             "compare",
-            "practise",
+            "practice",
             "practice",
             "slow",
             "enjoy",
@@ -4433,7 +4433,7 @@
             {
               "keywords": [
                 "patient",
-                "practise",
+                "practice",
                 "practice",
                 "slow",
                 "enjoy",
@@ -4620,7 +4620,7 @@
       "user_role": "Vos",
       "turns": [
         {
-          "bot": "Hi! Are you taking a holiday this year?",
+          "bot": "Hi! Are you taking a vacation this year?",
           "bot_native": "¡Hola! ¿Te vas de vacaciones este año?",
           "example_responses": [
             {
@@ -4656,7 +4656,7 @@
           ],
           "min_length": 2,
           "hint": "Decí si te vas de vacaciones",
-          "redirect": "Sorry! Are you going on holiday?",
+          "redirect": "Sorry! Are you going on vacation?",
           "branches": [
             {
               "keywords": [
@@ -4847,9 +4847,9 @@
               "es": "Con mi familia."
             },
             {
-              "target": "Alone, I like travelling alone.",
+              "target": "Alone, I like traveling alone.",
               "native": "Solo/a, me gusta viajar solo/a.",
-              "en": "Alone, I like travelling alone.",
+              "en": "Alone, I like traveling alone.",
               "es": "Solo/a, me gusta viajar solo/a."
             }
           ],
@@ -4869,7 +4869,7 @@
               "keywords": [
                 "alone"
               ],
-              "reply": "Travelling alone is very free.",
+              "reply": "Traveling alone is very free.",
               "reply_native": "Viajar solo/a es muy libre."
             },
             {
@@ -4886,7 +4886,7 @@
           "bot_es": "¿Vas solo/a o acompañado/a?"
         },
         {
-          "bot": "How are you travelling? By plane?",
+          "bot": "How are you traveling? By plane?",
           "bot_native": "¿Cómo viajás? ¿En avión?",
           "example_responses": [
             {
@@ -5290,7 +5290,7 @@
                 "packed",
                 "yesterday"
               ],
-              "reply": "Very organised!",
+              "reply": "Very organized!",
               "reply_native": "¡Muy organizado/a!"
             }
           ],
@@ -5301,9 +5301,9 @@
           "bot_native": "¿Necesitás que alguien cuide tu casa?",
           "example_responses": [
             {
-              "target": "Yes, my neighbour will.",
+              "target": "Yes, my neighbor will.",
               "native": "Sí, mi vecino/a lo va a hacer.",
-              "en": "Yes, my neighbour will.",
+              "en": "Yes, my neighbor will.",
               "es": "Sí, mi vecino/a lo va a hacer."
             },
             {
@@ -5324,7 +5324,7 @@
             "not",
             "nope",
             "don't",
-            "neighbour",
+            "neighbor",
             "neighbor",
             "family",
             "friend",
@@ -5339,7 +5339,7 @@
             {
               "keywords": [
                 "yes",
-                "neighbour",
+                "neighbor",
                 "neighbor",
                 "family",
                 "friend",
@@ -5895,7 +5895,7 @@
             "school",
             "friends",
             "together",
-            "neighbour",
+            "neighbor",
             "years",
             "know"
           ],
@@ -5916,7 +5916,7 @@
                 "work",
                 "together",
                 "friends",
-                "neighbour"
+                "neighbor"
               ],
               "reply": "Ah, that's how!",
               "reply_native": "¡Ah, por eso!"
@@ -6045,7 +6045,7 @@
           "bot_es": "¿Hay algo que no comas?"
         },
         {
-          "bot": "Did you try the cake? My mum made it.",
+          "bot": "Did you try the cake? My mom made it.",
           "bot_native": "¿Probaste la torta? La hizo mi mamá.",
           "example_responses": [
             {
@@ -6533,15 +6533,15 @@
               "es": "Quiero ir a la estación de tren."
             },
             {
-              "target": "I'm looking for the city centre.",
+              "target": "I'm looking for the city center.",
               "native": "Estoy buscando el centro.",
-              "en": "I'm looking for the city centre.",
+              "en": "I'm looking for the city center.",
               "es": "Estoy buscando el centro."
             }
           ],
           "keywords": [
             "station",
-            "centre",
+            "center",
             "center",
             "museum",
             "hotel",
@@ -6564,7 +6564,7 @@
             },
             {
               "keywords": [
-                "centre",
+                "center",
                 "center",
                 "museum",
                 "hotel",
@@ -8301,7 +8301,7 @@
       "user_role": "Vos",
       "turns": [
         {
-          "bot": "Hey! I heard you travelled last year. Where did you go?",
+          "bot": "Hey! I heard you traveled last year. Where did you go?",
           "bot_native": "¡Hola! Escuché que viajaste el año pasado. ¿A dónde fuiste?",
           "example_responses": [
             {
@@ -8418,9 +8418,9 @@
               "es": "Fui con dos amigos."
             },
             {
-              "target": "I travelled alone.",
+              "target": "I traveled alone.",
               "native": "Viajé solo/a.",
-              "en": "I travelled alone.",
+              "en": "I traveled alone.",
               "es": "Viajé solo/a."
             }
           ],
@@ -8455,7 +8455,7 @@
                 "with",
                 "went"
               ],
-              "reply": "Travelling with people is a whole different trip.",
+              "reply": "Traveling with people is a whole different trip.",
               "reply_native": "Viajar acompañado es otro viaje completamente distinto."
             }
           ],
@@ -8641,7 +8641,7 @@
                 "much",
                 "yes"
               ],
-              "reply": "Travelling is never as cheap as you think.",
+              "reply": "Traveling is never as cheap as you think.",
               "reply_native": "Viajar nunca es tan barato como uno cree."
             }
           ],
@@ -9063,13 +9063,13 @@
           "bot_es": "¿A dónde querés viajar la próxima?"
         },
         {
-          "bot": "Do you prefer travelling or staying home?",
+          "bot": "Do you prefer traveling or staying home?",
           "bot_native": "¿Preferís viajar o quedarte en casa?",
           "example_responses": [
             {
-              "target": "Travelling, always.",
+              "target": "Traveling, always.",
               "native": "Viajar, siempre.",
-              "en": "Travelling, always.",
+              "en": "Traveling, always.",
               "es": "Viajar, siempre."
             },
             {
@@ -9080,7 +9080,7 @@
             }
           ],
           "keywords": [
-            "travelling",
+            "traveling",
             "travel",
             "home",
             "routine",
@@ -9104,7 +9104,7 @@
             },
             {
               "keywords": [
-                "travelling",
+                "traveling",
                 "travel",
                 "always",
                 "both",
@@ -10264,9 +10264,9 @@
               "es": "Sí, separamos papel y plástico."
             },
             {
-              "target": "No, there's no bin near my house.",
+              "target": "No, there's no trash can near my house.",
               "native": "No, no hay contenedor cerca de casa.",
-              "en": "No, there's no bin near my house.",
+              "en": "No, there's no trash can near my house.",
               "es": "No, no hay contenedor cerca de casa."
             }
           ],
@@ -11439,16 +11439,16 @@
               "es": "Ojalá hubiera estudiado más."
             },
             {
-              "target": "I should have travelled when I was younger.",
+              "target": "I should have traveled when I was younger.",
               "native": "Debería haber viajado cuando era más joven.",
-              "en": "I should have travelled when I was younger.",
+              "en": "I should have traveled when I was younger.",
               "es": "Debería haber viajado cuando era más joven."
             }
           ],
           "keywords": [
             "wish",
             "studied",
-            "travelled",
+            "traveled",
             "should",
             "younger",
             "more",
@@ -11470,7 +11470,7 @@
               "keywords": [
                 "wish",
                 "studied",
-                "travelled",
+                "traveled",
                 "should",
                 "younger",
                 "more",
@@ -11718,7 +11718,7 @@
           "bot_es": "¿Cambió mucho tu barrio o comunidad?"
         },
         {
-          "bot": "Do you still know your neighbours?",
+          "bot": "Do you still know your neighbors?",
           "bot_native": "¿Todavía conocés a tus vecinos?",
           "example_responses": [
             {
@@ -11749,14 +11749,14 @@
             "most",
             "one",
             "two",
-            "neighbours",
+            "neighbors",
             "neighbors",
             "know",
             "nobody"
           ],
           "min_length": 2,
           "hint": "Decí si conocés a tus vecinos",
-          "redirect": "Sorry! Do you know your neighbours?",
+          "redirect": "Sorry! Do you know your neighbors?",
           "branches": [
             {
               "keywords": [
@@ -11772,7 +11772,7 @@
               "keywords": [
                 "yes",
                 "most",
-                "neighbours",
+                "neighbors",
                 "neighbors",
                 "know"
               ],
@@ -12378,7 +12378,7 @@
                 "helped",
                 "learn"
               ],
-              "reply": "That's a strong point in favour.",
+              "reply": "That's a strong point in favor.",
               "reply_native": "Es un punto fuerte a favor."
             }
           ],
@@ -15467,27 +15467,27 @@
               "es": "Cierto, la sátira suele tener un punto más filoso que hacer."
             },
             {
-              "target": "Right, and there's some dark humour mixed in too.",
+              "target": "Right, and there's some dark humor mixed in too.",
               "native": "Cierto, y también hay algo de humor negro mezclado.",
-              "en": "Right, and there's some dark humour mixed in too.",
+              "en": "Right, and there's some dark humor mixed in too.",
               "es": "Cierto, y también hay algo de humor negro mezclado."
             }
           ],
           "keywords": [
             "satire",
             "parody",
-            "dark humour",
+            "dark humor",
             "mocking",
             "sharper point"
           ],
           "min_length": 6,
-          "hint": "Distinguí sátira de parodia (satire has a sharper point / dark humour mixed in)",
+          "hint": "Distinguí sátira de parodia (satire has a sharper point / dark humor mixed in)",
           "redirect": "Would you call that satire or parody — and why?",
           "bot_native": "Eso fue más sátira que parodia — se burla del sistema, no de otro programa.",
           "bot_es": "Eso fue más sátira que parodia — se burla del sistema, no de otro programa."
         },
         {
-          "bot": "His self-deprecating humour is honestly his best material.",
+          "bot": "His self-deprecating humor is honestly his best material.",
           "example_responses": [
             {
               "target": "Agreed, it's more relatable than his sarcastic jokes.",

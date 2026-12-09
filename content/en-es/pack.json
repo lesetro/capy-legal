@@ -1,6 +1,6 @@
 {
   "pair": "en-es",
-  "version": 12,
+  "version": 13,
   "l1": "en",
   "l2": "es",
   "title": "English → Español",
@@ -37,6 +37,7 @@
     "crucigrama_pistas": "crucigrama_pistas_data.json",
     "crucigrama_descripciones": "crucigrama_descripciones_data.json",
     "karaoke": "karaoke_data.json",
-    "tutifruti": "tutifruti_data.json"
+    "tutifruti": "tutifruti_data.json",
+    "ingles": "ingles.json"
   }
 }

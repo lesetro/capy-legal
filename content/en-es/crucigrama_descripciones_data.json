@@ -438,7 +438,7 @@
     },
     "KILÓMETRO": {
       "meta": "Una unidad de distancia igual a mil metros",
-      "nativa": "A unit of distance equal to one thousand metres"
+      "nativa": "A unit of distance equal to one thousand meters"
     },
     "CORRER": {
       "meta": "Un deporte en el que te mueves rápido con los pies, más rápido que caminar",
@@ -1106,7 +1106,7 @@
     },
     "PELÍCULA": {
       "meta": "Historia contada con imágenes en movimiento en el cine",
-      "nativa": "A story shown with moving images at the cinema"
+      "nativa": "A story shown with moving images at the movie theater"
     },
     "HALLOWEEN": {
       "meta": "La fiesta de otoño donde los niños se disfrazan y piden dulces",
@@ -5102,7 +5102,7 @@
     },
     "DEIDAD": {
       "meta": "Un dios o una diosa venerado en una religión",
-      "nativa": "A god or goddess worshipped in a religion"
+      "nativa": "A god or goddess worshiped in a religion"
     },
     "MONJE": {
       "meta": "Un hombre que vive una vida religiosa sencilla y apartada del mundo",
@@ -5870,7 +5870,7 @@
     },
     "PLATEADO": {
       "meta": "Describe algo con el brillo gris blanquecino de un metal precioso",
-      "nativa": "Describes something with the shiny grey-white color of a precious metal"
+      "nativa": "Describes something with the shiny gray-white color of a precious metal"
     },
     "OSCURO": {
       "meta": "Describe un color o un lugar con muy poca luz",
@@ -6522,7 +6522,7 @@
     },
     "NUBE": {
       "meta": "Una masa blanca o gris que flota en el cielo y puede traer lluvia",
-      "nativa": "A white or grey mass floating in the sky that can bring rain"
+      "nativa": "A white or gray mass floating in the sky that can bring rain"
     },
     "VIENTO": {
       "meta": "Aire en movimiento que se siente pero no se ve",

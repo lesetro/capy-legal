@@ -104,7 +104,7 @@
       "meta": "A room or building where people do business or paperwork",
       "nativa": "Un cuarto o edificio donde la gente trabaja con papeles o negocios"
     },
-    "SHOP": {
+    "STORE": {
       "meta": "A small business where you walk in to buy things",
       "nativa": "Un pequeño negocio donde entras a comprar cosas"
     },
@@ -436,8 +436,8 @@
       "meta": "Describes something that takes a lot of effort to do or understand",
       "nativa": "Describe algo que requiere mucho esfuerzo para hacerlo o entenderlo"
     },
-    "KILOMETRE": {
-      "meta": "A unit of distance equal to one thousand metres",
+    "KILOMETER": {
+      "meta": "A unit of distance equal to one thousand meters",
       "nativa": "Una unidad de distancia igual a mil metros"
     },
     "RUNNING": {
@@ -792,7 +792,7 @@
       "meta": "Describes arriving after the expected or planned time",
       "nativa": "Describe llegar después de la hora esperada o planeada"
     },
-    "FAVOURITE": {
+    "FAVORITE": {
       "meta": "Describes the one you like best among all the options",
       "nativa": "Describe el que más te gusta entre todas las opciones"
     },
@@ -928,7 +928,7 @@
       "meta": "A person you like and spend time with, not family",
       "nativa": "Una persona que te cae bien y con quien pasas tiempo, sin ser familia"
     },
-    "HOLIDAY": {
+    "VACATION": {
       "meta": "A period of rest away from school or work",
       "nativa": "Un período de descanso sin ir a la escuela ni al trabajo"
     },
@@ -964,7 +964,7 @@
       "meta": "A portable shelter you set up for camping",
       "nativa": "Refugio portátil que se arma para acampar"
     },
-    "COLOUR": {
+    "COLOR": {
       "meta": "What you see when light reflects off something, like red or blue",
       "nativa": "Lo que ves por la luz reflejada, como el rojo o el azul"
     },
@@ -1116,8 +1116,8 @@
       "meta": "The shortest month of the year",
       "nativa": "El mes más corto del año"
     },
-    "FILM": {
-      "meta": "A story shown with moving images at the cinema",
+    "MOVIE": {
+      "meta": "A story shown with moving images at the movie theater",
       "nativa": "Historia contada con imágenes en movimiento en el cine"
     },
     "HALLOWEEN": {
@@ -2068,7 +2068,7 @@
       "meta": "A standard behavior that most people consider usual",
       "nativa": "Un comportamiento estándar que la mayoría considera habitual"
     },
-    "LEGITIMISE": {
+    "LEGITIMIZE": {
       "meta": "An action: to make something officially accepted as valid",
       "nativa": "Una acción: hacer que algo sea aceptado oficialmente como válido"
     },
@@ -2224,7 +2224,7 @@
       "meta": "Describes something with small, subtle differences in meaning",
       "nativa": "Describe algo con pequeñas diferencias sutiles de significado"
     },
-    "MARGINALISED": {
+    "MARGINALIZED": {
       "meta": "Describes a group pushed to the edge of society, ignored",
       "nativa": "Describe a un grupo empujado al margen de la sociedad, ignorado"
     },
@@ -2340,7 +2340,7 @@
       "meta": "Public support for a cause, trying to influence policy",
       "nativa": "El apoyo público a una causa, buscando influir en decisiones"
     },
-    "MOBILISE": {
+    "MOBILIZE": {
       "meta": "An action: to organize people to take action together",
       "nativa": "Una acción: organizar a personas para que actúen juntas"
     },
@@ -3180,7 +3180,7 @@
       "meta": "A fire built outdoors at night, often to sit around",
       "nativa": "Un fuego hecho al aire libre de noche, para sentarse alrededor"
     },
-    "TRAVELLER": {
+    "TRAVELER": {
       "meta": "A person who goes to different places, often far from home",
       "nativa": "Una persona que recorre distintos lugares, a menudo lejos de casa"
     },
@@ -3232,7 +3232,7 @@
       "meta": "Two children born to the same mother at the same time",
       "nativa": "Dos hijos nacidos de la misma madre al mismo tiempo"
     },
-    "NEIGHBOUR": {
+    "NEIGHBOR": {
       "meta": "A person who lives in the house or apartment right next to yours",
       "nativa": "Una persona que vive en la casa o departamento de al lado"
     },
@@ -3240,7 +3240,7 @@
       "meta": "A container with handles used to carry things",
       "nativa": "Un recipiente con asas que se usa para llevar cosas"
     },
-    "TORCH": {
+    "FLASHLIGHT": {
       "meta": "A small handheld device that gives light in the dark",
       "nativa": "Un aparato pequeño de mano que da luz en la oscuridad"
     },
@@ -3408,7 +3408,7 @@
       "meta": "A flat round food made from batter, cooked and topped with syrup",
       "nativa": "Comida plana y redonda hecha con masa líquida, se cocina y se sirve con miel"
     },
-    "OMELETTE": {
+    "OMELET": {
       "meta": "A dish made from beaten eggs cooked flat in a pan",
       "nativa": "Plato hecho con huevos batidos cocinados en una sartén"
     },
@@ -4260,7 +4260,7 @@
       "meta": "An action: secret information escapes to the public before it should",
       "nativa": "Una acción: información secreta se da a conocer al público antes de tiempo"
     },
-    "LICENCE": {
+    "LICENSE": {
       "meta": "An official document granting permission to do something",
       "nativa": "Un documento oficial que da permiso para hacer algo"
     },
@@ -4332,7 +4332,7 @@
       "meta": "A written opinion judging the quality of a book, film, or product",
       "nativa": "Una opinión escrita que juzga la calidad de un libro, película o producto"
     },
-    "RUMOUR": {
+    "RUMOR": {
       "meta": "Information passed between people that hasn't been confirmed as true",
       "nativa": "Información que pasa entre personas sin confirmarse como cierta"
     },
@@ -5185,7 +5185,7 @@
       "nativa": "Describe algo tratado con profundo respeto religioso"
     },
     "DEITY": {
-      "meta": "A god or goddess worshipped in a religion",
+      "meta": "A god or goddess worshiped in a religion",
       "nativa": "Un dios o una diosa venerado en una religión"
     },
     "MONK": {
@@ -5864,7 +5864,7 @@
       "meta": "A clever, sarcastic remark said quickly",
       "nativa": "Un comentario ingenioso y sarcástico dicho al instante"
     },
-    "ANTI-HUMOUR": {
+    "ANTI-HUMOR": {
       "meta": "A joke that is funny precisely because it isn't funny",
       "nativa": "Un chiste que resulta gracioso justamente porque no tiene gracia"
     },
@@ -5944,7 +5944,7 @@
       "meta": "The color of tree bark or dark chocolate",
       "nativa": "El color de la corteza de un árbol o el chocolate oscuro"
     },
-    "GREY": {
+    "GRAY": {
       "meta": "A neutral color between black and white, like storm clouds",
       "nativa": "Un color neutro entre el blanco y el negro, como las nubes de tormenta"
     },
@@ -5961,7 +5961,7 @@
       "nativa": "Describe algo que brilla con el color de un metal precioso"
     },
     "SILVER": {
-      "meta": "Describes something with the shiny grey-white color of a precious metal",
+      "meta": "Describes something with the shiny gray-white color of a precious metal",
       "nativa": "Describe algo con el brillo gris blanquecino de un metal precioso"
     },
     "DARK": {
@@ -6248,7 +6248,7 @@
       "meta": "A pen with thick, colorful ink used for writing or drawing",
       "nativa": "Lápiz con tinta gruesa y de color que se usa para escribir o dibujar"
     },
-    "FLAT": {
+    "APARTMENT": {
       "meta": "A set of rooms for living, usually inside a building",
       "nativa": "Conjunto de ambientes para vivir, generalmente dentro de un edificio"
     },
@@ -6304,7 +6304,7 @@
       "meta": "A structure with steps used to go up or down between floors",
       "nativa": "Estructura con peldaños que se usa para subir o bajar de piso"
     },
-    "LIFT": {
+    "ELEVATOR": {
       "meta": "A small moving box that carries people between floors",
       "nativa": "Caja que se mueve y lleva a la gente entre pisos"
     },
@@ -6328,7 +6328,7 @@
       "meta": "A flat surface fixed to a wall to hold objects",
       "nativa": "Superficie plana fijada a una pared para apoyar objetos"
     },
-    "WARDROBE": {
+    "CLOSET": {
       "meta": "A tall piece of furniture used to hang and store clothes",
       "nativa": "Mueble alto que se usa para colgar y guardar ropa"
     },
@@ -6432,7 +6432,7 @@
       "meta": "The basin in a kitchen where dishes are washed",
       "nativa": "El lugar de la cocina donde se lavan los platos y corre el agua"
     },
-    "TAP": {
+    "FAUCET": {
       "meta": "A device you turn to make water flow from a pipe",
       "nativa": "Dispositivo que se gira para que salga agua de una cañería"
     },
@@ -6440,7 +6440,7 @@
       "meta": "A soft, absorbent object used to wash dishes",
       "nativa": "Objeto blando y absorbente que se usa para lavar platos"
     },
-    "RUBBISH": {
+    "TRASH": {
       "meta": "Waste material that gets thrown away",
       "nativa": "Material de desecho que ya no sirve y se tira"
     },
@@ -6596,7 +6596,7 @@
       "meta": "A strap worn across the body to stay protected in a vehicle",
       "nativa": "Tira que se usa cruzando el cuerpo para protegerte en caso de choque"
     },
-    "PETROL": {
+    "GAS": {
       "meta": "The fuel used to make most cars run",
       "nativa": "El combustible que se usa para que funcionen la mayoría de los autos"
     },
@@ -6625,7 +6625,7 @@
       "nativa": "Un punto de luz que brilla en el cielo de noche"
     },
     "CLOUD": {
-      "meta": "A white or grey mass floating in the sky that can bring rain",
+      "meta": "A white or gray mass floating in the sky that can bring rain",
       "nativa": "Una masa blanca o gris que flota en el cielo y puede traer lluvia"
     },
     "WIND": {
@@ -7028,7 +7028,7 @@
       "meta": "A word meaning right next to something",
       "nativa": "Una palabra que indica estar justo al costado de algo"
     },
-    "COLOURFUL": {
+    "COLORFUL": {
       "meta": "Describes something with many bright, varied hues",
       "nativa": "Describe algo que tiene muchos tonos vivos y variados"
     }

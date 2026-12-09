@@ -27,7 +27,7 @@
     },
     "colour": {
       "nativo": "Un color",
-      "meta": "A colour"
+      "meta": "A color"
     },
     "connector": {
       "nativo": "Una palabra que conecta ideas en una oración",
@@ -59,7 +59,7 @@
     },
     "globalisation": {
       "nativo": "Algo relacionado con la globalización",
-      "meta": "Something related to globalisation"
+      "meta": "Something related to globalization"
     },
     "greeting": {
       "nativo": "Una forma de saludar",
@@ -79,7 +79,7 @@
     },
     "humour": {
       "nativo": "Algo relacionado con el humor",
-      "meta": "Something related to humour"
+      "meta": "Something related to humor"
     },
     "idioms": {
       "nativo": "Una expresión idiomática",
@@ -199,7 +199,7 @@
     },
     "travel": {
       "nativo": "Algo relacionado con viajar",
-      "meta": "Something related to travelling"
+      "meta": "Something related to traveling"
     },
     "vehicle": {
       "nativo": "Un vehículo",

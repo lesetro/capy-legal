@@ -317,9 +317,9 @@
           "example_responses": [
             {
               "target": "Trabajo en una oficina en el centro.",
-              "native": "I work in an office in the centre.",
+              "native": "I work in an office in the center.",
               "en": "Trabajo en una oficina en el centro.",
-              "es": "I work in an office in the centre."
+              "es": "I work in an office in the center."
             },
             {
               "target": "Trabajo en casa.",
@@ -713,7 +713,7 @@
         },
         {
           "bot": "¿Vas seguido al centro?",
-          "bot_native": "Do you go to the centre often?",
+          "bot_native": "Do you go to the center often?",
           "example_responses": [
             {
               "target": "Voy a veces, los fines de semana.",
@@ -737,7 +737,7 @@
           "min_length": 3,
           "hint": "Nunca voy needs no extra no — but no voy nunca does.",
           "redirect": "¿Cada cuánto vas al centro?",
-          "bot_es": "Do you go to the centre often?"
+          "bot_es": "Do you go to the center often?"
         }
       ]
     },
@@ -751,13 +751,13 @@
       "turns": [
         {
           "bot": "¿Qué hiciste el fin de semana?",
-          "bot_native": "What did you do at the weekend?",
+          "bot_native": "What did you do on the weekend?",
           "example_responses": [
             {
               "target": "Fui al cine con unos amigos.",
-              "native": "I went to the cinema with some friends.",
+              "native": "I went to the movies with some friends.",
               "en": "Fui al cine con unos amigos.",
-              "es": "I went to the cinema with some friends."
+              "es": "I went to the movies with some friends."
             },
             {
               "target": "No hice nada, me quedé en casa.",
@@ -776,7 +776,7 @@
           "min_length": 3,
           "hint": "Use the preterite: fui, hice, comí. Something finished.",
           "redirect": "¿Qué hiciste el sábado?",
-          "bot_es": "What did you do at the weekend?"
+          "bot_es": "What did you do on the weekend?"
         },
         {
           "bot": "¿Y comiste afuera?",
@@ -941,9 +941,9 @@
             },
             {
               "target": "Jugaba al fútbol todo el día.",
-              "native": "I played football all day.",
+              "native": "I played soccer all day.",
               "en": "Jugaba al fútbol todo el día.",
-              "es": "I played football all day."
+              "es": "I played soccer all day."
             }
           ],
           "keywords": [
@@ -1364,7 +1364,7 @@
       "unit": 12,
       "title": "Arranging to meet",
       "description": "Make plans and say what you want the other person to do",
-      "bot_role": "A friend organising something",
+      "bot_role": "A friend organizing something",
       "user_role": "You",
       "turns": [
         {
@@ -2060,9 +2060,9 @@
             },
             {
               "target": "Me gustaría saber cómo se organiza el equipo.",
-              "native": "I'd like to know how the team is organised.",
+              "native": "I'd like to know how the team is organized.",
               "en": "Me gustaría saber cómo se organiza el equipo.",
-              "es": "I'd like to know how the team is organised."
+              "es": "I'd like to know how the team is organized."
             }
           ],
           "keywords": [
@@ -2609,8 +2609,8 @@
       "id": "panel_discussion",
       "unit": 22,
       "title": "A panel discussion",
-      "description": "Emphasise your point and mark your opinion",
-      "bot_role": "Another panellist",
+      "description": "Emphasize your point and mark your opinion",
+      "bot_role": "Another panelist",
       "user_role": "You",
       "turns": [
         {
@@ -2638,7 +2638,7 @@
             "problema"
           ],
           "min_length": 3,
-          "hint": "Lo que falla es… — how Spanish emphasises, by restructuring.",
+          "hint": "Lo que falla es… — how Spanish emphasizes, by restructuring.",
           "redirect": "¿Cuál es su posición?",
           "bot_es": "For me the problem is the budget. What's your view?"
         },
@@ -3233,7 +3233,7 @@
       "id": "banter",
       "unit": 27,
       "title": "Winding each other up",
-      "description": "Recognise irony and answer in kind",
+      "description": "Recognize irony and answer in kind",
       "bot_role": "A close friend",
       "user_role": "You",
       "turns": [
@@ -3606,7 +3606,7 @@
       "unit": 30,
       "title": "Explaining an official letter",
       "description": "Mediate: put a formal text into plain words",
-      "bot_role": "A neighbour who needs help",
+      "bot_role": "A neighbor who needs help",
       "user_role": "You",
       "turns": [
         {
@@ -3621,9 +3621,9 @@
             },
             {
               "target": "Sí, dámela y te la resumo.",
-              "native": "Yes, give it here and I'll summarise it.",
+              "native": "Yes, give it here and I'll summarize it.",
               "en": "Sí, dámela y te la resumo.",
-              "es": "Yes, give it here and I'll summarise it."
+              "es": "Yes, give it here and I'll summarize it."
             }
           ],
           "keywords": [
@@ -3634,7 +3634,7 @@
             "dámela"
           ],
           "min_length": 3,
-          "hint": "Offer to summarise — resumir, not interpretar.",
+          "hint": "Offer to summarize — resumir, not interpretar.",
           "redirect": "¿La ayudás?",
           "bot_es": "I got this letter and I don't understand any of it. Can you explain it?"
         },

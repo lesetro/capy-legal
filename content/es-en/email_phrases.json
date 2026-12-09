@@ -507,7 +507,7 @@
     {
       "unit": 1,
       "type": "informal",
-      "text": "I am a student at university.",
+      "text": "I am a university student.",
       "explanation": "Presentación: 'I am a + profesión/rol' para decir qué hacés. No usa 'the' antes de university."
     },
     {
@@ -519,8 +519,8 @@
     {
       "unit": 1,
       "type": "informal",
-      "text": "My favourite colour is blue.",
-      "explanation": "Presentación: 'My favourite + noun + is' para describir preferencias básicas."
+      "text": "My favorite color is blue.",
+      "explanation": "Presentación: 'My favorite + noun + is' para describir preferencias básicas."
     },
     {
       "unit": 1,
@@ -615,7 +615,7 @@
     {
       "unit": 3,
       "type": "informal",
-      "text": "I play football with my friends at the weekend.",
+      "text": "I play soccer with my friends on the weekend.",
       "explanation": "Hobbies: 'I play + sport + with + who + when' estructura completa para actividades deportivas."
     },
     {
@@ -627,20 +627,20 @@
     {
       "unit": 3,
       "type": "informal",
-      "text": "My favourite hobby is drawing.",
-      "explanation": "Hobbies: 'My favourite hobby is + verb-ing' o sustantivo, estructura de presentación."
+      "text": "My favorite hobby is drawing.",
+      "explanation": "Hobbies: 'My favorite hobby is + verb-ing' o sustantivo, estructura de presentación."
     },
     {
       "unit": 3,
       "type": "informal",
-      "text": "I also like going to the cinema.",
+      "text": "I also like going to the movies.",
       "explanation": "Hobbies: 'I also like' agrega otra actividad, 'also' evita repetir 'and I like'."
     },
     {
       "unit": 3,
       "type": "informal",
-      "text": "At the weekend, I usually go swimming.",
-      "explanation": "Rutina/hobbies: 'at the weekend + adverb + go + verb-ing' para actividades de fin de semana."
+      "text": "On the weekend, I usually go swimming.",
+      "explanation": "Rutina/hobbies: 'on the weekend + adverb + go + verb-ing' para actividades de fin de semana."
     },
     {
       "unit": 3,
@@ -675,7 +675,7 @@
     {
       "unit": 7,
       "type": "formal",
-      "text": "I would like to request a refund for my cancelled flight.",
+      "text": "I would like to request a refund for my canceled flight.",
       "explanation": "Formal: 'I would like to request' es más formal que 'I want'."
     },
     {
@@ -705,7 +705,7 @@
     {
       "unit": 8,
       "type": "formal",
-      "text": "Please find attached my CV and cover letter for your consideration.",
+      "text": "Please find attached my résumé and cover letter for your consideration.",
       "explanation": "Formal: fórmula fija para adjuntar documentos en postulaciones."
     },
     {

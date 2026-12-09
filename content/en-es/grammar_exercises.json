@@ -2174,9 +2174,9 @@
       "unit": 3,
       "type": "translate",
       "question": "El museo está en el centro.",
-      "answer": "The museum is in the centre.",
+      "answer": "The museum is in the center.",
       "alternatives": [
-        "The museum is in the center.",
+        "The museum is in the centre.",
         "The museum is downtown.",
         "The museum is in the city centre."
       ]
@@ -15187,7 +15187,7 @@
         "ha sido"
       ],
       "answer": "fue",
-      "explanation": "Passive voice, simple past: 'fue cancelada' (was cancelled)."
+      "explanation": "Passive voice, simple past: 'fue cancelada' (was canceled)."
     },
     {
       "topic": "passive_voice_full",
@@ -21962,7 +21962,7 @@
       "topic": "emphatic_fronting",
       "unit": 25,
       "type": "choose",
-      "question": "Mucho se habla de persuasión, pero pocos la _____ dominan de verdad. (truly master)",
+      "question": "Mucho se habla de persuasión, pero pocos la _____ de verdad. (truly master)",
       "options": [
         "dominan",
         "dominen",
@@ -23943,7 +23943,7 @@
       "topic": "rhetorical_questions_humor",
       "unit": 27,
       "type": "choose",
-      "question": "¿_____ te imaginas la cara que puso? (you)",
+      "question": "¿_____ imaginas la cara que puso? (you)",
       "options": [
         "Te",
         "Se",
@@ -25281,7 +25281,7 @@
         "tuvo en cuenta"
       ],
       "answer": "cayó bien",
-      "explanation": "'Caer bien' means 'to make a good impression/be likeable'."
+      "explanation": "'Caer bien' means 'to make a good impression/be likable'."
     },
     {
       "topic": "phrasal_constructions",
@@ -25403,7 +25403,7 @@
       "type": "fill",
       "question": "Mi nuevo compañero me _____ desde el primer día. (made a good impression)",
       "answer": "cayó bien",
-      "explanation": "'Caer bien' means 'to make a good impression/be likeable'."
+      "explanation": "'Caer bien' means 'to make a good impression/be likable'."
     },
     {
       "topic": "phrasal_constructions",

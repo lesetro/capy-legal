@@ -1123,7 +1123,7 @@
           "explanation": "Sobre una superficie, aunque sea una pared: on the wall."
         },
         {
-          "question": "My mum is ___ the kitchen.",
+          "question": "My mom is ___ the kitchen.",
           "options": [
             "in",
             "on",
@@ -1683,7 +1683,7 @@
       "title": "Have y have got (tener)",
       "title_target": "Have and have got",
       "summary": "Dos formas de decir lo mismo que se conjugan y se preguntan distinto.",
-      "body": "Para posesión hay dos construcciones equivalentes:\n\n- **have** (más común en inglés americano): *I have a car.*\n- **have got** (más común en británico): *I've got a car.*\n\nEn tercera persona cambian a **has** y **has got**: *She has a car* / *She's got a car*.\n\nLa diferencia práctica está en cómo se preguntan y se niegan:\n\n- Con **have** hace falta el auxiliar: *Do you have a car?* / *I don't have a car.*\n- Con **have got** no: *Have you got a car?* / *I haven't got a car.*\n\n**Have** también aparece en expresiones donde no significa tener: *have breakfast*, *have a shower*, *have a good time*.",
+      "body": "Para posesión hay dos construcciones equivalentes:\n\n- **have** (más común en inglés americano): *I have a car.*\n- **have got** (más común en británico): *I've got a car.*\n\nEn tercera persona cambian a **has** y **has got**: *She has a car* / *She's got a car*.\n\nLa diferencia práctica está en cómo se preguntan y se niegan:\n\n- Con **have** hace falta el auxiliar: *Do you have a car?* / *I don't have a car.*\n- Con **have got** no: *Have you got a car?* / *I haven't got a car.*\n\n**Have** también aparece en expresiones donde no significa tener: *have breakfast*, *have a good time*.",
       "examples": [
         {
           "target": "I have two brothers.",
@@ -1779,7 +1779,7 @@
       "title": "Preposiciones de tiempo y lugar",
       "title_target": "Prepositions of time and place",
       "summary": "in, on y at siguen la misma lógica para el tiempo que para el espacio: de lo grande a lo puntual.",
-      "body": "Las mismas tres preposiciones ordenan el tiempo con la misma lógica que el espacio — de lo más amplio a lo más puntual:\n\n- **in** para períodos largos: *in 2026*, *in July*, *in the morning*\n- **on** para días y fechas: *on Monday*, *on May 5th*\n- **at** para momentos exactos: *at 9 o'clock*, *at night*, *at the weekend*\n\nVer las dos series juntas ayuda a fijarlas, porque el criterio es el mismo: mirá la tabla de abajo.\n\nHay excepciones que se memorizan sueltas: **at night** pero **in the morning**.",
+      "body": "Las mismas tres preposiciones ordenan el tiempo con la misma lógica que el espacio — de lo más amplio a lo más puntual:\n\n- **in** para períodos largos: *in 2026*, *in July*, *in the morning*\n- **on** para días y fechas: *on Monday*, *on May 5th*\n- **at** para momentos exactos: *at 9 o'clock*, *at night*\n\nVer las dos series juntas ayuda a fijarlas, porque el criterio es el mismo: mirá la tabla de abajo.\n\nHay excepciones que se memorizan sueltas: **at night** pero **in the morning**.",
       "examples": [
         {
           "target": "I was born in 1995.",
@@ -3309,9 +3309,9 @@
       "watch_out": "«I use to go» es de los errores más repetidos: se usa como si fuera «suelo ir», y no lo es. Para el presente va **I usually go**.",
       "examples": [
         {
-          "target": "I used to play football.",
+          "target": "I used to play soccer.",
           "native": "Antes jugaba al fútbol.",
-          "en": "I used to play football.",
+          "en": "I used to play soccer.",
           "es": "Antes jugaba al fútbol."
         },
         {
@@ -3368,7 +3368,7 @@
           "explanation": "Hábito que se terminó: used to."
         },
         {
-          "question": "Did you ___ play football?",
+          "question": "Did you ___ play soccer?",
           "options": [
             "use to",
             "used to",
@@ -3386,7 +3386,7 @@
       "title": "Obligación y medio ambiente",
       "title_target": "Obligation and the environment",
       "summary": "Los modales de obligación aplicados a lo que hay que hacer y lo que está prohibido.",
-      "body": "Es el mismo sistema de **must / have to / should**, en el vocabulario del cuidado del ambiente.\n\n**Must** y **have to** para lo obligatorio: *We **must** reduce plastic*, *Companies **have to** recycle*.\n\n**Should** para la recomendación: *We **should** use public transport*.\n\n**Mustn't** para lo prohibido: *You **mustn't** throw batteries in the bin*.\n\nY para lo que no es obligatorio, **don't have to**: *You don't have to buy organic food*.",
+      "body": "Es el mismo sistema de **must / have to / should**, en el vocabulario del cuidado del ambiente.\n\n**Must** y **have to** para lo obligatorio: *We **must** reduce plastic*, *Companies **have to** recycle*.\n\n**Should** para la recomendación: *We **should** use public transport*.\n\n**Mustn't** para lo prohibido: *You **mustn't** throw batteries in the trash*.\n\nY para lo que no es obligatorio, **don't have to**: *You don't have to buy organic food*.",
       "watch_out": "La misma trampa de siempre, y acá se nota más porque son carteles reales: **mustn't** prohíbe y **don't have to** libera. Un cartel que diga *you don't have to litter* estaría invitando a tirar basura si querés.",
       "examples": [
         {
@@ -3396,9 +3396,9 @@
           "es": "Tenemos que reducir los residuos plásticos."
         },
         {
-          "target": "You mustn't throw batteries in the bin.",
+          "target": "You mustn't throw batteries in the trash.",
           "native": "No se pueden tirar pilas a la basura.",
-          "en": "You mustn't throw batteries in the bin.",
+          "en": "You mustn't throw batteries in the trash.",
           "es": "No se pueden tirar pilas a la basura."
         },
         {
@@ -3444,7 +3444,7 @@
       },
       "check": [
         {
-          "question": "You ___ throw batteries in the bin. It's illegal.",
+          "question": "You ___ throw batteries in the trash. It's illegal.",
           "options": [
             "mustn't",
             "don't have to",
@@ -4135,7 +4135,7 @@
       "title": "Gerundio o infinitivo",
       "title_target": "Gerund or infinitive",
       "summary": "Algunos verbos piden **-ing**, otros piden **to**. No hay regla: hay listas.",
-      "body": "Después de **enjoy, avoid, finish, mind, suggest, practise, keep** va **-ing**: *I enjoy **reading***.\n\nDespués de **want, need, decide, hope, plan, promise, learn, offer** va **to + verbo**: *I want **to travel***.\n\nDespués de una **preposición**, siempre **-ing**: *interested **in learning***, *good **at cooking***, *before **leaving***.\n\nY el gerundio funciona como sustantivo cuando abre la oración: ***Smoking** is bad for you*.\n\nAlgunos aceptan los dos sin cambiar mucho: *start*, *begin*, *continue*.",
+      "body": "Después de **enjoy, avoid, finish, mind, suggest, practice, keep** va **-ing**: *I enjoy **reading***.\n\nDespués de **want, need, decide, hope, plan, promise, learn, offer** va **to + verbo**: *I want **to travel***.\n\nDespués de una **preposición**, siempre **-ing**: *interested **in learning***, *good **at cooking***, *before **leaving***.\n\nY el gerundio funciona como sustantivo cuando abre la oración: ***Smoking** is bad for you*.\n\nAlgunos aceptan los dos sin cambiar mucho: *start*, *begin*, *continue*.",
       "watch_out": "En castellano el infinitivo sirve para casi todo, así que sale natural decir *I enjoy to read*. Está mal: es **I enjoy reading**. La preposición es la trampa gemela: *interested in to learn* nunca; **in learning**.",
       "examples": [
         {
@@ -4388,7 +4388,7 @@
       "title": "Condicionales mixtos",
       "title_target": "Mixed conditionals",
       "summary": "Cuando la condición y la consecuencia están en tiempos distintos.",
-      "body": "Se mezclan las mitades del segundo y el tercer condicional.\n\n**Pasado → presente**: una condición que no se dio en el pasado, con consecuencia hoy. *If I **had studied** medicine, I **would be** a doctor now*.\n\n**Presente → pasado**: una característica actual que explica algo que no pasó. *If I **were** more organised, I **would have finished** on time*.\n\nLa pista para armarlos son los marcadores temporales: *now*, *today*, *last year*. Ellos dicen qué mitad va en qué tiempo.",
+      "body": "Se mezclan las mitades del segundo y el tercer condicional.\n\n**Pasado → presente**: una condición que no se dio en el pasado, con consecuencia hoy. *If I **had studied** medicine, I **would be** a doctor now*.\n\n**Presente → pasado**: una característica actual que explica algo que no pasó. *If I **were** more organized, I **would have finished** on time*.\n\nLa pista para armarlos son los marcadores temporales: *now*, *today*, *last year*. Ellos dicen qué mitad va en qué tiempo.",
       "watch_out": "No hay que forzar la simetría: es perfectamente correcto que una mitad esté en pasado y la otra en presente. Quien aprendió los condicionales como tres moldes cerrados tiende a «corregir» estas oraciones y las arruina.",
       "examples": [
         {
@@ -4429,7 +4429,7 @@
           ],
           [
             "⏺→⏪",
-            "If I **were** more organised,",
+            "If I **were** more organized,",
             "I **would have finished** on time."
           ]
         ]
@@ -4626,7 +4626,7 @@
       "title": "Oraciones hendidas",
       "title_target": "Cleft sentences",
       "summary": "Partir la oración en dos para poner el foco donde uno quiere.",
-      "body": "Hay dos moldes.\n\nCon **it**: *It was **Ana** who called* — el foco cae en Ana. *It was **yesterday** that we met* — el foco cae en el día.\n\nCon **what**: *What I need is **a holiday*** — el foco cae en lo que va después del verbo.\n\nSirven para contrastar o corregir: *It wasn't me who broke it*.\n\nEn inglés hablado, el énfasis también se logra con la voz; en escritura, esta estructura es la forma de conseguirlo.\n\nSirven ademas para **corregir sin contradecir de frente**. Ante *«You broke it»*, responder *«It wasn't me who broke it»* niega la parte que importa y deja el resto en pie, que es mas dificil de discutir que un *no* a secas. Es un recurso tan usado en discusiones reales como en escritura formal.",
+      "body": "Hay dos moldes.\n\nCon **it**: *It was **Ana** who called* — el foco cae en Ana. *It was **yesterday** that we met* — el foco cae en el día.\n\nCon **what**: *What I need is **a vacation*** — el foco cae en lo que va después del verbo.\n\nSirven para contrastar o corregir: *It wasn't me who broke it*.\n\nEn inglés hablado, el énfasis también se logra con la voz; en escritura, esta estructura es la forma de conseguirlo.\n\nSirven además para **corregir sin contradecir de frente**. Ante *«You broke it»*, responder *«It wasn't me who broke it»* niega la parte que importa y deja el resto en pie, que es más difícil de discutir que un *no* a secas. Es un recurso tan usado en discusiones reales como en escritura formal.",
       "watch_out": "El castellano mueve las palabras de lugar para enfatizar («a Ana la llamé yo»), y el inglés casi no puede: el orden sujeto-verbo-objeto es rígido. Por eso necesita esta construcción, y por eso a nosotros no se nos ocurre usarla.",
       "examples": [
         {
@@ -4636,9 +4636,9 @@
           "es": "Fue Ana la que te llamó."
         },
         {
-          "target": "What I need is a holiday.",
+          "target": "What I need is a vacation.",
           "native": "Lo que necesito son vacaciones.",
-          "en": "What I need is a holiday.",
+          "en": "What I need is a vacation.",
           "es": "Lo que necesito son vacaciones."
         },
         {
@@ -4667,8 +4667,8 @@
           ],
           [
             "what",
-            "I need a holiday.",
-            "**What I need is** a holiday."
+            "I need a vacation.",
+            "**What I need is** a vacation."
           ],
           [
             "−",
@@ -4954,13 +4954,13 @@
       "title": "Conectores del discurso",
       "title_target": "Discourse markers",
       "summary": "Las palabras que hilan un texto: sin ellas se entiende, pero suena a lista.",
-      "body": "**Contraste**: *however*, *nevertheless*, *on the other hand*, *whereas*.\n\n**Causa y consecuencia**: *therefore*, *thus*, *as a result*, *consequently*.\n\n**Agregar**: *moreover*, *furthermore*, *in addition*.\n\n**Ejemplificar**: *for instance*, *namely*, *in particular*.\n\n**Cerrar**: *overall*, *in short*, *to sum up*.\n\nLa puntuación importa: **however** va seguido de coma cuando abre la oración (*However, the plan failed*), mientras que **although** conecta dos partes sin punto (*Although the plan failed, we learnt a lot*).",
-      "watch_out": "*However* no es *but* y no puede unir dos oraciones con una coma: *The plan failed, however we learnt* está mal puntuado. Va punto y coma, o punto y después *However,*.",
+      "body": "**Contraste**: *however*, *nevertheless*, *on the other hand*, *whereas*.\n\n**Causa y consecuencia**: *therefore*, *thus*, *as a result*, *consequently*.\n\n**Agregar**: *moreover*, *furthermore*, *in addition*.\n\n**Ejemplificar**: *for instance*, *namely*, *in particular*.\n\n**Cerrar**: *overall*, *in short*, *to sum up*.\n\nLa puntuación importa: **however** va seguido de coma cuando abre la oración (*However, the plan failed*), mientras que **although** conecta dos partes sin punto (*Although the plan failed, we learned a lot*).",
+      "watch_out": "*However* no es *but* y no puede unir dos oraciones con una coma: *The plan failed, however we learned* está mal puntuado. Va punto y coma, o punto y después *However,*.",
       "examples": [
         {
-          "target": "The plan failed. However, we learnt a lot.",
+          "target": "The plan failed. However, we learned a lot.",
           "native": "El plan falló. Sin embargo, aprendimos mucho.",
-          "en": "The plan failed. However, we learnt a lot.",
+          "en": "The plan failed. However, we learned a lot.",
           "es": "El plan falló. Sin embargo, aprendimos mucho."
         },
         {
@@ -5458,13 +5458,13 @@
       "title": "Registro formal",
       "title_target": "Formal register",
       "summary": "Lo que cambia al pasar de una charla a un documento: no es vocabulario difícil, son elecciones concretas.",
-      "body": "**Menos phrasal verbs, más verbos latinos**: *find out* → *discover*, *put off* → *postpone*, *go up* → *increase*, *look into* → *investigate*.\n\n**Sin contracciones**: *do not*, no *don't*.\n\n**Más pasiva y más nominalización**, para despersonalizar.\n\n**Fórmulas fijas** en la correspondencia: *I am writing to enquire about...*, *I would be grateful if you could...*, *Please do not hesitate to contact me*.\n\nY el cierre depende del saludo: *Dear Mr Smith* cierra con **Yours sincerely**; *Dear Sir or Madam*, con **Yours faithfully**.",
+      "body": "**Menos phrasal verbs, más verbos latinos**: *find out* → *discover*, *put off* → *postpone*, *go up* → *increase*, *look into* → *investigate*.\n\n**Sin contracciones**: *do not*, no *don't*.\n\n**Más pasiva y más nominalización**, para despersonalizar.\n\n**Fórmulas fijas** en la correspondencia: *I am writing to inquire about...*, *I would be grateful if you could...*, *Please do not hesitate to contact me*.\n\nY el cierre depende del saludo: *Dear Mr Smith* cierra con **Yours sincerely**; *Dear Sir or Madam*, con **Yours faithfully**.",
       "watch_out": "Formal no es complicado. Amontonar palabras largas para sonar culto es el error de principiante que más se nota; el registro formal es preciso y directo, solo que con otras elecciones léxicas.",
       "examples": [
         {
-          "target": "I am writing to enquire about the position.",
+          "target": "I am writing to inquire about the position.",
           "native": "Escribo para consultar sobre el puesto.",
-          "en": "I am writing to enquire about the position.",
+          "en": "I am writing to inquire about the position.",
           "es": "Escribo para consultar sobre el puesto."
         },
         {
@@ -5510,7 +5510,7 @@
           [
             "✉️",
             "I want to ask about…",
-            "**I am writing to enquire about…**"
+            "**I am writing to inquire about…**"
           ],
           [
             "✉️",
@@ -5731,7 +5731,7 @@
       "title": "Reporte avanzado",
       "title_target": "Advanced reported speech",
       "summary": "Reportar sin repetir «he said»: cada verbo trae su propia estructura.",
-      "body": "Cada verbo de reporte pide un patrón distinto y hay que aprenderlos juntos:\n\n- **verbo + -ing**: admit, deny, suggest, recommend → *He admitted **taking** it*.\n- **verbo + to + infinitivo**: agree, refuse, promise, offer, threaten → *She refused **to sign***.\n- **verbo + objeto + to**: advise, warn, remind, persuade → *He advised **me to wait***.\n- **verbo + that**: claim, explain, argue, point out → *He argued **that** it was unfair*.\n- **verbo + preposición + -ing**: accuse of, apologise for, insist on → *She apologised **for being** late*.\n\nEn reportes de preguntas, el orden vuelve a ser el de una afirmación: *He asked **where I lived***, no *where did I live*.",
+      "body": "Cada verbo de reporte pide un patrón distinto y hay que aprenderlos juntos:\n\n- **verbo + -ing**: admit, deny, suggest, recommend → *He admitted **taking** it*.\n- **verbo + to + infinitivo**: agree, refuse, promise, offer, threaten → *She refused **to sign***.\n- **verbo + objeto + to**: advise, warn, remind, persuade → *He advised **me to wait***.\n- **verbo + that**: claim, explain, argue, point out → *He argued **that** it was unfair*.\n- **verbo + preposición + -ing**: accuse of, apologize for, insist on → *She apologized **for being** late*.\n\nEn reportes de preguntas, el orden vuelve a ser el de una afirmación: *He asked **where I lived***, no *where did I live*.",
       "watch_out": "Dos que se rompen siempre: *suggest to go* (va **suggest going**) y el orden de la pregunta reportada — *he asked me where did I live* está mal, es **where I lived**.",
       "examples": [
         {
@@ -5782,8 +5782,8 @@
           ],
           [
             "prep",
-            "accuse of, apologise for",
-            "She **apologised for being** late."
+            "accuse of, apologize for",
+            "She **apologized for being** late."
           ],
           [
             "?",
@@ -5903,7 +5903,7 @@
       "title": "Inversión avanzada",
       "title_target": "Advanced inversion",
       "summary": "Inversión en condicionales y tras expresiones restrictivas: registro alto.",
-      "body": "**En condicionales, sin *if***. Se invierte el auxiliar y el *if* desaparece:\n\n- ***Had I** known* = *If I had known*\n- ***Were I** you* = *If I were you*\n- ***Should you** need help* = *If you should need help*\n\n**Tras expresiones restrictivas**: *Not until later **did we** realise*, *Little **did he** know*, *Under no circumstances **should you**...*\n\nCon **so** y **such**: *So great **was the demand** that they extended the show*.",
+      "body": "**En condicionales, sin *if***. Se invierte el auxiliar y el *if* desaparece:\n\n- ***Had I** known* = *If I had known*\n- ***Were I** you* = *If I were you*\n- ***Should you** need help* = *If you should need help*\n\n**Tras expresiones restrictivas**: *Not until later **did we** realize*, *Little **did he** know*, *Under no circumstances **should you**...*\n\nCon **so** y **such**: *So great **was the demand** that they extended the show*.",
       "watch_out": "Es registro escrito y formal: discursos, literatura, contratos. Usarlo en una conversación suena a parodia. Lo que hay que poder es **reconocerlo al leer** — *had I known* despista mucho porque parece una pregunta.",
       "examples": [
         {
@@ -6477,7 +6477,7 @@
       "title": "Sustitución",
       "title_target": "Substitution",
       "summary": "Reemplazar lo dicho por una palabra corta en vez de repetirlo.",
-      "body": "**One / ones** para sustantivos contables: *I'll take the red **one***.\n\n**So** para una oración entera: *— Is it raining? — I think **so***. En negativo: *I don't think so* / *I hope not*.\n\n**Do / do so** para el verbo y lo que lo sigue: *She asked me to leave and I **did***.\n\n**Such** para una idea completa: *He was late again. **Such** behaviour is unacceptable*.\n\nLa diferencia con la elipsis: la elipsis borra, la sustitución pone un reemplazo.",
+      "body": "**One / ones** para sustantivos contables: *I'll take the red **one***.\n\n**So** para una oración entera: *— Is it raining? — I think **so***. En negativo: *I don't think so* / *I hope not*.\n\n**Do / do so** para el verbo y lo que lo sigue: *She asked me to leave and I **did***.\n\n**Such** para una idea completa: *He was late again. **Such** behavior is unacceptable*.\n\nLa diferencia con la elipsis: la elipsis borra, la sustitución pone un reemplazo.",
       "watch_out": "*I think so* no tiene traducción directa: «creo que sí» pide el «sí» y en inglés ese lugar lo ocupa *so*. Decir *I think yes* es de los errores que más marcan a un hispanohablante.",
       "examples": [
         {
@@ -6534,7 +6534,7 @@
           [
             "such",
             "an idea",
-            "**Such** behaviour is unacceptable."
+            "**Such** behavior is unacceptable."
           ]
         ]
       },
@@ -6568,8 +6568,8 @@
       "title": "Hendidas avanzadas",
       "title_target": "Advanced cleft sentences",
       "summary": "Variantes de la hendida para enfocar el verbo, la razón o el momento.",
-      "body": "Más allá de *It was X who...* y *What I need is...*:\n\n**Con all**: *All I want is a coffee* — restrictivo, «lo único que».\n\n**Con the reason / the place / the person**: *The reason I called was to apologise*.\n\n**Hendida invertida**: *A coffee is what I need*.\n\n**Enfocando el verbo**: *What she did was **(to) resign*** — para poner el foco en la acción misma.\n\nSirven para contrastar, corregir o preparar una revelación.",
-      "watch_out": "Cuidado con la concordancia del verbo: *What I need **is** a holiday* va en singular aunque lo que sigue sea plural — *What I need is **new shoes*** es correcto y suena raro al principio.",
+      "body": "Más allá de *It was X who...* y *What I need is...*:\n\n**Con all**: *All I want is a coffee* — restrictivo, «lo único que».\n\n**Con the reason / the place / the person**: *The reason I called was to apologize*.\n\n**Hendida invertida**: *A coffee is what I need*.\n\n**Enfocando el verbo**: *What she did was **(to) resign*** — para poner el foco en la acción misma.\n\nSirven para contrastar, corregir o preparar una revelación.",
+      "watch_out": "Cuidado con la concordancia del verbo: *What I need **is** a vacation* va en singular aunque lo que sigue sea plural — *What I need is **new shoes*** es correcto y suena raro al principio.",
       "examples": [
         {
           "target": "All I want is a coffee.",
@@ -6578,9 +6578,9 @@
           "es": "Lo único que quiero es un café."
         },
         {
-          "target": "The reason I called was to apologise.",
+          "target": "The reason I called was to apologize.",
           "native": "La razón por la que llamé fue para disculparme.",
-          "en": "The reason I called was to apologise.",
+          "en": "The reason I called was to apologize.",
           "es": "La razón por la que llamé fue para disculparme."
         },
         {
@@ -6604,8 +6604,8 @@
           ],
           [
             "why",
-            "I called to apologise.",
-            "**The reason I called was** to apologise."
+            "I called to apologize.",
+            "**The reason I called was** to apologize."
           ],
           [
             "rev.",
@@ -6664,9 +6664,9 @@
           "es": "Recién después de la reunión entendimos."
         },
         {
-          "target": "Not only did he apologise, but he also paid.",
+          "target": "Not only did he apologize, but he also paid.",
           "native": "No solo se disculpó, sino que además pagó.",
-          "en": "Not only did he apologise, but he also paid.",
+          "en": "Not only did he apologize, but he also paid.",
           "es": "No solo se disculpó, sino que además pagó."
         },
         {
@@ -7248,7 +7248,7 @@
       "title": "Presuposición",
       "title_target": "Presupposition",
       "summary": "Lo que una frase da por sentado sin afirmarlo, y que por eso es difícil de discutir.",
-      "body": "*When did you stop cheating?* presupone que hacías trampa. Contestar cualquier cosa lo acepta.\n\nLos disparadores habituales son verbos como *stop*, *continue*, *realise*, *regret*; los artículos definidos (*the failure of the plan* presupone que fracasó); y las cláusulas de tiempo (*since the crisis began*).\n\nEs eficaz justamente porque lo presupuesto no se afirma: no se discute lo que nadie dijo en voz alta.\n\nEn periodismo y publicidad aparece todo el tiempo: *Still using that old phone?*",
+      "body": "*When did you stop cheating?* presupone que hacías trampa. Contestar cualquier cosa lo acepta.\n\nLos disparadores habituales son verbos como *stop*, *continue*, *realize*, *regret*; los artículos definidos (*the failure of the plan* presupone que fracasó); y las cláusulas de tiempo (*since the crisis began*).\n\nEs eficaz justamente porque lo presupuesto no se afirma: no se discute lo que nadie dijo en voz alta.\n\nEn periodismo y publicidad aparece todo el tiempo: *Still using that old phone?*",
       "watch_out": "Es distinto de implicar. Lo implicado se puede cancelar sin contradicción; lo presupuesto sobrevive incluso a la negación — *I didn't stop smoking* sigue presuponiendo que fumabas.",
       "examples": [
         {
@@ -7488,7 +7488,7 @@
       "title": "Dicción",
       "title_target": "Diction",
       "summary": "La elección de palabras, y lo que esa elección revela.",
-      "body": "Se describe por registro (formal, coloquial, vulgar), por origen (sajón corto y concreto frente a latino largo y abstracto), por especialización (técnico, jurídico) y por época (arcaísmos).\n\nLa diferencia entre **sajón** y **latino** es la más productiva en inglés: *ask* frente a *enquire*, *end* frente a *terminate*. Lo sajón suena directo y físico; lo latino, distante y formal.\n\nEn un personaje, la dicción lo caracteriza: cómo habla dice de dónde viene y qué quiere aparentar.\n\nEs una de las capas del tono, no un sinónimo.",
+      "body": "Se describe por registro (formal, coloquial, vulgar), por origen (sajón corto y concreto frente a latino largo y abstracto), por especialización (técnico, jurídico) y por época (arcaísmos).\n\nLa diferencia entre **sajón** y **latino** es la más productiva en inglés: *ask* frente a *inquire*, *end* frente a *terminate*. Lo sajón suena directo y físico; lo latino, distante y formal.\n\nEn un personaje, la dicción lo caracteriza: cómo habla dice de dónde viene y qué quiere aparentar.\n\nEs una de las capas del tono, no un sinónimo.",
       "watch_out": "En inglés «diction» es la elección léxica, no la pronunciación. En castellano «dicción» apunta justamente a cómo se articula al hablar, y ese falso amigo desarma muchos análisis.",
       "examples": [
         {
@@ -7984,9 +7984,9 @@
           "es": "La lluvia golpeaba contra las ventanas cuando el desconocido llamó."
         },
         {
-          "target": "She realised she had been walking for hours without noticing the cold.",
+          "target": "She realized she had been walking for hours without noticing the cold.",
           "native": "Se dio cuenta de que venía caminando hace horas sin notar el frío.",
-          "en": "She realised she had been walking for hours without noticing the cold.",
+          "en": "She realized she had been walking for hours without noticing the cold.",
           "es": "Se dio cuenta de que venía caminando hace horas sin notar el frío."
         }
       ],
@@ -8340,21 +8340,21 @@
       "unit": 27,
       "kind": "lexis",
       "title": "Humor negro",
-      "title_target": "Black humour",
+      "title_target": "Black humor",
       "summary": "Reírse de lo que se supone que no da risa: la muerte, la enfermedad, la tragedia.",
-      "body": "Su mecanismo es la **incongruencia entre tema y tono**: hablar con ligereza de algo grave.\n\nNo es gratuito. Suele ser un mecanismo de defensa o una forma de decir lo indecible: mucha literatura de guerra y de hospital lo usa por eso.\n\n*Catch-22* y *Slaughterhouse-Five* son referencias obligadas.\n\nEl límite es social y móvil: depende de quién hace el chiste, sobre quién y cuándo.\n\nHay una linea practica para distinguirlo del mal gusto: el humor negro se rie **de la situacion**, no de la victima. *Catch-22* se burla de la burocracia militar que manda gente a morir, no de los que mueren. Cuando el blanco pasa a ser el que sufre, deja de ser humor negro y pasa a ser otra cosa.",
+      "body": "Su mecanismo es la **incongruencia entre tema y tono**: hablar con ligereza de algo grave.\n\nNo es gratuito. Suele ser un mecanismo de defensa o una forma de decir lo indecible: mucha literatura de guerra y de hospital lo usa por eso.\n\n*Catch-22* y *Slaughterhouse-Five* son referencias obligadas.\n\nEl límite es social y móvil: depende de quién hace el chiste, sobre quién y cuándo.\n\nHay una línea práctica para distinguirlo del mal gusto: el humor negro se ríe **de la situación**, no de la víctima. *Catch-22* se burla de la burocracia militar que manda gente a morir, no de los que mueren. Cuando el blanco pasa a ser el que sufre, deja de ser humor negro y pasa a ser otra cosa.",
       "watch_out": "El mismo chiste cambia según quién lo cuenta: el humor negro hecho por el que sufre la situación funciona distinto que el hecho por un tercero. Analizarlo sin preguntar quién habla deja afuera lo esencial.",
       "examples": [
         {
-          "target": "The novel uses black humour to survive the horror.",
+          "target": "The novel uses black humor to survive the horror.",
           "native": "La novela usa humor negro para sobrevivir al horror.",
-          "en": "The novel uses black humour to survive the horror.",
+          "en": "The novel uses black humor to survive the horror.",
           "es": "La novela usa humor negro para sobrevivir al horror."
         },
         {
-          "target": "Laughing at death is a defence mechanism.",
+          "target": "Laughing at death is a defense mechanism.",
           "native": "Reírse de la muerte es un mecanismo de defensa.",
-          "en": "Laughing at death is a defence mechanism.",
+          "en": "Laughing at death is a defense mechanism.",
           "es": "Reírse de la muerte es un mecanismo de defensa."
         },
         {
@@ -8402,7 +8402,7 @@
       "title": "Deadpan",
       "title_target": "Deadpan",
       "summary": "Decir algo absurdo con la cara y la voz completamente neutras.",
-      "body": "El humor está en el **contraste** entre lo que se dice y la ausencia total de señal de que es un chiste.\n\nBuster Keaton en cine mudo, Steven Wright en stand-up, buena parte de la comedia británica.\n\nPor escrito se logra con prosa plana y descriptiva aplicada a algo disparatado: cuanto más neutro el estilo, más grande el efecto.\n\nSe emparienta con el *straight face* y el *dry humour*, que es su versión conversacional.",
+      "body": "El humor está en el **contraste** entre lo que se dice y la ausencia total de señal de que es un chiste.\n\nBuster Keaton en cine mudo, Steven Wright en stand-up, buena parte de la comedia británica.\n\nPor escrito se logra con prosa plana y descriptiva aplicada a algo disparatado: cuanto más neutro el estilo, más grande el efecto.\n\nSe emparienta con el *straight face* y el *dry humor*, que es su versión conversacional, la de todos los días.",
       "watch_out": "Al ser el registro tan neutro, el que no conoce el código lo toma literal. En inglés británico esto pasa todo el tiempo con extranjeros, y produce malentendidos que después son difíciles de deshacer.",
       "examples": [
         {
@@ -8412,9 +8412,9 @@
           "es": "Dijo la línea con total impasibilidad."
         },
         {
-          "target": "Dry humour relies on a straight face.",
+          "target": "Dry humor relies on a straight face.",
           "native": "El humor seco depende de la cara de póker.",
-          "en": "Dry humour relies on a straight face.",
+          "en": "Dry humor relies on a straight face.",
           "es": "El humor seco depende de la cara de póker."
         },
         {
@@ -8430,15 +8430,15 @@
       "unit": 27,
       "kind": "lexis",
       "title": "Humor de patíbulo",
-      "title_target": "Gallows humour",
+      "title_target": "Gallows humor",
       "summary": "El humor negro hecho por el que está sufriendo la situación.",
       "body": "El nombre viene de la horca: el chiste del condenado sobre su propia ejecución.\n\nSe diferencia del humor negro general justamente por **quién lo hace**. Es humor desde adentro: soldados, médicos de guardia, enfermos, prisioneros.\n\nCumple una función psicológica reconocida: sostiene la lucidez cuando la situación no se puede cambiar.\n\nDicho por un tercero, el mismo chiste se vuelve crueldad. La posición del hablante lo cambia todo.",
-      "watch_out": "No es intercambiable con «black humour», aunque muchos diccionarios los den como sinónimos. La distinción es quién habla, y en un análisis serio esa diferencia es todo el punto.",
+      "watch_out": "No es intercambiable con «black humor», aunque muchos diccionarios los den como sinónimos. La distinción es quién habla, y en un análisis serio esa diferencia es todo el punto.",
       "examples": [
         {
-          "target": "Gallows humour keeps them sane.",
+          "target": "Gallows humor keeps them sane.",
           "native": "El humor de patíbulo los mantiene cuerdos.",
-          "en": "Gallows humour keeps them sane.",
+          "en": "Gallows humor keeps them sane.",
           "es": "El humor de patíbulo los mantiene cuerdos."
         },
         {
@@ -8472,9 +8472,9 @@
           "es": "El remate obliga a reinterpretar."
         },
         {
-          "target": "Humour arises from incongruity.",
+          "target": "Humor arises from incongruity.",
           "native": "El humor surge de la incongruencia.",
-          "en": "Humour arises from incongruity.",
+          "en": "Humor arises from incongruity.",
           "es": "El humor surge de la incongruencia."
         },
         {
@@ -8552,7 +8552,7 @@
       "title": "Parodia",
       "title_target": "Parody",
       "summary": "Imitar el estilo de algo, exagerando sus rasgos hasta volverlos visibles.",
-      "body": "Funciona porque el lector conoce el original: sin ese reconocimiento, no hay chiste.\n\nExagera lo característico — los clichés de un género, los tics de un autor, la estructura de un formato.\n\nPuede ser afectuosa (homenaje) o demoledora, y esa ambigüedad es parte de su atractivo.\n\nSe distingue del **pastiche**, que imita sin intención cómica ni crítica, solo por gusto o por estudio.\n\nLa parodia necesita que el original sea **reconocible y respetado**: parodiar algo que nadie conoce no da risa, y parodiar algo que a nadie le importa tampoco. Por eso los generos mas parodiados son los mas exitosos -el cine de accion, la novela romantica, el noticiero-, y por eso una parodia envejece cuando envejece su modelo.",
+      "body": "Funciona porque el lector conoce el original: sin ese reconocimiento, no hay chiste.\n\nExagera lo característico — los clichés de un género, los tics de un autor, la estructura de un formato.\n\nPuede ser afectuosa (homenaje) o demoledora, y esa ambigüedad es parte de su atractivo.\n\nSe distingue del **pastiche**, que imita sin intención cómica ni crítica, solo por gusto o por estudio.\n\nLa parodia necesita que el original sea **reconocible y respetado**: parodiar algo que nadie conoce no da risa, y parodiar algo que a nadie le importa tampoco. Por eso los géneros más parodiados son los más exitosos -el cine de acción, la novela romántica, el noticiero-, y por eso una parodia envejece cuando envejece su modelo.",
       "watch_out": "Depende del conocimiento previo del receptor, y ese es su límite: una parodia excelente de algo que el lector no conoce se lee simplemente como un texto malo.",
       "examples": [
         {
@@ -8622,9 +8622,9 @@
           "es": "Una modesta proposición es una sátira feroz."
         },
         {
-          "target": "The show satirises political corruption.",
+          "target": "The show satirizes political corruption.",
           "native": "El programa satiriza la corrupción política.",
-          "en": "The show satirises political corruption.",
+          "en": "The show satirizes political corruption.",
           "es": "El programa satiriza la corrupción política."
         },
         {
@@ -8652,9 +8652,9 @@
           "es": "La película parodia el cine de acción."
         },
         {
-          "target": "The sketch satirises the housing crisis.",
+          "target": "The sketch satirizes the housing crisis.",
           "native": "El sketch satiriza la crisis de vivienda.",
-          "en": "The sketch satirises the housing crisis.",
+          "en": "The sketch satirizes the housing crisis.",
           "es": "El sketch satiriza la crisis de vivienda."
         },
         {
@@ -8670,7 +8670,7 @@
       "unit": 27,
       "kind": "lexis",
       "title": "Humor autocrítico",
-      "title_target": "Self-deprecating humour",
+      "title_target": "Self-deprecating humor",
       "summary": "Reírse de uno mismo antes de que lo haga otro.",
       "body": "Cumple funciones sociales precisas: desarma la hostilidad, muestra que uno no se toma demasiado en serio, y en inglés británico es casi un requisito de cortesía.\n\nEs la forma estándar de aceptar un elogio sin parecer arrogante: ante *«Great presentation»*, responder *«I only understood half of it myself»*.\n\nEn exceso puede leerse como inseguridad o como pedido de reafirmación.\n\nEn el habla británica está tan normalizado que su ausencia se nota: alguien que solo habla bien de sí mismo cae mal.",
       "watch_out": "En muchas culturas hispanohablantes minimizar los propios logros suena a falsa modestia o a inseguridad. En Reino Unido pasa lo contrario: no hacerlo es lo que suena mal. Es una diferencia cultural que genera malentendidos laborales concretos.",
@@ -8792,7 +8792,7 @@
       "title": "Juego de palabras",
       "title_target": "Wordplay",
       "summary": "Explotar el sonido o el doble sentido de las palabras.",
-      "body": "**Pun**: una palabra con dos sentidos, o dos palabras que suenan igual.\n\n**Spoonerism**: intercambiar sonidos iniciales.\n\n**Malapropism**: usar una palabra parecida y equivocada, con efecto cómico.\n\n**Double entendre**: una frase con un segundo sentido, típicamente picante.\n\nEl inglés es especialmente fértil para esto por su enorme cantidad de homófonos y su vocabulario doble, sajón y latino.\n\nEl ingles es especialmente fertil para esto por dos razones estructurales: tiene una cantidad enorme de **homofonos** -palabras que suenan igual y se escriben distinto- y un vocabulario **doble**, sajon y latino, que le da dos palabras para casi todo. El castellano tiene menos homofonos, y por eso muchos juegos ingleses no tienen traduccion sino reemplazo.",
+      "body": "**Pun**: una palabra con dos sentidos, o dos palabras que suenan igual.\n\n**Spoonerism**: intercambiar sonidos iniciales.\n\n**Malapropism**: usar una palabra parecida y equivocada, con efecto cómico.\n\n**Double entender**: una frase con un segundo sentido, típicamente picante.\n\nEl inglés es especialmente fértil para esto por su enorme cantidad de homófonos y su vocabulario doble, sajón y latino.\n\nEl inglés es especialmente fértil para esto por dos razones estructurales: tiene una cantidad enorme de **homófonos** -palabras que suenan igual y se escriben distinto- y un vocabulario **doble**, sajón y latino, que le da dos palabras para casi todo. El castellano tiene menos homófonos, y por eso muchos juegos ingleses no tienen traducción sino reemplazo.",
       "watch_out": "Es lo más difícil de traducir: el juego vive en la forma, no en el significado. La solución profesional casi nunca es traducir literal sino **inventar otro juego** en el idioma de llegada que cumpla la misma función.",
       "examples": [
         {
@@ -9078,9 +9078,9 @@
           "es": "«Sinergia» es una palabra de moda, no un término técnico."
         },
         {
-          "target": "Let's circle back and socialise the deck before we go live.",
+          "target": "Let's circle back and socialize the deck before we go live.",
           "native": "Retomemos y socialicemos la presentación antes de salir. (puro relleno)",
-          "en": "Let's circle back and socialise the deck before we go live.",
+          "en": "Let's circle back and socialize the deck before we go live.",
           "es": "Retomemos y socialicemos la presentación antes de salir. (puro relleno)"
         }
       ]
@@ -9120,7 +9120,7 @@
       "unit": 28,
       "kind": "lexis",
       "title": "Nominalización en registros técnicos",
-      "title_target": "Nominalisation in technical registers",
+      "title_target": "Nominalization in technical registers",
       "summary": "Los sustantivos abstractos como marca del texto técnico, con lo que ganan y lo que ocultan.",
       "body": "*We decided* se vuelve *The decision was taken*, y de ahí a *the decision-making process*.\n\n**Gana**: densidad, posibilidad de referirse a la acción como objeto y de calificarla (*a hasty decision*).\n\n**Pierde**: el agente. *The reduction in staff* no dice quién redujo, y muchas veces esa es la función.\n\nEn textos técnicos legítimos permite construir terminología; en textos institucionales suele servir para diluir responsabilidad.\n\nAl analizar conviene reescribir en activa y ver qué sujeto aparece.",
       "watch_out": "El test es simple y revelador: si al reescribir en voz activa aparece un responsable que el original no nombraba, la nominalización estaba haciendo trabajo político, no técnico.",
@@ -9132,15 +9132,15 @@
           "es": "Se anunció la reducción de personal."
         },
         {
-          "target": "Who reduced the staff? The nominalisation hides it.",
+          "target": "Who reduced the staff? The nominalization hides it.",
           "native": "¿Quién redujo el personal? La nominalización lo esconde.",
-          "en": "Who reduced the staff? The nominalisation hides it.",
+          "en": "Who reduced the staff? The nominalization hides it.",
           "es": "¿Quién redujo el personal? La nominalización lo esconde."
         },
         {
-          "target": "The cancellation of the flight, instead of: we cancelled the flight.",
+          "target": "The cancellation of the flight, instead of: we canceled the flight.",
           "native": "La cancelación del vuelo, en vez de: cancelamos el vuelo.",
-          "en": "The cancellation of the flight, instead of: we cancelled the flight.",
+          "en": "The cancellation of the flight, instead of: we canceled the flight.",
           "es": "La cancelación del vuelo, en vez de: cancelamos el vuelo."
         }
       ]
@@ -9150,7 +9150,7 @@
       "unit": 28,
       "kind": "lexis",
       "title": "Pasivización",
-      "title_target": "Passivisation",
+      "title_target": "Passivization",
       "summary": "Convertir en pasiva para reordenar la información o borrar al agente.",
       "body": "Tiene dos funciones distintas y conviene no mezclarlas.\n\n**Informativa**: pone al frente lo que ya se venía hablando y deja lo nuevo al final, que es el orden natural de la información en inglés.\n\n**Evasiva**: elimina al responsable. *Mistakes were made* es el ejemplo canónico de la política estadounidense.\n\nEn ciencia es convención: *the samples were heated* pone el foco en el procedimiento y no en quién lo hizo.\n\nLa crítica al abuso de la pasiva confunde estas dos funciones, y por eso muchas veces se equivoca.",
       "watch_out": "«Evitá la pasiva» es un consejo demasiado grueso. La pasiva es correcta cuando el agente es irrelevante o conocido; el problema es usarla cuando el agente **importa** y no se lo quiere nombrar.",
@@ -9276,9 +9276,9 @@
       "watch_out": "Los diccionarios bilingües dan los sinónimos juntos y sin marcar la carga, así que uno elige al azar y termina insultando sin querer. Decirle *skinny* a alguien que esperaba *slim* es un error de connotación, no de vocabulario.",
       "examples": [
         {
-          "target": "Slim, thin, skinny: same size, different judgement.",
+          "target": "Slim, thin, skinny: same size, different judgment.",
           "native": "Esbelto, delgado, flaco: mismo tamaño, distinto juicio.",
-          "en": "Slim, thin, skinny: same size, different judgement.",
+          "en": "Slim, thin, skinny: same size, different judgment.",
           "es": "Esbelto, delgado, flaco: mismo tamaño, distinto juicio."
         },
         {
@@ -9392,7 +9392,7 @@
       "title": "Modismos",
       "title_target": "Idioms",
       "summary": "Expresiones cuyo significado no se deduce de sus palabras.",
-      "body": "*Kick the bucket* no habla de baldes; *bite the bullet* no habla de balas; *let the cat out of the bag* no habla de gatos.\n\nSon opacas por definición: hay que aprenderlas enteras.\n\nMuchas son fijas y no admiten cambios — *spill the beans* no funciona como *spill the peas*— aunque algunas se juegan deliberadamente en titulares.\n\nSuelen tener registro informal, así que hay que medir dónde se usan.\n\nLa mayoria son **opacos pero no arbitrarios**: casi todos vienen de un oficio o de una practica que ya no existe. *To let the cat out of the bag* sale de una estafa de feria, *to bite the bullet* de la cirugia sin anestesia. Saber el origen no hace falta para usarlos, pero ayuda a recordarlos y explica por que no se pueden cambiar de palabras.",
+      "body": "*Kick the bucket* no habla de baldes; *bite the bullet* no habla de balas; *let the cat out of the bag* no habla de gatos.\n\nSon opacas por definición: hay que aprenderlas enteras.\n\nMuchas son fijas y no admiten cambios — *spill the beans* no funciona como *spill the peas*— aunque algunas se juegan deliberadamente en titulares.\n\nSuelen tener registro informal, así que hay que medir dónde se usan.\n\nLa mayoría son **opacos pero no arbitrarios**: casi todos vienen de un oficio o de una práctica que ya no existe. *To let the cat out of the bag* sale de una estafa de feria, *to bite the bullet* de la cirugía sin anestesia. Saber el origen no hace falta para usarlos, pero ayuda a recordarlos y explica por qué no se pueden cambiar de palabras.",
       "watch_out": "El riesgo grande no es no entenderlas: es usarlas de más. Un texto salpicado de modismos suena a manual de frases hechas y, en registro formal, resulta inapropiado. Reconocerlas importa más que producirlas.",
       "examples": [
         {
@@ -9672,9 +9672,9 @@
           "es": "— ¿Venís a la fiesta? — Mañana trabajo."
         },
         {
-          "target": "Implicature can be cancelled; presupposition cannot.",
+          "target": "Implicature can be canceled; presupposition cannot.",
           "native": "La implicatura se puede cancelar; la presuposición no.",
-          "en": "Implicature can be cancelled; presupposition cannot.",
+          "en": "Implicature can be canceled; presupposition cannot.",
           "es": "La implicatura se puede cancelar; la presuposición no."
         },
         {
@@ -9752,7 +9752,7 @@
       "title": "Mediación",
       "title_target": "Mediation",
       "summary": "Hacer accesible a alguien un contenido que no puede procesar solo.",
-      "body": "Es la cuarta habilidad del Marco Común Europeo, junto a comprensión, producción e interacción.\n\nIncluye traducir, resumir, explicar un texto técnico a un lego, y también mediar entre personas que no se entienden — por idioma o por punto de vista.\n\nEl mediador no aporta contenido propio: transforma el ajeno para que llegue.\n\nEs la habilidad que define C2 y la que más se parece a lo que uno hace en un trabajo real.\n\nLa parte dificil no es entender el contenido: es **calcular cuanto sabe el otro**. Un mediador que explica de mas trata al otro de tonto y uno que explica de menos no media nada. Por eso el buen mediador pregunta antes de empezar, y por eso la misma explicacion sirve para una persona y falla con la siguiente.",
+      "body": "Es la cuarta habilidad del Marco Común Europeo, junto a comprensión, producción e interacción.\n\nIncluye traducir, resumir, explicar un texto técnico a un lego, y también mediar entre personas que no se entienden — por idioma o por punto de vista.\n\nEl mediador no aporta contenido propio: transforma el ajeno para que llegue.\n\nEs la habilidad que define C2 y la que más se parece a lo que uno hace en un trabajo real.\n\nLa parte difícil no es entender el contenido: es **calcular cuánto sabe el otro**. Un mediador que explica de más trata al otro de tonto y uno que explica de menos no media nada. Por eso el buen mediador pregunta antes de empezar, y por eso la misma explicación sirve para una persona y falla con la siguiente.",
       "watch_out": "No es lo mismo que traducir. La mediación puede darse dentro del mismo idioma: explicarle un contrato a alguien que no es abogado es mediación pura, y muchas veces más difícil que pasarlo a otro idioma.",
       "examples": [
         {
@@ -9842,7 +9842,7 @@
       "title": "Précis",
       "title_target": "Précis",
       "summary": "Un resumen muy comprimido que conserva la estructura lógica del original.",
-      "body": "Se apunta a un tercio o un cuarto de la extensión original, conservando el orden de las ideas y el tono.\n\nSe distingue del resumen libre en que **no reorganiza**: sigue al original paso a paso, solo que condensado.\n\nEl método es identificar la idea central de cada párrafo, eliminar ejemplos y repeticiones, y unir con conectores.\n\nEs un ejercicio clásico de examen porque mide comprensión y síntesis a la vez.\n\nEl metodo que funciona es en tres pasos: marcar la idea central de cada parrafo, **tachar todo ejemplo y toda repeticion**, y recien despues unir lo que quedo con conectores. Hacerlo al reves -escribir corto desde el principio- lleva siempre al mismo error, que es conservar lo que impacto al leer en vez de lo que sostiene el argumento.",
+      "body": "Se apunta a un tercio o un cuarto de la extensión original, conservando el orden de las ideas y el tono.\n\nSe distingue del resumen libre en que **no reorganiza**: sigue al original paso a paso, solo que condensado.\n\nEl método es identificar la idea central de cada párrafo, eliminar ejemplos y repeticiones, y unir con conectores.\n\nEs un ejercicio clásico de examen porque mide comprensión y síntesis a la vez.\n\nEl método que funciona es en tres pasos: marcar la idea central de cada párrafo, **tachar todo ejemplo y toda repetición**, y recién después unir lo que quedó con conectores. Hacerlo al revés -escribir corto desde el principio- lleva siempre al mismo error, que es conservar lo que impactó al leer en vez de lo que sostiene el argumento.",
       "watch_out": "No se pueden agregar interpretaciones ni juicios. La tentación de mejorar o comentar el original es constante, y arruina el ejercicio: un précis con opinión propia deja de ser un précis.",
       "examples": [
         {
@@ -9960,15 +9960,15 @@
       "unit": 30,
       "kind": "lexis",
       "title": "Síntesis de fuentes",
-      "title_target": "Synthesising sources",
+      "title_target": "Synthesizing sources",
       "summary": "Combinar varias fuentes en un texto propio y coherente.",
       "body": "A diferencia del resumen, que trabaja sobre un texto, la síntesis integra varios y muestra cómo se relacionan: dónde coinciden, dónde se contradicen y qué queda sin cubrir.\n\nSe organiza **por idea**, no por fuente. Un texto con un párrafo por autor no es síntesis, es una lista de resúmenes.\n\nRequiere atribuir con precisión: *While Smith (2019) argues X, Chen (2021) found the opposite*.\n\nEs la habilidad central de la revisión bibliográfica y del informe profesional.",
       "watch_out": "El error estructural que más se repite es organizar por fuente. Si los subtítulos son nombres de autores, todavía no hay síntesis; en una síntesis real los subtítulos son temas y cada uno cruza varias fuentes.",
       "examples": [
         {
-          "target": "Organise by idea, not by source.",
+          "target": "Organize by idea, not by source.",
           "native": "Organizá por idea, no por fuente.",
-          "en": "Organise by idea, not by source.",
+          "en": "Organize by idea, not by source.",
           "es": "Organizá por idea, no por fuente."
         },
         {
@@ -10169,9 +10169,9 @@
           "es": "Estaba durmiendo cuando llamaste."
         },
         {
-          "target": "They were playing football.",
+          "target": "They were playing soccer.",
           "native": "Estaban jugando al fútbol.",
-          "en": "They were playing football.",
+          "en": "They were playing soccer.",
           "es": "Estaban jugando al fútbol."
         },
         {

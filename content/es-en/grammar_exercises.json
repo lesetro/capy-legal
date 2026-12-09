@@ -364,7 +364,7 @@
       "topic": "like",
       "unit": 6,
       "type": "choose",
-      "question": "Does he like football? — Yes, _____.",
+      "question": "Does he like soccer? — Yes, _____.",
       "options": [
         "he do",
         "he does",
@@ -474,7 +474,7 @@
       "topic": "prepositions",
       "unit": 4,
       "type": "choose",
-      "question": "The market is _____ the cinema. (cruzando la calle)",
+      "question": "The market is _____ the movie theater. (cruzando la calle)",
       "options": [
         "near",
         "next to",
@@ -767,8 +767,8 @@
       "topic": "short",
       "unit": 3,
       "type": "error",
-      "question": "Does he play football? — Yes, he plays.",
-      "answer": "Does he play football? — Yes, he does.",
+      "question": "Does he play soccer? — Yes, he plays.",
+      "answer": "Does he play soccer? — Yes, he does.",
       "explanation": "Se repite el auxiliar: does."
     },
     {
@@ -1866,7 +1866,7 @@
         "Italian"
       ],
       "answer": "Italian",
-      "explanation": "Los gentilicios usados como adjetivos: Italian food, French cinema, Spanish music."
+      "explanation": "Los gentilicios usados como adjetivos: Italian food, French movie theater, Spanish music."
     },
     {
       "topic": "nationalities",
@@ -2320,7 +2320,7 @@
       "topic": "places_prepositions",
       "unit": 3,
       "type": "choose",
-      "question": "The cinema is ___ the hotel. (detrás)",
+      "question": "The movie theater is ___ the hotel. (detrás)",
       "options": [
         "in front of",
         "between",
@@ -2564,7 +2564,7 @@
       "topic": "there_is_there_are",
       "unit": 3,
       "type": "choose",
-      "question": "There ___ a cinema, two restaurants and a park.",
+      "question": "There ___ a movie theater, two restaurants and a park.",
       "options": [
         "are",
         "is",
@@ -2572,7 +2572,7 @@
         "be"
       ],
       "answer": "is",
-      "explanation": "Cuando hay una lista, 'there is/are' concuerda con el PRIMER elemento: 'a cinema' (singular) → 'there is'."
+      "explanation": "Cuando hay una lista, 'there is/are' concuerda con el PRIMER elemento: 'a movie theater' (singular) → 'there is'."
     },
     {
       "topic": "there_is_there_are",
@@ -2606,7 +2606,7 @@
       "topic": "there_is_there_are",
       "unit": 3,
       "type": "fill",
-      "question": "There _____ three bedrooms in the flat.",
+      "question": "There _____ three bedrooms in the apartment.",
       "answer": "are",
       "explanation": "Tres dormitorios es plural: there are."
     },
@@ -4923,10 +4923,10 @@
       "options": [
         "to travel",
         "travel",
-        "travelling",
+        "traveling",
         "travels"
       ],
-      "answer": "travelling",
+      "answer": "traveling",
       "explanation": "'Enjoy' siempre va seguido de gerundio (-ing). No se usa infinitivo con 'to'."
     },
     {
@@ -4995,8 +4995,8 @@
       "topic": "like",
       "unit": 6,
       "type": "error",
-      "question": "I love go to the cinema on Fridays.",
-      "answer": "I love going to the cinema on Fridays.",
+      "question": "I love go to the movies on Fridays.",
+      "answer": "I love going to the movies on Fridays.",
       "explanation": "Después de 'love' se usa gerundio (-ing) o infinitivo con 'to'. 'Go' solo no es correcto."
     },
     {
@@ -5171,7 +5171,7 @@
       "topic": "comparatives",
       "unit": 7,
       "type": "choose",
-      "question": "Travelling by train is _____ than flying.",
+      "question": "Traveling by train is _____ than flying.",
       "options": [
         "more slow",
         "slowest",
@@ -5363,7 +5363,7 @@
       "topic": "should",
       "unit": 7,
       "type": "choose",
-      "question": "Travellers _____ respect local customs.",
+      "question": "Travelers _____ respect local customs.",
       "options": [
         "should",
         "ought",
@@ -5391,7 +5391,7 @@
       "topic": "should",
       "unit": 7,
       "type": "choose",
-      "question": "_____ I take an umbrella?",
+      "question": "_____ take an umbrella?",
       "options": [
         "Do I should",
         "Should I",
@@ -5639,7 +5639,7 @@
       "topic": "present perfect",
       "unit": 8,
       "type": "fill",
-      "question": "They _____ (not / receive) my CV yet.",
+      "question": "They _____ (not / receive) my résumé yet.",
       "answer": "haven't received",
       "explanation": "Negativo present perfect: haven't/hasn't + past participle."
     },
@@ -5883,8 +5883,8 @@
       "topic": "must / have to",
       "unit": 8,
       "type": "error",
-      "question": "You must to send your CV by tomorrow.",
-      "answer": "You must send your CV by tomorrow.",
+      "question": "You must to send your résumé by tomorrow.",
+      "answer": "You must send your résumé by tomorrow.",
       "explanation": "Después de 'must' NO va 'to'. Solo: must + infinitivo."
     },
     {
@@ -6095,7 +6095,7 @@
       "topic": "reported speech",
       "unit": 8,
       "type": "fill",
-      "question": "Direct: 'Please send your CV.' → She asked me _____ my CV.",
+      "question": "Direct: 'Please send your résumé.' → She asked me _____ my résumé.",
       "answer": "to send",
       "explanation": "Reported request: asked + objeto + to + infinitivo."
     },
@@ -6755,7 +6755,7 @@
       "topic": "relative clauses",
       "unit": 10,
       "type": "fill",
-      "question": "The organisation _____ goal is to protect wildlife needs more funding.",
+      "question": "The organization _____ goal is to protect wildlife needs more funding.",
       "answer": "whose",
       "explanation": "'Whose' para indicar posesión."
     },
@@ -7481,7 +7481,7 @@
       "topic": "will going to",
       "unit": 12,
       "type": "choose",
-      "question": "I think electric cars _____ replace petrol cars eventually.",
+      "question": "I think electric cars _____ replace gas-powered cars eventually.",
       "options": [
         "are going to",
         "will",
@@ -7517,7 +7517,7 @@
       "topic": "will going to",
       "unit": 12,
       "type": "fill",
-      "question": "She _____ (move) to Portugal. She's already found a flat.",
+      "question": "She _____ (move) to Portugal. She's already found an apartment.",
       "answer": "is going to move",
       "explanation": "'Going to' para plan decidido con evidencia."
     },
@@ -8063,7 +8063,7 @@
       "topic": "mixed conditionals",
       "unit": 13,
       "type": "choose",
-      "question": "If I were more organised, I _____ remembered the appointment.",
+      "question": "If I were more organized, I _____ remembered the appointment.",
       "options": [
         "would have",
         "would",
@@ -8181,8 +8181,8 @@
       "topic": "non-defining relative clauses",
       "unit": 14,
       "type": "error",
-      "question": "The concert which I attended last night, was cancelled.",
-      "answer": "The concert, which I attended last night, was cancelled.",
+      "question": "The concert which I attended last night, was canceled.",
+      "answer": "The concert, which I attended last night, was canceled.",
       "explanation": "Non-defining relative clauses se separan por comas."
     },
     {
@@ -8775,13 +8775,13 @@
       "type": "choose",
       "question": "The _____ of the agreement took months of negotiation.",
       "options": [
-        "finalisation",
-        "finalise",
-        "finalising",
-        "finalised"
+        "finalization",
+        "finalize",
+        "finalizing",
+        "finalized"
       ],
-      "answer": "finalisation",
-      "explanation": "Nominalización formal: 'finalise' → 'finalisation'."
+      "answer": "finalization",
+      "explanation": "Nominalización formal: 'finalize' → 'finalization'."
     },
     {
       "topic": "nominalization",
@@ -9485,7 +9485,7 @@
       "topic": "gerund vs infinitive meaning change",
       "unit": 20,
       "type": "choose",
-      "question": "Remember _____ cite your primary sources whenever you present a philosophical claim.",
+      "question": "Remember _____ your primary sources whenever you present a philosophical claim.",
       "options": [
         "to cite",
         "citing",
@@ -9801,7 +9801,7 @@
       "topic": "substitution",
       "unit": 21,
       "type": "fill",
-      "question": "Between behavioural and cognitive approaches, the _____ focuses on internal mental processes.",
+      "question": "Between behavioral and cognitive approaches, the _____ focuses on internal mental processes.",
       "answer": "latter",
       "explanation": "'The latter' = el segundo de los dos mencionados (cognitive)."
     },
@@ -10001,7 +10001,7 @@
       "topic": "advanced cleft sentences",
       "unit": 22,
       "type": "choose",
-      "question": "What had analysts warned about for years _____ the lack of regulatory oversight in social media.",
+      "question": "What analysts had warned about for years _____ the lack of regulatory oversight in social media.",
       "options": [
         "was",
         "is",
@@ -10119,7 +10119,7 @@
       "topic": "fronting with inversion",
       "unit": 22,
       "type": "fill",
-      "question": "Not until the story broke _____ the public become aware of the scale of the surveillance programme.",
+      "question": "Not until the story broke _____ the public become aware of the scale of the surveillance program.",
       "answer": "did",
       "explanation": "'Not until + clause + did + subject + base verb': inversión con adverbio negativo."
     },
@@ -10302,8 +10302,8 @@
       "question": "It is widely _____ that the 2050 net zero targets will require unprecedented international cooperation.",
       "options": [
         "acknowledged",
-        "recognising",
-        "recognised",
+        "recognizing",
+        "recognized",
         "acknowledging"
       ],
       "answer": "acknowledged",
@@ -10419,7 +10419,7 @@
       "topic": "conditional alternatives",
       "unit": 24,
       "type": "choose",
-      "question": "The agreement will hold _____ all signatories honour their obligations under international law.",
+      "question": "The agreement will hold _____ all signatories honor their obligations under international law.",
       "options": [
         "as long as",
         "so long",
@@ -10703,7 +10703,7 @@
       "topic": "logical fallacies",
       "unit": 25,
       "type": "choose",
-      "question": "'You say we should cut the defence budget, but clearly you want the country defenceless.' This misrepresents the original position. It is a _____.",
+      "question": "'You say we should cut the defense budget, but clearly you want the country defenseless.' This misrepresents the original position. It is a _____.",
       "options": [
         "false dichotomy",
         "straw man",
@@ -10855,7 +10855,7 @@
       "topic": "presupposition",
       "unit": 25,
       "type": "choose",
-      "question": "Which of these questions contains a hidden presupposition that assumes the listener has stopped a behaviour?",
+      "question": "Which of these questions contains a hidden presupposition that assumes the listener has stopped a behavior?",
       "options": [
         "Do you exercise regularly?",
         "Have you considered exercising?",
@@ -11179,10 +11179,10 @@
       "options": [
         "invective",
         "deadpan",
-        "self-deprecating humour",
+        "self-deprecating humor",
         "lampoon"
       ],
-      "answer": "self-deprecating humour",
+      "answer": "self-deprecating humor",
       "explanation": "El humor autodespreciativo usa los propios defectos del hablante como material cómico."
     },
     {
@@ -11233,7 +11233,7 @@
       "topic": "black humour",
       "unit": 27,
       "type": "fill",
-      "question": "Jokes that find comedy in death, suffering, or war are categorised as _____ humour.",
+      "question": "Jokes that find comedy in death, suffering, or war are categorized as _____ humor.",
       "answer": "black",
       "explanation": "El humor negro trata temas tabú de forma cómica, a menudo como mecanismo de defensa psicológica."
     },
@@ -11241,7 +11241,7 @@
       "topic": "incongruity",
       "unit": 27,
       "type": "fill",
-      "question": "Most humour theorists agree that laughter arises from _____ — the gap between what we expect and what actually occurs.",
+      "question": "Most humor theorists agree that laughter arises from _____ — the gap between what we expect and what actually occurs.",
       "answer": "incongruity",
       "explanation": "La teoría de la incongruencia sostiene que el humor surge cuando se viola una expectativa de forma inesperada."
     },
@@ -11265,9 +11265,9 @@
       "topic": "gallows humour",
       "unit": 27,
       "type": "fill",
-      "question": "Soldiers and doctors often develop _____ humour — joking about death or disaster as a coping mechanism.",
+      "question": "Soldiers and doctors often develop _____ humor — joking about death or disaster as a coping mechanism.",
       "answer": "gallows",
-      "explanation": "El humor de horca (gallows humour) encuentra comedia en situaciones terribles como mecanismo de afrontamiento."
+      "explanation": "El humor de horca (gallows humor) encuentra comedia en situaciones terribles como mecanismo de afrontamiento."
     },
     {
       "topic": "sarcasm vs irony",
@@ -11297,8 +11297,8 @@
       "topic": "deadpan",
       "unit": 27,
       "type": "error",
-      "question": "Deadpan humour is effective because the comedian uses exaggerated facial expressions to signal the joke.",
-      "answer": "Deadpan humour is effective because the comedian delivers the joke with a completely expressionless face, contrasting with the absurd content.",
+      "question": "Deadpan humor is effective because the comedian uses exaggerated facial expressions to signal the joke.",
+      "answer": "Deadpan humor is effective because the comedian delivers the joke with a completely expressionless face, contrasting with the absurd content.",
       "explanation": "El deadpan funciona porque el comediante no muestra emoción alguna, contrastando con el contenido absurdo."
     },
     {
@@ -11327,7 +11327,7 @@
       "topic": "comic timing",
       "unit": 27,
       "type": "choose",
-      "question": "The pause before a punchline — which creates anticipation and maximises comedic impact — is an aspect of _____.",
+      "question": "The pause before a punchline — which creates anticipation and maximizes comedic impact — is an aspect of _____.",
       "options": [
         "deadpan",
         "bathos",
@@ -11371,8 +11371,8 @@
       "type": "choose",
       "question": "In legal and official writing, the passive voice is preferred because it _____ the agent of the action.",
       "options": [
-        "emphasises",
-        "personalises",
+        "emphasizes",
+        "personalizes",
         "removes or obscures",
         "simplifies"
       ],
@@ -11454,7 +11454,7 @@
       "unit": 28,
       "type": "fill",
       "question": "Converting verbs into nouns — turning 'investigate' into 'investigation' — is called _____.",
-      "answer": "nominalisation",
+      "answer": "nominalization",
       "explanation": "La nominalización convierte verbos en sustantivos, produciendo un estilo más formal y abstracto."
     },
     {
@@ -11469,7 +11469,7 @@
       "topic": "executive summary",
       "unit": 28,
       "type": "fill",
-      "question": "The brief section at the beginning of a business report that summarises key findings for senior readers is called an _____ summary.",
+      "question": "The brief section at the beginning of a business report that summarizes key findings for senior readers is called an _____ summary.",
       "answer": "executive",
       "explanation": "El resumen ejecutivo sintetiza las conclusiones para lectores que no leerán el documento completo."
     },
@@ -11477,7 +11477,7 @@
       "topic": "abstract",
       "unit": 28,
       "type": "fill",
-      "question": "In an academic paper, the _____ concisely summarises the research question, methodology, findings, and conclusions in 150-250 words.",
+      "question": "In an academic paper, the _____ concisely summarizes the research question, methodology, findings, and conclusions in 150-250 words.",
       "answer": "abstract",
       "explanation": "El abstract permite evaluar si el artículo es relevante sin leer el texto completo."
     },
@@ -11501,8 +11501,8 @@
       "topic": "passivisation",
       "unit": 28,
       "type": "error",
-      "question": "Passivisation is avoided in academic writing because it makes texts sound impersonal.",
-      "answer": "Passivisation is frequently used in academic writing precisely because it creates an impersonal, objective tone.",
+      "question": "Passivization is avoided in academic writing because it makes texts sound impersonal.",
+      "answer": "Passivization is frequently used in academic writing precisely because it creates an impersonal, objective tone.",
       "explanation": "La voz pasiva es muy común en textos académicos y científicos para crear distancia objetiva."
     },
     {
@@ -11682,7 +11682,7 @@
       "unit": 29,
       "type": "fill",
       "question": "'Take his investment advice with a grain of salt' means you should be _____ about what he says.",
-      "answer": "sceptical",
+      "answer": "skeptical",
       "explanation": "'To take something with a grain of salt' = recibir algo con escepticismo; no aceptarlo al pie de la letra."
     },
     {
@@ -11825,10 +11825,10 @@
       "topic": "synthesis",
       "unit": 30,
       "type": "choose",
-      "question": "When you synthesise information from multiple sources, you should _____.",
+      "question": "When you synthesize information from multiple sources, you should _____.",
       "options": [
         "quote each source in full",
-        "summarise each source separately and note similarities at the end",
+        "summarize each source separately and note similarities at the end",
         "integrate ideas from multiple sources into a coherent argument showing relationships between them",
         "paraphrase each source individually without identifying connections"
       ],
@@ -11925,7 +11925,7 @@
       "topic": "cultural mediation",
       "unit": 30,
       "type": "fill",
-      "question": "When a mediator explains not just words but cultural context, humour, or references for a different cultural audience, they are performing _____ mediation.",
+      "question": "When a mediator explains not just words but cultural context, humor, or references for a different cultural audience, they are performing _____ mediation.",
       "answer": "cultural",
       "explanation": "La mediación cultural traduce también los supuestos, referencias y valores culturales del texto."
     },
@@ -11933,7 +11933,7 @@
       "topic": "intercultural competence",
       "unit": 30,
       "type": "fill",
-      "question": "The ability to communicate effectively with people from different cultural backgrounds — adapting behaviour and style — is called _____ competence.",
+      "question": "The ability to communicate effectively with people from different cultural backgrounds — adapting behavior and style — is called _____ competence.",
       "answer": "intercultural",
       "explanation": "La competencia intercultural combina conciencia cultural, actitudes de apertura y habilidades comunicativas adaptativas."
     },
@@ -11966,7 +11966,7 @@
       "unit": 30,
       "type": "error",
       "question": "A good précis uses extensive quotation from the original text to preserve the author's exact meaning.",
-      "answer": "A good précis uses the writer's own words to convey the original meaning; direct quotation should be minimised.",
+      "answer": "A good précis uses the writer's own words to convey the original meaning; direct quotation should be minimized.",
       "explanation": "El propósito del précis es demostrar comprensión y síntesis activa; copiar frases del original no cumple esa función."
     },
     {
@@ -11990,7 +11990,7 @@
       "unit": 30,
       "type": "error",
       "question": "Linguistic mediation is simply another term for translation between two different languages.",
-      "answer": "Linguistic mediation is broader than translation: it includes summarising, paraphrasing, explaining, and adapting texts for different audiences within or across languages.",
+      "answer": "Linguistic mediation is broader than translation: it includes summarizing, paraphrasing, explaining, and adapting texts for different audiences within or across languages.",
       "explanation": "La mediación lingüística abarca muchas formas de transferencia y adaptación textual, no solo la traducción interlingüística."
     },
     {
@@ -13311,7 +13311,7 @@
       "topic": "narrative tenses",
       "unit": 26,
       "type": "choose",
-      "question": "She realised she _____ for hours without noticing the cold.",
+      "question": "She realized she _____ for hours without noticing the cold.",
       "options": [
         "had been walking",
         "was walking",
@@ -13443,13 +13443,13 @@
         "cooked"
       ],
       "answer": "am cooking",
-      "explanation": "Con 'I' se usa 'am' + verbo-ing para una accion en curso."
+      "explanation": "Con 'I' se usa 'am' + verbo-ing para una acción en curso."
     },
     {
       "topic": "present_continuous",
       "unit": 6,
       "type": "choose",
-      "question": "They ___ football in the park now.",
+      "question": "They ___ soccer in the park now.",
       "options": [
         "play",
         "are playing",
@@ -13641,7 +13641,7 @@
       "topic": "past_simple",
       "unit": 7,
       "type": "choose",
-      "question": "Yesterday I ___ to the cinema.",
+      "question": "Yesterday I ___ to the movies.",
       "options": [
         "go",
         "went",
@@ -13869,7 +13869,7 @@
         "watch"
       ],
       "answer": "was watching",
-      "explanation": "Pasado continuo (accion en curso en el pasado): was/were + verbo-ing. 'I' -> was."
+      "explanation": "Pasado continuo (acción en curso en el pasado): was/were + verbo-ing. 'I' -> was."
     },
     {
       "topic": "past_continuous",
@@ -13897,7 +13897,7 @@
         "cooks"
       ],
       "answer": "was cooking",
-      "explanation": "'While' + pasado continuo para la accion de fondo: was cooking."
+      "explanation": "'While' + pasado continuo para la acción de fondo: was cooking."
     },
     {
       "topic": "past_continuous",
@@ -13911,7 +13911,7 @@
         "have"
       ],
       "answer": "were having",
-      "explanation": "'We' -> were + having (accion en curso a esa hora)."
+      "explanation": "'We' -> were + having (acción en curso a esa hora)."
     },
     {
       "topic": "past_continuous",
@@ -13939,7 +13939,7 @@
         "drives"
       ],
       "answer": "was driving",
-      "explanation": "Accion larga de fondo en pasado: was driving."
+      "explanation": "Acción larga de fondo en pasado: was driving."
     },
     {
       "topic": "past_continuous",
@@ -13981,7 +13981,7 @@
         "reads"
       ],
       "answer": "was reading",
-      "explanation": "Accion en curso interrumpida: was reading."
+      "explanation": "Acción en curso interrumpida: was reading."
     },
     {
       "topic": "past_continuous",

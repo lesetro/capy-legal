@@ -26,7 +26,7 @@
       "meta": "Algo que podés encontrar en una ciudad"
     },
     "colour": {
-      "nativo": "A colour",
+      "nativo": "A color",
       "meta": "Un color"
     },
     "connector": {
@@ -58,7 +58,7 @@
       "meta": "Algo relacionado con el mundo globalizado"
     },
     "globalisation": {
-      "nativo": "Something related to globalisation",
+      "nativo": "Something related to globalization",
       "meta": "Algo relacionado con la globalización"
     },
     "greeting": {
@@ -78,7 +78,7 @@
       "meta": "Algo que podés encontrar en una casa"
     },
     "humour": {
-      "nativo": "Something related to humour",
+      "nativo": "Something related to humor",
       "meta": "Algo relacionado con el humor"
     },
     "idioms": {
@@ -198,7 +198,7 @@
       "meta": "Un medio de transporte o algo relacionado"
     },
     "travel": {
-      "nativo": "Something related to travelling",
+      "nativo": "Something related to traveling",
       "meta": "Algo relacionado con viajar"
     },
     "vehicle": {

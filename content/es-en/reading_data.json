@@ -322,12 +322,12 @@
     },
     {
       "id": "reading_u1_s033",
-      "target": "Summer is my favourite season.",
+      "target": "Summer is my favorite season.",
       "native": "El verano es mi estación favorita.",
       "unit": 1,
       "level": 1,
       "topic": "days_months",
-      "en": "Summer is my favourite season.",
+      "en": "Summer is my favorite season.",
       "es": "El verano es mi estación favorita."
     },
     {
@@ -372,12 +372,12 @@
     },
     {
       "id": "reading_u1_s038",
-      "target": "Friday is my favourite day.",
+      "target": "Friday is my favorite day.",
       "native": "El viernes es mi día favorito.",
       "unit": 1,
       "level": 1,
       "topic": "days_months",
-      "en": "Friday is my favourite day.",
+      "en": "Friday is my favorite day.",
       "es": "El viernes es mi día favorito."
     },
     {
@@ -392,12 +392,12 @@
     },
     {
       "id": "reading_u1_s040",
-      "target": "The holidays are in July.",
+      "target": "Summer vacation is in July.",
       "native": "Las vacaciones son en julio.",
       "unit": 1,
       "level": 1,
       "topic": "days_months",
-      "en": "The holidays are in July.",
+      "en": "Summer vacation is in July.",
       "es": "Las vacaciones son en julio."
     },
     {
@@ -682,12 +682,12 @@
     },
     {
       "id": "reading_u2_s019",
-      "target": "My neighbour is a firefighter.",
+      "target": "My neighbor is a firefighter.",
       "native": "Mi vecino es bombero.",
       "unit": 2,
       "level": 2,
       "topic": "professions",
-      "en": "My neighbour is a firefighter.",
+      "en": "My neighbor is a firefighter.",
       "es": "Mi vecino es bombero."
     },
     {
@@ -932,22 +932,22 @@
     },
     {
       "id": "reading_u2_s044",
-      "target": "Her favourite colour is blue.",
+      "target": "Her favorite color is blue.",
       "native": "Su color favorito es el azul.",
       "unit": 2,
       "level": 2,
       "topic": "possessive_adjectives",
-      "en": "Her favourite colour is blue.",
+      "en": "Her favorite color is blue.",
       "es": "Su color favorito es el azul."
     },
     {
       "id": "reading_u2_s045",
-      "target": "Our school is near the city centre.",
+      "target": "Our school is near the city center.",
       "native": "Nuestra escuela está cerca del centro de la ciudad.",
       "unit": 2,
       "level": 2,
       "topic": "possessive_adjectives",
-      "en": "Our school is near the city centre.",
+      "en": "Our school is near the city center.",
       "es": "Nuestra escuela está cerca del centro de la ciudad."
     },
     {
@@ -1072,12 +1072,12 @@
     },
     {
       "id": "reading_u3_s008",
-      "target": "The cinema is at the end of Main Street.",
+      "target": "The movie theater is at the end of Main Street.",
       "native": "El cine está al final de la Calle Principal.",
       "unit": 3,
       "level": 2,
       "topic": "places_prepositions",
-      "en": "The cinema is at the end of Main Street.",
+      "en": "The movie theater is at the end of Main Street.",
       "es": "El cine está al final de la Calle Principal."
     },
     {
@@ -1112,12 +1112,12 @@
     },
     {
       "id": "reading_u3_s012",
-      "target": "There are three schools in my neighbourhood.",
+      "target": "There are three schools in my neighborhood.",
       "native": "Hay tres escuelas en mi barrio.",
       "unit": 3,
       "level": 2,
       "topic": "there_is_there_are",
-      "en": "There are three schools in my neighbourhood.",
+      "en": "There are three schools in my neighborhood.",
       "es": "Hay tres escuelas en mi barrio."
     },
     {
@@ -1142,12 +1142,12 @@
     },
     {
       "id": "reading_u3_s015",
-      "target": "There are many people in the city centre today.",
+      "target": "There are many people in the city center today.",
       "native": "Hay mucha gente en el centro de la ciudad hoy.",
       "unit": 3,
       "level": 2,
       "topic": "there_is_there_are",
-      "en": "There are many people in the city centre today.",
+      "en": "There are many people in the city center today.",
       "es": "Hay mucha gente en el centro de la ciudad hoy."
     },
     {
@@ -1182,12 +1182,12 @@
     },
     {
       "id": "reading_u3_s019",
-      "target": "There is a swimming pool in the sports centre.",
+      "target": "There is a swimming pool in the sports center.",
       "native": "Hay una piscina en el centro deportivo.",
       "unit": 3,
       "level": 2,
       "topic": "there_is_there_are",
-      "en": "There is a swimming pool in the sports centre.",
+      "en": "There is a swimming pool in the sports center.",
       "es": "Hay una piscina en el centro deportivo."
     },
     {
@@ -1442,12 +1442,12 @@
     },
     {
       "id": "reading_u3_s045",
-      "target": "He plays football with his friends on weekends.",
+      "target": "He plays soccer with his friends on weekends.",
       "native": "Él juega al fútbol con sus amigos los fines de semana.",
       "unit": 3,
       "level": 3,
       "topic": "present_simple_basic",
-      "en": "He plays football with his friends on weekends.",
+      "en": "He plays soccer with his friends on weekends.",
       "es": "Él juega al fútbol con sus amigos los fines de semana."
     },
     {
@@ -1542,22 +1542,22 @@
     },
     {
       "id": "reading_u4_s005",
-      "target": "You can take the underground to get to the airport.",
+      "target": "You can take the subway to get to the airport.",
       "native": "Puedes tomar el metro para llegar al aeropuerto.",
       "unit": 4,
       "level": 3,
       "topic": "city_places",
-      "en": "You can take the underground to get to the airport.",
+      "en": "You can take the subway to get to the airport.",
       "es": "Puedes tomar el metro para llegar al aeropuerto."
     },
     {
       "id": "reading_u4_s006",
-      "target": "The shopping centre is open until ten at night.",
+      "target": "The shopping center is open until ten at night.",
       "native": "El centro comercial está abierto hasta las diez de la noche.",
       "unit": 4,
       "level": 3,
       "topic": "city_places",
-      "en": "The shopping centre is open until ten at night.",
+      "en": "The shopping center is open until ten at night.",
       "es": "El centro comercial está abierto hasta las diez de la noche."
     },
     {
@@ -1572,12 +1572,12 @@
     },
     {
       "id": "reading_u4_s008",
-      "target": "The tourist information centre is near the cathedral.",
+      "target": "The tourist information center is near the cathedral.",
       "native": "El centro de información turística está cerca de la catedral.",
       "unit": 4,
       "level": 3,
       "topic": "city_places",
-      "en": "The tourist information centre is near the cathedral.",
+      "en": "The tourist information center is near the cathedral.",
       "es": "El centro de información turística está cerca de la catedral."
     },
     {
@@ -1622,12 +1622,12 @@
     },
     {
       "id": "reading_u5_s003",
-      "target": "Does he have a driving licence?",
+      "target": "Does he have a driving license?",
       "native": "¿Tiene él carné de conducir?",
       "unit": 5,
       "level": 3,
       "topic": "technology_money_possessions",
-      "en": "Does he have a driving licence?",
+      "en": "Does he have a driving license?",
       "es": "¿Tiene él carné de conducir?"
     },
     {
@@ -1732,12 +1732,12 @@
     },
     {
       "id": "reading_u6_s004",
-      "target": "I love going to the cinema on Friday evenings.",
+      "target": "I love going to the movies on Friday evenings.",
       "native": "Me encanta ir al cine los viernes por la tarde.",
       "unit": 6,
       "level": 3,
       "topic": "food_routines_leisure",
-      "en": "I love going to the cinema on Friday evenings.",
+      "en": "I love going to the movies on Friday evenings.",
       "es": "Me encanta ir al cine los viernes por la tarde."
     },
     {
@@ -1752,12 +1752,12 @@
     },
     {
       "id": "reading_u6_s006",
-      "target": "We sometimes go hiking in the mountains at the weekend.",
+      "target": "We sometimes go hiking in the mountains on the weekend.",
       "native": "A veces vamos de senderismo a las montañas el fin de semana.",
       "unit": 6,
       "level": 3,
       "topic": "food_routines_leisure",
-      "en": "We sometimes go hiking in the mountains at the weekend.",
+      "en": "We sometimes go hiking in the mountains on the weekend.",
       "es": "A veces vamos de senderismo a las montañas el fin de semana."
     },
     {
@@ -1872,12 +1872,12 @@
     },
     {
       "id": "reading_u4_s018",
-      "target": "Take the number 12 bus to get to the city centre.",
+      "target": "Take the number 12 bus to get to the city center.",
       "native": "Toma el autobús número 12 para llegar al centro de la ciudad.",
       "unit": 4,
       "level": 2,
       "topic": "city_directions",
-      "en": "Take the number 12 bus to get to the city centre.",
+      "en": "Take the number 12 bus to get to the city center.",
       "es": "Toma el autobús número 12 para llegar al centro de la ciudad."
     },
     {
@@ -1922,12 +1922,12 @@
     },
     {
       "id": "reading_u4_s023",
-      "target": "It takes about ten minutes to walk to the town centre.",
+      "target": "It takes about ten minutes to walk to the town center.",
       "native": "Se tarda unos diez minutos caminando hasta el centro del pueblo.",
       "unit": 4,
       "level": 2,
       "topic": "city_directions",
-      "en": "It takes about ten minutes to walk to the town centre.",
+      "en": "It takes about ten minutes to walk to the town center.",
       "es": "Se tarda unos diez minutos caminando hasta el centro del pueblo."
     },
     {
@@ -1952,12 +1952,12 @@
     },
     {
       "id": "reading_u4_s026",
-      "target": "The bus stop is in front of the cinema, not behind it.",
+      "target": "The bus stop is in front of the movie theater, not behind it.",
       "native": "La parada de autobús está frente al cine, no detrás.",
       "unit": 4,
       "level": 3,
       "topic": "city_places",
-      "en": "The bus stop is in front of the cinema, not behind it.",
+      "en": "The bus stop is in front of the movie theater, not behind it.",
       "es": "La parada de autobús está frente al cine, no detrás."
     },
     {
@@ -2002,12 +2002,12 @@
     },
     {
       "id": "reading_u4_s031",
-      "target": "There is a car park behind the shopping centre.",
+      "target": "There is a parking lot behind the shopping center.",
       "native": "Hay un estacionamiento detrás del centro comercial.",
       "unit": 4,
       "level": 3,
       "topic": "city_places",
-      "en": "There is a car park behind the shopping centre.",
+      "en": "There is a parking lot behind the shopping center.",
       "es": "Hay un estacionamiento detrás del centro comercial."
     },
     {
@@ -2022,12 +2022,12 @@
     },
     {
       "id": "reading_u4_s033",
-      "target": "How far is the airport from the city centre?",
+      "target": "How far is the airport from the city center?",
       "native": "¿A qué distancia está el aeropuerto del centro de la ciudad?",
       "unit": 4,
       "level": 3,
       "topic": "city_directions",
-      "en": "How far is the airport from the city centre?",
+      "en": "How far is the airport from the city center?",
       "es": "¿A qué distancia está el aeropuerto del centro de la ciudad?"
     },
     {
@@ -2042,12 +2042,12 @@
     },
     {
       "id": "reading_u4_s035",
-      "target": "The shopping centre has got over fifty shops and a large food court.",
+      "target": "The shopping center has got over fifty shops and a large food court.",
       "native": "El centro comercial tiene más de cincuenta tiendas y un gran patio de comidas.",
       "unit": 4,
       "level": 3,
       "topic": "city_places",
-      "en": "The shopping centre has got over fifty shops and a large food court.",
+      "en": "The shopping center has got over fifty shops and a large food court.",
       "es": "El centro comercial tiene más de cincuenta tiendas y un gran patio de comidas."
     },
     {
@@ -2082,12 +2082,12 @@
     },
     {
       "id": "reading_u4_s039",
-      "target": "Is there a chemist open near here? I need some medicine.",
+      "target": "Is there a drugstore open near here? I need some medicine.",
       "native": "¿Hay una farmacia abierta por aquí? Necesito medicina.",
       "unit": 4,
       "level": 3,
       "topic": "city_places",
-      "en": "Is there a chemist open near here? I need some medicine.",
+      "en": "Is there a drugstore open near here? I need some medicine.",
       "es": "¿Hay una farmacia abierta por aquí? Necesito medicina."
     },
     {
@@ -2102,12 +2102,12 @@
     },
     {
       "id": "reading_u5_s011",
-      "target": "She has got two mobile phones – one for work and one for her family.",
+      "target": "She has got two cell phones – one for work and one for her family.",
       "native": "Ella tiene dos teléfonos móviles: uno para el trabajo y uno para la familia.",
       "unit": 5,
       "level": 3,
       "topic": "technology_money_possessions",
-      "en": "She has got two mobile phones – one for work and one for her family.",
+      "en": "She has got two cell phones – one for work and one for her family.",
       "es": "Ella tiene dos teléfonos móviles: uno para el trabajo y uno para la familia."
     },
     {
@@ -2292,12 +2292,12 @@
     },
     {
       "id": "reading_u5_s030",
-      "target": "He has got a driving licence but he doesn't have a car.",
+      "target": "He has got a driving license but he doesn't have a car.",
       "native": "Él tiene carné de conducir pero no tiene coche.",
       "unit": 5,
       "level": 3,
       "topic": "can_abilities",
-      "en": "He has got a driving licence but he doesn't have a car.",
+      "en": "He has got a driving license but he doesn't have a car.",
       "es": "Él tiene carné de conducir pero no tiene coche."
     },
     {
@@ -2512,12 +2512,12 @@
     },
     {
       "id": "reading_u6_s022",
-      "target": "I love cooking at the weekend when I have more free time.",
+      "target": "I love cooking on the weekend when I have more free time.",
       "native": "Me encanta cocinar el fin de semana cuando tengo más tiempo libre.",
       "unit": 6,
       "level": 3,
       "topic": "food_routines_leisure",
-      "en": "I love cooking at the weekend when I have more free time.",
+      "en": "I love cooking on the weekend when I have more free time.",
       "es": "Me encanta cocinar el fin de semana cuando tengo más tiempo libre."
     },
     {
@@ -2572,12 +2572,12 @@
     },
     {
       "id": "reading_u6_s028",
-      "target": "She hates travelling by plane but she loves long train journeys.",
+      "target": "She hates traveling by plane but she loves long train journeys.",
       "native": "A ella le detesta viajar en avión pero le encantan los viajes largos en tren.",
       "unit": 6,
       "level": 3,
       "topic": "food_routines_leisure",
-      "en": "She hates travelling by plane but she loves long train journeys.",
+      "en": "She hates traveling by plane but she loves long train journeys.",
       "es": "A ella le detesta viajar en avión pero le encantan los viajes largos en tren."
     },
     {
@@ -2612,22 +2612,22 @@
     },
     {
       "id": "reading_u6_s032",
-      "target": "She goes to the cinema about once a month with her best friend.",
+      "target": "She goes to the movies about once a month with her best friend.",
       "native": "Ella va al cine una vez al mes aproximadamente con su mejor amiga.",
       "unit": 6,
       "level": 3,
       "topic": "food_routines_leisure",
-      "en": "She goes to the cinema about once a month with her best friend.",
+      "en": "She goes to the movies about once a month with her best friend.",
       "es": "Ella va al cine una vez al mes aproximadamente con su mejor amiga."
     },
     {
       "id": "reading_u6_s033",
-      "target": "I really like getting up late on Sundays. It is my favourite day of the week.",
+      "target": "I really like getting up late on Sundays. It is my favorite day of the week.",
       "native": "Me gusta mucho levantarme tarde los domingos. Es mi día favorito de la semana.",
       "unit": 6,
       "level": 3,
       "topic": "food_routines_leisure",
-      "en": "I really like getting up late on Sundays. It is my favourite day of the week.",
+      "en": "I really like getting up late on Sundays. It is my favorite day of the week.",
       "es": "Me gusta mucho levantarme tarde los domingos. Es mi día favorito de la semana."
     },
     {
@@ -2662,12 +2662,12 @@
     },
     {
       "id": "reading_u6_s037",
-      "target": "I sometimes have eggs and toast for breakfast at the weekend.",
+      "target": "I sometimes have eggs and toast for breakfast on the weekend.",
       "native": "A veces tomo huevos y tostadas para desayunar el fin de semana.",
       "unit": 6,
       "level": 3,
       "topic": "food_routines_leisure",
-      "en": "I sometimes have eggs and toast for breakfast at the weekend.",
+      "en": "I sometimes have eggs and toast for breakfast on the weekend.",
       "es": "A veces tomo huevos y tostadas para desayunar el fin de semana."
     },
     {
@@ -2722,12 +2722,12 @@
     },
     {
       "id": "reading_u7_s003",
-      "target": "Travelling by train is much more comfortable than travelling by bus.",
+      "target": "Traveling by train is much more comfortable than traveling by bus.",
       "native": "Viajar en tren es mucho más cómodo que viajar en autobús.",
       "unit": 7,
       "level": 3,
       "topic": "travel_comparatives",
-      "en": "Travelling by train is much more comfortable than travelling by bus.",
+      "en": "Traveling by train is much more comfortable than traveling by bus.",
       "es": "Viajar en tren es mucho más cómodo que viajar en autobús."
     },
     {
@@ -2822,12 +2822,12 @@
     },
     {
       "id": "reading_u7_s013",
-      "target": "He has been to over twenty countries, but his favourite is Japan.",
+      "target": "He has been to over twenty countries, but his favorite is Japan.",
       "native": "Él ha estado en más de veinte países, pero su favorito es Japón.",
       "unit": 7,
       "level": 3,
       "topic": "travel_present_perfect",
-      "en": "He has been to over twenty countries, but his favourite is Japan.",
+      "en": "He has been to over twenty countries, but his favorite is Japan.",
       "es": "Él ha estado en más de veinte países, pero su favorito es Japón."
     },
     {
@@ -2842,12 +2842,12 @@
     },
     {
       "id": "reading_u7_s015",
-      "target": "You should book your accommodation in advance during the summer holiday season.",
+      "target": "You should book your accommodation in advance during the summer vacation season.",
       "native": "Deberías reservar tu alojamiento con anticipación durante la temporada de vacaciones de verano.",
       "unit": 7,
       "level": 3,
       "topic": "travel_should",
-      "en": "You should book your accommodation in advance during the summer holiday season.",
+      "en": "You should book your accommodation in advance during the summer vacation season.",
       "es": "Deberías reservar tu alojamiento con anticipación durante la temporada de vacaciones de verano."
     },
     {
@@ -2882,12 +2882,12 @@
     },
     {
       "id": "reading_u7_s019",
-      "target": "He has already tried the local speciality three times since he arrived yesterday.",
+      "target": "He has already tried the local specialty three times since he arrived yesterday.",
       "native": "Él ya ha probado la especialidad local tres veces desde que llegó ayer.",
       "unit": 7,
       "level": 3,
       "topic": "travel_present_perfect",
-      "en": "He has already tried the local speciality three times since he arrived yesterday.",
+      "en": "He has already tried the local specialty three times since he arrived yesterday.",
       "es": "Él ya ha probado la especialidad local tres veces desde que llegó ayer."
     },
     {
@@ -2912,12 +2912,12 @@
     },
     {
       "id": "reading_u7_s022",
-      "target": "We are going to stay in a small guesthouse near the old town centre.",
+      "target": "We are going to stay in a small guesthouse near the old town center.",
       "native": "Vamos a quedarnos en una pequeña pensión cerca del antiguo centro de la ciudad.",
       "unit": 7,
       "level": 3,
       "topic": "travel_going_to",
-      "en": "We are going to stay in a small guesthouse near the old town centre.",
+      "en": "We are going to stay in a small guesthouse near the old town center.",
       "es": "Vamos a quedarnos en una pequeña pensión cerca del antiguo centro de la ciudad."
     },
     {
@@ -2932,12 +2932,12 @@
     },
     {
       "id": "reading_u7_s024",
-      "target": "The journey took longer than expected because of heavy traffic on the motorway.",
+      "target": "The journey took longer than expected because of heavy traffic on the highway.",
       "native": "El viaje tardó más de lo esperado debido al intenso tráfico en la autopista.",
       "unit": 7,
       "level": 3,
       "topic": "travel_comparatives",
-      "en": "The journey took longer than expected because of heavy traffic on the motorway.",
+      "en": "The journey took longer than expected because of heavy traffic on the highway.",
       "es": "El viaje tardó más de lo esperado debido al intenso tráfico en la autopista."
     },
     {
@@ -2952,12 +2952,12 @@
     },
     {
       "id": "reading_u7_s026",
-      "target": "Travelling alone is more challenging but also far more rewarding than going with a group.",
+      "target": "Traveling alone is more challenging but also far more rewarding than going with a group.",
       "native": "Viajar solo es más desafiante pero también mucho más gratificante que ir en grupo.",
       "unit": 7,
       "level": 3,
       "topic": "travel_comparatives",
-      "en": "Travelling alone is more challenging but also far more rewarding than going with a group.",
+      "en": "Traveling alone is more challenging but also far more rewarding than going with a group.",
       "es": "Viajar solo es más desafiante pero también mucho más gratificante que ir en grupo."
     },
     {
@@ -3652,22 +3652,22 @@
     },
     {
       "id": "reading_u10_s006",
-      "target": "If people used public transport more often, there would be far less traffic in city centres.",
+      "target": "If people used public transport more often, there would be far less traffic in city centers.",
       "native": "Si la gente usara el transporte público con más frecuencia, habría mucho menos tráfico en los centros urbanos.",
       "unit": 10,
       "level": 3,
       "topic": "environment_second_conditional",
-      "en": "If people used public transport more often, there would be far less traffic in city centres.",
+      "en": "If people used public transport more often, there would be far less traffic in city centers.",
       "es": "Si la gente usara el transporte público con más frecuencia, habría mucho menos tráfico en los centros urbanos."
     },
     {
       "id": "reading_u10_s007",
-      "target": "Thousands of tonnes of rubbish are dumped in landfill sites across the country every day.",
+      "target": "Thousands of tons of trash are dumped in landfill sites across the country every day.",
       "native": "Miles de toneladas de basura se depositan en vertederos por todo el país cada día.",
       "unit": 10,
       "level": 3,
       "topic": "environment_passive",
-      "en": "Thousands of tonnes of rubbish are dumped in landfill sites across the country every day.",
+      "en": "Thousands of tons of trash are dumped in landfill sites across the country every day.",
       "es": "Miles de toneladas de basura se depositan en vertederos por todo el país cada día."
     },
     {
@@ -3712,12 +3712,12 @@
     },
     {
       "id": "reading_u10_s012",
-      "target": "The organisation which fights against deforestation has planted over a million trees this year.",
+      "target": "The organization which fights against deforestation has planted over a million trees this year.",
       "native": "La organización que lucha contra la deforestación ha plantado más de un millón de árboles este año.",
       "unit": 10,
       "level": 3,
       "topic": "environment_relative_clauses",
-      "en": "The organisation which fights against deforestation has planted over a million trees this year.",
+      "en": "The organization which fights against deforestation has planted over a million trees this year.",
       "es": "La organización que lucha contra la deforestación ha plantado más de un millón de árboles este año."
     },
     {
@@ -3732,12 +3732,12 @@
     },
     {
       "id": "reading_u10_s014",
-      "target": "If the government banned all diesel vehicles in city centres, air quality would improve dramatically.",
+      "target": "If the government banned all diesel vehicles in city centers, air quality would improve dramatically.",
       "native": "Si el gobierno prohibiera todos los vehículos diésel en los centros urbanos, la calidad del aire mejoraría drásticamente.",
       "unit": 10,
       "level": 3,
       "topic": "environment_second_conditional",
-      "en": "If the government banned all diesel vehicles in city centres, air quality would improve dramatically.",
+      "en": "If the government banned all diesel vehicles in city centers, air quality would improve dramatically.",
       "es": "Si el gobierno prohibiera todos los vehículos diésel en los centros urbanos, la calidad del aire mejoraría drásticamente."
     },
     {
@@ -3852,12 +3852,12 @@
     },
     {
       "id": "reading_u10_s026",
-      "target": "Millions of tonnes of food are wasted each year while many people around the world go hungry.",
+      "target": "Millions of metric tons of food are wasted each year while many people around the world go hungry.",
       "native": "Millones de toneladas de alimentos se desperdician cada año mientras muchas personas en el mundo pasan hambre.",
       "unit": 10,
       "level": 3,
       "topic": "environment_passive",
-      "en": "Millions of tonnes of food are wasted each year while many people around the world go hungry.",
+      "en": "Millions of metric tons of food are wasted each year while many people around the world go hungry.",
       "es": "Millones de toneladas de alimentos se desperdician cada año mientras muchas personas en el mundo pasan hambre."
     },
     {
@@ -4142,12 +4142,12 @@
     },
     {
       "id": "reading_u11_s025",
-      "target": "The presenter said that the programme had been running for over thirty years without interruption.",
+      "target": "The presenter said that the program had been running for over thirty years without interruption.",
       "native": "La presentadora dijo que el programa había estado en emisión durante más de treinta años sin interrupción.",
       "unit": 11,
       "level": 3,
       "topic": "media_reported_speech",
-      "en": "The presenter said that the programme had been running for over thirty years without interruption.",
+      "en": "The presenter said that the program had been running for over thirty years without interruption.",
       "es": "La presentadora dijo que el programa había estado en emisión durante más de treinta años sin interrupción."
     },
     {
@@ -4212,12 +4212,12 @@
     },
     {
       "id": "reading_u12_s002",
-      "target": "If you practise speaking English every day, you will make rapid progress in a short time.",
+      "target": "If you practice speaking English every day, you will make rapid progress in a short time.",
       "native": "Si practicas hablar inglés todos los días, harás un progreso rápido en poco tiempo.",
       "unit": 12,
       "level": 3,
       "topic": "plans_first_conditional",
-      "en": "If you practise speaking English every day, you will make rapid progress in a short time.",
+      "en": "If you practice speaking English every day, you will make rapid progress in a short time.",
       "es": "Si practicas hablar inglés todos los días, harás un progreso rápido en poco tiempo."
     },
     {
@@ -4372,12 +4372,12 @@
     },
     {
       "id": "reading_u12_s018",
-      "target": "If the team wins the championship, the city will organise a large parade to celebrate.",
+      "target": "If the team wins the championship, the city will organize a large parade to celebrate.",
       "native": "Si el equipo gana el campeonato, la ciudad organizará un gran desfile para celebrar.",
       "unit": 12,
       "level": 3,
       "topic": "plans_first_conditional",
-      "en": "If the team wins the championship, the city will organise a large parade to celebrate.",
+      "en": "If the team wins the championship, the city will organize a large parade to celebrate.",
       "es": "Si el equipo gana el campeonato, la ciudad organizará un gran desfile para celebrar."
     },
     {
@@ -4392,12 +4392,12 @@
     },
     {
       "id": "reading_u12_s020",
-      "target": "Unless she finds a more affordable flat, she will continue living with her parents for now.",
+      "target": "Unless she finds a more affordable apartment, she will continue living with her parents for now.",
       "native": "A menos que encuentre un piso más asequible, seguirá viviendo con sus padres por ahora.",
       "unit": 12,
       "level": 3,
       "topic": "plans_unless",
-      "en": "Unless she finds a more affordable flat, she will continue living with her parents for now.",
+      "en": "Unless she finds a more affordable apartment, she will continue living with her parents for now.",
       "es": "A menos que encuentre un piso más asequible, seguirá viviendo con sus padres por ahora."
     },
     {
@@ -4612,12 +4612,12 @@
     },
     {
       "id": "reading_u13_s012",
-      "target": "I wish I had realised how important family bonds were when I was younger.",
+      "target": "I wish I had realized how important family bonds were when I was younger.",
       "native": "Ojalá me hubiera dado cuenta de lo importantes que son los lazos familiares cuando era joven.",
       "unit": 13,
       "level": 4,
       "topic": "relationships_wish",
-      "en": "I wish I had realised how important family bonds were when I was younger.",
+      "en": "I wish I had realized how important family bonds were when I was younger.",
       "es": "Ojalá me hubiera dado cuenta de lo importantes que son los lazos familiares cuando era joven."
     },
     {
@@ -4652,12 +4652,12 @@
     },
     {
       "id": "reading_u13_s016",
-      "target": "If I had grown up in a different neighbourhood, my opportunities might have been very different.",
+      "target": "If I had grown up in a different neighborhood, my opportunities might have been very different.",
       "native": "Si hubiera crecido en un barrio diferente, mis oportunidades podrían haber sido muy distintas.",
       "unit": 13,
       "level": 4,
       "topic": "society_third_conditional",
-      "en": "If I had grown up in a different neighbourhood, my opportunities might have been very different.",
+      "en": "If I had grown up in a different neighborhood, my opportunities might have been very different.",
       "es": "Si hubiera crecido en un barrio diferente, mis oportunidades podrían haber sido muy distintas."
     },
     {
@@ -4862,12 +4862,12 @@
     },
     {
       "id": "reading_u14_s007",
-      "target": "The company's latest algorithm, which analyses user behaviour in real time, has sparked privacy concerns.",
+      "target": "The company's latest algorithm, which analyses user behavior in real time, has sparked privacy concerns.",
       "native": "El último algoritmo de la empresa, que analiza el comportamiento del usuario en tiempo real, ha generado preocupaciones de privacidad.",
       "unit": 14,
       "level": 4,
       "topic": "technology_relative_clause",
-      "en": "The company's latest algorithm, which analyses user behaviour in real time, has sparked privacy concerns.",
+      "en": "The company's latest algorithm, which analyses user behavior in real time, has sparked privacy concerns.",
       "es": "El último algoritmo de la empresa, que analiza el comportamiento del usuario en tiempo real, ha generado preocupaciones de privacidad."
     },
     {
@@ -4902,12 +4902,12 @@
     },
     {
       "id": "reading_u14_s011",
-      "target": "It was during the pandemic that many organisations fully embraced remote working technologies.",
+      "target": "It was during the pandemic that many organizations fully embraced remote working technologies.",
       "native": "Fue durante la pandemia cuando muchas organizaciones adoptaron plenamente las tecnologías de trabajo remoto.",
       "unit": 14,
       "level": 4,
       "topic": "technology_cleft",
-      "en": "It was during the pandemic that many organisations fully embraced remote working technologies.",
+      "en": "It was during the pandemic that many organizations fully embraced remote working technologies.",
       "es": "Fue durante la pandemia cuando muchas organizaciones adoptaron plenamente las tecnologías de trabajo remoto."
     },
     {
@@ -5022,12 +5022,12 @@
     },
     {
       "id": "reading_u14_s023",
-      "target": "It was the open-source movement that democratised access to powerful software development tools.",
+      "target": "It was the open-source movement that democratized access to powerful software development tools.",
       "native": "Fue el movimiento de código abierto lo que democratizó el acceso a potentes herramientas de desarrollo de software.",
       "unit": 14,
       "level": 4,
       "topic": "technology_cleft",
-      "en": "It was the open-source movement that democratised access to powerful software development tools.",
+      "en": "It was the open-source movement that democratized access to powerful software development tools.",
       "es": "Fue el movimiento de código abierto lo que democratizó el acceso a potentes herramientas de desarrollo de software."
     },
     {
@@ -5042,12 +5042,12 @@
     },
     {
       "id": "reading_u14_s025",
-      "target": "The filter bubble, which algorithms create by personalising content, reinforces existing beliefs.",
+      "target": "The filter bubble, which algorithms create by personalizing content, reinforces existing beliefs.",
       "native": "La burbuja de filtros, que los algoritmos crean al personalizar el contenido, refuerza las creencias existentes.",
       "unit": 14,
       "level": 4,
       "topic": "technology_relative_clause",
-      "en": "The filter bubble, which algorithms create by personalising content, reinforces existing beliefs.",
+      "en": "The filter bubble, which algorithms create by personalizing content, reinforces existing beliefs.",
       "es": "La burbuja de filtros, que los algoritmos crean al personalizar el contenido, refuerza las creencias existentes."
     },
     {
@@ -5122,12 +5122,12 @@
     },
     {
       "id": "reading_u15_s003",
-      "target": "Furthermore, the museum's decision to repatriate the artefacts was welcomed by indigenous communities.",
+      "target": "Furthermore, the museum's decision to repatriate the artifacts was welcomed by indigenous communities.",
       "native": "Además, la decisión del museo de repatriar los artefactos fue bien recibida por las comunidades indígenas.",
       "unit": 15,
       "level": 4,
       "topic": "culture_discourse",
-      "en": "Furthermore, the museum's decision to repatriate the artefacts was welcomed by indigenous communities.",
+      "en": "Furthermore, the museum's decision to repatriate the artifacts was welcomed by indigenous communities.",
       "es": "Además, la decisión del museo de repatriar los artefactos fue bien recibida por las comunidades indígenas."
     },
     {
@@ -5152,12 +5152,12 @@
     },
     {
       "id": "reading_u15_s006",
-      "target": "Nevertheless, some critics argue that cultural globalisation erodes local traditions and identities.",
+      "target": "Nevertheless, some critics argue that cultural globalization erodes local traditions and identities.",
       "native": "Sin embargo, algunos críticos argumentan que la globalización cultural erosiona las tradiciones e identidades locales.",
       "unit": 15,
       "level": 4,
       "topic": "culture_discourse",
-      "en": "Nevertheless, some critics argue that cultural globalisation erodes local traditions and identities.",
+      "en": "Nevertheless, some critics argue that cultural globalization erodes local traditions and identities.",
       "es": "Sin embargo, algunos críticos argumentan que la globalización cultural erosiona las tradiciones e identidades locales."
     },
     {
@@ -5302,12 +5302,12 @@
     },
     {
       "id": "reading_u15_s021",
-      "target": "In addition, the globalisation of popular culture has created a sense of shared identity among young people.",
+      "target": "In addition, the globalization of popular culture has created a sense of shared identity among young people.",
       "native": "Además, la globalización de la cultura popular ha creado un sentido de identidad compartida entre los jóvenes.",
       "unit": 15,
       "level": 4,
       "topic": "culture_discourse",
-      "en": "In addition, the globalisation of popular culture has created a sense of shared identity among young people.",
+      "en": "In addition, the globalization of popular culture has created a sense of shared identity among young people.",
       "es": "Además, la globalización de la cultura popular ha creado un sentido de identidad compartida entre los jóvenes."
     },
     {
@@ -5482,12 +5482,12 @@
     },
     {
       "id": "reading_u16_s009",
-      "target": "The implementation of a carbon pricing mechanism could incentivise businesses to reduce their emissions.",
+      "target": "The implementation of a carbon pricing mechanism could incentivize businesses to reduce their emissions.",
       "native": "La implementación de un mecanismo de fijación de precios del carbono podría incentivar a las empresas a reducir sus emisiones.",
       "unit": 16,
       "level": 4,
       "topic": "business_nominalization",
-      "en": "The implementation of a carbon pricing mechanism could incentivise businesses to reduce their emissions.",
+      "en": "The implementation of a carbon pricing mechanism could incentivize businesses to reduce their emissions.",
       "es": "La implementación de un mecanismo de fijación de precios del carbono podría incentivar a las empresas a reducir sus emisiones."
     },
     {
@@ -5642,12 +5642,12 @@
     },
     {
       "id": "reading_u16_s025",
-      "target": "It is high time businesses recognised that long-term profitability and social responsibility are not mutually exclusive.",
+      "target": "It is high time businesses recognized that long-term profitability and social responsibility are not mutually exclusive.",
       "native": "Ya es hora de que las empresas reconozcan que la rentabilidad a largo plazo y la responsabilidad social no son mutuamente excluyentes.",
       "unit": 16,
       "level": 4,
       "topic": "business_hypothetical",
-      "en": "It is high time businesses recognised that long-term profitability and social responsibility are not mutually exclusive.",
+      "en": "It is high time businesses recognized that long-term profitability and social responsibility are not mutually exclusive.",
       "es": "Ya es hora de que las empresas reconozcan que la rentabilidad a largo plazo y la responsabilidad social no son mutuamente excluyentes."
     },
     {
@@ -5662,12 +5662,12 @@
     },
     {
       "id": "reading_u16_s027",
-      "target": "The globalisation of supply chains has created efficiencies but has also increased vulnerability to external shocks.",
+      "target": "The globalization of supply chains has created efficiencies but has also increased vulnerability to external shocks.",
       "native": "La globalización de las cadenas de suministro ha creado eficiencias pero también ha aumentado la vulnerabilidad a choques externos.",
       "unit": 16,
       "level": 4,
       "topic": "business_nominalization",
-      "en": "The globalisation of supply chains has created efficiencies but has also increased vulnerability to external shocks.",
+      "en": "The globalization of supply chains has created efficiencies but has also increased vulnerability to external shocks.",
       "es": "La globalización de las cadenas de suministro ha creado eficiencias pero también ha aumentado la vulnerabilidad a choques externos."
     },
     {
@@ -5692,12 +5692,12 @@
     },
     {
       "id": "reading_u16_s030",
-      "target": "The development of a coherent industrial policy is essential for navigating the challenges of deindustrialisation.",
+      "target": "The development of a coherent industrial policy is essential for navigating the challenges of deindustrialization.",
       "native": "El desarrollo de una política industrial coherente es esencial para navegar los desafíos de la desindustrialización.",
       "unit": 16,
       "level": 4,
       "topic": "business_nominalization",
-      "en": "The development of a coherent industrial policy is essential for navigating the challenges of deindustrialisation.",
+      "en": "The development of a coherent industrial policy is essential for navigating the challenges of deindustrialization.",
       "es": "El desarrollo de una política industrial coherente es esencial para navegar los desafíos de la desindustrialización."
     },
     {
@@ -5842,12 +5842,12 @@
     },
     {
       "id": "reading_u17_s015",
-      "target": "The organisation is expected to submit its recommendations to the United Nations Security Council this month.",
+      "target": "The organization is expected to submit its recommendations to the United Nations Security Council this month.",
       "native": "Se espera que la organización presente sus recomendaciones al Consejo de Seguridad de las Naciones Unidas este mes.",
       "unit": 17,
       "level": 4,
       "topic": "global_passive",
-      "en": "The organisation is expected to submit its recommendations to the United Nations Security Council this month.",
+      "en": "The organization is expected to submit its recommendations to the United Nations Security Council this month.",
       "es": "Se espera que la organización presente sus recomendaciones al Consejo de Seguridad de las Naciones Unidas este mes."
     },
     {
@@ -5972,12 +5972,12 @@
     },
     {
       "id": "reading_u17_s028",
-      "target": "It is the erosion of democratic norms, rather than outright military coups, that now characterises authoritarian drift.",
+      "target": "It is the erosion of democratic norms, rather than outright military coups, that now characterizes authoritarian drift.",
       "native": "Es la erosión de las normas democráticas, más que los golpes militares directos, lo que ahora caracteriza la deriva autoritaria.",
       "unit": 17,
       "level": 4,
       "topic": "global_cleft",
-      "en": "It is the erosion of democratic norms, rather than outright military coups, that now characterises authoritarian drift.",
+      "en": "It is the erosion of democratic norms, rather than outright military coups, that now characterizes authoritarian drift.",
       "es": "Es la erosión de las normas democráticas, más que los golpes militares directos, lo que ahora caracteriza la deriva autoritaria."
     },
     {
@@ -6002,12 +6002,12 @@
     },
     {
       "id": "reading_u18_s001",
-      "target": "By 2050, scientists will have developed personalised treatments for many forms of previously incurable cancer.",
+      "target": "By 2050, scientists will have developed personalized treatments for many forms of previously incurable cancer.",
       "native": "Para el año 2050, los científicos habrán desarrollado tratamientos personalizados para muchas formas de cáncer antes incurables.",
       "unit": 18,
       "level": 4,
       "topic": "science_future_perfect",
-      "en": "By 2050, scientists will have developed personalised treatments for many forms of previously incurable cancer.",
+      "en": "By 2050, scientists will have developed personalized treatments for many forms of previously incurable cancer.",
       "es": "Para el año 2050, los científicos habrán desarrollado tratamientos personalizados para muchas formas de cáncer antes incurables."
     },
     {
@@ -6072,22 +6072,22 @@
     },
     {
       "id": "reading_u18_s008",
-      "target": "The professor admitted that previous models had overestimated the effectiveness of individual behavioural change.",
+      "target": "The professor admitted that previous models had overestimated the effectiveness of individual behavioral change.",
       "native": "El profesor admitió que los modelos anteriores habían sobreestimado la efectividad del cambio de comportamiento individual.",
       "unit": 18,
       "level": 4,
       "topic": "science_reported_speech",
-      "en": "The professor admitted that previous models had overestimated the effectiveness of individual behavioural change.",
+      "en": "The professor admitted that previous models had overestimated the effectiveness of individual behavioral change.",
       "es": "El profesor admitió que los modelos anteriores habían sobreestimado la efectividad del cambio de comportamiento individual."
     },
     {
       "id": "reading_u18_s009",
-      "target": "It can be argued that the boundary between life extension and anti-ageing therapy is increasingly difficult to define.",
+      "target": "It can be argued that the boundary between life extension and anti-aging therapy is increasingly difficult to define.",
       "native": "Se puede argumentar que la frontera entre la extensión de la vida y la terapia antienvejecimiento es cada vez más difícil de definir.",
       "unit": 18,
       "level": 4,
       "topic": "science_academic_writing",
-      "en": "It can be argued that the boundary between life extension and anti-ageing therapy is increasingly difficult to define.",
+      "en": "It can be argued that the boundary between life extension and anti-aging therapy is increasingly difficult to define.",
       "es": "Se puede argumentar que la frontera entre la extensión de la vida y la terapia antienvejecimiento es cada vez más difícil de definir."
     },
     {
@@ -6102,12 +6102,12 @@
     },
     {
       "id": "reading_u18_s011",
-      "target": "The scientists confirmed that their findings strongly supported the theory of cellular senescence as a driver of ageing.",
+      "target": "The scientists confirmed that their findings strongly supported the theory of cellular senescence as a driver of aging.",
       "native": "Los científicos confirmaron que sus hallazgos respaldaban sólidamente la teoría de la senescencia celular como impulsora del envejecimiento.",
       "unit": 18,
       "level": 4,
       "topic": "science_reported_speech",
-      "en": "The scientists confirmed that their findings strongly supported the theory of cellular senescence as a driver of ageing.",
+      "en": "The scientists confirmed that their findings strongly supported the theory of cellular senescence as a driver of aging.",
       "es": "Los científicos confirmaron que sus hallazgos respaldaban sólidamente la teoría de la senescencia celular como impulsora del envejecimiento."
     },
     {
@@ -6152,12 +6152,12 @@
     },
     {
       "id": "reading_u18_s016",
-      "target": "By the time this generation reaches retirement age, artificial intelligence will have transformed the labour market.",
+      "target": "By the time this generation reaches retirement age, artificial intelligence will have transformed the labor market.",
       "native": "Para cuando esta generación llegue a la edad de jubilación, la inteligencia artificial habrá transformado el mercado laboral.",
       "unit": 18,
       "level": 4,
       "topic": "science_future_perfect",
-      "en": "By the time this generation reaches retirement age, artificial intelligence will have transformed the labour market.",
+      "en": "By the time this generation reaches retirement age, artificial intelligence will have transformed the labor market.",
       "es": "Para cuando esta generación llegue a la edad de jubilación, la inteligencia artificial habrá transformado el mercado laboral."
     },
     {
@@ -6272,12 +6272,12 @@
     },
     {
       "id": "reading_u18_s028",
-      "target": "By the mid-century, smart cities will have integrated sensor networks that monitor and optimise all urban systems.",
+      "target": "By the mid-century, smart cities will have integrated sensor networks that monitor and optimize all urban systems.",
       "native": "Para mediados de siglo, las ciudades inteligentes habrán integrado redes de sensores que monitorean y optimizan todos los sistemas urbanos.",
       "unit": 18,
       "level": 4,
       "topic": "science_future_perfect",
-      "en": "By the mid-century, smart cities will have integrated sensor networks that monitor and optimise all urban systems.",
+      "en": "By the mid-century, smart cities will have integrated sensor networks that monitor and optimize all urban systems.",
       "es": "Para mediados de siglo, las ciudades inteligentes habrán integrado redes de sensores que monitorean y optimizan todos los sistemas urbanos."
     },
     {
@@ -6402,12 +6402,12 @@
     },
     {
       "id": "reading_u19_s011",
-      "target": "Were it not for the sustained pressure from civil society organisations, the legislation might never have been reformed.",
+      "target": "Were it not for the sustained pressure from civil society organizations, the legislation might never have been reformed.",
       "native": "Si no fuera por la presión sostenida de las organizaciones de la sociedad civil, la legislación podría no haberse reformado nunca.",
       "unit": 19,
       "level": 5,
       "topic": "politics_advanced_inversion",
-      "en": "Were it not for the sustained pressure from civil society organisations, the legislation might never have been reformed.",
+      "en": "Were it not for the sustained pressure from civil society organizations, the legislation might never have been reformed.",
       "es": "Si no fuera por la presión sostenida de las organizaciones de la sociedad civil, la legislación podría no haberse reformado nunca."
     },
     {
@@ -6442,12 +6442,12 @@
     },
     {
       "id": "reading_u19_s015",
-      "target": "It is high time that the electorate scrutinised candidates more carefully rather than simply voting along party lines.",
+      "target": "It is high time that the electorate scrutinized candidates more carefully rather than simply voting along party lines.",
       "native": "Ya es hora de que el electorado examine a los candidatos con mayor cuidado en lugar de simplemente votar siguiendo líneas de partido.",
       "unit": 19,
       "level": 5,
       "topic": "politics_distancing",
-      "en": "It is high time that the electorate scrutinised candidates more carefully rather than simply voting along party lines.",
+      "en": "It is high time that the electorate scrutinized candidates more carefully rather than simply voting along party lines.",
       "es": "Ya es hora de que el electorado examine a los candidatos con mayor cuidado en lugar de simplemente votar siguiendo líneas de partido."
     },
     {
@@ -6462,12 +6462,12 @@
     },
     {
       "id": "reading_u19_s017",
-      "target": "The rhetoric employed during the campaign was characterised by populist appeals that exploited legitimate public grievances.",
+      "target": "The rhetoric employed during the campaign was characterized by populist appeals that exploited legitimate public grievances.",
       "native": "La retórica empleada durante la campaña se caracterizó por llamamientos populistas que explotaron las legítimas quejas públicas.",
       "unit": 19,
       "level": 5,
       "topic": "politics_vocabulary",
-      "en": "The rhetoric employed during the campaign was characterised by populist appeals that exploited legitimate public grievances.",
+      "en": "The rhetoric employed during the campaign was characterized by populist appeals that exploited legitimate public grievances.",
       "es": "La retórica empleada durante la campaña se caracterizó por llamamientos populistas que explotaron las legítimas quejas públicas."
     },
     {
@@ -6492,12 +6492,12 @@
     },
     {
       "id": "reading_u19_s020",
-      "target": "Totalitarian regimes historically suppress suffrage, judicial independence, and any form of organised political dissent.",
+      "target": "Totalitarian regimes historically suppress suffrage, judicial independence, and any form of organized political dissent.",
       "native": "Los regímenes totalitarios históricamente suprimen el sufragio, la independencia judicial y cualquier forma de disentimiento político organizado.",
       "unit": 19,
       "level": 5,
       "topic": "politics_vocabulary",
-      "en": "Totalitarian regimes historically suppress suffrage, judicial independence, and any form of organised political dissent.",
+      "en": "Totalitarian regimes historically suppress suffrage, judicial independence, and any form of organized political dissent.",
       "es": "Los regímenes totalitarios históricamente suprimen el sufragio, la independencia judicial y cualquier forma de disentimiento político organizado."
     },
     {
@@ -6642,12 +6642,12 @@
     },
     {
       "id": "reading_u20_s005",
-      "target": "He turned out to have been more influential in shaping contemporary moral philosophy than his contemporaries had initially recognised.",
+      "target": "He turned out to have been more influential in shaping contemporary moral philosophy than his contemporaries had initially recognized.",
       "native": "Resultó haber sido más influyente en la formación de la filosofía moral contemporánea de lo que sus contemporáneos habían reconocido inicialmente.",
       "unit": 20,
       "level": 5,
       "topic": "philosophy_perfect_infinitive",
-      "en": "He turned out to have been more influential in shaping contemporary moral philosophy than his contemporaries had initially recognised.",
+      "en": "He turned out to have been more influential in shaping contemporary moral philosophy than his contemporaries had initially recognized.",
       "es": "Resultó haber sido más influyente en la formación de la filosofía moral contemporánea de lo que sus contemporáneos habían reconocido inicialmente."
     },
     {
@@ -6662,12 +6662,12 @@
     },
     {
       "id": "reading_u20_s007",
-      "target": "He stopped questioning the premises of the argument once he realised that the entire logical framework was internally inconsistent.",
+      "target": "He stopped questioning the premises of the argument once he realized that the entire logical framework was internally inconsistent.",
       "native": "Dejó de cuestionar las premisas del argumento una vez que se dio cuenta de que todo el marco lógico era internamente inconsistente.",
       "unit": 20,
       "level": 5,
       "topic": "philosophy_gerund_infinitive",
-      "en": "He stopped questioning the premises of the argument once he realised that the entire logical framework was internally inconsistent.",
+      "en": "He stopped questioning the premises of the argument once he realized that the entire logical framework was internally inconsistent.",
       "es": "Dejó de cuestionar las premisas del argumento una vez que se dio cuenta de que todo el marco lógico era internamente inconsistente."
     },
     {
@@ -6842,12 +6842,12 @@
     },
     {
       "id": "reading_u20_s025",
-      "target": "Remember to cite all primary philosophical sources and to engage critically with them rather than simply summarising their content.",
+      "target": "Remember to cite all primary philosophical sources and to engage critically with them rather than simply summarizing their content.",
       "native": "Recuerde citar todas las fuentes filosóficas primarias y relacionarse críticamente con ellas en lugar de simplemente resumir su contenido.",
       "unit": 20,
       "level": 5,
       "topic": "philosophy_gerund_infinitive",
-      "en": "Remember to cite all primary philosophical sources and to engage critically with them rather than simply summarising their content.",
+      "en": "Remember to cite all primary philosophical sources and to engage critically with them rather than simply summarizing their content.",
       "es": "Recuerde citar todas las fuentes filosóficas primarias y relacionarse críticamente con ellas en lugar de simplemente resumir su contenido."
     },
     {
@@ -6932,12 +6932,12 @@
     },
     {
       "id": "reading_u21_s004",
-      "target": "Unlike previous observational studies, this randomised controlled trial was designed to eliminate confounding variables and establish true causation.",
+      "target": "Unlike previous observational studies, this randomized controlled trial was designed to eliminate confounding variables and establish true causation.",
       "native": "A diferencia de estudios observacionales anteriores, este ensayo controlado aleatorizado fue diseñado para eliminar variables de confusión y establecer causalidad verdadera.",
       "unit": 21,
       "level": 5,
       "topic": "science_discourse_markers",
-      "en": "Unlike previous observational studies, this randomised controlled trial was designed to eliminate confounding variables and establish true causation.",
+      "en": "Unlike previous observational studies, this randomized controlled trial was designed to eliminate confounding variables and establish true causation.",
       "es": "A diferencia de estudios observacionales anteriores, este ensayo controlado aleatorizado fue diseñado para eliminar variables de confusión y establecer causalidad verdadera."
     },
     {
@@ -6992,12 +6992,12 @@
     },
     {
       "id": "reading_u21_s010",
-      "target": "The results are considered valid provided that the standardised conditions specified in the original research protocol were consistently maintained.",
+      "target": "The results are considered valid provided that the standardized conditions specified in the original research protocol were consistently maintained.",
       "native": "Los resultados se consideran válidos siempre y cuando las condiciones estandarizadas especificadas en el protocolo de investigación original se mantuvieron de manera consistente.",
       "unit": 21,
       "level": 5,
       "topic": "science_discourse_markers",
-      "en": "The results are considered valid provided that the standardised conditions specified in the original research protocol were consistently maintained.",
+      "en": "The results are considered valid provided that the standardized conditions specified in the original research protocol were consistently maintained.",
       "es": "Los resultados se consideran válidos siempre y cuando las condiciones estandarizadas especificadas en el protocolo de investigación original se mantuvieron de manera consistente."
     },
     {
@@ -7032,12 +7032,12 @@
     },
     {
       "id": "reading_u21_s014",
-      "target": "Meta-analysis allows researchers to pool the results of multiple studies, increasing statistical power and the generalisability of the findings.",
+      "target": "Meta-analysis allows researchers to pool the results of multiple studies, increasing statistical power and the generalizability of the findings.",
       "native": "El meta-análisis permite a los investigadores combinar los resultados de múltiples estudios, aumentando el poder estadístico y la capacidad de generalización de los hallazgos.",
       "unit": 21,
       "level": 5,
       "topic": "science_vocabulary",
-      "en": "Meta-analysis allows researchers to pool the results of multiple studies, increasing statistical power and the generalisability of the findings.",
+      "en": "Meta-analysis allows researchers to pool the results of multiple studies, increasing statistical power and the generalizability of the findings.",
       "es": "El meta-análisis permite a los investigadores combinar los resultados de múltiples estudios, aumentando el poder estadístico y la capacidad de generalización de los hallazgos."
     },
     {
@@ -7102,12 +7102,12 @@
     },
     {
       "id": "reading_u21_s021",
-      "target": "A robust methodology must ensure both internal validity — the accuracy of the causal inference — and external validity — the generalisability of the findings.",
+      "target": "A robust methodology must ensure both internal validity — the accuracy of the causal inference — and external validity — the generalizability of the findings.",
       "native": "Una metodología robusta debe garantizar tanto la validez interna — la precisión de la inferencia causal — como la validez externa — la generalización de los hallazgos.",
       "unit": 21,
       "level": 5,
       "topic": "science_vocabulary",
-      "en": "A robust methodology must ensure both internal validity — the accuracy of the causal inference — and external validity — the generalisability of the findings.",
+      "en": "A robust methodology must ensure both internal validity — the accuracy of the causal inference — and external validity — the generalizability of the findings.",
       "es": "Una metodología robusta debe garantizar tanto la validez interna — la precisión de la inferencia causal — como la validez externa — la generalización de los hallazgos."
     },
     {
@@ -7182,22 +7182,22 @@
     },
     {
       "id": "reading_u21_s029",
-      "target": "Unlike correlational research, a randomised controlled trial permits causal inferences because it systematically eliminates the influence of extraneous variables.",
+      "target": "Unlike correlational research, a randomized controlled trial permits causal inferences because it systematically eliminates the influence of extraneous variables.",
       "native": "A diferencia de la investigación correlacional, un ensayo controlado aleatorizado permite inferencias causales porque elimina sistemáticamente la influencia de variables externas.",
       "unit": 21,
       "level": 5,
       "topic": "science_discourse_markers",
-      "en": "Unlike correlational research, a randomised controlled trial permits causal inferences because it systematically eliminates the influence of extraneous variables.",
+      "en": "Unlike correlational research, a randomized controlled trial permits causal inferences because it systematically eliminates the influence of extraneous variables.",
       "es": "A diferencia de la investigación correlacional, un ensayo controlado aleatorizado permite inferencias causales porque elimina sistemáticamente la influencia de variables externas."
     },
     {
       "id": "reading_u21_s030",
-      "target": "With respect to generalisability, the findings must be interpreted cautiously given that the study population was not representative of the broader demographic.",
+      "target": "With respect to generalizability, the findings must be interpreted cautiously given that the study population was not representative of the broader demographic.",
       "native": "Con respecto a la generalización, los hallazgos deben interpretarse con cautela dado que la población del estudio no era representativa de la demografía más amplia.",
       "unit": 21,
       "level": 5,
       "topic": "science_discourse_markers",
-      "en": "With respect to generalisability, the findings must be interpreted cautiously given that the study population was not representative of the broader demographic.",
+      "en": "With respect to generalizability, the findings must be interpreted cautiously given that the study population was not representative of the broader demographic.",
       "es": "Con respecto a la generalización, los hallazgos deben interpretarse con cautela dado que la población del estudio no era representativa de la demografía más amplia."
     },
     {
@@ -7322,22 +7322,22 @@
     },
     {
       "id": "reading_u22_s013",
-      "target": "Agenda-setting theory proposes that media organisations do not tell audiences what to think, but are highly effective at telling them what to think about.",
+      "target": "Agenda-setting theory proposes that media organizations do not tell audiences what to think, but are highly effective at telling them what to think about.",
       "native": "La teoría del establecimiento de agenda propone que las organizaciones mediáticas no dicen a las audiencias qué pensar, pero son muy efectivas para decirles en qué pensar.",
       "unit": 22,
       "level": 5,
       "topic": "media_vocabulary",
-      "en": "Agenda-setting theory proposes that media organisations do not tell audiences what to think, but are highly effective at telling them what to think about.",
+      "en": "Agenda-setting theory proposes that media organizations do not tell audiences what to think, but are highly effective at telling them what to think about.",
       "es": "La teoría del establecimiento de agenda propone que las organizaciones mediáticas no dicen a las audiencias qué pensar, pero son muy efectivas para decirles en qué pensar."
     },
     {
       "id": "reading_u22_s014",
-      "target": "The echo chamber effect occurs when individuals are repeatedly exposed only to information that confirms their existing beliefs, reinforcing polarisation.",
+      "target": "The echo chamber effect occurs when individuals are repeatedly exposed only to information that confirms their existing beliefs, reinforcing polarization.",
       "native": "El efecto de cámara de eco ocurre cuando los individuos son expuestos repetidamente solo a información que confirma sus creencias existentes, reforzando la polarización.",
       "unit": 22,
       "level": 5,
       "topic": "media_vocabulary",
-      "en": "The echo chamber effect occurs when individuals are repeatedly exposed only to information that confirms their existing beliefs, reinforcing polarisation.",
+      "en": "The echo chamber effect occurs when individuals are repeatedly exposed only to information that confirms their existing beliefs, reinforcing polarization.",
       "es": "El efecto de cámara de eco ocurre cuando los individuos son expuestos repetidamente solo a información que confirma sus creencias existentes, reforzando la polarización."
     },
     {
@@ -7362,12 +7362,12 @@
     },
     {
       "id": "reading_u22_s017",
-      "target": "Editorial independence requires that news organisations be insulated from both commercial pressures and government influence in their editorial decision-making.",
+      "target": "Editorial independence requires that news organizations be insulated from both commercial pressures and government influence in their editorial decision-making.",
       "native": "La independencia editorial requiere que las organizaciones de noticias estén aisladas tanto de las presiones comerciales como de la influencia gubernamental en su toma de decisiones editoriales.",
       "unit": 22,
       "level": 5,
       "topic": "media_vocabulary",
-      "en": "Editorial independence requires that news organisations be insulated from both commercial pressures and government influence in their editorial decision-making.",
+      "en": "Editorial independence requires that news organizations be insulated from both commercial pressures and government influence in their editorial decision-making.",
       "es": "La independencia editorial requiere que las organizaciones de noticias estén aisladas tanto de las presiones comerciales como de la influencia gubernamental en su toma de decisiones editoriales."
     },
     {
@@ -7412,12 +7412,12 @@
     },
     {
       "id": "reading_u22_s022",
-      "target": "Microtargeting enables political campaigns to deliver highly personalised messages to narrowly defined demographic groups, raising serious concerns about manipulation.",
+      "target": "Microtargeting enables political campaigns to deliver highly personalized messages to narrowly defined demographic groups, raising serious concerns about manipulation.",
       "native": "La microfocalización permite a las campañas políticas entregar mensajes altamente personalizados a grupos demográficos estrechamente definidos, planteando graves preocupaciones sobre la manipulación.",
       "unit": 22,
       "level": 5,
       "topic": "media_vocabulary",
-      "en": "Microtargeting enables political campaigns to deliver highly personalised messages to narrowly defined demographic groups, raising serious concerns about manipulation.",
+      "en": "Microtargeting enables political campaigns to deliver highly personalized messages to narrowly defined demographic groups, raising serious concerns about manipulation.",
       "es": "La microfocalización permite a las campañas políticas entregar mensajes altamente personalizados a grupos demográficos estrechamente definidos, planteando graves preocupaciones sobre la manipulación."
     },
     {
@@ -7442,12 +7442,12 @@
     },
     {
       "id": "reading_u22_s025",
-      "target": "Only by investing heavily in media literacy education can democratic societies hope to become genuinely resilient to organised disinformation campaigns.",
+      "target": "Only by investing heavily in media literacy education can democratic societies hope to become genuinely resilient to organized disinformation campaigns.",
       "native": "Solo invirtiendo fuertemente en educación para la alfabetización mediática pueden las sociedades democráticas esperar volverse genuinamente resilientes a las campañas de desinformación organizada.",
       "unit": 22,
       "level": 5,
       "topic": "media_fronting_inversion",
-      "en": "Only by investing heavily in media literacy education can democratic societies hope to become genuinely resilient to organised disinformation campaigns.",
+      "en": "Only by investing heavily in media literacy education can democratic societies hope to become genuinely resilient to organized disinformation campaigns.",
       "es": "Solo invirtiendo fuertemente en educación para la alfabetización mediática pueden las sociedades democráticas esperar volverse genuinamente resilientes a las campañas de desinformación organizada."
     },
     {
@@ -7642,12 +7642,12 @@
     },
     {
       "id": "reading_u23_s015",
-      "target": "Carbon sequestration through afforestation and rewilding is increasingly recognised as an essential complement to emissions reduction strategies.",
+      "target": "Carbon sequestration through afforestation and rewilding is increasingly recognized as an essential complement to emissions reduction strategies.",
       "native": "El secuestro de carbono a través de la forestación y la renaturalización es reconocido cada vez más como un complemento esencial de las estrategias de reducción de emisiones.",
       "unit": 23,
       "level": 5,
       "topic": "environment_vocabulary",
-      "en": "Carbon sequestration through afforestation and rewilding is increasingly recognised as an essential complement to emissions reduction strategies.",
+      "en": "Carbon sequestration through afforestation and rewilding is increasingly recognized as an essential complement to emissions reduction strategies.",
       "es": "El secuestro de carbono a través de la forestación y la renaturalización es reconocido cada vez más como un complemento esencial de las estrategias de reducción de emisiones."
     },
     {
@@ -7672,12 +7672,12 @@
     },
     {
       "id": "reading_u23_s018",
-      "target": "Rewilding programmes that restore apex predators to ecosystems have demonstrated remarkable cascading effects on biodiversity and carbon sequestration.",
+      "target": "Rewilding programs that restore apex predators to ecosystems have demonstrated remarkable cascading effects on biodiversity and carbon sequestration.",
       "native": "Los programas de renaturalización que restauran depredadores apicales en los ecosistemas han demostrado notables efectos en cascada sobre la biodiversidad y el secuestro de carbono.",
       "unit": 23,
       "level": 5,
       "topic": "environment_vocabulary",
-      "en": "Rewilding programmes that restore apex predators to ecosystems have demonstrated remarkable cascading effects on biodiversity and carbon sequestration.",
+      "en": "Rewilding programs that restore apex predators to ecosystems have demonstrated remarkable cascading effects on biodiversity and carbon sequestration.",
       "es": "Los programas de renaturalización que restauran depredadores apicales en los ecosistemas han demostrado notables efectos en cascada sobre la biodiversidad y el secuestro de carbono."
     },
     {
@@ -7762,22 +7762,22 @@
     },
     {
       "id": "reading_u23_s027",
-      "target": "It has long been argued that market-based mechanisms alone are insufficient to achieve the pace of decarbonisation required to meet the Paris Agreement targets.",
+      "target": "It has long been argued that market-based mechanisms alone are insufficient to achieve the pace of decarbonization required to meet the Paris Agreement targets.",
       "native": "Se ha argumentado durante mucho tiempo que los mecanismos de mercado por sí solos son insuficientes para lograr el ritmo de descarbonización necesario para cumplir los objetivos del Acuerdo de París.",
       "unit": 23,
       "level": 5,
       "topic": "environment_impersonal_passive",
-      "en": "It has long been argued that market-based mechanisms alone are insufficient to achieve the pace of decarbonisation required to meet the Paris Agreement targets.",
+      "en": "It has long been argued that market-based mechanisms alone are insufficient to achieve the pace of decarbonization required to meet the Paris Agreement targets.",
       "es": "Se ha argumentado durante mucho tiempo que los mecanismos de mercado por sí solos son insuficientes para lograr el ritmo de descarbonización necesario para cumplir los objetivos del Acuerdo de París."
     },
     {
       "id": "reading_u23_s028",
-      "target": "ESG criteria have become increasingly central to investment decisions as institutional investors recognise that environmental and social risks translate directly into financial risks.",
+      "target": "ESG criteria have become increasingly central to investment decisions as institutional investors recognize that environmental and social risks translate directly into financial risks.",
       "native": "Los criterios ASG se han vuelto cada vez más centrales en las decisiones de inversión a medida que los inversores institucionales reconocen que los riesgos ambientales y sociales se traducen directamente en riesgos financieros.",
       "unit": 23,
       "level": 5,
       "topic": "environment_vocabulary",
-      "en": "ESG criteria have become increasingly central to investment decisions as institutional investors recognise that environmental and social risks translate directly into financial risks.",
+      "en": "ESG criteria have become increasingly central to investment decisions as institutional investors recognize that environmental and social risks translate directly into financial risks.",
       "es": "Los criterios ASG se han vuelto cada vez más centrales en las decisiones de inversión a medida que los inversores institucionales reconocen que los riesgos ambientales y sociales se traducen directamente en riesgos financieros."
     },
     {
@@ -7802,12 +7802,12 @@
     },
     {
       "id": "reading_u23_s031",
-      "target": "The concept of linguistic relativity suggests that the language we speak shapes not only how we communicate but how we perceive and conceptualise the world around us.",
+      "target": "The concept of linguistic relativity suggests that the language we speak shapes not only how we communicate but how we perceive and conceptualize the world around us.",
       "native": "El concepto de relatividad lingüística sugiere que el idioma que hablamos moldea no solo cómo nos comunicamos sino cómo percibimos y conceptualizamos el mundo que nos rodea.",
       "unit": 23,
       "level": 5,
       "topic": "language_identity",
-      "en": "The concept of linguistic relativity suggests that the language we speak shapes not only how we communicate but how we perceive and conceptualise the world around us.",
+      "en": "The concept of linguistic relativity suggests that the language we speak shapes not only how we communicate but how we perceive and conceptualize the world around us.",
       "es": "El concepto de relatividad lingüística sugiere que el idioma que hablamos moldea no solo cómo nos comunicamos sino cómo percibimos y conceptualizamos el mundo que nos rodea."
     },
     {
@@ -7822,12 +7822,12 @@
     },
     {
       "id": "reading_u23_s033",
-      "target": "Metalinguistic awareness, the ability to reflect on and analyse language as a system, is a hallmark of advanced literacy and a prerequisite for mastery of academic and professional discourse.",
+      "target": "Metalinguistic awareness, the ability to reflect on and analyze language as a system, is a hallmark of advanced literacy and a prerequisite for mastery of academic and professional discourse.",
       "native": "La conciencia metalingüística, la capacidad de reflexionar y analizar el lenguaje como sistema, es una característica de la alfabetización avanzada y un requisito previo para el dominio del discurso académico y profesional.",
       "unit": 23,
       "level": 5,
       "topic": "language_identity",
-      "en": "Metalinguistic awareness, the ability to reflect on and analyse language as a system, is a hallmark of advanced literacy and a prerequisite for mastery of academic and professional discourse.",
+      "en": "Metalinguistic awareness, the ability to reflect on and analyze language as a system, is a hallmark of advanced literacy and a prerequisite for mastery of academic and professional discourse.",
       "es": "La conciencia metalingüística, la capacidad de reflexionar y analizar el lenguaje como sistema, es una característica de la alfabetización avanzada y un requisito previo para el dominio del discurso académico y profesional."
     },
     {
@@ -7872,12 +7872,12 @@
     },
     {
       "id": "reading_u23_s038",
-      "target": "Discourse analysis reveals how institutional power is reproduced through apparently neutral language choices, from the preference for passive constructions to the systematic use of particular nominalisations.",
+      "target": "Discourse analysis reveals how institutional power is reproduced through apparently neutral language choices, from the preference for passive constructions to the systematic use of particular nominalizations.",
       "native": "El análisis del discurso revela cómo el poder institucional se reproduce a través de elecciones lingüísticas aparentemente neutras, desde la preferencia por construcciones pasivas hasta el uso sistemático de nominalizaciones particulares.",
       "unit": 23,
       "level": 5,
       "topic": "language_identity",
-      "en": "Discourse analysis reveals how institutional power is reproduced through apparently neutral language choices, from the preference for passive constructions to the systematic use of particular nominalisations.",
+      "en": "Discourse analysis reveals how institutional power is reproduced through apparently neutral language choices, from the preference for passive constructions to the systematic use of particular nominalizations.",
       "es": "El análisis del discurso revela cómo el poder institucional se reproduce a través de elecciones lingüísticas aparentemente neutras, desde la preferencia por construcciones pasivas hasta el uso sistemático de nominalizaciones particulares."
     },
     {
@@ -7952,22 +7952,22 @@
     },
     {
       "id": "reading_u24_s006",
-      "target": "Access to preferential trade terms will be suspended unless the government implements the agreed labour and environmental standards within the specified timeframe.",
+      "target": "Access to preferential trade terms will be suspended unless the government implements the agreed labor and environmental standards within the specified timeframe.",
       "native": "El acceso a los términos comerciales preferenciales se suspenderá a menos que el gobierno implemente los estándares laborales y ambientales acordados dentro del plazo especificado.",
       "unit": 24,
       "level": 5,
       "topic": "law_conditional_alternatives",
-      "en": "Access to preferential trade terms will be suspended unless the government implements the agreed labour and environmental standards within the specified timeframe.",
+      "en": "Access to preferential trade terms will be suspended unless the government implements the agreed labor and environmental standards within the specified timeframe.",
       "es": "El acceso a los términos comerciales preferenciales se suspenderá a menos que el gobierno implemente los estándares laborales y ambientales acordados dentro del plazo especificado."
     },
     {
       "id": "reading_u24_s007",
-      "target": "Given that both governments have signalled a genuine commitment to dialogue, the international community is cautiously optimistic about the prospects for a negotiated settlement.",
+      "target": "Given that both governments have signaled a genuine commitment to dialogue, the international community is cautiously optimistic about the prospects for a negotiated settlement.",
       "native": "Dado que ambos gobiernos han señalado un compromiso genuino con el diálogo, la comunidad internacional es cautelosamente optimista sobre las perspectivas de un acuerdo negociado.",
       "unit": 24,
       "level": 5,
       "topic": "law_conditional_alternatives",
-      "en": "Given that both governments have signalled a genuine commitment to dialogue, the international community is cautiously optimistic about the prospects for a negotiated settlement.",
+      "en": "Given that both governments have signaled a genuine commitment to dialogue, the international community is cautiously optimistic about the prospects for a negotiated settlement.",
       "es": "Dado que ambos gobiernos han señalado un compromiso genuino con el diálogo, la comunidad internacional es cautelosamente optimista sobre las perspectivas de un acuerdo negociado."
     },
     {
@@ -8072,12 +8072,12 @@
     },
     {
       "id": "reading_u24_s018",
-      "target": "Realpolitik considerations frequently lead powerful states to prioritise strategic interests over compliance with the norms and obligations of international law.",
+      "target": "Realpolitik considerations frequently lead powerful states to prioritize strategic interests over compliance with the norms and obligations of international law.",
       "native": "Las consideraciones de la realpolitik frecuentemente llevan a los estados poderosos a priorizar los intereses estratégicos sobre el cumplimiento de las normas y obligaciones del derecho internacional.",
       "unit": 24,
       "level": 5,
       "topic": "law_vocabulary",
-      "en": "Realpolitik considerations frequently lead powerful states to prioritise strategic interests over compliance with the norms and obligations of international law.",
+      "en": "Realpolitik considerations frequently lead powerful states to prioritize strategic interests over compliance with the norms and obligations of international law.",
       "es": "Las consideraciones de la realpolitik frecuentemente llevan a los estados poderosos a priorizar los intereses estratégicos sobre el cumplimiento de las normas y obligaciones del derecho internacional."
     },
     {
@@ -8132,12 +8132,12 @@
     },
     {
       "id": "reading_u24_s024",
-      "target": "Much as soft power and economic leverage can shape the behaviour of states, coercive enforcement mechanisms remain essential for maintaining international order.",
+      "target": "Much as soft power and economic leverage can shape the behavior of states, coercive enforcement mechanisms remain essential for maintaining international order.",
       "native": "Aunque el poder blando y el apalancamiento económico pueden moldear el comportamiento de los estados, los mecanismos coercitivos de aplicación siguen siendo esenciales para mantener el orden internacional.",
       "unit": 24,
       "level": 5,
       "topic": "law_advanced_concessive",
-      "en": "Much as soft power and economic leverage can shape the behaviour of states, coercive enforcement mechanisms remain essential for maintaining international order.",
+      "en": "Much as soft power and economic leverage can shape the behavior of states, coercive enforcement mechanisms remain essential for maintaining international order.",
       "es": "Aunque el poder blando y el apalancamiento económico pueden moldear el comportamiento de los estados, los mecanismos coercitivos de aplicación siguen siendo esenciales para mantener el orden internacional."
     },
     {
@@ -8152,12 +8152,12 @@
     },
     {
       "id": "reading_u24_s026",
-      "target": "The bilateral treaty will remain in force so long as both governments continue to honour the verification and dispute-resolution procedures it establishes.",
+      "target": "The bilateral treaty will remain in force so long as both governments continue to honor the verification and dispute-resolution procedures it establishes.",
       "native": "El tratado bilateral permanecerá en vigor siempre y cuando ambos gobiernos continúen respetando los procedimientos de verificación y resolución de disputas que establece.",
       "unit": 24,
       "level": 5,
       "topic": "law_conditional_alternatives",
-      "en": "The bilateral treaty will remain in force so long as both governments continue to honour the verification and dispute-resolution procedures it establishes.",
+      "en": "The bilateral treaty will remain in force so long as both governments continue to honor the verification and dispute-resolution procedures it establishes.",
       "es": "El tratado bilateral permanecerá en vigor siempre y cuando ambos gobiernos continúen respetando los procedimientos de verificación y resolución de disputas que establece."
     },
     {
@@ -8172,12 +8172,12 @@
     },
     {
       "id": "reading_u24_s028",
-      "target": "Stateless individuals — those who are not recognised as nationals by any country — fall outside the protection of most bilateral agreements and international conventions.",
+      "target": "Stateless individuals — those who are not recognized as nationals by any country — fall outside the protection of most bilateral agreements and international conventions.",
       "native": "Las personas apátridas — aquellas que no son reconocidas como nacionales por ningún país — quedan fuera de la protección de la mayoría de los acuerdos bilaterales y convenciones internacionales.",
       "unit": 24,
       "level": 5,
       "topic": "law_vocabulary",
-      "en": "Stateless individuals — those who are not recognised as nationals by any country — fall outside the protection of most bilateral agreements and international conventions.",
+      "en": "Stateless individuals — those who are not recognized as nationals by any country — fall outside the protection of most bilateral agreements and international conventions.",
       "es": "Las personas apátridas — aquellas que no son reconocidas como nacionales por ningún país — quedan fuera de la protección de la mayoría de los acuerdos bilaterales y convenciones internacionales."
     },
     {
@@ -8202,42 +8202,42 @@
     },
     {
       "id": "reading_u24_s031",
-      "target": "The deepening of economic globalisation has generated unprecedented prosperity in some regions while simultaneously intensifying inequality both between and within nations.",
+      "target": "The deepening of economic globalization has generated unprecedented prosperity in some regions while simultaneously intensifying inequality both between and within nations.",
       "native": "La profundización de la globalización económica ha generado prosperidad sin precedentes en algunas regiones mientras que simultáneamente intensifica la desigualdad tanto entre como dentro de las naciones.",
       "unit": 24,
       "level": 5,
       "topic": "globalisation",
-      "en": "The deepening of economic globalisation has generated unprecedented prosperity in some regions while simultaneously intensifying inequality both between and within nations.",
+      "en": "The deepening of economic globalization has generated unprecedented prosperity in some regions while simultaneously intensifying inequality both between and within nations.",
       "es": "La profundización de la globalización económica ha generado prosperidad sin precedentes en algunas regiones mientras que simultáneamente intensifica la desigualdad tanto entre como dentro de las naciones."
     },
     {
       "id": "reading_u24_s032",
-      "target": "Supply chain disruptions during the pandemic exposed the fragility of a global economic model built on efficiency maximisation at the expense of resilience and strategic redundancy.",
+      "target": "Supply chain disruptions during the pandemic exposed the fragility of a global economic model built on efficiency maximization at the expense of resilience and strategic redundancy.",
       "native": "Las disrupciones en la cadena de suministro durante la pandemia expusieron la fragilidad de un modelo económico global construido sobre la maximización de la eficiencia a expensas de la resiliencia y la redundancia estratégica.",
       "unit": 24,
       "level": 5,
       "topic": "globalisation",
-      "en": "Supply chain disruptions during the pandemic exposed the fragility of a global economic model built on efficiency maximisation at the expense of resilience and strategic redundancy.",
+      "en": "Supply chain disruptions during the pandemic exposed the fragility of a global economic model built on efficiency maximization at the expense of resilience and strategic redundancy.",
       "es": "Las disrupciones en la cadena de suministro durante la pandemia expusieron la fragilidad de un modelo económico global construido sobre la maximización de la eficiencia a expensas de la resiliencia y la redundancia estratégica."
     },
     {
       "id": "reading_u24_s033",
-      "target": "Fiscal austerity programmes, typically imposed as conditions of international financial assistance, have drawn sustained criticism for prioritising creditor interests over the welfare of affected populations.",
+      "target": "Fiscal austerity programs, typically imposed as conditions of international financial assistance, have drawn sustained criticism for prioritizing creditor interests over the welfare of affected populations.",
       "native": "Los programas de austeridad fiscal, típicamente impuestos como condiciones de la asistencia financiera internacional, han recibido críticas sostenidas por priorizar los intereses de los acreedores sobre el bienestar de las poblaciones afectadas.",
       "unit": 24,
       "level": 5,
       "topic": "globalisation",
-      "en": "Fiscal austerity programmes, typically imposed as conditions of international financial assistance, have drawn sustained criticism for prioritising creditor interests over the welfare of affected populations.",
+      "en": "Fiscal austerity programs, typically imposed as conditions of international financial assistance, have drawn sustained criticism for prioritizing creditor interests over the welfare of affected populations.",
       "es": "Los programas de austeridad fiscal, típicamente impuestos como condiciones de la asistencia financiera internacional, han recibido críticas sostenidas por priorizar los intereses de los acreedores sobre el bienestar de las poblaciones afectadas."
     },
     {
       "id": "reading_u24_s034",
-      "target": "The phenomenon of capital flight — the rapid outflow of financial assets from an economy — can destabilise governments, erode public services, and entrench cycles of structural underdevelopment.",
+      "target": "The phenomenon of capital flight — the rapid outflow of financial assets from an economy — can destabilize governments, erode public services, and entrench cycles of structural underdevelopment.",
       "native": "El fenómeno de la fuga de capitales — la salida rápida de activos financieros de una economía — puede desestabilizar gobiernos, erosionar los servicios públicos y perpetuar ciclos de subdesarrollo estructural.",
       "unit": 24,
       "level": 5,
       "topic": "globalisation",
-      "en": "The phenomenon of capital flight — the rapid outflow of financial assets from an economy — can destabilise governments, erode public services, and entrench cycles of structural underdevelopment.",
+      "en": "The phenomenon of capital flight — the rapid outflow of financial assets from an economy — can destabilize governments, erode public services, and entrench cycles of structural underdevelopment.",
       "es": "El fenómeno de la fuga de capitales — la salida rápida de activos financieros de una economía — puede desestabilizar gobiernos, erosionar los servicios públicos y perpetuar ciclos de subdesarrollo estructural."
     },
     {
@@ -8252,32 +8252,32 @@
     },
     {
       "id": "reading_u24_s036",
-      "target": "The debate between free trade advocates and economic nationalists reflects irreconcilable tensions between the aggregate gains from specialisation and the distributional consequences of deindustrialisation.",
+      "target": "The debate between free trade advocates and economic nationalists reflects irreconcilable tensions between the aggregate gains from specialization and the distributional consequences of deindustrialization.",
       "native": "El debate entre los defensores del libre comercio y los nacionalistas económicos refleja tensiones irreconciliables entre las ganancias agregadas de la especialización y las consecuencias distributivas de la desindustrialización.",
       "unit": 24,
       "level": 5,
       "topic": "globalisation",
-      "en": "The debate between free trade advocates and economic nationalists reflects irreconcilable tensions between the aggregate gains from specialisation and the distributional consequences of deindustrialisation.",
+      "en": "The debate between free trade advocates and economic nationalists reflects irreconcilable tensions between the aggregate gains from specialization and the distributional consequences of deindustrialization.",
       "es": "El debate entre los defensores del libre comercio y los nacionalistas económicos refleja tensiones irreconciliables entre las ganancias agregadas de la especialización y las consecuencias distributivas de la desindustrialización."
     },
     {
       "id": "reading_u24_s037",
-      "target": "Emerging market economies have navigated globalisation's inherent contradictions with varying degrees of success, depending in large part on the quality of their domestic institutions and regulatory frameworks.",
+      "target": "Emerging market economies have navigated globalization's inherent contradictions with varying degrees of success, depending in large part on the quality of their domestic institutions and regulatory frameworks.",
       "native": "Las economías de mercados emergentes han navegado las contradicciones inherentes de la globalización con distintos grados de éxito, dependiendo en gran medida de la calidad de sus instituciones domésticas y marcos regulatorios.",
       "unit": 24,
       "level": 5,
       "topic": "globalisation",
-      "en": "Emerging market economies have navigated globalisation's inherent contradictions with varying degrees of success, depending in large part on the quality of their domestic institutions and regulatory frameworks.",
+      "en": "Emerging market economies have navigated globalization's inherent contradictions with varying degrees of success, depending in large part on the quality of their domestic institutions and regulatory frameworks.",
       "es": "Las economías de mercados emergentes han navegado las contradicciones inherentes de la globalización con distintos grados de éxito, dependiendo en gran medida de la calidad de sus instituciones domésticas y marcos regulatorios."
     },
     {
       "id": "reading_u24_s038",
-      "target": "Offshoring production to lower-wage economies generates corporate profit and reduces consumer prices while simultaneously hollowing out manufacturing sectors and weakening the bargaining power of organised labour.",
+      "target": "Offshoring production to lower-wage economies generates corporate profit and reduces consumer prices while simultaneously hollowing out manufacturing sectors and weakening the bargaining power of organized labor.",
       "native": "La deslocalización de la producción hacia economías de salarios más bajos genera ganancias corporativas y reduce los precios al consumidor mientras que simultáneamente vacía los sectores manufactureros y debilita el poder de negociación de los trabajadores organizados.",
       "unit": 24,
       "level": 5,
       "topic": "globalisation",
-      "en": "Offshoring production to lower-wage economies generates corporate profit and reduces consumer prices while simultaneously hollowing out manufacturing sectors and weakening the bargaining power of organised labour.",
+      "en": "Offshoring production to lower-wage economies generates corporate profit and reduces consumer prices while simultaneously hollowing out manufacturing sectors and weakening the bargaining power of organized labor.",
       "es": "La deslocalización de la producción hacia economías de salarios más bajos genera ganancias corporativas y reduce los precios al consumidor mientras que simultáneamente vacía los sectores manufactureros y debilita el poder de negociación de los trabajadores organizados."
     },
     {
@@ -8372,32 +8372,32 @@
     },
     {
       "id": "reading_u25_s008",
-      "target": "Understatement — saying less than the truth demands — is a rhetorical tool that respects the audience's intelligence: it trusts them to recognise the gap between what is said and what is meant, and to fill it with outrage or irony.",
+      "target": "Understatement — saying less than the truth demands — is a rhetorical tool that respects the audience's intelligence: it trusts them to recognize the gap between what is said and what is meant, and to fill it with outrage or irony.",
       "native": "La subestimación, decir menos de lo que la verdad exige, es una herramienta retórica que respeta la inteligencia del público: confía en que reconocerá la brecha entre lo que se dice y lo que se significa, y la llenará con indignación o ironía.",
       "unit": 25,
       "level": 6,
       "topic": "rhetoric_devices",
-      "en": "Understatement — saying less than the truth demands — is a rhetorical tool that respects the audience's intelligence: it trusts them to recognise the gap between what is said and what is meant, and to fill it with outrage or irony.",
+      "en": "Understatement — saying less than the truth demands — is a rhetorical tool that respects the audience's intelligence: it trusts them to recognize the gap between what is said and what is meant, and to fill it with outrage or irony.",
       "es": "La subestimación, decir menos de lo que la verdad exige, es una herramienta retórica que respeta la inteligencia del público: confía en que reconocerá la brecha entre lo que se dice y lo que se significa, y la llenará con indignación o ironía."
     },
     {
       "id": "reading_u25_s009",
-      "target": "The loaded term operates as a rhetorical ambush: by the time the listener realises they have accepted a value-laden label as neutral description, the debate has already been won on the level of language.",
+      "target": "The loaded term operates as a rhetorical ambush: by the time the listener realizes they have accepted a value-laden label as neutral description, the debate has already been won on the level of language.",
       "native": "El término cargado opera como una emboscada retórica: para cuando el oyente se da cuenta de que ha aceptado una etiqueta cargada de valores como descripción neutral, el debate ya ha sido ganado en el nivel del lenguaje.",
       "unit": 25,
       "level": 6,
       "topic": "rhetoric_loaded_language",
-      "en": "The loaded term operates as a rhetorical ambush: by the time the listener realises they have accepted a value-laden label as neutral description, the debate has already been won on the level of language.",
+      "en": "The loaded term operates as a rhetorical ambush: by the time the listener realizes they have accepted a value-laden label as neutral description, the debate has already been won on the level of language.",
       "es": "El término cargado opera como una emboscada retórica: para cuando el oyente se da cuenta de que ha aceptado una etiqueta cargada de valores como descripción neutral, el debate ya ha sido ganado en el nivel del lenguaje."
     },
     {
       "id": "reading_u25_s010",
-      "target": "A well-constructed rhetorical concession — 'While it is true that... nevertheless...' — is not weakness but a strategic move that disarms the audience's scepticism and lends the subsequent counter-argument greater credibility.",
+      "target": "A well-constructed rhetorical concession — 'While it is true that... nevertheless...' — is not weakness but a strategic move that disarms the audience's skepticism and lends the subsequent counter-argument greater credibility.",
       "native": "Una concesión retórica bien construida, 'Si bien es cierto que... sin embargo...', no es debilidad sino un movimiento estratégico que desarma el escepticismo del público y otorga mayor credibilidad al contraargumento subsiguiente.",
       "unit": 25,
       "level": 6,
       "topic": "rhetoric_concession",
-      "en": "A well-constructed rhetorical concession — 'While it is true that... nevertheless...' — is not weakness but a strategic move that disarms the audience's scepticism and lends the subsequent counter-argument greater credibility.",
+      "en": "A well-constructed rhetorical concession — 'While it is true that... nevertheless...' — is not weakness but a strategic move that disarms the audience's skepticism and lends the subsequent counter-argument greater credibility.",
       "es": "Una concesión retórica bien construida, 'Si bien es cierto que... sin embargo...', no es debilidad sino un movimiento estratégico que desarma el escepticismo del público y otorga mayor credibilidad al contraargumento subsiguiente."
     },
     {
@@ -8442,12 +8442,12 @@
     },
     {
       "id": "reading_u25_s015",
-      "target": "Hedging language in persuasive discourse — 'it could be argued that', 'the evidence suggests' — can paradoxically increase persuasive force by signalling epistemic honesty rather than dogmatic commitment.",
+      "target": "Hedging language in persuasive discourse — 'it could be argued that', 'the evidence suggests' — can paradoxically increase persuasive force by signaling epistemic honesty rather than dogmatic commitment.",
       "native": "El lenguaje de atenuación en el discurso persuasivo, 'podría argumentarse que', 'la evidencia sugiere', puede paradójicamente aumentar la fuerza persuasiva al señalar honestidad epistémica en lugar de compromiso dogmático.",
       "unit": 25,
       "level": 6,
       "topic": "rhetoric_hedging",
-      "en": "Hedging language in persuasive discourse — 'it could be argued that', 'the evidence suggests' — can paradoxically increase persuasive force by signalling epistemic honesty rather than dogmatic commitment.",
+      "en": "Hedging language in persuasive discourse — 'it could be argued that', 'the evidence suggests' — can paradoxically increase persuasive force by signaling epistemic honesty rather than dogmatic commitment.",
       "es": "El lenguaje de atenuación en el discurso persuasivo, 'podría argumentarse que', 'la evidencia sugiere', puede paradójicamente aumentar la fuerza persuasiva al señalar honestidad epistémica en lugar de compromiso dogmático."
     },
     {
@@ -8592,12 +8592,12 @@
     },
     {
       "id": "reading_u25_s030",
-      "target": "To achieve full rhetorical mastery, the speaker must integrate ethos, pathos, and logos seamlessly — credibility, emotional resonance, and logical rigour reinforcing each other rather than competing for the audience's attention.",
+      "target": "To achieve full rhetorical mastery, the speaker must integrate ethos, pathos, and logos seamlessly — credibility, emotional resonance, and logical rigor reinforcing each other rather than competing for the audience's attention.",
       "native": "Para lograr el pleno dominio retórico, el orador debe integrar el ethos, el pathos y el logos sin fisuras: la credibilidad, la resonancia emocional y el rigor lógico reforzándose mutuamente en lugar de competir por la atención del público.",
       "unit": 25,
       "level": 6,
       "topic": "rhetoric_fundamentals",
-      "en": "To achieve full rhetorical mastery, the speaker must integrate ethos, pathos, and logos seamlessly — credibility, emotional resonance, and logical rigour reinforcing each other rather than competing for the audience's attention.",
+      "en": "To achieve full rhetorical mastery, the speaker must integrate ethos, pathos, and logos seamlessly — credibility, emotional resonance, and logical rigor reinforcing each other rather than competing for the audience's attention.",
       "es": "Para lograr el pleno dominio retórico, el orador debe integrar el ethos, el pathos y el logos sin fisuras: la credibilidad, la resonancia emocional y el rigor lógico reforzándose mutuamente en lugar de competir por la atención del público."
     },
     {
@@ -8612,12 +8612,12 @@
     },
     {
       "id": "reading_u26_s002",
-      "target": "Free indirect discourse — the technique of rendering a character's thoughts in third person while preserving the emotional colouring of their interior voice — creates an intimacy between reader and character that pure third-person narration cannot achieve.",
+      "target": "Free indirect discourse — the technique of rendering a character's thoughts in third person while preserving the emotional coloring of their interior voice — creates an intimacy between reader and character that pure third-person narration cannot achieve.",
       "native": "El discurso indirecto libre, la técnica de presentar los pensamientos de un personaje en tercera persona mientras se preserva el colorido emocional de su voz interior, crea una intimidad entre lector y personaje que la narración puramente en tercera persona no puede lograr.",
       "unit": 26,
       "level": 6,
       "topic": "literature_technique",
-      "en": "Free indirect discourse — the technique of rendering a character's thoughts in third person while preserving the emotional colouring of their interior voice — creates an intimacy between reader and character that pure third-person narration cannot achieve.",
+      "en": "Free indirect discourse — the technique of rendering a character's thoughts in third person while preserving the emotional coloring of their interior voice — creates an intimacy between reader and character that pure third-person narration cannot achieve.",
       "es": "El discurso indirecto libre, la técnica de presentar los pensamientos de un personaje en tercera persona mientras se preserva el colorido emocional de su voz interior, crea una intimidad entre lector y personaje que la narración puramente en tercera persona no puede lograr."
     },
     {
@@ -8662,22 +8662,22 @@
     },
     {
       "id": "reading_u26_s007",
-      "target": "Intertextuality operates on a spectrum from explicit allusion to unconscious influence: every text is shaped by the texts the author has read, whether or not those debts are acknowledged or even recognised by the author themselves.",
+      "target": "Intertextuality operates on a spectrum from explicit allusion to unconscious influence: every text is shaped by the texts the author has read, whether or not those debts are acknowledged or even recognized by the author themselves.",
       "native": "La intertextualidad opera en un espectro que va desde la alusión explícita hasta la influencia inconsciente: cada texto está moldeado por los textos que el autor ha leído, ya sea que esas deudas sean reconocidas o incluso reconocidas por el propio autor.",
       "unit": 26,
       "level": 6,
       "topic": "literature_intertextuality",
-      "en": "Intertextuality operates on a spectrum from explicit allusion to unconscious influence: every text is shaped by the texts the author has read, whether or not those debts are acknowledged or even recognised by the author themselves.",
+      "en": "Intertextuality operates on a spectrum from explicit allusion to unconscious influence: every text is shaped by the texts the author has read, whether or not those debts are acknowledged or even recognized by the author themselves.",
       "es": "La intertextualidad opera en un espectro que va desde la alusión explícita hasta la influencia inconsciente: cada texto está moldeado por los textos que el autor ha leído, ya sea que esas deudas sean reconocidas o incluso reconocidas por el propio autor."
     },
     {
       "id": "reading_u26_s008",
-      "target": "The epiphany — the sudden illumination that reconfigures a character's understanding of themselves and their world — is not a climax but a caesura: everything that follows is coloured by what has been irreversibly understood.",
+      "target": "The epiphany — the sudden illumination that reconfigures a character's understanding of themselves and their world — is not a climax but a caesura: everything that follows is colored by what has been irreversibly understood.",
       "native": "La epifanía, la iluminación súbita que reconfigura la comprensión de un personaje sobre sí mismo y su mundo, no es un clímax sino una cesura: todo lo que sigue está coloreado por lo que ha sido irreversiblemente comprendido.",
       "unit": 26,
       "level": 6,
       "topic": "literature_character",
-      "en": "The epiphany — the sudden illumination that reconfigures a character's understanding of themselves and their world — is not a climax but a caesura: everything that follows is coloured by what has been irreversibly understood.",
+      "en": "The epiphany — the sudden illumination that reconfigures a character's understanding of themselves and their world — is not a climax but a caesura: everything that follows is colored by what has been irreversibly understood.",
       "es": "La epifanía, la iluminación súbita que reconfigura la comprensión de un personaje sobre sí mismo y su mundo, no es un clímax sino una cesura: todo lo que sigue está coloreado por lo que ha sido irreversiblemente comprendido."
     },
     {
@@ -8742,22 +8742,22 @@
     },
     {
       "id": "reading_u26_s015",
-      "target": "Magic realism achieves its distinctive effect by treating the fantastical with the same matter-of-fact narration reserved for the mundane, refusing to establish a hierarchy between the two registers and thereby destabilising the reader's sense of what is real.",
+      "target": "Magic realism achieves its distinctive effect by treating the fantastical with the same matter-of-fact narration reserved for the mundane, refusing to establish a hierarchy between the two registers and thereby destabilizing the reader's sense of what is real.",
       "native": "El realismo mágico logra su efecto distintivo al tratar lo fantástico con la misma narración de hecho que se reserva para lo mundano, rehusando establecer una jerarquía entre los dos registros y desestabilizando así el sentido del lector sobre qué es real.",
       "unit": 26,
       "level": 6,
       "topic": "literature_genre",
-      "en": "Magic realism achieves its distinctive effect by treating the fantastical with the same matter-of-fact narration reserved for the mundane, refusing to establish a hierarchy between the two registers and thereby destabilising the reader's sense of what is real.",
+      "en": "Magic realism achieves its distinctive effect by treating the fantastical with the same matter-of-fact narration reserved for the mundane, refusing to establish a hierarchy between the two registers and thereby destabilizing the reader's sense of what is real.",
       "es": "El realismo mágico logra su efecto distintivo al tratar lo fantástico con la misma narración de hecho que se reserva para lo mundano, rehusando establecer una jerarquía entre los dos registros y desestabilizando así el sentido del lector sobre qué es real."
     },
     {
       "id": "reading_u26_s016",
-      "target": "Close reading — the patient, line-by-line attention to the specific choices an author has made — is the foundation of literary criticism: all theoretical frameworks are only as useful as the textual evidence that can be marshalled to support them.",
+      "target": "Close reading — the patient, line-by-line attention to the specific choices an author has made — is the foundation of literary criticism: all theoretical frameworks are only as useful as the textual evidence that can be marshaled to support them.",
       "native": "La lectura minuciosa, la atención paciente línea por línea a las elecciones específicas que un autor ha hecho, es el fundamento de la crítica literaria: todos los marcos teóricos son solo tan útiles como la evidencia textual que puede movilizarse para respaldarlos.",
       "unit": 26,
       "level": 6,
       "topic": "literature_criticism",
-      "en": "Close reading — the patient, line-by-line attention to the specific choices an author has made — is the foundation of literary criticism: all theoretical frameworks are only as useful as the textual evidence that can be marshalled to support them.",
+      "en": "Close reading — the patient, line-by-line attention to the specific choices an author has made — is the foundation of literary criticism: all theoretical frameworks are only as useful as the textual evidence that can be marshaled to support them.",
       "es": "La lectura minuciosa, la atención paciente línea por línea a las elecciones específicas que un autor ha hecho, es el fundamento de la crítica literaria: todos los marcos teóricos son solo tan útiles como la evidencia textual que puede movilizarse para respaldarlos."
     },
     {
@@ -8782,12 +8782,12 @@
     },
     {
       "id": "reading_u26_s019",
-      "target": "A dystopian text is always, implicitly, a critique of the present: by extrapolating a contemporary tendency to its logical extreme, the narrative makes visible what might be ignored or naturalised in the society that produced it.",
+      "target": "A dystopian text is always, implicitly, a critique of the present: by extrapolating a contemporary tendency to its logical extreme, the narrative makes visible what might be ignored or naturalized in the society that produced it.",
       "native": "Un texto distópico es siempre, implícitamente, una crítica del presente: al extrapolar una tendencia contemporánea a su extremo lógico, la narrativa hace visible lo que podría ignorarse o naturalizarse en la sociedad que lo produjo.",
       "unit": 26,
       "level": 6,
       "topic": "literature_genre",
-      "en": "A dystopian text is always, implicitly, a critique of the present: by extrapolating a contemporary tendency to its logical extreme, the narrative makes visible what might be ignored or naturalised in the society that produced it.",
+      "en": "A dystopian text is always, implicitly, a critique of the present: by extrapolating a contemporary tendency to its logical extreme, the narrative makes visible what might be ignored or naturalized in the society that produced it.",
       "es": "Un texto distópico es siempre, implícitamente, una crítica del presente: al extrapolar una tendencia contemporánea a su extremo lógico, la narrativa hace visible lo que podría ignorarse o naturalizarse en la sociedad que lo produjo."
     },
     {
@@ -8822,22 +8822,22 @@
     },
     {
       "id": "reading_u26_s023",
-      "target": "Parody requires a more sophisticated understanding of its target than any sincere imitation: to exaggerate a style for comic effect, one must have internalised that style deeply enough to know exactly which elements to amplify.",
+      "target": "Parody requires a more sophisticated understanding of its target than any sincere imitation: to exaggerate a style for comic effect, one must have internalized that style deeply enough to know exactly which elements to amplify.",
       "native": "La parodia requiere una comprensión más sofisticada de su objetivo que cualquier imitación sincera: para exagerar un estilo con efecto cómico, uno debe haber internalizado ese estilo lo suficientemente profundamente como para saber exactamente qué elementos amplificar.",
       "unit": 26,
       "level": 6,
       "topic": "literature_satire",
-      "en": "Parody requires a more sophisticated understanding of its target than any sincere imitation: to exaggerate a style for comic effect, one must have internalised that style deeply enough to know exactly which elements to amplify.",
+      "en": "Parody requires a more sophisticated understanding of its target than any sincere imitation: to exaggerate a style for comic effect, one must have internalized that style deeply enough to know exactly which elements to amplify.",
       "es": "La parodia requiere una comprensión más sofisticada de su objetivo que cualquier imitación sincera: para exagerar un estilo con efecto cómico, uno debe haber internalizado ese estilo lo suficientemente profundamente como para saber exactamente qué elementos amplificar."
     },
     {
       "id": "reading_u26_s024",
-      "target": "Characterisation achieves depth not through description but through contradiction: a character who surprises us while remaining recognisably themselves reveals the irreducible complexity of a human self.",
+      "target": "Characterization achieves depth not through description but through contradiction: a character who surprises us while remaining recognizably themselves reveals the irreducible complexity of a human self.",
       "native": "La caracterización logra profundidad no a través de la descripción sino a través de la contradicción: un personaje que nos sorprende mientras permanece reconociblemente él mismo revela la irreductible complejidad de un ser humano.",
       "unit": 26,
       "level": 6,
       "topic": "literature_character",
-      "en": "Characterisation achieves depth not through description but through contradiction: a character who surprises us while remaining recognisably themselves reveals the irreducible complexity of a human self.",
+      "en": "Characterization achieves depth not through description but through contradiction: a character who surprises us while remaining recognizably themselves reveals the irreducible complexity of a human self.",
       "es": "La caracterización logra profundidad no a través de la descripción sino a través de la contradicción: un personaje que nos sorprende mientras permanece reconociblemente él mismo revela la irreductible complejidad de un ser humano."
     },
     {
@@ -8862,12 +8862,12 @@
     },
     {
       "id": "reading_u26_s027",
-      "target": "The ambiguity that characterises the greatest literary texts is not a defect of communication but a feature: it allows the work to sustain multiple legitimate interpretations, making it inexhaustible as a cultural resource across time.",
+      "target": "The ambiguity that characterizes the greatest literary texts is not a defect of communication but a feature: it allows the work to sustain multiple legitimate interpretations, making it inexhaustible as a cultural resource across time.",
       "native": "La ambigüedad que caracteriza los más grandes textos literarios no es un defecto de comunicación sino una característica: permite que la obra sostenga múltiples interpretaciones legítimas, haciéndola inagotable como recurso cultural a través del tiempo.",
       "unit": 26,
       "level": 6,
       "topic": "literature_ambiguity",
-      "en": "The ambiguity that characterises the greatest literary texts is not a defect of communication but a feature: it allows the work to sustain multiple legitimate interpretations, making it inexhaustible as a cultural resource across time.",
+      "en": "The ambiguity that characterizes the greatest literary texts is not a defect of communication but a feature: it allows the work to sustain multiple legitimate interpretations, making it inexhaustible as a cultural resource across time.",
       "es": "La ambigüedad que caracteriza los más grandes textos literarios no es un defecto de comunicación sino una característica: permite que la obra sostenga múltiples interpretaciones legítimas, haciéndola inagotable como recurso cultural a través del tiempo."
     },
     {
@@ -8912,12 +8912,12 @@
     },
     {
       "id": "reading_u27_s002",
-      "target": "Deadpan humour operates on the comic incongruity between form and content: the scrupulously serious delivery of absurd material forces the audience to do the interpretive work themselves, which makes the eventual recognition of the joke more satisfying.",
+      "target": "Deadpan humor operates on the comic incongruity between form and content: the scrupulously serious delivery of absurd material forces the audience to do the interpretive work themselves, which makes the eventual recognition of the joke more satisfying.",
       "native": "El humor deadpan opera sobre la incongruencia cómica entre forma y contenido: la entrega escrupulosamente seria de material absurdo obliga al público a hacer el trabajo interpretativo ellos mismos, lo que hace que el reconocimiento eventual del chiste sea más satisfactorio.",
       "unit": 27,
       "level": 6,
       "topic": "humour_deadpan",
-      "en": "Deadpan humour operates on the comic incongruity between form and content: the scrupulously serious delivery of absurd material forces the audience to do the interpretive work themselves, which makes the eventual recognition of the joke more satisfying.",
+      "en": "Deadpan humor operates on the comic incongruity between form and content: the scrupulously serious delivery of absurd material forces the audience to do the interpretive work themselves, which makes the eventual recognition of the joke more satisfying.",
       "es": "El humor deadpan opera sobre la incongruencia cómica entre forma y contenido: la entrega escrupulosamente seria de material absurdo obliga al público a hacer el trabajo interpretativo ellos mismos, lo que hace que el reconocimiento eventual del chiste sea más satisfactorio."
     },
     {
@@ -8942,42 +8942,42 @@
     },
     {
       "id": "reading_u27_s005",
-      "target": "Sarcasm is verbal irony weaponised: while irony may be playful or even affectionate, sarcasm is always pointed, always at someone's expense, always carrying the implication that the target should have known better.",
+      "target": "Sarcasm is verbal irony weaponized: while irony may be playful or even affectionate, sarcasm is always pointed, always at someone's expense, always carrying the implication that the target should have known better.",
       "native": "El sarcasmo es la ironía verbal convertida en arma: mientras que la ironía puede ser juguetona o incluso afectuosa, el sarcasmo siempre es punzante, siempre a expensas de alguien, siempre llevando la implicación de que el objetivo debería haber sabido mejor.",
       "unit": 27,
       "level": 6,
       "topic": "humour_sarcasm",
-      "en": "Sarcasm is verbal irony weaponised: while irony may be playful or even affectionate, sarcasm is always pointed, always at someone's expense, always carrying the implication that the target should have known better.",
+      "en": "Sarcasm is verbal irony weaponized: while irony may be playful or even affectionate, sarcasm is always pointed, always at someone's expense, always carrying the implication that the target should have known better.",
       "es": "El sarcasmo es la ironía verbal convertida en arma: mientras que la ironía puede ser juguetona o incluso afectuosa, el sarcasmo siempre es punzante, siempre a expensas de alguien, siempre llevando la implicación de que el objetivo debería haber sabido mejor."
     },
     {
       "id": "reading_u27_s006",
-      "target": "The incongruity theory of humour explains why the same situation can be terrifying or hilarious depending on its framing: humour arises when an incongruous element is resolved in a way that retrospectively makes sense, releasing the tension the incongruity created.",
+      "target": "The incongruity theory of humor explains why the same situation can be terrifying or hilarious depending on its framing: humor arises when an incongruous element is resolved in a way that retrospectively makes sense, releasing the tension the incongruity created.",
       "native": "La teoría de la incongruencia del humor explica por qué la misma situación puede ser aterradora o hilarante dependiendo de su encuadre: el humor surge cuando un elemento incongruente se resuelve de una manera que retrospectivamente tiene sentido, liberando la tensión que creó la incongruencia.",
       "unit": 27,
       "level": 6,
       "topic": "humour_theory",
-      "en": "The incongruity theory of humour explains why the same situation can be terrifying or hilarious depending on its framing: humour arises when an incongruous element is resolved in a way that retrospectively makes sense, releasing the tension the incongruity created.",
+      "en": "The incongruity theory of humor explains why the same situation can be terrifying or hilarious depending on its framing: humor arises when an incongruous element is resolved in a way that retrospectively makes sense, releasing the tension the incongruity created.",
       "es": "La teoría de la incongruencia del humor explica por qué la misma situación puede ser aterradora o hilarante dependiendo de su encuadre: el humor surge cuando un elemento incongruente se resuelve de una manera que retrospectivamente tiene sentido, liberando la tensión que creó la incongruencia."
     },
     {
       "id": "reading_u27_s007",
-      "target": "Self-deprecating humour is a sophisticated social weapon: by attacking oneself before others can, the speaker simultaneously demonstrates confidence, disarms potential criticism, and creates an intimacy with the audience based on shared vulnerability.",
+      "target": "Self-deprecating humor is a sophisticated social weapon: by attacking oneself before others can, the speaker simultaneously demonstrates confidence, disarms potential criticism, and creates an intimacy with the audience based on shared vulnerability.",
       "native": "El humor autodespreciativo es un arma social sofisticada: al atacarse a sí mismo antes de que otros puedan hacerlo, el hablante demuestra simultáneamente confianza, desarma la crítica potencial y crea una intimidad con el público basada en la vulnerabilidad compartida.",
       "unit": 27,
       "level": 6,
       "topic": "humour_self_deprecating",
-      "en": "Self-deprecating humour is a sophisticated social weapon: by attacking oneself before others can, the speaker simultaneously demonstrates confidence, disarms potential criticism, and creates an intimacy with the audience based on shared vulnerability.",
+      "en": "Self-deprecating humor is a sophisticated social weapon: by attacking oneself before others can, the speaker simultaneously demonstrates confidence, disarms potential criticism, and creates an intimacy with the audience based on shared vulnerability.",
       "es": "El humor autodespreciativo es un arma social sofisticada: al atacarse a sí mismo antes de que otros puedan hacerlo, el hablante demuestra simultáneamente confianza, desarma la crítica potencial y crea una intimidad con el público basada en la vulnerabilidad compartida."
     },
     {
       "id": "reading_u27_s008",
-      "target": "Black humour operates on the premise that the only adequate response to genuinely intolerable realities is laughter — not because the realities are not serious, but because earnestness in the face of the absurd is itself a form of capitulation.",
+      "target": "Black humor operates on the premise that the only adequate response to genuinely intolerable realities is laughter — not because the realities are not serious, but because earnestness in the face of the absurd is itself a form of capitulation.",
       "native": "El humor negro opera sobre la premisa de que la única respuesta adecuada a realidades genuinamente intolerables es la risa, no porque las realidades no sean serias, sino porque la seriedad ante lo absurdo es en sí misma una forma de capitulación.",
       "unit": 27,
       "level": 6,
       "topic": "humour_black",
-      "en": "Black humour operates on the premise that the only adequate response to genuinely intolerable realities is laughter — not because the realities are not serious, but because earnestness in the face of the absurd is itself a form of capitulation.",
+      "en": "Black humor operates on the premise that the only adequate response to genuinely intolerable realities is laughter — not because the realities are not serious, but because earnestness in the face of the absurd is itself a form of capitulation.",
       "es": "El humor negro opera sobre la premisa de que la única respuesta adecuada a realidades genuinamente intolerables es la risa, no porque las realidades no sean serias, sino porque la seriedad ante lo absurdo es en sí misma una forma de capitulación."
     },
     {
@@ -9022,12 +9022,12 @@
     },
     {
       "id": "reading_u27_s013",
-      "target": "Gallows humour is most powerful in its proper context: the laughter that medical professionals, soldiers, or disaster survivors share about the worst aspects of their experience is unintelligible — and sometimes offensive — to outsiders who have not shared the ordeal.",
+      "target": "Gallows humor is most powerful in its proper context: the laughter that medical professionals, soldiers, or disaster survivors share about the worst aspects of their experience is unintelligible — and sometimes offensive — to outsiders who have not shared the ordeal.",
       "native": "El humor de horca es más poderoso en su contexto apropiado: la risa que los profesionales médicos, soldados o sobrevivientes de desastres comparten sobre los peores aspectos de su experiencia es ininteligible, y a veces ofensiva, para los forasteros que no han compartido el calvario.",
       "unit": 27,
       "level": 6,
       "topic": "humour_gallows",
-      "en": "Gallows humour is most powerful in its proper context: the laughter that medical professionals, soldiers, or disaster survivors share about the worst aspects of their experience is unintelligible — and sometimes offensive — to outsiders who have not shared the ordeal.",
+      "en": "Gallows humor is most powerful in its proper context: the laughter that medical professionals, soldiers, or disaster survivors share about the worst aspects of their experience is unintelligible — and sometimes offensive — to outsiders who have not shared the ordeal.",
       "es": "El humor de horca es más poderoso en su contexto apropiado: la risa que los profesionales médicos, soldados o sobrevivientes de desastres comparten sobre los peores aspectos de su experiencia es ininteligible, y a veces ofensiva, para los forasteros que no han compartido el calvario."
     },
     {
@@ -9042,12 +9042,12 @@
     },
     {
       "id": "reading_u27_s015",
-      "target": "Situational irony — the gulf between expectation and outcome — derives its comic force from the retrospective realisation that the result was, in some sense, always inevitable, even though no one could have predicted it at the time.",
+      "target": "Situational irony — the gulf between expectation and outcome — derives its comic force from the retrospective realization that the result was, in some sense, always inevitable, even though no one could have predicted it at the time.",
       "native": "La ironía situacional, la brecha entre la expectativa y el resultado, deriva su fuerza cómica de la realización retrospectiva de que el resultado fue, en cierto sentido, siempre inevitable, aunque nadie pudiera haberlo predicho en ese momento.",
       "unit": 27,
       "level": 6,
       "topic": "humour_irony",
-      "en": "Situational irony — the gulf between expectation and outcome — derives its comic force from the retrospective realisation that the result was, in some sense, always inevitable, even though no one could have predicted it at the time.",
+      "en": "Situational irony — the gulf between expectation and outcome — derives its comic force from the retrospective realization that the result was, in some sense, always inevitable, even though no one could have predicted it at the time.",
       "es": "La ironía situacional, la brecha entre la expectativa y el resultado, deriva su fuerza cómica de la realización retrospectiva de que el resultado fue, en cierto sentido, siempre inevitable, aunque nadie pudiera haberlo predicho en ese momento."
     },
     {
@@ -9062,12 +9062,12 @@
     },
     {
       "id": "reading_u27_s017",
-      "target": "The social function of humour is partly to maintain group cohesion by marking the boundaries of in-group membership: shared laughter at the same reference confirms that the laughing parties inhabit the same cultural world.",
+      "target": "The social function of humor is partly to maintain group cohesion by marking the boundaries of in-group membership: shared laughter at the same reference confirms that the laughing parties inhabit the same cultural world.",
       "native": "La función social del humor es en parte mantener la cohesión del grupo al marcar los límites de la membresía del grupo interno: la risa compartida ante la misma referencia confirma que las partes que ríen habitan el mismo mundo cultural.",
       "unit": 27,
       "level": 6,
       "topic": "humour_social",
-      "en": "The social function of humour is partly to maintain group cohesion by marking the boundaries of in-group membership: shared laughter at the same reference confirms that the laughing parties inhabit the same cultural world.",
+      "en": "The social function of humor is partly to maintain group cohesion by marking the boundaries of in-group membership: shared laughter at the same reference confirms that the laughing parties inhabit the same cultural world.",
       "es": "La función social del humor es en parte mantener la cohesión del grupo al marcar los límites de la membresía del grupo interno: la risa compartida ante la misma referencia confirma que las partes que ríen habitan el mismo mundo cultural."
     },
     {
@@ -9082,22 +9082,22 @@
     },
     {
       "id": "reading_u27_s019",
-      "target": "The tongue-in-cheek register — performing sincerity while signalling insincerity — requires of the audience a particularly sophisticated double reading: simultaneously understanding what is said and what is implied while maintaining the fiction that both can be true.",
+      "target": "The tongue-in-cheek register — performing sincerity while signaling insincerity — requires of the audience a particularly sophisticated double reading: simultaneously understanding what is said and what is implied while maintaining the fiction that both can be true.",
       "native": "El registro irónico, actuando sinceridad mientras se señala insinceridad, requiere del público una lectura doble particularmente sofisticada: entender simultáneamente lo que se dice y lo que se implica mientras se mantiene la ficción de que ambos pueden ser verdaderos.",
       "unit": 27,
       "level": 6,
       "topic": "humour_irony",
-      "en": "The tongue-in-cheek register — performing sincerity while signalling insincerity — requires of the audience a particularly sophisticated double reading: simultaneously understanding what is said and what is implied while maintaining the fiction that both can be true.",
+      "en": "The tongue-in-cheek register — performing sincerity while signaling insincerity — requires of the audience a particularly sophisticated double reading: simultaneously understanding what is said and what is implied while maintaining the fiction that both can be true.",
       "es": "El registro irónico, actuando sinceridad mientras se señala insinceridad, requiere del público una lectura doble particularmente sofisticada: entender simultáneamente lo que se dice y lo que se implica mientras se mantiene la ficción de que ambos pueden ser verdaderos."
     },
     {
       "id": "reading_u27_s020",
-      "target": "The acerbic quality of certain British humour — sharp, cool, and slightly contemptuous — reflects a cultural suspicion of enthusiasm: passion is viewed as indecorous, and wit that maintains an emotional distance from its own cleverness is considered the higher accomplishment.",
+      "target": "The acerbic quality of certain British humor — sharp, cool, and slightly contemptuous — reflects a cultural suspicion of enthusiasm: passion is viewed as indecorous, and wit that maintains an emotional distance from its own cleverness is considered the higher accomplishment.",
       "native": "La cualidad acerba de cierto humor británico, agudo, frío y ligeramente despectivo, refleja una sospecha cultural hacia el entusiasmo: la pasión se considera indecorosa, y el ingenio que mantiene una distancia emocional de su propia astucia se considera el logro superior.",
       "unit": 27,
       "level": 6,
       "topic": "humour_wit",
-      "en": "The acerbic quality of certain British humour — sharp, cool, and slightly contemptuous — reflects a cultural suspicion of enthusiasm: passion is viewed as indecorous, and wit that maintains an emotional distance from its own cleverness is considered the higher accomplishment.",
+      "en": "The acerbic quality of certain British humor — sharp, cool, and slightly contemptuous — reflects a cultural suspicion of enthusiasm: passion is viewed as indecorous, and wit that maintains an emotional distance from its own cleverness is considered the higher accomplishment.",
       "es": "La cualidad acerba de cierto humor británico, agudo, frío y ligeramente despectivo, refleja una sospecha cultural hacia el entusiasmo: la pasión se considera indecorosa, y el ingenio que mantiene una distancia emocional de su propia astucia se considera el logro superior."
     },
     {
@@ -9112,12 +9112,12 @@
     },
     {
       "id": "reading_u27_s022",
-      "target": "Caricature achieves truth through distortion: by exaggerating a recognisable trait to the point of grotesque, it isolates what is most characteristic about its subject and forces the viewer to confront it stripped of the softening detail of real life.",
+      "target": "Caricature achieves truth through distortion: by exaggerating a recognizable trait to the point of grotesque, it isolates what is most characteristic about its subject and forces the viewer to confront it stripped of the softening detail of real life.",
       "native": "La caricatura logra la verdad a través de la distorsión: al exagerar un rasgo reconocible hasta el punto de lo grotesco, aísla lo más característico sobre su sujeto y obliga al espectador a confrontarlo despojado del detalle atenuante de la vida real.",
       "unit": 27,
       "level": 6,
       "topic": "humour_caricature",
-      "en": "Caricature achieves truth through distortion: by exaggerating a recognisable trait to the point of grotesque, it isolates what is most characteristic about its subject and forces the viewer to confront it stripped of the softening detail of real life.",
+      "en": "Caricature achieves truth through distortion: by exaggerating a recognizable trait to the point of grotesque, it isolates what is most characteristic about its subject and forces the viewer to confront it stripped of the softening detail of real life.",
       "es": "La caricatura logra la verdad a través de la distorsión: al exagerar un rasgo reconocible hasta el punto de lo grotesco, aísla lo más característico sobre su sujeto y obliga al espectador a confrontarlo despojado del detalle atenuante de la vida real."
     },
     {
@@ -9142,22 +9142,22 @@
     },
     {
       "id": "reading_u27_s025",
-      "target": "The absurdist tradition in humour does not merely find existing reality funny; it posits an alternative logic — more rigorous and more consistent than ordinary common sense — in which the absurd becomes the norm and the normal becomes the exception.",
+      "target": "The absurdist tradition in humor does not merely find existing reality funny; it posits an alternative logic — more rigorous and more consistent than ordinary common sense — in which the absurd becomes the norm and the normal becomes the exception.",
       "native": "La tradición absurdista en el humor no simplemente encuentra graciosa la realidad existente; postula una lógica alternativa, más rigurosa y más consistente que el sentido común ordinario, en la cual lo absurdo se convierte en la norma y lo normal en la excepción.",
       "unit": 27,
       "level": 6,
       "topic": "humour_absurdist",
-      "en": "The absurdist tradition in humour does not merely find existing reality funny; it posits an alternative logic — more rigorous and more consistent than ordinary common sense — in which the absurd becomes the norm and the normal becomes the exception.",
+      "en": "The absurdist tradition in humor does not merely find existing reality funny; it posits an alternative logic — more rigorous and more consistent than ordinary common sense — in which the absurd becomes the norm and the normal becomes the exception.",
       "es": "La tradición absurdista en el humor no simplemente encuentra graciosa la realidad existente; postula una lógica alternativa, más rigurosa y más consistente que el sentido común ordinario, en la cual lo absurdo se convierte en la norma y lo normal en la excepción."
     },
     {
       "id": "reading_u27_s026",
-      "target": "Innuendo relies on the audience's willingness to interpret, and thereby to incriminate themselves: by making the audience supply the taboo meaning the speaker has declined to state, innuendo makes them complicit in their own scandalisation.",
+      "target": "Innuendo relies on the audience's willingness to interpret, and thereby to incriminate themselves: by making the audience supply the taboo meaning the speaker has declined to state, innuendo makes them complicit in their own scandalization.",
       "native": "La insinuación se basa en la disposición del público a interpretar y así incriminarse a sí mismo: al hacer que el público suministre el significado tabú que el hablante se ha negado a declarar, la insinuación los hace cómplices de su propia escandalización.",
       "unit": 27,
       "level": 6,
       "topic": "humour_innuendo",
-      "en": "Innuendo relies on the audience's willingness to interpret, and thereby to incriminate themselves: by making the audience supply the taboo meaning the speaker has declined to state, innuendo makes them complicit in their own scandalisation.",
+      "en": "Innuendo relies on the audience's willingness to interpret, and thereby to incriminate themselves: by making the audience supply the taboo meaning the speaker has declined to state, innuendo makes them complicit in their own scandalization.",
       "es": "La insinuación se basa en la disposición del público a interpretar y así incriminarse a sí mismo: al hacer que el público suministre el significado tabú que el hablante se ha negado a declarar, la insinuación los hace cómplices de su propia escandalización."
     },
     {
@@ -9182,22 +9182,22 @@
     },
     {
       "id": "reading_u27_s029",
-      "target": "Humour is inherently cultural and historically bounded: what convulses one generation with laughter becomes opaque, offensive, or simply unfunny to the next, which is why comedy ages more quickly than almost any other art form.",
+      "target": "Humor is inherently cultural and historically bounded: what convulses one generation with laughter becomes opaque, offensive, or simply unfunny to the next, which is why comedy ages more quickly than almost any other art form.",
       "native": "El humor es inherentemente cultural e históricamente acotado: lo que convulsiona a una generación de risa se vuelve opaco, ofensivo o simplemente sin gracia para la siguiente, razón por la cual la comedia envejece más rápidamente que casi cualquier otra forma de arte.",
       "unit": 27,
       "level": 6,
       "topic": "humour_social",
-      "en": "Humour is inherently cultural and historically bounded: what convulses one generation with laughter becomes opaque, offensive, or simply unfunny to the next, which is why comedy ages more quickly than almost any other art form.",
+      "en": "Humor is inherently cultural and historically bounded: what convulses one generation with laughter becomes opaque, offensive, or simply unfunny to the next, which is why comedy ages more quickly than almost any other art form.",
       "es": "El humor es inherentemente cultural e históricamente acotado: lo que convulsiona a una generación de risa se vuelve opaco, ofensivo o simplemente sin gracia para la siguiente, razón por la cual la comedia envejece más rápidamente que casi cualquier otra forma de arte."
     },
     {
       "id": "reading_u27_s030",
-      "target": "At the highest level of English proficiency, mastering humour and irony is not optional but essential: the inability to detect sarcasm, understatement, or deadpan delivery leaves the learner structurally excluded from large swaths of the most authentic and culturally significant native communication.",
+      "target": "At the highest level of English proficiency, mastering humor and irony is not optional but essential: the inability to detect sarcasm, understatement, or deadpan delivery leaves the learner structurally excluded from large swaths of the most authentic and culturally significant native communication.",
       "native": "En el nivel más alto de competencia en inglés, dominar el humor y la ironía no es opcional sino esencial: la incapacidad de detectar el sarcasmo, la subestimación o la entrega deadpan deja al aprendiz estructuralmente excluido de grandes porciones de la comunicación nativa más auténtica y culturalmente significativa.",
       "unit": 27,
       "level": 6,
       "topic": "humour_mastery",
-      "en": "At the highest level of English proficiency, mastering humour and irony is not optional but essential: the inability to detect sarcasm, understatement, or deadpan delivery leaves the learner structurally excluded from large swaths of the most authentic and culturally significant native communication.",
+      "en": "At the highest level of English proficiency, mastering humor and irony is not optional but essential: the inability to detect sarcasm, understatement, or deadpan delivery leaves the learner structurally excluded from large swaths of the most authentic and culturally significant native communication.",
       "es": "En el nivel más alto de competencia en inglés, dominar el humor y la ironía no es opcional sino esencial: la incapacidad de detectar el sarcasmo, la subestimación o la entrega deadpan deja al aprendiz estructuralmente excluido de grandes porciones de la comunicación nativa más auténtica y culturalmente significativa."
     },
     {
@@ -9212,12 +9212,12 @@
     },
     {
       "id": "reading_u28_s002",
-      "target": "Nominalisation — converting a dynamic verb into a static noun — is the grammatical signature of formal, institutional language: 'the investigation of corruption' sounds more objective than 'we investigated corruption' because the nominal form conceals the agent and reduces the action to a concept.",
+      "target": "Nominalization — converting a dynamic verb into a static noun — is the grammatical signature of formal, institutional language: 'the investigation of corruption' sounds more objective than 'we investigated corruption' because the nominal form conceals the agent and reduces the action to a concept.",
       "native": "La nominalización, convertir un verbo dinámico en un sustantivo estático, es la firma gramatical del lenguaje formal e institucional: 'la investigación de la corrupción' suena más objetivo que 'investigamos la corrupción' porque la forma nominal oculta al agente y reduce la acción a un concepto.",
       "unit": 28,
       "level": 6,
       "topic": "registers_nominalisation",
-      "en": "Nominalisation — converting a dynamic verb into a static noun — is the grammatical signature of formal, institutional language: 'the investigation of corruption' sounds more objective than 'we investigated corruption' because the nominal form conceals the agent and reduces the action to a concept.",
+      "en": "Nominalization — converting a dynamic verb into a static noun — is the grammatical signature of formal, institutional language: 'the investigation of corruption' sounds more objective than 'we investigated corruption' because the nominal form conceals the agent and reduces the action to a concept.",
       "es": "La nominalización, convertir un verbo dinámico en un sustantivo estático, es la firma gramatical del lenguaje formal e institucional: 'la investigación de la corrupción' suena más objetivo que 'investigamos la corrupción' porque la forma nominal oculta al agente y reduce la acción a un concepto."
     },
     {
@@ -9282,22 +9282,22 @@
     },
     {
       "id": "reading_u28_s009",
-      "target": "Boilerplate language serves a specific institutional function: standardisation reduces transaction costs, prevents gaps in contractual coverage, and ensures that the parties' expectations are aligned on routine matters, allowing negotiation to focus on genuinely contested provisions.",
+      "target": "Boilerplate language serves a specific institutional function: standardization reduces transaction costs, prevents gaps in contractual coverage, and ensures that the parties' expectations are aligned on routine matters, allowing negotiation to focus on genuinely contested provisions.",
       "native": "El lenguaje tipo sirve una función institucional específica: la estandarización reduce los costos de transacción, previene vacíos en la cobertura contractual y garantiza que las expectativas de las partes estén alineadas en asuntos rutinarios, permitiendo que la negociación se centre en las disposiciones genuinamente controvertidas.",
       "unit": 28,
       "level": 6,
       "topic": "registers_legal",
-      "en": "Boilerplate language serves a specific institutional function: standardisation reduces transaction costs, prevents gaps in contractual coverage, and ensures that the parties' expectations are aligned on routine matters, allowing negotiation to focus on genuinely contested provisions.",
+      "en": "Boilerplate language serves a specific institutional function: standardization reduces transaction costs, prevents gaps in contractual coverage, and ensures that the parties' expectations are aligned on routine matters, allowing negotiation to focus on genuinely contested provisions.",
       "es": "El lenguaje tipo sirve una función institucional específica: la estandarización reduce los costos de transacción, previene vacíos en la cobertura contractual y garantiza que las expectativas de las partes estén alineadas en asuntos rutinarios, permitiendo que la negociación se centre en las disposiciones genuinamente controvertidas."
     },
     {
       "id": "reading_u28_s010",
-      "target": "Register awareness — the capacity to recognise what linguistic features are appropriate to a given communicative situation and to adjust one's language accordingly — is the most practically consequential of all advanced language competencies.",
+      "target": "Register awareness — the capacity to recognize what linguistic features are appropriate to a given communicative situation and to adjust one's language accordingly — is the most practically consequential of all advanced language competencies.",
       "native": "La conciencia de registro, la capacidad de reconocer qué rasgos lingüísticos son apropiados para una situación comunicativa dada y ajustar el lenguaje en consecuencia, es la más prácticamente consecuente de todas las competencias lingüísticas avanzadas.",
       "unit": 28,
       "level": 6,
       "topic": "registers_awareness",
-      "en": "Register awareness — the capacity to recognise what linguistic features are appropriate to a given communicative situation and to adjust one's language accordingly — is the most practically consequential of all advanced language competencies.",
+      "en": "Register awareness — the capacity to recognize what linguistic features are appropriate to a given communicative situation and to adjust one's language accordingly — is the most practically consequential of all advanced language competencies.",
       "es": "La conciencia de registro, la capacidad de reconocer qué rasgos lingüísticos son apropiados para una situación comunicativa dada y ajustar el lenguaje en consecuencia, es la más prácticamente consecuente de todas las competencias lingüísticas avanzadas."
     },
     {
@@ -9362,12 +9362,12 @@
     },
     {
       "id": "reading_u28_s017",
-      "target": "Circumlocution — using many words where fewer would serve — is not always incompetence: in contexts where directness would cause offence, damage a relationship, or create legal liability, the long way round is sometimes the only safe way through.",
+      "target": "Circumlocution — using many words where fewer would serve — is not always incompetence: in contexts where directness would cause offense, damage a relationship, or create legal liability, the long way round is sometimes the only safe way through.",
       "native": "El circunloquio, usar muchas palabras donde bastarían pocas, no siempre es incompetencia: en contextos donde la franqueza causaría ofensa, dañaría una relación o crearía responsabilidad legal, el camino largo es a veces el único camino seguro.",
       "unit": 28,
       "level": 6,
       "topic": "registers_circumlocution",
-      "en": "Circumlocution — using many words where fewer would serve — is not always incompetence: in contexts where directness would cause offence, damage a relationship, or create legal liability, the long way round is sometimes the only safe way through.",
+      "en": "Circumlocution — using many words where fewer would serve — is not always incompetence: in contexts where directness would cause offense, damage a relationship, or create legal liability, the long way round is sometimes the only safe way through.",
       "es": "El circunloquio, usar muchas palabras donde bastarían pocas, no siempre es incompetencia: en contextos donde la franqueza causaría ofensa, dañaría una relación o crearía responsabilidad legal, el camino largo es a veces el único camino seguro."
     },
     {
@@ -9392,12 +9392,12 @@
     },
     {
       "id": "reading_u28_s020",
-      "target": "The most sophisticated register skill is not the ability to use a specialised vocabulary but to move fluidly between registers as contexts demand — code-switching between technical precision and plain accessibility without losing the substance of either.",
+      "target": "The most sophisticated register skill is not the ability to use a specialized vocabulary but to move fluidly between registers as contexts demand — code-switching between technical precision and plain accessibility without losing the substance of either.",
       "native": "La habilidad de registro más sofisticada no es la capacidad de usar un vocabulario especializado sino moverse fluidamente entre registros según lo exijan los contextos, alternando entre precisión técnica y accesibilidad llana sin perder la sustancia de ninguno.",
       "unit": 28,
       "level": 6,
       "topic": "registers_mastery",
-      "en": "The most sophisticated register skill is not the ability to use a specialised vocabulary but to move fluidly between registers as contexts demand — code-switching between technical precision and plain accessibility without losing the substance of either.",
+      "en": "The most sophisticated register skill is not the ability to use a specialized vocabulary but to move fluidly between registers as contexts demand — code-switching between technical precision and plain accessibility without losing the substance of either.",
       "es": "La habilidad de registro más sofisticada no es la capacidad de usar un vocabulario especializado sino moverse fluidamente entre registros según lo exijan los contextos, alternando entre precisión técnica y accesibilidad llana sin perder la sustancia de ninguno."
     },
     {
@@ -9422,22 +9422,22 @@
     },
     {
       "id": "reading_u28_s023",
-      "target": "The emergence of email as the dominant medium of professional communication has created a hybrid register — more formal than speech, less formal than the letter — that most organisations have still not codified, leaving workers to navigate its norms by intuition.",
+      "target": "The emergence of email as the dominant medium of professional communication has created a hybrid register — more formal than speech, less formal than the letter — that most organizations have still not codified, leaving workers to navigate its norms by intuition.",
       "native": "La aparición del correo electrónico como medio dominante de comunicación profesional ha creado un registro híbrido, más formal que el habla, menos formal que la carta, que la mayoría de las organizaciones todavía no ha codificado, dejando a los trabajadores navegar sus normas por intuición.",
       "unit": 28,
       "level": 6,
       "topic": "registers_digital",
-      "en": "The emergence of email as the dominant medium of professional communication has created a hybrid register — more formal than speech, less formal than the letter — that most organisations have still not codified, leaving workers to navigate its norms by intuition.",
+      "en": "The emergence of email as the dominant medium of professional communication has created a hybrid register — more formal than speech, less formal than the letter — that most organizations have still not codified, leaving workers to navigate its norms by intuition.",
       "es": "La aparición del correo electrónico como medio dominante de comunicación profesional ha creado un registro híbrido, más formal que el habla, menos formal que la carta, que la mayoría de las organizaciones todavía no ha codificado, dejando a los trabajadores navegar sus normas por intuición."
     },
     {
       "id": "reading_u28_s024",
-      "target": "Academic language's characteristic use of hedging, passivisation, and nominalisation reflects not cowardice but the epistemological culture of scholarship: the conventions encode a collective commitment to distinguishing what is known from what is claimed, what is shown from what is inferred.",
+      "target": "Academic language's characteristic use of hedging, passivization, and nominalization reflects not cowardice but the epistemological culture of scholarship: the conventions encode a collective commitment to distinguishing what is known from what is claimed, what is shown from what is inferred.",
       "native": "El uso característico del lenguaje académico de atenuación, pasivización y nominalización no refleja cobardía sino la cultura epistemológica del conocimiento: las convenciones codifican un compromiso colectivo con distinguir lo que se sabe de lo que se afirma, lo que se muestra de lo que se infiere.",
       "unit": 28,
       "level": 6,
       "topic": "registers_academic",
-      "en": "Academic language's characteristic use of hedging, passivisation, and nominalisation reflects not cowardice but the epistemological culture of scholarship: the conventions encode a collective commitment to distinguishing what is known from what is claimed, what is shown from what is inferred.",
+      "en": "Academic language's characteristic use of hedging, passivization, and nominalization reflects not cowardice but the epistemological culture of scholarship: the conventions encode a collective commitment to distinguishing what is known from what is claimed, what is shown from what is inferred.",
       "es": "El uso característico del lenguaje académico de atenuación, pasivización y nominalización no refleja cobardía sino la cultura epistemológica del conocimiento: las convenciones codifican un compromiso colectivo con distinguir lo que se sabe de lo que se afirma, lo que se muestra de lo que se infiere."
     },
     {
@@ -9482,12 +9482,12 @@
     },
     {
       "id": "reading_u28_s029",
-      "target": "A sophisticated command of specialised registers does not mean internalising their worst features — jargon, passivisation, circumlocution — but knowing when those features serve genuine purposes and when they merely obscure meaning or evade accountability.",
+      "target": "A sophisticated command of specialized registers does not mean internalizing their worst features — jargon, passivization, circumlocution — but knowing when those features serve genuine purposes and when they merely obscure meaning or evade accountability.",
       "native": "Un dominio sofisticado de los registros especializados no significa internalizar sus peores características, la jerga, la pasivización, el circunloquio, sino saber cuándo esas características sirven propósitos genuinos y cuándo meramente oscurecen el significado o eluden la responsabilidad.",
       "unit": 28,
       "level": 6,
       "topic": "registers_mastery",
-      "en": "A sophisticated command of specialised registers does not mean internalising their worst features — jargon, passivisation, circumlocution — but knowing when those features serve genuine purposes and when they merely obscure meaning or evade accountability.",
+      "en": "A sophisticated command of specialized registers does not mean internalizing their worst features — jargon, passivization, circumlocution — but knowing when those features serve genuine purposes and when they merely obscure meaning or evade accountability.",
       "es": "Un dominio sofisticado de los registros especializados no significa internalizar sus peores características, la jerga, la pasivización, el circunloquio, sino saber cuándo esas características sirven propósitos genuinos y cuándo meramente oscurecen el significado o eluden la responsabilidad."
     },
     {
@@ -9522,12 +9522,12 @@
     },
     {
       "id": "reading_u29_s003",
-      "target": "Connotation operates below the threshold of conscious attention: we respond to the evaluative loading of words before we have time to analyse them, which is why the choice between 'statesman' and 'politician' is never a merely semantic one.",
+      "target": "Connotation operates below the threshold of conscious attention: we respond to the evaluative loading of words before we have time to analyze them, which is why the choice between 'statesman' and 'politician' is never a merely semantic one.",
       "native": "La connotación opera por debajo del umbral de la atención consciente: respondemos a la carga evaluativa de las palabras antes de tener tiempo de analizarlas, razón por la cual la elección entre 'estadista' y 'político' nunca es meramente semántica.",
       "unit": 29,
       "level": 6,
       "topic": "idioms_connotation",
-      "en": "Connotation operates below the threshold of conscious attention: we respond to the evaluative loading of words before we have time to analyse them, which is why the choice between 'statesman' and 'politician' is never a merely semantic one.",
+      "en": "Connotation operates below the threshold of conscious attention: we respond to the evaluative loading of words before we have time to analyze them, which is why the choice between 'statesman' and 'politician' is never a merely semantic one.",
       "es": "La connotación opera por debajo del umbral de la atención consciente: respondemos a la carga evaluativa de las palabras antes de tener tiempo de analizarlas, razón por la cual la elección entre 'estadista' y 'político' nunca es meramente semántica."
     },
     {
@@ -9572,12 +9572,12 @@
     },
     {
       "id": "reading_u29_s008",
-      "target": "The collocation 'make a decision' versus 'do a decision' is not a matter of grammar but of usage convention: both are structurally possible in English, but only one is the pattern that native speakers have crystallised, and the wrong choice marks the speaker as a non-native regardless of their grammatical accuracy.",
+      "target": "The collocation 'make a decision' versus 'do a decision' is not a matter of grammar but of usage convention: both are structurally possible in English, but only one is the pattern that native speakers have crystallized, and the wrong choice marks the speaker as a non-native regardless of their grammatical accuracy.",
       "native": "La colocación 'tomar una decisión' versus 'hacer una decisión' no es una cuestión de gramática sino de convención de uso: ambas son estructuralmente posibles en inglés, pero solo una es el patrón que los hablantes nativos han cristalizado, y la elección incorrecta marca al hablante como no nativo independientemente de su precisión gramatical.",
       "unit": 29,
       "level": 6,
       "topic": "idioms_collocation",
-      "en": "The collocation 'make a decision' versus 'do a decision' is not a matter of grammar but of usage convention: both are structurally possible in English, but only one is the pattern that native speakers have crystallised, and the wrong choice marks the speaker as a non-native regardless of their grammatical accuracy.",
+      "en": "The collocation 'make a decision' versus 'do a decision' is not a matter of grammar but of usage convention: both are structurally possible in English, but only one is the pattern that native speakers have crystallized, and the wrong choice marks the speaker as a non-native regardless of their grammatical accuracy.",
       "es": "La colocación 'tomar una decisión' versus 'hacer una decisión' no es una cuestión de gramática sino de convención de uso: ambas son estructuralmente posibles en inglés, pero solo una es el patrón que los hablantes nativos han cristalizado, y la elección incorrecta marca al hablante como no nativo independientemente de su precisión gramatical."
     },
     {
@@ -9602,12 +9602,12 @@
     },
     {
       "id": "reading_u29_s011",
-      "target": "The expression 'sitting on the fence' is not neutral: it implies indecision or cowardice, a refusal to commit that is evaluated negatively — even though in many contexts, reserving judgement pending further evidence is precisely the rational response.",
+      "target": "The expression 'sitting on the fence' is not neutral: it implies indecision or cowardice, a refusal to commit that is evaluated negatively — even though in many contexts, reserving judgment pending further evidence is precisely the rational response.",
       "native": "La expresión 'sentarse en la valla' no es neutral: implica indecisión o cobardía, una negativa a comprometerse que se evalúa negativamente, aunque en muchos contextos, reservar el juicio en espera de más evidencia es precisamente la respuesta racional.",
       "unit": 29,
       "level": 6,
       "topic": "idioms_connotation",
-      "en": "The expression 'sitting on the fence' is not neutral: it implies indecision or cowardice, a refusal to commit that is evaluated negatively — even though in many contexts, reserving judgement pending further evidence is precisely the rational response.",
+      "en": "The expression 'sitting on the fence' is not neutral: it implies indecision or cowardice, a refusal to commit that is evaluated negatively — even though in many contexts, reserving judgment pending further evidence is precisely the rational response.",
       "es": "La expresión 'sentarse en la valla' no es neutral: implica indecisión o cobardía, una negativa a comprometerse que se evalúa negativamente, aunque en muchos contextos, reservar el juicio en espera de más evidencia es precisamente la respuesta racional."
     },
     {
@@ -9692,12 +9692,12 @@
     },
     {
       "id": "reading_u29_s020",
-      "target": "The careful reader recognises that 'inexpensive', 'cheap', 'affordable', and 'economical' are not synonyms but a spectrum of evaluations: each reflects a different weighting of price, quality, and the social status of the purchaser.",
+      "target": "The careful reader recognizes that 'inexpensive', 'cheap', 'affordable', and 'economical' are not synonyms but a spectrum of evaluations: each reflects a different weighting of price, quality, and the social status of the purchaser.",
       "native": "El lector cuidadoso reconoce que 'económico', 'barato', 'accesible' y 'rentable' no son sinónimos sino un espectro de evaluaciones: cada uno refleja una ponderación diferente del precio, la calidad y el estatus social del comprador.",
       "unit": 29,
       "level": 6,
       "topic": "idioms_connotation",
-      "en": "The careful reader recognises that 'inexpensive', 'cheap', 'affordable', and 'economical' are not synonyms but a spectrum of evaluations: each reflects a different weighting of price, quality, and the social status of the purchaser.",
+      "en": "The careful reader recognizes that 'inexpensive', 'cheap', 'affordable', and 'economical' are not synonyms but a spectrum of evaluations: each reflects a different weighting of price, quality, and the social status of the purchaser.",
       "es": "El lector cuidadoso reconoce que 'económico', 'barato', 'accesible' y 'rentable' no son sinónimos sino un espectro de evaluaciones: cada uno refleja una ponderación diferente del precio, la calidad y el estatus social del comprador."
     },
     {
@@ -9722,12 +9722,12 @@
     },
     {
       "id": "reading_u29_s023",
-      "target": "The expression 'taking something with a grain of salt' encodes an epistemological prescription: not blanket scepticism but calibrated reception, weighting testimony by the speaker's known interests and track record rather than accepting or rejecting it wholesale.",
+      "target": "The expression 'taking something with a grain of salt' encodes an epistemological prescription: not blanket skepticism but calibrated reception, weighting testimony by the speaker's known interests and track record rather than accepting or rejecting it wholesale.",
       "native": "La expresión 'tomar algo con un grano de sal' codifica una prescripción epistemológica: no escepticismo general sino recepción calibrada, ponderando el testimonio por los intereses conocidos y el historial del hablante más que aceptándolo o rechazándolo en su totalidad.",
       "unit": 29,
       "level": 6,
       "topic": "idioms_culture",
-      "en": "The expression 'taking something with a grain of salt' encodes an epistemological prescription: not blanket scepticism but calibrated reception, weighting testimony by the speaker's known interests and track record rather than accepting or rejecting it wholesale.",
+      "en": "The expression 'taking something with a grain of salt' encodes an epistemological prescription: not blanket skepticism but calibrated reception, weighting testimony by the speaker's known interests and track record rather than accepting or rejecting it wholesale.",
       "es": "La expresión 'tomar algo con un grano de sal' codifica una prescripción epistemológica: no escepticismo general sino recepción calibrada, ponderando el testimonio por los intereses conocidos y el historial del hablante más que aceptándolo o rechazándolo en su totalidad."
     },
     {
@@ -9742,12 +9742,12 @@
     },
     {
       "id": "reading_u29_s025",
-      "target": "The fixed expression 'needless to say' is rarely used when the following statement is genuinely needless: it is more often deployed when the speaker wants to claim that a point is obvious while in fact making it, securing the benefit of both emphasising and appearing to underemphasise.",
+      "target": "The fixed expression 'needless to say' is rarely used when the following statement is genuinely needless: it is more often deployed when the speaker wants to claim that a point is obvious while in fact making it, securing the benefit of both emphasizing and appearing to underemphasize.",
       "native": "La expresión fija 'huelga decir' rara vez se usa cuando la declaración siguiente es genuinamente innecesaria: más a menudo se despliega cuando el hablante quiere afirmar que un punto es obvio mientras en realidad lo hace, asegurando el beneficio tanto de enfatizarlo como de parecer que no lo enfatiza.",
       "unit": 29,
       "level": 6,
       "topic": "idioms_pragmatics",
-      "en": "The fixed expression 'needless to say' is rarely used when the following statement is genuinely needless: it is more often deployed when the speaker wants to claim that a point is obvious while in fact making it, securing the benefit of both emphasising and appearing to underemphasise.",
+      "en": "The fixed expression 'needless to say' is rarely used when the following statement is genuinely needless: it is more often deployed when the speaker wants to claim that a point is obvious while in fact making it, securing the benefit of both emphasizing and appearing to underemphasize.",
       "es": "La expresión fija 'huelga decir' rara vez se usa cuando la declaración siguiente es genuinamente innecesaria: más a menudo se despliega cuando el hablante quiere afirmar que un punto es obvio mientras en realidad lo hace, asegurando el beneficio tanto de enfatizarlo como de parecer que no lo enfatiza."
     },
     {
@@ -9782,12 +9782,12 @@
     },
     {
       "id": "reading_u29_s029",
-      "target": "Acquiring idiomatic fluency requires sustained exposure to authentic language use rather than systematic study: idioms are learned by encountering them in context, not by memorising lists, and their appropriate deployment is more a matter of intuition than of rule-following.",
+      "target": "Acquiring idiomatic fluency requires sustained exposure to authentic language use rather than systematic study: idioms are learned by encountering them in context, not by memorizing lists, and their appropriate deployment is more a matter of intuition than of rule-following.",
       "native": "Adquirir fluidez idiomática requiere exposición sostenida al uso auténtico del lenguaje más que estudio sistemático: los modismos se aprenden encontrándolos en contexto, no memorizando listas, y su despliegue apropiado es más una cuestión de intuición que de seguimiento de reglas.",
       "unit": 29,
       "level": 6,
       "topic": "idioms_acquisition",
-      "en": "Acquiring idiomatic fluency requires sustained exposure to authentic language use rather than systematic study: idioms are learned by encountering them in context, not by memorising lists, and their appropriate deployment is more a matter of intuition than of rule-following.",
+      "en": "Acquiring idiomatic fluency requires sustained exposure to authentic language use rather than systematic study: idioms are learned by encountering them in context, not by memorizing lists, and their appropriate deployment is more a matter of intuition than of rule-following.",
       "es": "Adquirir fluidez idiomática requiere exposición sostenida al uso auténtico del lenguaje más que estudio sistemático: los modismos se aprenden encontrándolos en contexto, no memorizando listas, y su despliegue apropiado es más una cuestión de intuición que de seguimiento de reglas."
     },
     {
@@ -9812,22 +9812,22 @@
     },
     {
       "id": "reading_u30_s002",
-      "target": "A précis is a test of understanding in the most demanding sense: it requires not just comprehension of surface content but a principled judgement about which ideas are central and which are illustrative, which must be preserved and which can be sacrificed.",
+      "target": "A précis is a test of understanding in the most demanding sense: it requires not just comprehension of surface content but a principled judgment about which ideas are central and which are illustrative, which must be preserved and which can be sacrificed.",
       "native": "Un précis es una prueba de comprensión en el sentido más exigente: requiere no solo comprensión del contenido superficial sino un juicio fundamentado sobre qué ideas son centrales y cuáles ilustrativas, cuáles deben preservarse y cuáles pueden sacrificarse.",
       "unit": 30,
       "level": 6,
       "topic": "mastery_precis",
-      "en": "A précis is a test of understanding in the most demanding sense: it requires not just comprehension of surface content but a principled judgement about which ideas are central and which are illustrative, which must be preserved and which can be sacrificed.",
+      "en": "A précis is a test of understanding in the most demanding sense: it requires not just comprehension of surface content but a principled judgment about which ideas are central and which are illustrative, which must be preserved and which can be sacrificed.",
       "es": "Un précis es una prueba de comprensión en el sentido más exigente: requiere no solo comprensión del contenido superficial sino un juicio fundamentado sobre qué ideas son centrales y cuáles ilustrativas, cuáles deben preservarse y cuáles pueden sacrificarse."
     },
     {
       "id": "reading_u30_s003",
-      "target": "The capacity to synthesise multiple sources is the intellectual operation that most distinguishes advanced academic performance from mere competence: it requires simultaneously understanding each source on its own terms and situating it within a larger intellectual conversation.",
+      "target": "The capacity to synthesize multiple sources is the intellectual operation that most distinguishes advanced academic performance from mere competence: it requires simultaneously understanding each source on its own terms and situating it within a larger intellectual conversation.",
       "native": "La capacidad de sintetizar múltiples fuentes es la operación intelectual que más distingue el rendimiento académico avanzado de la mera competencia: requiere entender simultáneamente cada fuente en sus propios términos y situarla dentro de una conversación intelectual más amplia.",
       "unit": 30,
       "level": 6,
       "topic": "mastery_synthesis",
-      "en": "The capacity to synthesise multiple sources is the intellectual operation that most distinguishes advanced academic performance from mere competence: it requires simultaneously understanding each source on its own terms and situating it within a larger intellectual conversation.",
+      "en": "The capacity to synthesize multiple sources is the intellectual operation that most distinguishes advanced academic performance from mere competence: it requires simultaneously understanding each source on its own terms and situating it within a larger intellectual conversation.",
       "es": "La capacidad de sintetizar múltiples fuentes es la operación intelectual que más distingue el rendimiento académico avanzado de la mera competencia: requiere entender simultáneamente cada fuente en sus propios términos y situarla dentro de una conversación intelectual más amplia."
     },
     {
@@ -9942,12 +9942,12 @@
     },
     {
       "id": "reading_u30_s015",
-      "target": "The art of the précis is the art of decision under constraint: every word that is kept is a word that has been judged more essential than all the words that were sacrificed to accommodate it — a discipline that develops judgement as much as it develops language.",
+      "target": "The art of the précis is the art of decision under constraint: every word that is kept is a word that has been judged more essential than all the words that were sacrificed to accommodate it — a discipline that develops judgment as much as it develops language.",
       "native": "El arte del précis es el arte de la decisión bajo restricción: cada palabra que se conserva es una palabra que ha sido juzgada más esencial que todas las palabras que se sacrificaron para acomodarla, una disciplina que desarrolla el juicio tanto como desarrolla el lenguaje.",
       "unit": 30,
       "level": 6,
       "topic": "mastery_precis",
-      "en": "The art of the précis is the art of decision under constraint: every word that is kept is a word that has been judged more essential than all the words that were sacrificed to accommodate it — a discipline that develops judgement as much as it develops language.",
+      "en": "The art of the précis is the art of decision under constraint: every word that is kept is a word that has been judged more essential than all the words that were sacrificed to accommodate it — a discipline that develops judgment as much as it develops language.",
       "es": "El arte del précis es el arte de la decisión bajo restricción: cada palabra que se conserva es una palabra que ha sido juzgada más esencial que todas las palabras que se sacrificaron para acomodarla, una disciplina que desarrolla el juicio tanto como desarrolla el lenguaje."
     },
     {
@@ -10032,22 +10032,22 @@
     },
     {
       "id": "reading_u30_s024",
-      "target": "The fluency-accuracy trade-off that learners navigate throughout their development is not ultimately a trade-off but a developmental sequence: accuracy that has been thoroughly practised eventually becomes automatic, and automaticity releases processing capacity for fluency, which then enables further accuracy gains.",
+      "target": "The fluency-accuracy trade-off that learners navigate throughout their development is not ultimately a trade-off but a developmental sequence: accuracy that has been thoroughly practiced eventually becomes automatic, and automaticity releases processing capacity for fluency, which then enables further accuracy gains.",
       "native": "El intercambio fluidez-exactitud que los aprendices navegan a lo largo de su desarrollo no es en última instancia un intercambio sino una secuencia de desarrollo: la exactitud que ha sido practicada a fondo eventualmente se vuelve automática, y la automaticidad libera capacidad de procesamiento para la fluidez, que luego permite mayores ganancias de exactitud.",
       "unit": 30,
       "level": 6,
       "topic": "mastery_fluency",
-      "en": "The fluency-accuracy trade-off that learners navigate throughout their development is not ultimately a trade-off but a developmental sequence: accuracy that has been thoroughly practised eventually becomes automatic, and automaticity releases processing capacity for fluency, which then enables further accuracy gains.",
+      "en": "The fluency-accuracy trade-off that learners navigate throughout their development is not ultimately a trade-off but a developmental sequence: accuracy that has been thoroughly practiced eventually becomes automatic, and automaticity releases processing capacity for fluency, which then enables further accuracy gains.",
       "es": "El intercambio fluidez-exactitud que los aprendices navegan a lo largo de su desarrollo no es en última instancia un intercambio sino una secuencia de desarrollo: la exactitud que ha sido practicada a fondo eventualmente se vuelve automática, y la automaticidad libera capacidad de procesamiento para la fluidez, que luego permite mayores ganancias de exactitud."
     },
     {
       "id": "reading_u30_s025",
-      "target": "Reaching C2 does not mean having finished with language learning: it means having internalised enough of the system that further development proceeds naturally through use, exposure, and engagement with the culture rather than through deliberate study of rules and forms.",
+      "target": "Reaching C2 does not mean having finished with language learning: it means having internalized enough of the system that further development proceeds naturally through use, exposure, and engagement with the culture rather than through deliberate study of rules and forms.",
       "native": "Alcanzar el nivel C2 no significa haber terminado con el aprendizaje del idioma: significa haber internalizado suficiente del sistema para que el desarrollo posterior proceda naturalmente a través del uso, la exposición y el compromiso con la cultura más que a través del estudio deliberado de reglas y formas.",
       "unit": 30,
       "level": 6,
       "topic": "mastery_development",
-      "en": "Reaching C2 does not mean having finished with language learning: it means having internalised enough of the system that further development proceeds naturally through use, exposure, and engagement with the culture rather than through deliberate study of rules and forms.",
+      "en": "Reaching C2 does not mean having finished with language learning: it means having internalized enough of the system that further development proceeds naturally through use, exposure, and engagement with the culture rather than through deliberate study of rules and forms.",
       "es": "Alcanzar el nivel C2 no significa haber terminado con el aprendizaje del idioma: significa haber internalizado suficiente del sistema para que el desarrollo posterior proceda naturalmente a través del uso, la exposición y el compromiso con la cultura más que a través del estudio deliberado de reglas y formas."
     },
     {
@@ -10092,12 +10092,12 @@
     },
     {
       "id": "reading_u30_s030",
-      "target": "Mastery is not the end of the journey but a threshold — the point at which the language becomes fully available as a resource for whatever the speaker needs to do: argue, charm, analyse, comfort, create, negotiate, or mediate between worlds that would otherwise remain mutually opaque.",
+      "target": "Mastery is not the end of the journey but a threshold — the point at which the language becomes fully available as a resource for whatever the speaker needs to do: argue, charm, analyze, comfort, create, negotiate, or mediate between worlds that would otherwise remain mutually opaque.",
       "native": "El dominio no es el final del viaje sino un umbral, el punto en el que el idioma se vuelve completamente disponible como recurso para cualquier cosa que el hablante necesite hacer: argumentar, encantar, analizar, confortar, crear, negociar o mediar entre mundos que de otro modo permanecerían mutuamente opacos.",
       "unit": 30,
       "level": 6,
       "topic": "mastery_development",
-      "en": "Mastery is not the end of the journey but a threshold — the point at which the language becomes fully available as a resource for whatever the speaker needs to do: argue, charm, analyse, comfort, create, negotiate, or mediate between worlds that would otherwise remain mutually opaque.",
+      "en": "Mastery is not the end of the journey but a threshold — the point at which the language becomes fully available as a resource for whatever the speaker needs to do: argue, charm, analyze, comfort, create, negotiate, or mediate between worlds that would otherwise remain mutually opaque.",
       "es": "El dominio no es el final del viaje sino un umbral, el punto en el que el idioma se vuelve completamente disponible como recurso para cualquier cosa que el hablante necesite hacer: argumentar, encantar, analizar, confortar, crear, negociar o mediar entre mundos que de otro modo permanecerían mutuamente opacos."
     }
   ]

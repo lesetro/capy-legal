@@ -13,12 +13,12 @@
     },
     {
       "id": "cortesia",
-      "es": "Cortesia",
+      "es": "Cortesía",
       "emoji": "🙏"
     },
     {
       "id": "no_entendi",
-      "es": "No entendi",
+      "es": "No entendí",
       "emoji": "🤔"
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "id": "rutina",
-      "es": "El dia a dia",
+      "es": "El día a día",
       "emoji": "☀️"
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "id": "cafe",
-      "es": "En la cafeteria",
+      "es": "En la cafetería",
       "emoji": "☕"
     },
     {
@@ -103,32 +103,32 @@
     },
     {
       "id": "a1",
-      "es": "Desafios A1",
+      "es": "Desafíos A1",
       "emoji": "🌱"
     },
     {
       "id": "a2",
-      "es": "Desafios A2",
+      "es": "Desafíos A2",
       "emoji": "🌱"
     },
     {
       "id": "b1",
-      "es": "Desafios B1",
+      "es": "Desafíos B1",
       "emoji": "🌳"
     },
     {
       "id": "b2",
-      "es": "Desafios B2",
+      "es": "Desafíos B2",
       "emoji": "🌳"
     },
     {
       "id": "c1",
-      "es": "Desafios C1",
+      "es": "Desafíos C1",
       "emoji": "🏆"
     },
     {
       "id": "c2",
-      "es": "Desafios C2",
+      "es": "Desafíos C2",
       "emoji": "🏆"
     }
   ],
@@ -145,11 +145,11 @@
     {
       "kind": "expresion",
       "group": "saludos",
-      "native": "Buen dia",
+      "native": "Buen día",
       "target": "Good morning",
       "phonetic": "GUD MOR-ning",
       "en": "Good morning",
-      "es": "Buen dia"
+      "es": "Buen día"
     },
     {
       "kind": "expresion",
@@ -172,38 +172,38 @@
     {
       "kind": "expresion",
       "group": "saludos",
-      "native": "Hola, como estas?",
+      "native": "Hola, ¿cómo estás?",
       "target": "Hi, how are you?",
       "phonetic": "JAI jau ar iuu",
       "en": "Hi, how are you?",
-      "es": "Hola, como estas?"
+      "es": "Hola, ¿cómo estás?"
     },
     {
       "kind": "expresion",
       "group": "saludos",
-      "native": "Como va todo?",
+      "native": "¿Cómo va todo?",
       "target": "How's it going?",
       "phonetic": "JAUS it GOU-ing",
       "en": "How's it going?",
-      "es": "Como va todo?"
+      "es": "¿Cómo va todo?"
     },
     {
       "kind": "expresion",
       "group": "saludos",
-      "native": "Que tal?",
+      "native": "¿Qué tal?",
       "target": "What's up?",
       "phonetic": "UATS AP",
       "en": "What's up?",
-      "es": "Que tal?"
+      "es": "¿Qué tal?"
     },
     {
       "kind": "expresion",
       "group": "saludos",
-      "native": "Tanto tiempo!",
+      "native": "¡Tanto tiempo!",
       "target": "Long time no see!",
       "phonetic": "LONG TAIM NOU SII",
       "en": "Long time no see!",
-      "es": "Tanto tiempo!"
+      "es": "¡Tanto tiempo!"
     },
     {
       "kind": "expresion",
@@ -244,11 +244,11 @@
     {
       "kind": "expresion",
       "group": "despedidas",
-      "native": "Hasta manana",
+      "native": "Hasta mañana",
       "target": "See you tomorrow",
       "phonetic": "SII iuu ta-MO-rou",
       "en": "See you tomorrow",
-      "es": "Hasta manana"
+      "es": "Hasta mañana"
     },
     {
       "kind": "expresion",
@@ -262,11 +262,11 @@
     {
       "kind": "expresion",
       "group": "despedidas",
-      "native": "Que tengas un buen dia",
+      "native": "Que tengas un buen día",
       "target": "Have a good day",
       "phonetic": "jav e GUD DEI",
       "en": "Have a good day",
-      "es": "Que tengas un buen dia"
+      "es": "Que tengas un buen día"
     },
     {
       "kind": "expresion",
@@ -289,11 +289,11 @@
     {
       "kind": "expresion",
       "group": "despedidas",
-      "native": "Hablamos despues",
+      "native": "Hablamos después",
       "target": "We'll talk later",
       "phonetic": "UIIL TOK LEI-ter",
       "en": "We'll talk later",
-      "es": "Hablamos despues"
+      "es": "Hablamos después"
     },
     {
       "kind": "expresion",
@@ -352,20 +352,20 @@
     {
       "kind": "expresion",
       "group": "cortesia",
-      "native": "Perdon",
+      "native": "Perdón",
       "target": "Sorry",
       "phonetic": "SO-ri",
       "en": "Sorry",
-      "es": "Perdon"
+      "es": "Perdón"
     },
     {
       "kind": "expresion",
       "group": "cortesia",
-      "native": "Perdon por la demora",
+      "native": "Perdón por la demora",
       "target": "Sorry for the delay",
       "phonetic": "SO-ri for de di-LEI",
       "en": "Sorry for the delay",
-      "es": "Perdon por la demora"
+      "es": "Perdón por la demora"
     },
     {
       "kind": "expresion",
@@ -379,11 +379,11 @@
     {
       "kind": "expresion",
       "group": "cortesia",
-      "native": "Esta todo bien",
+      "native": "Está todo bien",
       "target": "It's all good",
       "phonetic": "ITS OL GUD",
       "en": "It's all good",
-      "es": "Esta todo bien"
+      "es": "Está todo bien"
     },
     {
       "kind": "expresion",
@@ -406,65 +406,65 @@
     {
       "kind": "expresion",
       "group": "no_entendi",
-      "native": "No entendi",
+      "native": "No entendí",
       "target": "I didn't understand",
       "phonetic": "ai DI-dent an-der-STAND",
       "en": "I didn't understand",
-      "es": "No entendi"
+      "es": "No entendí"
     },
     {
       "kind": "expresion",
       "group": "no_entendi",
-      "native": "Podes repetir?",
+      "native": "¿Podés repetir?",
       "target": "Can you repeat that?",
       "phonetic": "kan iuu ri-PIIT dat",
       "en": "Can you repeat that?",
-      "es": "Podes repetir?"
+      "es": "¿Podés repetir?"
     },
     {
       "kind": "expresion",
       "group": "no_entendi",
-      "native": "Mas despacio, por favor",
+      "native": "Más despacio, por favor",
       "target": "Slower, please",
       "phonetic": "SLOU-er PLIIS",
       "en": "Slower, please",
-      "es": "Mas despacio, por favor"
+      "es": "Más despacio, por favor"
     },
     {
       "kind": "expresion",
       "group": "no_entendi",
-      "native": "Como se dice esto en ingles?",
+      "native": "¿Cómo se dice esto en inglés?",
       "target": "How do you say this in English?",
       "phonetic": "jau duu iuu SEI dis in ING-glish",
       "en": "How do you say this in English?",
-      "es": "Como se dice esto en ingles?"
+      "es": "¿Cómo se dice esto en inglés?"
     },
     {
       "kind": "expresion",
       "group": "no_entendi",
-      "native": "Que significa?",
+      "native": "¿Qué significa?",
       "target": "What does it mean?",
       "phonetic": "uat das it MIIN",
       "en": "What does it mean?",
-      "es": "Que significa?"
+      "es": "¿Qué significa?"
     },
     {
       "kind": "expresion",
       "group": "no_entendi",
-      "native": "Como se escribe?",
+      "native": "¿Cómo se escribe?",
       "target": "How do you spell it?",
       "phonetic": "jau duu iuu SPEL it",
       "en": "How do you spell it?",
-      "es": "Como se escribe?"
+      "es": "¿Cómo se escribe?"
     },
     {
       "kind": "expresion",
       "group": "no_entendi",
-      "native": "Perdon, mi ingles no es muy bueno",
+      "native": "Perdón, mi inglés no es muy bueno",
       "target": "Sorry, my English isn't very good",
       "phonetic": "SO-ri mai ING-glish I-sent VE-ri GUD",
       "en": "Sorry, my English isn't very good",
-      "es": "Perdon, mi ingles no es muy bueno"
+      "es": "Perdón, mi inglés no es muy bueno"
     },
     {
       "kind": "expresion",
@@ -478,20 +478,20 @@
     {
       "kind": "expresion",
       "group": "no_entendi",
-      "native": "Lo dije bien?",
+      "native": "¿Lo dije bien?",
       "target": "Did I say it right?",
       "phonetic": "did ai SEI it RAIT",
       "en": "Did I say it right?",
-      "es": "Lo dije bien?"
+      "es": "¿Lo dije bien?"
     },
     {
       "kind": "expresion",
       "group": "no_entendi",
-      "native": "Podes escribirlo?",
+      "native": "¿Podés escribirlo?",
       "target": "Can you write it?",
       "phonetic": "kan iuu RAIT it",
       "en": "Can you write it?",
-      "es": "Podes escribirlo?"
+      "es": "¿Podés escribirlo?"
     },
     {
       "kind": "expresion",
@@ -514,11 +514,11 @@
     {
       "kind": "expresion",
       "group": "acuerdo",
-      "native": "Si",
+      "native": "Sí",
       "target": "Yes",
       "phonetic": "IES",
       "en": "Yes",
-      "es": "Si"
+      "es": "Sí"
     },
     {
       "kind": "expresion",
@@ -577,20 +577,20 @@
     {
       "kind": "expresion",
       "group": "acuerdo",
-      "native": "No se",
+      "native": "No sé",
       "target": "I don't know",
       "phonetic": "ai DOUNT NOU",
       "en": "I don't know",
-      "es": "No se"
+      "es": "No sé"
     },
     {
       "kind": "expresion",
       "group": "acuerdo",
-      "native": "Tenes razon",
+      "native": "Tenés razón",
       "target": "You're right",
       "phonetic": "IUR RAIT",
       "en": "You're right",
-      "es": "Tenes razon"
+      "es": "Tenés razón"
     },
     {
       "kind": "expresion",
@@ -613,20 +613,20 @@
     {
       "kind": "expresion",
       "group": "reacciones",
-      "native": "Que bueno!",
+      "native": "¡Qué bueno!",
       "target": "That's great!",
       "phonetic": "DATS GREIT",
       "en": "That's great!",
-      "es": "Que bueno!"
+      "es": "¡Qué bueno!"
     },
     {
       "kind": "expresion",
       "group": "reacciones",
-      "native": "Que lastima",
+      "native": "Que lástima",
       "target": "That's too bad",
       "phonetic": "DATS TUU BAD",
       "en": "That's too bad",
-      "es": "Que lastima"
+      "es": "Que lástima"
     },
     {
       "kind": "expresion",
@@ -694,29 +694,29 @@
     {
       "kind": "expresion",
       "group": "reacciones",
-      "native": "Buenisimo",
+      "native": "Buenísimo",
       "target": "Awesome",
       "phonetic": "O-sem",
       "en": "Awesome",
-      "es": "Buenisimo"
+      "es": "Buenísimo"
     },
     {
       "kind": "expresion",
       "group": "cafe",
-      "native": "Un cafe, por favor",
+      "native": "Un café, por favor",
       "target": "A coffee, please",
       "phonetic": "e KO-fi PLIIS",
       "en": "A coffee, please",
-      "es": "Un cafe, por favor"
+      "es": "Un café, por favor"
     },
     {
       "kind": "expresion",
       "group": "cafe",
-      "native": "Un cafe con leche grande",
+      "native": "Un café con leche grande",
       "target": "A large latte",
       "phonetic": "e LARY LO-tei",
       "en": "A large latte",
-      "es": "Un cafe con leche grande"
+      "es": "Un café con leche grande"
     },
     {
       "kind": "expresion",
@@ -730,20 +730,20 @@
     {
       "kind": "expresion",
       "group": "cafe",
-      "native": "Para tomar aca",
+      "native": "Para tomar acá",
       "target": "For here",
       "phonetic": "for jiir",
       "en": "For here",
-      "es": "Para tomar aca"
+      "es": "Para tomar acá"
     },
     {
       "kind": "expresion",
       "group": "cafe",
-      "native": "Sin azucar, gracias",
+      "native": "Sin azúcar, gracias",
       "target": "No sugar, thanks",
       "phonetic": "NOU SHU-ger ZANGKS",
       "en": "No sugar, thanks",
-      "es": "Sin azucar, gracias"
+      "es": "Sin azúcar, gracias"
     },
     {
       "kind": "expresion",
@@ -793,20 +793,20 @@
     {
       "kind": "expresion",
       "group": "restaurante",
-      "native": "Para mi, la pizza",
+      "native": "Para mí, la pizza",
       "target": "For me, the pizza",
       "phonetic": "for mii de PIIT-se",
       "en": "For me, the pizza",
-      "es": "Para mi, la pizza"
+      "es": "Para mí, la pizza"
     },
     {
       "kind": "expresion",
       "group": "restaurante",
-      "native": "Soy alergico al mani",
+      "native": "Soy alérgico al maní",
       "target": "I'm allergic to peanuts",
       "phonetic": "AIM a-LER-yik tuu PII-nets",
       "en": "I'm allergic to peanuts",
-      "es": "Soy alergico al mani"
+      "es": "Soy alérgico al maní"
     },
     {
       "kind": "expresion",
@@ -892,20 +892,20 @@
     {
       "kind": "expresion",
       "group": "direcciones",
-      "native": "Estoy buscando esta direccion",
+      "native": "Estoy buscando esta dirección",
       "target": "I'm looking for this address",
       "phonetic": "AIM LU-king for dis A-dres",
       "en": "I'm looking for this address",
-      "es": "Estoy buscando esta direccion"
+      "es": "Estoy buscando esta dirección"
     },
     {
       "kind": "expresion",
       "group": "direcciones",
-      "native": "Perdon, una consulta",
+      "native": "Perdón, una consulta",
       "target": "Excuse me, a quick question",
       "phonetic": "iksk-IUUS mii e KUIK KUES-chen",
       "en": "Excuse me, a quick question",
-      "es": "Perdon, una consulta"
+      "es": "Perdón, una consulta"
     },
     {
       "kind": "expresion",
@@ -937,11 +937,11 @@
     {
       "kind": "expresion",
       "group": "hotel",
-      "native": "Quiero dejar la habitacion",
+      "native": "Quiero dejar la habitación",
       "target": "I'd like to check out",
       "phonetic": "AID LAIK tuu CHEK AUT",
       "en": "I'd like to check out",
-      "es": "Quiero dejar la habitacion"
+      "es": "Quiero dejar la habitación"
     },
     {
       "kind": "expresion",
@@ -955,20 +955,20 @@
     {
       "kind": "expresion",
       "group": "hotel",
-      "native": "Necesito mas toallas",
+      "native": "Necesito más toallas",
       "target": "I need more towels",
       "phonetic": "ai NIID MOR TAU-els",
       "en": "I need more towels",
-      "es": "Necesito mas toallas"
+      "es": "Necesito más toallas"
     },
     {
       "kind": "expresion",
       "group": "aeropuerto",
-      "native": "Aca esta mi pasaporte",
+      "native": "Acá está mi pasaporte",
       "target": "Here's my passport",
       "phonetic": "JIRS mai PA-sport",
       "en": "Here's my passport",
-      "es": "Aca esta mi pasaporte"
+      "es": "Acá está mi pasaporte"
     },
     {
       "kind": "expresion",
@@ -991,11 +991,11 @@
     {
       "kind": "expresion",
       "group": "aeropuerto",
-      "native": "Perdi mi vuelo",
+      "native": "Perdí mi vuelo",
       "target": "I missed my flight",
       "phonetic": "ai MIST mai FLAIT",
       "en": "I missed my flight",
-      "es": "Perdi mi vuelo"
+      "es": "Perdí mi vuelo"
     },
     {
       "kind": "expresion",
@@ -1009,20 +1009,20 @@
     {
       "kind": "expresion",
       "group": "transporte",
-      "native": "A esta direccion, por favor",
+      "native": "A esta dirección, por favor",
       "target": "To this address, please",
       "phonetic": "tuu dis A-dres PLIIS",
       "en": "To this address, please",
-      "es": "A esta direccion, por favor"
+      "es": "A esta dirección, por favor"
     },
     {
       "kind": "expresion",
       "group": "transporte",
-      "native": "Pare aca, por favor",
+      "native": "Pare acá, por favor",
       "target": "Stop here, please",
       "phonetic": "STOP jiir PLIIS",
       "en": "Stop here, please",
-      "es": "Pare aca, por favor"
+      "es": "Pare acá, por favor"
     },
     {
       "kind": "expresion",
@@ -1063,74 +1063,74 @@
     {
       "kind": "expresion",
       "group": "salud",
-      "native": "Soy alergico a la penicilina",
+      "native": "Soy alérgico a la penicilina",
       "target": "I'm allergic to penicillin",
       "phonetic": "AIM a-LER-yik tuu pe-na-SI-len",
       "en": "I'm allergic to penicillin",
-      "es": "Soy alergico a la penicilina"
+      "es": "Soy alérgico a la penicilina"
     },
     {
       "kind": "pregunta",
       "group": "conocerse",
-      "native": "De donde sos?",
+      "native": "¿De dónde sos?",
       "target": "Where are you from?",
       "phonetic": "UER ar iuu fram",
       "en": "Where are you from?",
-      "es": "De donde sos?"
+      "es": "¿De dónde sos?"
     },
     {
       "kind": "pregunta",
       "group": "conocerse",
-      "native": "En que ciudad vivis?",
+      "native": "¿En qué ciudad vivís?",
       "target": "What city do you live in?",
       "phonetic": "uat SI-ti duu iuu LAIV in",
       "en": "What city do you live in?",
-      "es": "En que ciudad vivis?"
+      "es": "¿En qué ciudad vivís?"
     },
     {
       "kind": "pregunta",
       "group": "conocerse",
-      "native": "Cuantos anios tenes?",
+      "native": "¿Cuántos años tenés?",
       "target": "How old are you?",
       "phonetic": "jau OULD ar iuu",
       "en": "How old are you?",
-      "es": "Cuantos anios tenes?"
+      "es": "¿Cuántos años tenés?"
     },
     {
       "kind": "pregunta",
       "group": "conocerse",
-      "native": "A que te dedicas?",
+      "native": "¿A qué te dedicás?",
       "target": "What do you do?",
       "phonetic": "uat duu iuu duu",
       "en": "What do you do?",
-      "es": "A que te dedicas?"
+      "es": "¿A qué te dedicás?"
     },
     {
       "kind": "pregunta",
       "group": "conocerse",
-      "native": "Como es tu familia?",
+      "native": "¿Cómo es tu familia?",
       "target": "What is your family like?",
       "phonetic": "uat is ior FA-ma-li LAIK",
       "en": "What is your family like?",
-      "es": "Como es tu familia?"
+      "es": "¿Cómo es tu familia?"
     },
     {
       "kind": "pregunta",
       "group": "conocerse",
-      "native": "Tenes hermanos?",
+      "native": "¿Tenés hermanos?",
       "target": "Do you have any siblings?",
       "phonetic": "duu iuu jav E-ni SI-blings",
       "en": "Do you have any siblings?",
-      "es": "Tenes hermanos?"
+      "es": "¿Tenés hermanos?"
     },
     {
       "kind": "pregunta",
       "group": "conocerse",
-      "native": "Como te llamas?",
+      "native": "¿Cómo te llamás?",
       "target": "What's your name?",
       "phonetic": "UATS ior NEIM",
       "en": "What's your name?",
-      "es": "Como te llamas?"
+      "es": "¿Cómo te llamás?"
     },
     {
       "kind": "pregunta",
@@ -1144,533 +1144,533 @@
     {
       "kind": "pregunta",
       "group": "gustos",
-      "native": "Que musica te gusta?",
+      "native": "¿Qué música te gusta?",
       "target": "What music do you like?",
       "phonetic": "uat MIUU-sik duu iuu LAIK",
       "en": "What music do you like?",
-      "es": "Que musica te gusta?"
+      "es": "¿Qué música te gusta?"
     },
     {
       "kind": "pregunta",
       "group": "gustos",
-      "native": "Cual es tu pelicula favorita?",
+      "native": "¿Cuál es tu película favorita?",
       "target": "What's your favorite movie?",
       "phonetic": "UATS ior FEI-ver-it MUU-vi",
       "en": "What's your favorite movie?",
-      "es": "Cual es tu pelicula favorita?"
+      "es": "¿Cuál es tu película favorita?"
     },
     {
       "kind": "pregunta",
       "group": "gustos",
-      "native": "Que comida te gusta mas?",
+      "native": "¿Qué comida te gusta más?",
       "target": "What food do you like most?",
       "phonetic": "uat FUUD duu iuu LAIK MOUST",
       "en": "What food do you like most?",
-      "es": "Que comida te gusta mas?"
+      "es": "¿Qué comida te gusta más?"
     },
     {
       "kind": "pregunta",
       "group": "gustos",
-      "native": "Te gusta leer?",
+      "native": "¿Te gusta leer?",
       "target": "Do you like reading?",
       "phonetic": "duu iuu LAIK RII-ding",
       "en": "Do you like reading?",
-      "es": "Te gusta leer?"
+      "es": "¿Te gusta leer?"
     },
     {
       "kind": "pregunta",
       "group": "gustos",
-      "native": "Que hacer en tu tiempo libre?",
+      "native": "¿Qué hacer en tu tiempo libre?",
       "target": "What do you do in your free time?",
       "phonetic": "uat duu iuu duu in ior FRII TAIM",
       "en": "What do you do in your free time?",
-      "es": "Que hacer en tu tiempo libre?"
+      "es": "¿Qué hacer en tu tiempo libre?"
     },
     {
       "kind": "pregunta",
       "group": "gustos",
-      "native": "Preferis el mar o la montania?",
+      "native": "¿Preferís el mar o la montaña?",
       "target": "Do you prefer the sea or the mountains?",
       "phonetic": "duu iuu pra-FER de SII or de MAUN-tens",
       "en": "Do you prefer the sea or the mountains?",
-      "es": "Preferis el mar o la montania?"
+      "es": "¿Preferís el mar o la montaña?"
     },
     {
       "kind": "pregunta",
       "group": "gustos",
-      "native": "Que deporte te gusta?",
+      "native": "¿Qué deporte te gusta?",
       "target": "What sport do you like?",
       "phonetic": "uat SPORT duu iuu LAIK",
       "en": "What sport do you like?",
-      "es": "Que deporte te gusta?"
+      "es": "¿Qué deporte te gusta?"
     },
     {
       "kind": "pregunta",
       "group": "rutina",
-      "native": "Como estuvo tu dia?",
+      "native": "¿Cómo estuvo tu día?",
       "target": "How was your day?",
       "phonetic": "jau uos ior DEI",
       "en": "How was your day?",
-      "es": "Como estuvo tu dia?"
+      "es": "¿Cómo estuvo tu día?"
     },
     {
       "kind": "pregunta",
       "group": "rutina",
-      "native": "Que hiciste hoy?",
+      "native": "¿Qué hiciste hoy?",
       "target": "What did you do today?",
       "phonetic": "uat did iuu duu ta-DEI",
       "en": "What did you do today?",
-      "es": "Que hiciste hoy?"
+      "es": "¿Qué hiciste hoy?"
     },
     {
       "kind": "pregunta",
       "group": "rutina",
-      "native": "A que hora te levantas?",
+      "native": "¿A qué hora te levantás?",
       "target": "What time do you get up?",
       "phonetic": "uat TAIM duu iuu GET AP",
       "en": "What time do you get up?",
-      "es": "A que hora te levantas?"
+      "es": "¿A qué hora te levantás?"
     },
     {
       "kind": "pregunta",
       "group": "rutina",
-      "native": "Como es un dia normal para vos?",
+      "native": "¿Cómo es un día normal para vos?",
       "target": "What's a normal day like for you?",
       "phonetic": "UATS e NOR-mel DEI LAIK for iuu",
       "en": "What's a normal day like for you?",
-      "es": "Como es un dia normal para vos?"
+      "es": "¿Cómo es un día normal para vos?"
     },
     {
       "kind": "pregunta",
       "group": "rutina",
-      "native": "Estas ocupado esta semana?",
+      "native": "¿Estás ocupado esta semana?",
       "target": "Are you busy this week?",
       "phonetic": "ar iuu BI-si dis UIIK",
       "en": "Are you busy this week?",
-      "es": "Estas ocupado esta semana?"
+      "es": "¿Estás ocupado esta semana?"
     },
     {
       "kind": "pregunta",
       "group": "rutina",
-      "native": "Como esta el clima alla?",
+      "native": "¿Cómo está el clima allá?",
       "target": "What's the weather like there?",
       "phonetic": "UATS de UE-der LAIK der",
       "en": "What's the weather like there?",
-      "es": "Como esta el clima alla?"
+      "es": "¿Cómo está el clima allá?"
     },
     {
       "kind": "pregunta",
       "group": "estudiar",
-      "native": "Hace cuanto estudias ingles?",
+      "native": "¿Hace cuánto estudiás inglés?",
       "target": "How long have you been studying English?",
       "phonetic": "jau LONG jav iuu bin STA-di-ing ING-glish",
       "en": "How long have you been studying English?",
-      "es": "Hace cuanto estudias ingles?"
+      "es": "¿Hace cuánto estudiás inglés?"
     },
     {
       "kind": "pregunta",
       "group": "estudiar",
-      "native": "Por que estudias ingles?",
+      "native": "¿Por qué estudiás inglés?",
       "target": "Why are you studying English?",
       "phonetic": "UAI ar iuu STA-di-ing ING-glish",
       "en": "Why are you studying English?",
-      "es": "Por que estudias ingles?"
+      "es": "¿Por qué estudiás inglés?"
     },
     {
       "kind": "pregunta",
       "group": "estudiar",
-      "native": "Que es lo mas dificil para vos?",
+      "native": "¿Qué es lo más difícil para vos?",
       "target": "What's the hardest part for you?",
       "phonetic": "UATS de JAR-dest PART for iuu",
       "en": "What's the hardest part for you?",
-      "es": "Que es lo mas dificil para vos?"
+      "es": "¿Qué es lo más difícil para vos?"
     },
     {
       "kind": "pregunta",
       "group": "estudiar",
-      "native": "Como practicas?",
+      "native": "¿Cómo practicás?",
       "target": "How do you practice?",
       "phonetic": "jau duu iuu PRAK-tes",
       "en": "How do you practice?",
-      "es": "Como practicas?"
+      "es": "¿Cómo practicás?"
     },
     {
       "kind": "pregunta",
       "group": "estudiar",
-      "native": "Como se dice esto en ingles?",
+      "native": "¿Cómo se dice esto en inglés?",
       "target": "How do you say this in English?",
       "phonetic": "jau duu iuu SEI dis in ING-glish",
       "en": "How do you say this in English?",
-      "es": "Como se dice esto en ingles?"
+      "es": "¿Cómo se dice esto en inglés?"
     },
     {
       "kind": "pregunta",
       "group": "estudiar",
-      "native": "Me corregis si me equivoco?",
+      "native": "¿Me corregís si me equivoco?",
       "target": "Can you correct me if I'm wrong?",
       "phonetic": "kan iuu ker-EKT mii IF AIM RONG",
       "en": "Can you correct me if I'm wrong?",
-      "es": "Me corregis si me equivoco?"
+      "es": "¿Me corregís si me equivoco?"
     },
     {
       "kind": "pregunta",
       "group": "estudiar",
-      "native": "Estuvo bien dicho?",
+      "native": "¿Estuvo bien dicho?",
       "target": "Did I say that right?",
       "phonetic": "did ai SEI dat RAIT",
       "en": "Did I say that right?",
-      "es": "Estuvo bien dicho?"
+      "es": "¿Estuvo bien dicho?"
     },
     {
       "kind": "pregunta",
       "group": "planes",
-      "native": "Que vas a hacer el fin de semana?",
+      "native": "¿Qué vas a hacer el fin de semana?",
       "target": "What are you doing this weekend?",
       "phonetic": "uat ar iuu DUU-ing dis UII-kend",
       "en": "What are you doing this weekend?",
-      "es": "Que vas a hacer el fin de semana?"
+      "es": "¿Qué vas a hacer el fin de semana?"
     },
     {
       "kind": "pregunta",
       "group": "planes",
-      "native": "Tenes planes para hoy?",
+      "native": "¿Tenés planes para hoy?",
       "target": "Do you have plans for today?",
       "phonetic": "duu iuu jav PLANS for ta-DEI",
       "en": "Do you have plans for today?",
-      "es": "Tenes planes para hoy?"
+      "es": "¿Tenés planes para hoy?"
     },
     {
       "kind": "pregunta",
       "group": "planes",
-      "native": "Te gustaria viajar?",
+      "native": "¿Te gustaría viajar?",
       "target": "Would you like to travel?",
       "phonetic": "uud iuu LAIK tuu TRA-vel",
       "en": "Would you like to travel?",
-      "es": "Te gustaria viajar?"
+      "es": "¿Te gustaría viajar?"
     },
     {
       "kind": "pregunta",
       "group": "planes",
-      "native": "A donde te gustaria ir?",
+      "native": "¿A dónde te gustaría ir?",
       "target": "Where would you like to go?",
       "phonetic": "UER uud iuu LAIK tuu GOU",
       "en": "Where would you like to go?",
-      "es": "A donde te gustaria ir?"
+      "es": "¿A dónde te gustaría ir?"
     },
     {
       "kind": "pregunta",
       "group": "planes",
-      "native": "Hablamos maniana?",
+      "native": "¿Hablamos mañana?",
       "target": "Shall we talk tomorrow?",
       "phonetic": "SHAL uii TOK ta-MO-rou",
       "en": "Shall we talk tomorrow?",
-      "es": "Hablamos maniana?"
+      "es": "¿Hablamos mañana?"
     },
     {
       "kind": "pregunta",
       "group": "planes",
-      "native": "Cuando te queda comodo?",
+      "native": "¿Cuándo te queda cómodo?",
       "target": "When works for you?",
       "phonetic": "UEN UERKS for iuu",
       "en": "When works for you?",
-      "es": "Cuando te queda comodo?"
+      "es": "¿Cuándo te queda cómodo?"
     },
     {
       "kind": "pregunta",
       "group": "cafe",
-      "native": "Cuanto cuesta?",
+      "native": "¿Cuánto cuesta?",
       "target": "How much is it?",
       "phonetic": "jau MACH is it",
       "en": "How much is it?",
-      "es": "Cuanto cuesta?"
+      "es": "¿Cuánto cuesta?"
     },
     {
       "kind": "pregunta",
       "group": "cafe",
-      "native": "Tienen wifi?",
+      "native": "¿Tienen wifi?",
       "target": "Do you have wifi?",
       "phonetic": "duu iuu jav UAI-fai",
       "en": "Do you have wifi?",
-      "es": "Tienen wifi?"
+      "es": "¿Tienen wifi?"
     },
     {
       "kind": "pregunta",
       "group": "cafe",
-      "native": "Puedo pagar con tarjeta?",
+      "native": "¿Puedo pagar con tarjeta?",
       "target": "Can I pay by card?",
       "phonetic": "kan ai PEI BAI KARD",
       "en": "Can I pay by card?",
-      "es": "Puedo pagar con tarjeta?"
+      "es": "¿Puedo pagar con tarjeta?"
     },
     {
       "kind": "pregunta",
       "group": "cafe",
-      "native": "Donde esta el bano?",
+      "native": "¿Dónde está el baño?",
       "target": "Where's the bathroom?",
       "phonetic": "UERS de BAZ-rum",
       "en": "Where's the bathroom?",
-      "es": "Donde esta el bano?"
+      "es": "¿Dónde está el baño?"
     },
     {
       "kind": "pregunta",
       "group": "restaurante",
-      "native": "Que me recomendas?",
+      "native": "¿Qué me recomendás?",
       "target": "What do you recommend?",
       "phonetic": "uat duu iuu re-ka-MEND",
       "en": "What do you recommend?",
-      "es": "Que me recomendas?"
+      "es": "¿Qué me recomendás?"
     },
     {
       "kind": "pregunta",
       "group": "restaurante",
-      "native": "Tienen opciones sin gluten?",
+      "native": "¿Tienen opciones sin gluten?",
       "target": "Do you have gluten-free options?",
       "phonetic": "duu iuu jav GLUU-tan-frii OP-shens",
       "en": "Do you have gluten-free options?",
-      "es": "Tienen opciones sin gluten?"
+      "es": "¿Tienen opciones sin gluten?"
     },
     {
       "kind": "pregunta",
       "group": "restaurante",
-      "native": "Esta incluida la propina?",
+      "native": "¿Está incluida la propina?",
       "target": "Is the tip included?",
       "phonetic": "is de TIP in-KLUU-ded",
       "en": "Is the tip included?",
-      "es": "Esta incluida la propina?"
+      "es": "¿Está incluida la propina?"
     },
     {
       "kind": "pregunta",
       "group": "restaurante",
-      "native": "Me pasas la carta?",
+      "native": "¿Me pasás la carta?",
       "target": "Can I have the menu?",
       "phonetic": "kan ai jav de MEN-iu",
       "en": "Can I have the menu?",
-      "es": "Me pasas la carta?"
+      "es": "¿Me pasás la carta?"
     },
     {
       "kind": "pregunta",
       "group": "compras",
-      "native": "Cuanto cuesta?",
+      "native": "¿Cuánto cuesta?",
       "target": "How much is it?",
       "phonetic": "jau MACH is it",
       "en": "How much is it?",
-      "es": "Cuanto cuesta?"
+      "es": "¿Cuánto cuesta?"
     },
     {
       "kind": "pregunta",
       "group": "compras",
-      "native": "Tienen otro talle?",
+      "native": "¿Tienen otro talle?",
       "target": "Do you have another size?",
       "phonetic": "duu iuu jav a-NA-der SAIS",
       "en": "Do you have another size?",
-      "es": "Tienen otro talle?"
+      "es": "¿Tienen otro talle?"
     },
     {
       "kind": "pregunta",
       "group": "compras",
-      "native": "Me das el vuelto?",
+      "native": "¿Me das el vuelto?",
       "target": "Can I get my change?",
       "phonetic": "kan ai GET mai CHEINY",
       "en": "Can I get my change?",
-      "es": "Me das el vuelto?"
+      "es": "¿Me das el vuelto?"
     },
     {
       "kind": "pregunta",
       "group": "compras",
-      "native": "Hay algun descuento?",
+      "native": "¿Hay algún descuento?",
       "target": "Is there any discount?",
       "phonetic": "is der E-ni di-SKAUNT",
       "en": "Is there any discount?",
-      "es": "Hay algun descuento?"
+      "es": "¿Hay algún descuento?"
     },
     {
       "kind": "pregunta",
       "group": "compras",
-      "native": "Puedo probarmelo?",
+      "native": "¿Puedo probármelo?",
       "target": "Can I try it on?",
       "phonetic": "kan ai TRAI it on",
       "en": "Can I try it on?",
-      "es": "Puedo probarmelo?"
+      "es": "¿Puedo probármelo?"
     },
     {
       "kind": "pregunta",
       "group": "direcciones",
-      "native": "Como llego a la estacion?",
+      "native": "¿Cómo llego a la estación?",
       "target": "How do I get to the station?",
       "phonetic": "jau duu ai GET tuu de STEI-shen",
       "en": "How do I get to the station?",
-      "es": "Como llego a la estacion?"
+      "es": "¿Cómo llego a la estación?"
     },
     {
       "kind": "pregunta",
       "group": "direcciones",
-      "native": "Esta lejos de aca?",
+      "native": "¿Está lejos de acá?",
       "target": "Is it far from here?",
       "phonetic": "is it FAR fram jiir",
       "en": "Is it far from here?",
-      "es": "Esta lejos de aca?"
+      "es": "¿Está lejos de acá?"
     },
     {
       "kind": "pregunta",
       "group": "direcciones",
-      "native": "Es por aca?",
+      "native": "¿Es por acá?",
       "target": "Is it this way?",
       "phonetic": "is it dis UEI",
       "en": "Is it this way?",
-      "es": "Es por aca?"
+      "es": "¿Es por acá?"
     },
     {
       "kind": "pregunta",
       "group": "direcciones",
-      "native": "Me lo mostras en el mapa?",
+      "native": "¿Me lo mostrás en el mapa?",
       "target": "Can you show me on the map?",
       "phonetic": "kan iuu SHOU mii on de MAP",
       "en": "Can you show me on the map?",
-      "es": "Me lo mostras en el mapa?"
+      "es": "¿Me lo mostrás en el mapa?"
     },
     {
       "kind": "pregunta",
       "group": "hotel",
-      "native": "A que hora es el check-out?",
+      "native": "¿A qué hora es el check-out?",
       "target": "What time is check-out?",
       "phonetic": "uat TAIM is CHE-kaut",
       "en": "What time is check-out?",
-      "es": "A que hora es el check-out?"
+      "es": "¿A qué hora es el check-out?"
     },
     {
       "kind": "pregunta",
       "group": "hotel",
-      "native": "Esta incluido el desayuno?",
+      "native": "¿Está incluido el desayuno?",
       "target": "Is breakfast included?",
       "phonetic": "is BREK-fest in-KLUU-ded",
       "en": "Is breakfast included?",
-      "es": "Esta incluido el desayuno?"
+      "es": "¿Está incluido el desayuno?"
     },
     {
       "kind": "pregunta",
       "group": "hotel",
-      "native": "Hay wifi en la habitacion?",
+      "native": "¿Hay wifi en la habitación?",
       "target": "Is there wifi in the room?",
       "phonetic": "is der UAI-fai in de RUUM",
       "en": "Is there wifi in the room?",
-      "es": "Hay wifi en la habitacion?"
+      "es": "¿Hay wifi en la habitación?"
     },
     {
       "kind": "pregunta",
       "group": "hotel",
-      "native": "Me guardan las valijas?",
+      "native": "¿Me guardan las valijas?",
       "target": "Can you keep my luggage?",
       "phonetic": "kan iuu KIIP mai LA-gey",
       "en": "Can you keep my luggage?",
-      "es": "Me guardan las valijas?"
+      "es": "¿Me guardan las valijas?"
     },
     {
       "kind": "pregunta",
       "group": "aeropuerto",
-      "native": "Donde es el embarque?",
+      "native": "¿Dónde es el embarque?",
       "target": "Where's the boarding gate?",
       "phonetic": "UERS de BOR-ding GEIT",
       "en": "Where's the boarding gate?",
-      "es": "Donde es el embarque?"
+      "es": "¿Dónde es el embarque?"
     },
     {
       "kind": "pregunta",
       "group": "aeropuerto",
-      "native": "A que hora embarcamos?",
+      "native": "¿A qué hora embarcamos?",
       "target": "What time do we board?",
       "phonetic": "uat TAIM duu uii BORD",
       "en": "What time do we board?",
-      "es": "A que hora embarcamos?"
+      "es": "¿A qué hora embarcamos?"
     },
     {
       "kind": "pregunta",
       "group": "aeropuerto",
-      "native": "Donde retiro el equipaje?",
+      "native": "¿Dónde retiro el equipaje?",
       "target": "Where do I pick up my luggage?",
       "phonetic": "UER duu ai PIK AP mai LA-gey",
       "en": "Where do I pick up my luggage?",
-      "es": "Donde retiro el equipaje?"
+      "es": "¿Dónde retiro el equipaje?"
     },
     {
       "kind": "pregunta",
       "group": "aeropuerto",
-      "native": "El vuelo esta demorado?",
+      "native": "¿El vuelo está demorado?",
       "target": "Is the flight delayed?",
       "phonetic": "is de FLAIT di-LEID",
       "en": "Is the flight delayed?",
-      "es": "El vuelo esta demorado?"
+      "es": "¿El vuelo está demorado?"
     },
     {
       "kind": "pregunta",
       "group": "transporte",
-      "native": "Cuanto sale hasta el centro?",
+      "native": "¿Cuánto sale hasta el centro?",
       "target": "How much is it to downtown?",
       "phonetic": "jau MACH is it tuu DAUN-taun",
       "en": "How much is it to downtown?",
-      "es": "Cuanto sale hasta el centro?"
+      "es": "¿Cuánto sale hasta el centro?"
     },
     {
       "kind": "pregunta",
       "group": "transporte",
-      "native": "Cuanto tarda?",
+      "native": "¿Cuánto tarda?",
       "target": "How long does it take?",
       "phonetic": "jau LONG das it TEIK",
       "en": "How long does it take?",
-      "es": "Cuanto tarda?"
+      "es": "¿Cuánto tarda?"
     },
     {
       "kind": "pregunta",
       "group": "transporte",
-      "native": "Para en la estacion?",
+      "native": "¿Para en la estación?",
       "target": "Does it stop at the station?",
       "phonetic": "das it STOP at de STEI-shen",
       "en": "Does it stop at the station?",
-      "es": "Para en la estacion?"
+      "es": "¿Para en la estación?"
     },
     {
       "kind": "pregunta",
       "group": "transporte",
-      "native": "Donde me bajo?",
+      "native": "¿Dónde me bajo?",
       "target": "Where do I get off?",
       "phonetic": "UER duu ai GET OF",
       "en": "Where do I get off?",
-      "es": "Donde me bajo?"
+      "es": "¿Dónde me bajo?"
     },
     {
       "kind": "pregunta",
       "group": "salud",
-      "native": "Tenes algo para el dolor de cabeza?",
+      "native": "¿Tenés algo para el dolor de cabeza?",
       "target": "Do you have anything for a headache?",
       "phonetic": "duu iuu jav E-ni-zing for e JE-deik",
       "en": "Do you have anything for a headache?",
-      "es": "Tenes algo para el dolor de cabeza?"
+      "es": "¿Tenés algo para el dolor de cabeza?"
     },
     {
       "kind": "pregunta",
       "group": "salud",
-      "native": "Necesito receta?",
+      "native": "¿Necesito receta?",
       "target": "Do I need a prescription?",
       "phonetic": "duu ai NIID e pras-KRIP-shen",
       "en": "Do I need a prescription?",
-      "es": "Necesito receta?"
+      "es": "¿Necesito receta?"
     },
     {
       "kind": "pregunta",
       "group": "salud",
-      "native": "Como lo tomo?",
+      "native": "¿Cómo lo tomo?",
       "target": "How do I take it?",
       "phonetic": "jau duu ai TEIK it",
       "en": "How do I take it?",
-      "es": "Como lo tomo?"
+      "es": "¿Cómo lo tomo?"
     },
     {
       "kind": "pregunta",
       "group": "salud",
-      "native": "Donde hay una farmacia?",
+      "native": "¿Dónde hay una farmacia?",
       "target": "Where's a pharmacy?",
       "phonetic": "UERS e FAR-ma-si",
       "en": "Where's a pharmacy?",
-      "es": "Donde hay una farmacia?"
+      "es": "¿Dónde hay una farmacia?"
     },
     {
       "kind": "respuesta",
@@ -1693,11 +1693,11 @@
     {
       "kind": "respuesta",
       "group": "sobre_mi",
-      "native": "Tengo veinte anios",
+      "native": "Tengo veinte años",
       "target": "I'm twenty years old",
       "phonetic": "AIM TUEN-ti IIRS OULD",
       "en": "I'm twenty years old",
-      "es": "Tengo veinte anios"
+      "es": "Tengo veinte años"
     },
     {
       "kind": "respuesta",
@@ -1783,20 +1783,20 @@
     {
       "kind": "respuesta",
       "group": "gustos",
-      "native": "Depende del dia",
+      "native": "Depende del día",
       "target": "It depends on the day",
       "phonetic": "it di-PENDS on de DEI",
       "en": "It depends on the day",
-      "es": "Depende del dia"
+      "es": "Depende del día"
     },
     {
       "kind": "respuesta",
       "group": "gustos",
-      "native": "Nunca lo probe",
+      "native": "Nunca lo probé",
       "target": "I've never tried it",
       "phonetic": "AIV NE-ver TRAID it",
       "en": "I've never tried it",
-      "es": "Nunca lo probe"
+      "es": "Nunca lo probé"
     },
     {
       "kind": "respuesta",
@@ -1819,11 +1819,11 @@
     {
       "kind": "respuesta",
       "group": "rutina",
-      "native": "Fue un dia largo",
+      "native": "Fue un día largo",
       "target": "It was a long day",
       "phonetic": "it uos e LONG DEI",
       "en": "It was a long day",
-      "es": "Fue un dia largo"
+      "es": "Fue un día largo"
     },
     {
       "kind": "respuesta",
@@ -1846,11 +1846,11 @@
     {
       "kind": "respuesta",
       "group": "rutina",
-      "native": "Aca esta lindo",
+      "native": "Acá está lindo",
       "target": "The weather is nice here",
       "phonetic": "de UE-der is NAIS jiir",
       "en": "The weather is nice here",
-      "es": "Aca esta lindo"
+      "es": "Acá está lindo"
     },
     {
       "kind": "respuesta",
@@ -1864,11 +1864,11 @@
     {
       "kind": "respuesta",
       "group": "estudiar",
-      "native": "Hace un anio que estudio",
+      "native": "Hace un año que estudio",
       "target": "I've been studying for a year",
       "phonetic": "AIV bin STA-di-ing for e IIR",
       "en": "I've been studying for a year",
-      "es": "Hace un anio que estudio"
+      "es": "Hace un año que estudio"
     },
     {
       "kind": "respuesta",
@@ -1882,29 +1882,29 @@
     {
       "kind": "respuesta",
       "group": "estudiar",
-      "native": "Lo mas dificil es escuchar",
+      "native": "Lo más difícil es escuchar",
       "target": "The hardest part is listening",
       "phonetic": "de JAR-dest PART is LI-sa-ning",
       "en": "The hardest part is listening",
-      "es": "Lo mas dificil es escuchar"
+      "es": "Lo más difícil es escuchar"
     },
     {
       "kind": "respuesta",
       "group": "estudiar",
-      "native": "Practico todos los dias",
+      "native": "Practico todos los días",
       "target": "I practice every day",
       "phonetic": "ai PRAK-tes E-ver-i DEI",
       "en": "I practice every day",
-      "es": "Practico todos los dias"
+      "es": "Practico todos los días"
     },
     {
       "kind": "respuesta",
       "group": "estudiar",
-      "native": "Todavia me cuesta",
+      "native": "Todavía me cuesta",
       "target": "It's still hard for me",
       "phonetic": "ITS STIL JARD for mii",
       "en": "It's still hard for me",
-      "es": "Todavia me cuesta"
+      "es": "Todavía me cuesta"
     },
     {
       "kind": "respuesta",
@@ -1918,29 +1918,29 @@
     {
       "kind": "respuesta",
       "group": "estudiar",
-      "native": "Recien empiezo",
+      "native": "Recién empiezo",
       "target": "I'm just starting",
       "phonetic": "AIM YAST STAR-ting",
       "en": "I'm just starting",
-      "es": "Recien empiezo"
+      "es": "Recién empiezo"
     },
     {
       "kind": "respuesta",
       "group": "planes",
-      "native": "Todavia no se",
+      "native": "Todavía no sé",
       "target": "I don't know yet",
       "phonetic": "ai DOUNT NOU IET",
       "en": "I don't know yet",
-      "es": "Todavia no se"
+      "es": "Todavía no sé"
     },
     {
       "kind": "respuesta",
       "group": "planes",
-      "native": "Me encantaria",
+      "native": "Me encantaría",
       "target": "I'd love to",
       "phonetic": "AID LAV tuu",
       "en": "I'd love to",
-      "es": "Me encantaria"
+      "es": "Me encantaría"
     },
     {
       "kind": "respuesta",
@@ -1954,11 +1954,11 @@
     {
       "kind": "respuesta",
       "group": "planes",
-      "native": "Maniana me queda mejor",
+      "native": "Mañana me queda mejor",
       "target": "Tomorrow works better for me",
       "phonetic": "ta-MO-rou UERKS BE-ter for mii",
       "en": "Tomorrow works better for me",
-      "es": "Maniana me queda mejor"
+      "es": "Mañana me queda mejor"
     },
     {
       "kind": "respuesta",
@@ -1981,12 +1981,12 @@
     {
       "kind": "desafio",
       "group": "a1",
-      "native": "Manda un saludo sacado del #",
+      "native": "Mandá un saludo sacado del #",
       "target": "Hi, how are you?",
       "phonetic": "JAI jau ar iuu",
       "check": "frase:expresion",
       "en": "Hi, how are you?",
-      "es": "Manda un saludo sacado del #"
+      "es": "Mandá un saludo sacado del #"
     },
     {
       "kind": "desafio",
@@ -2011,52 +2011,52 @@
     {
       "kind": "desafio",
       "group": "a1",
-      "native": "Saluda usando la palabra \"hi\"",
+      "native": "Saludá usando la palabra \"hi\"",
       "target": "Hi! How are you?",
       "phonetic": "JAI jau ar iuu",
       "check": "contiene:hi|hello",
       "en": "Hi! How are you?",
-      "es": "Saluda usando la palabra \"hi\""
+      "es": "Saludá usando la palabra \"hi\""
     },
     {
       "kind": "desafio",
       "group": "a1",
-      "native": "Deletrea tu nombre, letra por letra",
+      "native": "Deletreá tu nombre, letra por letra",
       "target": "A-N-A",
       "phonetic": "a-E-ne",
       "check": "deletreo",
       "en": "A-N-A",
-      "es": "Deletrea tu nombre, letra por letra"
+      "es": "Deletreá tu nombre, letra por letra"
     },
     {
       "kind": "desafio",
       "group": "a1",
-      "native": "Escribi un numero cualquiera en ingles",
+      "native": "Escribí un número cualquiera en inglés",
       "target": "seven",
       "phonetic": "SE-ven",
       "check": "numero",
       "en": "seven",
-      "es": "Escribi un numero cualquiera en ingles"
+      "es": "Escribí un número cualquiera en inglés"
     },
     {
       "kind": "desafio",
       "group": "a1",
-      "native": "Deci de donde sos",
+      "native": "Decí de dónde sos",
       "target": "I'm from Argentina",
       "phonetic": "AIM fram ar-yan-TII-ne",
       "check": "contiene:from|i'm|im",
       "en": "I'm from Argentina",
-      "es": "Deci de donde sos"
+      "es": "Decí de dónde sos"
     },
     {
       "kind": "desafio",
       "group": "a1",
-      "native": "Deci una cosa que te gusta",
+      "native": "Decí una cosa que te gusta",
       "target": "I like music",
       "phonetic": "ai LAIK MIUU-sik",
       "check": "contiene:like|love",
       "en": "I like music",
-      "es": "Deci una cosa que te gusta"
+      "es": "Decí una cosa que te gusta"
     },
     {
       "kind": "desafio",
@@ -2081,52 +2081,52 @@
     {
       "kind": "desafio",
       "group": "a1",
-      "native": "Deci un color que te guste",
+      "native": "Decí un color que te guste",
       "target": "I like blue",
       "phonetic": "ai LAIK BLUU",
       "check": "contiene:blue|red|green|black|white|yellow",
       "en": "I like blue",
-      "es": "Deci un color que te guste"
+      "es": "Decí un color que te guste"
     },
     {
       "kind": "desafio",
       "group": "a1",
-      "native": "Escribi tres palabras en ingles",
+      "native": "Escribí tres palabras en inglés",
       "target": "cat dog sun",
       "phonetic": "KAT DOG SAN",
       "check": "texto:9",
       "en": "cat dog sun",
-      "es": "Escribi tres palabras en ingles"
+      "es": "Escribí tres palabras en inglés"
     },
     {
       "kind": "desafio",
       "group": "a1",
-      "native": "Deci como te sentis hoy",
+      "native": "Decí cómo te sentís hoy",
       "target": "I'm happy today",
       "phonetic": "AIM JA-pi ta-DEI",
       "check": "contiene:i'm|im|i am",
       "en": "I'm happy today",
-      "es": "Deci como te sentis hoy"
+      "es": "Decí cómo te sentís hoy"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Usa una expresion del # en una charla",
+      "native": "Usá una expresión del # en una charla",
       "target": "Long time no see!",
       "phonetic": "LONG TAIM NOU SII",
       "check": "frase:expresion",
       "en": "Long time no see!",
-      "es": "Usa una expresion del # en una charla"
+      "es": "Usá una expresión del # en una charla"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Hacele una pregunta del ? y espera la respuesta",
+      "native": "Hacele una pregunta del ? y esperá la respuesta",
       "target": "What music do you like?",
       "phonetic": "uat MIUU-sik duu iuu LAIK",
       "check": "frase:pregunta",
       "en": "What music do you like?",
-      "es": "Hacele una pregunta del ? y espera la respuesta"
+      "es": "Hacele una pregunta del ? y esperá la respuesta"
     },
     {
       "kind": "desafio",
@@ -2141,132 +2141,132 @@
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Conta que hiciste ayer",
+      "native": "Contá qué hiciste ayer",
       "target": "Yesterday I went to the park",
       "phonetic": "IE-ster-dei ai UENT tuu de PARK",
       "check": "texto:25",
       "en": "Yesterday I went to the park",
-      "es": "Conta que hiciste ayer"
+      "es": "Contá qué hiciste ayer"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Describi a alguien de tu familia",
+      "native": "Describí a alguien de tu familia",
       "target": "My sister is tall and funny",
       "phonetic": "mai SI-ster is TOL end FA-ni",
       "check": "texto:25",
       "en": "My sister is tall and funny",
-      "es": "Describi a alguien de tu familia"
+      "es": "Describí a alguien de tu familia"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Conta que vas a hacer maniana",
+      "native": "Contá qué vas a hacer mañana",
       "target": "Tomorrow I'm going to work",
       "phonetic": "ta-MO-rou AIM GOU-ing tuu UERK",
       "check": "contiene:tomorrow|going",
       "en": "Tomorrow I'm going to work",
-      "es": "Conta que vas a hacer maniana"
+      "es": "Contá qué vas a hacer mañana"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Deci que comida NO te gusta, y por que",
+      "native": "Decí qué comida NO te gusta, y por qué",
       "target": "I don't like fish because of the smell",
       "phonetic": "ai DOUNT LAIK FISH bi-KOS av de SMEL",
       "check": "contiene:because",
       "en": "I don't like fish because of the smell",
-      "es": "Deci que comida NO te gusta, y por que"
+      "es": "Decí qué comida NO te gusta, y por qué"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Pedi algo con educacion",
+      "native": "Pedí algo con educación",
       "target": "Could you help me, please?",
       "phonetic": "kud iuu JELP mii PLIIS",
       "check": "contiene:please|could",
       "en": "Could you help me, please?",
-      "es": "Pedi algo con educacion"
+      "es": "Pedí algo con educación"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Mandale un audio contando como estuvo tu dia",
+      "native": "Mandale un audio contando cómo estuvo tu día",
       "target": "My day was good",
       "phonetic": "mai DEI uos GUD",
       "check": "audio",
       "en": "My day was good",
-      "es": "Mandale un audio contando como estuvo tu dia"
+      "es": "Mandale un audio contando cómo estuvo tu día"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Conta como es tu casa",
+      "native": "Contá cómo es tu casa",
       "target": "My house is small but comfortable",
       "phonetic": "mai JAUS is SMOL BAT KAM-fer-ta-bel",
       "check": "texto:25",
       "en": "My house is small but comfortable",
-      "es": "Conta como es tu casa"
+      "es": "Contá cómo es tu casa"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Deci que tiempo hace hoy",
+      "native": "Decí qué tiempo hace hoy",
       "target": "It's raining and it's cold",
       "phonetic": "ITS REI-ning end ITS KOULD",
       "check": "texto:15",
       "en": "It's raining and it's cold",
-      "es": "Deci que tiempo hace hoy"
+      "es": "Decí qué tiempo hace hoy"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Escribi algo lindo para la otra persona",
+      "native": "Escribí algo lindo para la otra persona",
       "target": "You're doing great!",
       "phonetic": "IUR DUU-ing GREIT",
       "check": "texto:12",
       "en": "You're doing great!",
-      "es": "Escribi algo lindo para la otra persona"
+      "es": "Escribí algo lindo para la otra persona"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Usa la palabra \"but\" en una frase",
+      "native": "Usá la palabra \"but\" en una frase",
       "target": "I'm tired but happy",
       "phonetic": "AIM TAI-erd BAT JA-pi",
       "check": "contiene:but",
       "en": "I'm tired but happy",
-      "es": "Usa la palabra \"but\" en una frase"
+      "es": "Usá la palabra \"but\" en una frase"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Conta que hacer los fines de semana",
+      "native": "Contá qué hacés los fines de semana",
       "target": "On weekends I visit my friends",
       "phonetic": "on UII-kends ai VI-sit mai FRENDS",
       "check": "texto:25",
       "en": "On weekends I visit my friends",
-      "es": "Conta que hacer los fines de semana"
+      "es": "Contá qué hacés los fines de semana"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Escribi dos numeros seguidos",
+      "native": "Escribí dos números seguidos",
       "target": "twelve and thirty",
       "phonetic": "TUELV end ZER-di",
       "check": "numero",
       "en": "twelve and thirty",
-      "es": "Escribi dos numeros seguidos"
+      "es": "Escribí dos números seguidos"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Deletrea el nombre de tu ciudad",
+      "native": "Deletreá el nombre de tu ciudad",
       "target": "R-O-S-A-R-I-O",
       "phonetic": "O-rou-e-sa-o-rai-ou",
       "check": "deletreo",
       "en": "R-O-S-A-R-I-O",
-      "es": "Deletrea el nombre de tu ciudad"
+      "es": "Deletreá el nombre de tu ciudad"
     },
     {
       "kind": "desafio",
@@ -2281,72 +2281,72 @@
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Conta algo que te haya pasado esta semana",
+      "native": "Contá algo que te haya pasado esta semana",
       "target": "This week I lost my keys",
       "phonetic": "dis UIIK ai LOST mai KIIS",
       "check": "texto:25",
       "en": "This week I lost my keys",
-      "es": "Conta algo que te haya pasado esta semana"
+      "es": "Contá algo que te haya pasado esta semana"
     },
     {
       "kind": "desafio",
       "group": "a2",
-      "native": "Deci cual es tu dia favorito y por que",
+      "native": "Decí cuál es tu día favorito y por qué",
       "target": "Friday, because work ends",
       "phonetic": "FRAI-di bi-KOS UERK ENDS",
       "check": "contiene:because",
       "en": "Friday, because work ends",
-      "es": "Deci cual es tu dia favorito y por que"
+      "es": "Decí cuál es tu día favorito y por qué"
     },
     {
       "kind": "desafio",
       "group": "b1",
-      "native": "Conta una pelicula que viste",
+      "native": "Contá una película que viste",
       "target": "I watched a movie about a lost dog",
       "phonetic": "ai UOCHT e MUU-vi a-BAUT e LOST DOG",
       "check": "texto:30",
       "en": "I watched a movie about a lost dog",
-      "es": "Conta una pelicula que viste"
+      "es": "Contá una película que viste"
     },
     {
       "kind": "desafio",
       "group": "b1",
-      "native": "Explica por que estudias ingles",
+      "native": "Explicá por qué estudiás inglés",
       "target": "I study English to get a better job",
       "phonetic": "ai STA-di ING-glish tuu GET e BE-ter YOB",
       "check": "contiene:because|to",
       "en": "I study English to get a better job",
-      "es": "Explica por que estudias ingles"
+      "es": "Explicá por qué estudiás inglés"
     },
     {
       "kind": "desafio",
       "group": "b1",
-      "native": "Conta un problema y como lo resolviste",
+      "native": "Contá un problema y cómo lo resolviste",
       "target": "My phone broke, so I took it to a shop",
       "phonetic": "mai FOUN BROUK SOU ai TUK it tuu e SHOP",
       "check": "texto:35",
       "en": "My phone broke, so I took it to a shop",
-      "es": "Conta un problema y como lo resolviste"
+      "es": "Contá un problema y cómo lo resolviste"
     },
     {
       "kind": "desafio",
       "group": "b1",
-      "native": "Deci que harias con mas tiempo libre",
+      "native": "Decí qué harías con más tiempo libre",
       "target": "If I had more free time, I would travel",
       "phonetic": "IF ai jad MOR FRII TAIM ai uud TRA-vel",
       "check": "contiene:would",
       "en": "If I had more free time, I would travel",
-      "es": "Deci que harias con mas tiempo libre"
+      "es": "Decí qué harías con más tiempo libre"
     },
     {
       "kind": "desafio",
       "group": "b1",
-      "native": "Compara dos ciudades",
+      "native": "Compará dos ciudades",
       "target": "Buenos Aires is bigger but noisier than Cordoba",
       "phonetic": "BUEI-nous E-ris is BI-ger BAT NOI-si-er DAN kor-DOU-be",
       "check": "contiene:than",
       "en": "Buenos Aires is bigger but noisier than Cordoba",
-      "es": "Compara dos ciudades"
+      "es": "Compará dos ciudades"
     },
     {
       "kind": "desafio",
@@ -2361,122 +2361,122 @@
     {
       "kind": "desafio",
       "group": "b1",
-      "native": "Conta un recuerdo de tu infancia",
+      "native": "Contá un recuerdo de tu infancia",
       "target": "When I was a child, I played in the street",
       "phonetic": "UEN ai uos e CHAILD ai PLEID in de STRIIT",
       "check": "contiene:when|was",
       "en": "When I was a child, I played in the street",
-      "es": "Conta un recuerdo de tu infancia"
+      "es": "Contá un recuerdo de tu infancia"
     },
     {
       "kind": "desafio",
       "group": "b1",
-      "native": "Deci algo que NUNCA hiciste",
+      "native": "Decí algo que NUNCA hiciste",
       "target": "I have never flown on a plane",
       "phonetic": "ai jav NE-ver FLOUN on e PLEIN",
       "check": "contiene:never",
       "en": "I have never flown on a plane",
-      "es": "Deci algo que NUNCA hiciste"
+      "es": "Decí algo que NUNCA hiciste"
     },
     {
       "kind": "desafio",
       "group": "b2",
-      "native": "Da tu opinion sobre las redes sociales",
+      "native": "Da tu opinión sobre las redes sociales",
       "target": "Social media connects us but it also isolates us",
       "phonetic": "SOU-shel MII-di-e ka-NEKTS as BAT it OL-sou AI-sa-leits as",
       "check": "texto:40",
       "en": "Social media connects us but it also isolates us",
-      "es": "Da tu opinion sobre las redes sociales"
+      "es": "Da tu opinión sobre las redes sociales"
     },
     {
       "kind": "desafio",
       "group": "b2",
-      "native": "Explica una ventaja y una desventaja del trabajo remoto",
+      "native": "Explicá una ventaja y una desventaja del trabajo remoto",
       "target": "Working from home saves time, although it blurs the line with rest",
       "phonetic": "UER-king fram JOUM SEIVS TAIM ol-DOU it BLERS de LAIN uid REST",
       "check": "contiene:although|however|but",
       "en": "Working from home saves time, although it blurs the line with rest",
-      "es": "Explica una ventaja y una desventaja del trabajo remoto"
+      "es": "Explicá una ventaja y una desventaja del trabajo remoto"
     },
     {
       "kind": "desafio",
       "group": "b2",
-      "native": "Conta algo que cambiarias de tu ciudad",
+      "native": "Contá algo que cambiarías de tu ciudad",
       "target": "I would improve public transport first",
       "phonetic": "ai uud im-PRUUV PA-blik tran-SPORT FERST",
       "check": "contiene:would",
       "en": "I would improve public transport first",
-      "es": "Conta algo que cambiarias de tu ciudad"
+      "es": "Contá algo que cambiarías de tu ciudad"
     },
     {
       "kind": "desafio",
       "group": "b2",
-      "native": "Explica por que algo te sorprendio",
+      "native": "Explicá por qué algo te sorprendió",
       "target": "What surprised me was how quickly people adapted",
       "phonetic": "uat ser-PRAISD mii uos jau KUI-kli PII-pel a-DAP-tid",
       "check": "texto:40",
       "en": "What surprised me was how quickly people adapted",
-      "es": "Explica por que algo te sorprendio"
+      "es": "Explicá por qué algo te sorprendió"
     },
     {
       "kind": "desafio",
       "group": "b2",
-      "native": "Defende una idea con la que no estas de acuerdo",
+      "native": "Defendé una idea con la que no estás de acuerdo",
       "target": "Even though I disagree, I can see the point",
       "phonetic": "II-vin DOU ai di-sa-GRII ai kan SII de POINT",
       "check": "texto:40",
       "en": "Even though I disagree, I can see the point",
-      "es": "Defende una idea con la que no estas de acuerdo"
+      "es": "Defendé una idea con la que no estás de acuerdo"
     },
     {
       "kind": "desafio",
       "group": "b2",
-      "native": "Mandale un audio explicando una opinion tuya",
+      "native": "Mandale un audio explicando una opinión tuya",
       "target": "Say what you think and why",
       "phonetic": "SEI uat iuu ZINGK end UAI",
       "check": "audio",
       "en": "Say what you think and why",
-      "es": "Mandale un audio explicando una opinion tuya"
+      "es": "Mandale un audio explicando una opinión tuya"
     },
     {
       "kind": "desafio",
       "group": "c1",
-      "native": "Explica una idea complicada en palabras simples",
+      "native": "Explicá una idea complicada en palabras simples",
       "target": "Inflation means your money buys less than it did before",
       "phonetic": "in-FLEI-shen MIINS ior MA-ni BAIS LES DAN it did bi-FOR",
       "check": "texto:45",
       "en": "Inflation means your money buys less than it did before",
-      "es": "Explica una idea complicada en palabras simples"
+      "es": "Explicá una idea complicada en palabras simples"
     },
     {
       "kind": "desafio",
       "group": "c1",
-      "native": "Conta como cambio tu forma de pensar sobre algo",
+      "native": "Contá cómo cambió tu forma de pensar sobre algo",
       "target": "I used to think talent mattered most, but practice matters more",
       "phonetic": "ai IUUSD tuu ZINGK TA-lent MA-terd MOUST BAT PRAK-tes MA-ters MOR",
       "check": "contiene:used to",
       "en": "I used to think talent mattered most, but practice matters more",
-      "es": "Conta como cambio tu forma de pensar sobre algo"
+      "es": "Contá cómo cambió tu forma de pensar sobre algo"
     },
     {
       "kind": "desafio",
       "group": "c1",
-      "native": "Argumenta a favor de algo impopular",
+      "native": "Argumentá a favor de algo impopular",
       "target": "Boredom is undervalued: it's where most good ideas start",
       "phonetic": "BOR-dem is undervalued: ITS UER MOUST GUD ai-DII-es START",
       "check": "texto:45",
       "en": "Boredom is undervalued: it's where most good ideas start",
-      "es": "Argumenta a favor de algo impopular"
+      "es": "Argumentá a favor de algo impopular"
     },
     {
       "kind": "desafio",
       "group": "c1",
-      "native": "Deci que consejo le darias a alguien que empieza",
+      "native": "Decí qué consejo le darías a alguien que empieza",
       "target": "Don't wait until you feel ready, you never will",
       "phonetic": "DOUNT UEIT an-TIL iuu FIIL RE-di iuu NE-ver uil",
       "check": "texto:40",
       "en": "Don't wait until you feel ready, you never will",
-      "es": "Deci que consejo le darias a alguien que empieza"
+      "es": "Decí qué consejo le darías a alguien que empieza"
     },
     {
       "kind": "desafio",
@@ -2491,42 +2491,42 @@
     {
       "kind": "desafio",
       "group": "c2",
-      "native": "Explica una contradiccion que veas en tu pais",
+      "native": "Explicá una contradicción que veas en tu país",
       "target": "We demand better services while resisting the taxes that fund them",
       "phonetic": "uii di-MAND BE-ter SER-va-ses UAIL ri-SI-sting de TAK-ses dat FAND DEM",
       "check": "texto:50",
       "en": "We demand better services while resisting the taxes that fund them",
-      "es": "Explica una contradiccion que veas en tu pais"
+      "es": "Explicá una contradicción que veas en tu país"
     },
     {
       "kind": "desafio",
       "group": "c2",
-      "native": "Defende una postura y despues refutala vos mismo",
+      "native": "Defendé una postura y después refutala vos mismo",
       "target": "Remote work frees us, yet that same freedom erodes the boundary it promised",
       "phonetic": "ri-MOUT UERK FRIIS as IET dat SEIM FRII-dem i-ROUDS de BAUN-der-i it PRO-mest",
       "check": "texto:50",
       "en": "Remote work frees us, yet that same freedom erodes the boundary it promised",
-      "es": "Defende una postura y despues refutala vos mismo"
+      "es": "Defendé una postura y después refutala vos mismo"
     },
     {
       "kind": "desafio",
       "group": "c2",
-      "native": "Conta algo que aprendiste equivocandote",
+      "native": "Contá algo que aprendiste equivocándote",
       "target": "I learned that being right early is worthless if nobody follows you",
       "phonetic": "ai LERND dat BII-ing RAIT ER-li is UERZ-les IF NOU-bo-di FO-lous iuu",
       "check": "texto:50",
       "en": "I learned that being right early is worthless if nobody follows you",
-      "es": "Conta algo que aprendiste equivocandote"
+      "es": "Contá algo que aprendiste equivocándote"
     },
     {
       "kind": "desafio",
       "group": "c2",
-      "native": "Escribi algo usando una metafora",
+      "native": "Escribí algo usando una metáfora",
       "target": "Deadlines are a tide, not a wall",
       "phonetic": "DED-lains ar e TAID NOT e UOL",
       "check": "texto:30",
       "en": "Deadlines are a tide, not a wall",
-      "es": "Escribi algo usando una metafora"
+      "es": "Escribí algo usando una metáfora"
     }
   ]
 }

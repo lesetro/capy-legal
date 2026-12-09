@@ -1,6 +1,6 @@
 {
   "pair": "es-en",
-  "version": 19,
+  "version": 20,
   "l1": "es",
   "l2": "en",
   "title": "Español → Inglés",
@@ -33,7 +33,8 @@
     "crucigrama_pistas": "crucigrama_pistas_data.json",
     "crucigrama_descripciones": "crucigrama_descripciones_data.json",
     "karaoke": "karaoke_data.json",
-    "tutifruti": "tutifruti_data.json"
+    "tutifruti": "tutifruti_data.json",
+    "ingles": "ingles.json"
   },
   "pending_modules": [],
   "notes": "Pack de referencia. listening.json conserva audio_filename pero el audio se sintetiza con TTS (no requiere .mp3). 'conversation' extraido de ConversationScripts.java el 2026-07-19 (5 escenarios con unit y roles; base de la sesion guiada de Fase 4). asset_filenames = nombre con el que cada modulo debe instalarse via ContentStore.installModule() para que los repos lo encuentren."

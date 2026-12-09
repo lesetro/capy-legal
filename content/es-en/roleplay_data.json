@@ -3,7 +3,7 @@
   "scenarios": [
     {
       "id": "cafe",
-      "title": "Comprar un cafe",
+      "title": "Comprar un café",
       "emoji": "☕",
       "band": 1,
       "roles": [
@@ -12,10 +12,10 @@
           "name": "Cliente",
           "emoji": "🧍",
           "mission": [
-            "Saluda",
-            "Pedi tu cafe",
-            "Pregunta el precio",
-            "Paga y despedite"
+            "Saludá",
+            "Pedí tu café",
+            "Preguntá el precio",
+            "Pagá y despedite"
           ],
           "lines": [
             {
@@ -26,11 +26,11 @@
               "es": "Hola, buenas"
             },
             {
-              "native": "Un cafe con leche, por favor",
+              "native": "Un café con leche, por favor",
               "target": "A latte, please",
               "phonetic": "e LO-tei PLIIS",
               "en": "A latte, please",
-              "es": "Un cafe con leche, por favor"
+              "es": "Un café con leche, por favor"
             },
             {
               "native": "Grande, para llevar",
@@ -40,53 +40,53 @@
               "es": "Grande, para llevar"
             },
             {
-              "native": "Sin azucar, gracias",
+              "native": "Sin azúcar, gracias",
               "target": "No sugar, thanks",
               "phonetic": "NOU SHU-ger ZANGKS",
               "en": "No sugar, thanks",
-              "es": "Sin azucar, gracias"
+              "es": "Sin azúcar, gracias"
             },
             {
-              "native": "Tambien quiero una medialuna",
+              "native": "También quiero una medialuna",
               "target": "I'd also like a croissant",
               "phonetic": "AID OL-sou LAIK e kuo-SONT",
               "en": "I'd also like a croissant",
-              "es": "Tambien quiero una medialuna"
+              "es": "También quiero una medialuna"
             },
             {
-              "native": "Cuanto es todo?",
+              "native": "¿Cuánto es todo?",
               "target": "How much is that?",
               "phonetic": "jau MACH is dat",
               "en": "How much is that?",
-              "es": "Cuanto es todo?"
+              "es": "¿Cuánto es todo?"
             },
             {
-              "native": "Puedo pagar con tarjeta?",
+              "native": "¿Puedo pagar con tarjeta?",
               "target": "Can I pay by card?",
               "phonetic": "kan ai PEI BAI KARD",
               "en": "Can I pay by card?",
-              "es": "Puedo pagar con tarjeta?"
+              "es": "¿Puedo pagar con tarjeta?"
             },
             {
-              "native": "Aca tenes",
+              "native": "Acá tenés",
               "target": "Here you go",
               "phonetic": "jiir iuu GOU",
               "en": "Here you go",
-              "es": "Aca tenes"
+              "es": "Acá tenés"
             },
             {
-              "native": "Donde esta el bano?",
+              "native": "¿Dónde está el baño?",
               "target": "Where's the bathroom?",
               "phonetic": "UERS de BAZ-rum",
               "en": "Where's the bathroom?",
-              "es": "Donde esta el bano?"
+              "es": "¿Dónde está el baño?"
             },
             {
-              "native": "Gracias, que andes bien!",
+              "native": "¡Gracias, que andes bien!",
               "target": "Thanks, have a good one!",
               "phonetic": "ZANGKS jav e GUD UAN",
               "en": "Thanks, have a good one!",
-              "es": "Gracias, que andes bien!"
+              "es": "¡Gracias, que andes bien!"
             }
           ]
         },
@@ -95,60 +95,60 @@
           "name": "Barista",
           "emoji": "👨‍🍳",
           "mission": [
-            "Saluda",
-            "Toma el pedido",
-            "Deci el precio",
-            "Cobra y despedite"
+            "Saludá",
+            "Tomá el pedido",
+            "Decí el precio",
+            "Cobrá y despedite"
           ],
           "lines": [
             {
-              "native": "Hola! Que te doy?",
+              "native": "¡Hola! ¿Qué te doy?",
               "target": "Hi! What can I get you?",
               "phonetic": "JAI uat kan ai GET iuu",
               "en": "Hi! What can I get you?",
-              "es": "Hola! Que te doy?"
+              "es": "¡Hola! ¿Qué te doy?"
             },
             {
-              "native": "Grande o chico?",
+              "native": "¿Grande o chico?",
               "target": "Large or small?",
               "phonetic": "LARY or SMOL",
               "en": "Large or small?",
-              "es": "Grande o chico?"
+              "es": "¿Grande o chico?"
             },
             {
-              "native": "Para aca o para llevar?",
+              "native": "¿Para acá o para llevar?",
               "target": "For here or to go?",
               "phonetic": "for jiir or tuu GOU",
               "en": "For here or to go?",
-              "es": "Para aca o para llevar?"
+              "es": "¿Para acá o para llevar?"
             },
             {
-              "native": "Con azucar?",
+              "native": "¿Con azúcar?",
               "target": "With sugar?",
               "phonetic": "uid SHU-ger",
               "en": "With sugar?",
-              "es": "Con azucar?"
+              "es": "¿Con azúcar?"
             },
             {
-              "native": "Algo mas?",
+              "native": "¿Algo más?",
               "target": "Anything else?",
               "phonetic": "E-ni-zing ELS",
               "en": "Anything else?",
-              "es": "Algo mas?"
+              "es": "¿Algo más?"
             },
             {
-              "native": "Son cinco dolares",
+              "native": "Son cinco dólares",
               "target": "That's five dollars",
               "phonetic": "DATS FAIV DO-lers",
               "en": "That's five dollars",
-              "es": "Son cinco dolares"
+              "es": "Son cinco dólares"
             },
             {
-              "native": "Si, claro, pasala por aca",
+              "native": "Sí, claro, pasala por acá",
               "target": "Sure, tap it right here",
               "phonetic": "SHUR TAP it RAIT jiir",
               "en": "Sure, tap it right here",
-              "es": "Si, claro, pasala por aca"
+              "es": "Sí, claro, pasala por acá"
             },
             {
               "native": "Gracias",
@@ -165,11 +165,11 @@
               "es": "Al fondo a la derecha"
             },
             {
-              "native": "Que lo disfrutes!",
+              "native": "¡Que lo disfrutes!",
               "target": "Enjoy!",
               "phonetic": "en-YOI",
               "en": "Enjoy!",
-              "es": "Que lo disfrutes!"
+              "es": "¡Que lo disfrutes!"
             }
           ]
         }
@@ -186,10 +186,10 @@
           "name": "Cliente",
           "emoji": "🧍",
           "mission": [
-            "Pedi la pizza",
-            "Elegi gusto y tamanio",
-            "Pregunta por la demora",
-            "Pedi la cuenta"
+            "Pedí la pizza",
+            "Elegí gusto y tamaño",
+            "Preguntá por la demora",
+            "Pedí la cuenta"
           ],
           "lines": [
             {
@@ -214,18 +214,18 @@
               "es": "De muzzarella"
             },
             {
-              "native": "Le pueden agregar jamon?",
+              "native": "¿Le pueden agregar jamón?",
               "target": "Can you add ham?",
               "phonetic": "kan iuu AD JAM",
               "en": "Can you add ham?",
-              "es": "Le pueden agregar jamon?"
+              "es": "¿Le pueden agregar jamón?"
             },
             {
-              "native": "Tienen opciones sin gluten?",
+              "native": "¿Tienen opciones sin gluten?",
               "target": "Do you have gluten-free options?",
               "phonetic": "duu iuu jav GLUU-tan-frii OP-shens",
               "en": "Do you have gluten-free options?",
-              "es": "Tienen opciones sin gluten?"
+              "es": "¿Tienen opciones sin gluten?"
             },
             {
               "native": "Para tomar, una gaseosa",
@@ -235,25 +235,25 @@
               "es": "Para tomar, una gaseosa"
             },
             {
-              "native": "Cuanto tarda?",
+              "native": "¿Cuánto tarda?",
               "target": "How long will it take?",
               "phonetic": "jau LONG uil it TEIK",
               "en": "How long will it take?",
-              "es": "Cuanto tarda?"
+              "es": "¿Cuánto tarda?"
             },
             {
-              "native": "Es para comer aca",
+              "native": "Es para comer acá",
               "target": "It's to eat here",
               "phonetic": "ITS tuu IIT jiir",
               "en": "It's to eat here",
-              "es": "Es para comer aca"
+              "es": "Es para comer acá"
             },
             {
-              "native": "Nos traes la cuenta?",
+              "native": "¿Nos traés la cuenta?",
               "target": "Can you bring the check?",
               "phonetic": "kan iuu BRING de CHEK",
               "en": "Can you bring the check?",
-              "es": "Nos traes la cuenta?"
+              "es": "¿Nos traés la cuenta?"
             },
             {
               "native": "Estaba todo muy rico, gracias",
@@ -269,53 +269,53 @@
           "name": "Mozo/a",
           "emoji": "🧑‍🍳",
           "mission": [
-            "Toma el pedido",
-            "Ofrece extras",
-            "Deci la demora",
-            "Trae la cuenta"
+            "Tomá el pedido",
+            "Ofrecé extras",
+            "Decí la demora",
+            "Traé la cuenta"
           ],
           "lines": [
             {
-              "native": "Hola! Que van a pedir?",
+              "native": "¡Hola! ¿Qué van a pedir?",
               "target": "Hi! What would you like?",
               "phonetic": "JAI uat uud iuu LAIK",
               "en": "Hi! What would you like?",
-              "es": "Hola! Que van a pedir?"
+              "es": "¡Hola! ¿Qué van a pedir?"
             },
             {
-              "native": "Grande o familiar?",
+              "native": "¿Grande o familiar?",
               "target": "Large or family size?",
               "phonetic": "LARY or FA-ma-li SAIS",
               "en": "Large or family size?",
-              "es": "Grande o familiar?"
+              "es": "¿Grande o familiar?"
             },
             {
-              "native": "De que gusto?",
+              "native": "¿De qué gusto?",
               "target": "What flavor?",
               "phonetic": "uat FLEI-ver",
               "en": "What flavor?",
-              "es": "De que gusto?"
+              "es": "¿De qué gusto?"
             },
             {
-              "native": "Si, sin problema",
+              "native": "Sí, sin problema",
               "target": "Yes, no problem",
               "phonetic": "IES NOU PRO-blem",
               "en": "Yes, no problem",
-              "es": "Si, sin problema"
+              "es": "Sí, sin problema"
             },
             {
-              "native": "Tenemos masa sin gluten, si",
+              "native": "Tenemos masa sin gluten, sí",
               "target": "We do have gluten-free dough",
               "phonetic": "uii duu jav GLUU-tan-frii DOU",
               "en": "We do have gluten-free dough",
-              "es": "Tenemos masa sin gluten, si"
+              "es": "Tenemos masa sin gluten, sí"
             },
             {
-              "native": "Algo para tomar?",
+              "native": "¿Algo para tomar?",
               "target": "Anything to drink?",
               "phonetic": "E-ni-zing tuu DRINGK",
               "en": "Anything to drink?",
-              "es": "Algo para tomar?"
+              "es": "¿Algo para tomar?"
             },
             {
               "native": "Unos veinte minutos",
@@ -332,18 +332,18 @@
               "es": "Perfecto, ya se las preparo"
             },
             {
-              "native": "Aca tienen la cuenta",
+              "native": "Acá tienen la cuenta",
               "target": "Here's your check",
               "phonetic": "JIRS ior CHEK",
               "en": "Here's your check",
-              "es": "Aca tienen la cuenta"
+              "es": "Acá tienen la cuenta"
             },
             {
-              "native": "Gracias, vuelvan pronto!",
+              "native": "¡Gracias, vuelvan pronto!",
               "target": "Thanks, come again!",
               "phonetic": "ZANGKS KAM a-GEN",
               "en": "Thanks, come again!",
-              "es": "Gracias, vuelvan pronto!"
+              "es": "¡Gracias, vuelvan pronto!"
             }
           ]
         }
@@ -360,10 +360,10 @@
           "name": "Cliente",
           "emoji": "🧍",
           "mission": [
-            "Pedi lo que queres",
-            "Pregunta el precio",
-            "Elegi como pagar",
-            "Pedi el vuelto"
+            "Pedí lo que querés",
+            "Preguntá el precio",
+            "Elegí cómo pagar",
+            "Pedí el vuelto"
           ],
           "lines": [
             {
@@ -374,11 +374,11 @@
               "es": "Hola, buenas tardes"
             },
             {
-              "native": "Me das un pack de gaseosas?",
+              "native": "¿Me das un pack de gaseosas?",
               "target": "Can I get a pack of sodas?",
               "phonetic": "kan ai GET e PAK av SOU-des",
               "en": "Can I get a pack of sodas?",
-              "es": "Me das un pack de gaseosas?"
+              "es": "¿Me das un pack de gaseosas?"
             },
             {
               "native": "Y dos chocolates",
@@ -388,18 +388,18 @@
               "es": "Y dos chocolates"
             },
             {
-              "native": "Cuanto es todo?",
+              "native": "¿Cuánto es todo?",
               "target": "How much is that?",
               "phonetic": "jau MACH is dat",
               "en": "How much is that?",
-              "es": "Cuanto es todo?"
+              "es": "¿Cuánto es todo?"
             },
             {
-              "native": "Aceptan tarjeta?",
+              "native": "¿Aceptan tarjeta?",
               "target": "Do you take card?",
               "phonetic": "duu iuu TEIK KARD",
               "en": "Do you take card?",
-              "es": "Aceptan tarjeta?"
+              "es": "¿Aceptan tarjeta?"
             },
             {
               "native": "Mejor pago en efectivo",
@@ -416,18 +416,18 @@
               "es": "Te pago con veinte"
             },
             {
-              "native": "Me das el vuelto?",
+              "native": "¿Me das el vuelto?",
               "target": "Can I get my change?",
               "phonetic": "kan ai GET mai CHEINY",
               "en": "Can I get my change?",
-              "es": "Me das el vuelto?"
+              "es": "¿Me das el vuelto?"
             },
             {
-              "native": "Me das una bolsa?",
+              "native": "¿Me das una bolsa?",
               "target": "Can I get a bag?",
               "phonetic": "kan ai GET e BAG",
               "en": "Can I get a bag?",
-              "es": "Me das una bolsa?"
+              "es": "¿Me das una bolsa?"
             },
             {
               "native": "Gracias, hasta luego",
@@ -443,32 +443,32 @@
           "name": "Cajero/a",
           "emoji": "🧑‍💼",
           "mission": [
-            "Atende",
-            "Deci el total",
-            "Pregunta como paga",
+            "Atendé",
+            "Decí el total",
+            "Preguntá cómo paga",
             "Dale el vuelto"
           ],
           "lines": [
             {
-              "native": "Hola! Que necesitas?",
+              "native": "¡Hola! ¿Qué necesitás?",
               "target": "Hi! What do you need?",
               "phonetic": "JAI uat duu iuu NIID",
               "en": "Hi! What do you need?",
-              "es": "Hola! Que necesitas?"
+              "es": "¡Hola! ¿Qué necesitás?"
             },
             {
-              "native": "Frias o del tiempo?",
+              "native": "¿Frías o del tiempo?",
               "target": "Cold or room temperature?",
               "phonetic": "KOULD or RUUM TEM-pra-cher",
               "en": "Cold or room temperature?",
-              "es": "Frias o del tiempo?"
+              "es": "¿Frías o del tiempo?"
             },
             {
-              "native": "Algo mas?",
+              "native": "¿Algo más?",
               "target": "Anything else?",
               "phonetic": "E-ni-zing ELS",
               "en": "Anything else?",
-              "es": "Algo mas?"
+              "es": "¿Algo más?"
             },
             {
               "native": "Son quince en total",
@@ -478,11 +478,11 @@
               "es": "Son quince en total"
             },
             {
-              "native": "Si, aceptamos",
+              "native": "Sí, aceptamos",
               "target": "Yes, we do",
               "phonetic": "IES uii duu",
               "en": "Yes, we do",
-              "es": "Si, aceptamos"
+              "es": "Sí, aceptamos"
             },
             {
               "native": "Dale, como quieras",
@@ -499,25 +499,25 @@
               "es": "Perfecto"
             },
             {
-              "native": "Aca va, cinco de vuelto",
+              "native": "Acá va, cinco de vuelto",
               "target": "Here you go, five in change",
               "phonetic": "jiir iuu GOU FAIV in CHEINY",
               "en": "Here you go, five in change",
-              "es": "Aca va, cinco de vuelto"
+              "es": "Acá va, cinco de vuelto"
             },
             {
-              "native": "Si, tomala",
+              "native": "Sí, tomala",
               "target": "Sure, here's one",
               "phonetic": "SHUR JIRS UAN",
               "en": "Sure, here's one",
-              "es": "Si, tomala"
+              "es": "Sí, tomala"
             },
             {
-              "native": "Gracias, que estes bien!",
+              "native": "¡Gracias, que estés bien!",
               "target": "Thanks, take care!",
               "phonetic": "ZANGKS TEIK KER",
               "en": "Thanks, take care!",
-              "es": "Gracias, que estes bien!"
+              "es": "¡Gracias, que estés bien!"
             }
           ]
         }
@@ -534,18 +534,18 @@
           "name": "Turista",
           "emoji": "🧳",
           "mission": [
-            "Para a alguien",
-            "Pregunta como llegar",
-            "Confirma el camino",
-            "Agradece"
+            "Pará a alguien",
+            "Preguntá cómo llegar",
+            "Confirmá el camino",
+            "Agradecé"
           ],
           "lines": [
             {
-              "native": "Perdon, una consulta",
+              "native": "Perdón, una consulta",
               "target": "Excuse me, a quick question",
               "phonetic": "iksk-IUUS mii e KUIK KUES-chen",
               "en": "Excuse me, a quick question",
-              "es": "Perdon, una consulta"
+              "es": "Perdón, una consulta"
             },
             {
               "native": "Estoy un poco perdido",
@@ -555,53 +555,53 @@
               "es": "Estoy un poco perdido"
             },
             {
-              "native": "Como llego a la estacion?",
+              "native": "¿Cómo llego a la estación?",
               "target": "How do I get to the station?",
               "phonetic": "jau duu ai GET tuu de STEI-shen",
               "en": "How do I get to the station?",
-              "es": "Como llego a la estacion?"
+              "es": "¿Cómo llego a la estación?"
             },
             {
-              "native": "Esta lejos de aca?",
+              "native": "¿Está lejos de acá?",
               "target": "Is it far from here?",
               "phonetic": "is it FAR fram jiir",
               "en": "Is it far from here?",
-              "es": "Esta lejos de aca?"
+              "es": "¿Está lejos de acá?"
             },
             {
-              "native": "Voy caminando o tomo un colectivo?",
+              "native": "¿Voy caminando o tomo un colectivo?",
               "target": "Should I walk or take a bus?",
               "phonetic": "SHUD ai UOK or TEIK e BAS",
               "en": "Should I walk or take a bus?",
-              "es": "Voy caminando o tomo un colectivo?"
+              "es": "¿Voy caminando o tomo un colectivo?"
             },
             {
-              "native": "Entonces sigo derecho?",
+              "native": "¿Entonces sigo derecho?",
               "target": "So I go straight?",
               "phonetic": "SOU ai GOU STREIT",
               "en": "So I go straight?",
-              "es": "Entonces sigo derecho?"
+              "es": "¿Entonces sigo derecho?"
             },
             {
-              "native": "Y despues doblo a la derecha?",
+              "native": "¿Y después doblo a la derecha?",
               "target": "And then I turn right?",
               "phonetic": "end DEN ai TERN RAIT",
               "en": "And then I turn right?",
-              "es": "Y despues doblo a la derecha?"
+              "es": "¿Y después doblo a la derecha?"
             },
             {
-              "native": "Me lo mostras en el mapa?",
+              "native": "¿Me lo mostrás en el mapa?",
               "target": "Can you show me on the map?",
               "phonetic": "kan iuu SHOU mii on de MAP",
               "en": "Can you show me on the map?",
-              "es": "Me lo mostras en el mapa?"
+              "es": "¿Me lo mostrás en el mapa?"
             },
             {
-              "native": "Perfecto, ya entendi",
+              "native": "Perfecto, ya entendí",
               "target": "Perfect, I got it",
               "phonetic": "per-FEKT ai GOT it",
               "en": "Perfect, I got it",
-              "es": "Perfecto, ya entendi"
+              "es": "Perfecto, ya entendí"
             },
             {
               "native": "Muchas gracias por la ayuda",
@@ -617,39 +617,39 @@
           "name": "Vecino/a",
           "emoji": "🧍‍♂️",
           "mission": [
-            "Ofrece ayuda",
+            "Ofrecé ayuda",
             "Da indicaciones",
-            "Deci la distancia",
+            "Decí la distancia",
             "Despedite"
           ],
           "lines": [
             {
-              "native": "Si, claro, decime",
+              "native": "Sí, claro, decime",
               "target": "Sure, go ahead",
               "phonetic": "SHUR GOU a-JED",
               "en": "Sure, go ahead",
-              "es": "Si, claro, decime"
+              "es": "Sí, claro, decime"
             },
             {
-              "native": "A donde queres ir?",
+              "native": "¿A dónde querés ir?",
               "target": "Where do you want to go?",
               "phonetic": "UER duu iuu UONT tuu GOU",
               "en": "Where do you want to go?",
-              "es": "A donde queres ir?"
+              "es": "¿A dónde querés ir?"
             },
             {
-              "native": "Ah, la estacion, facil",
+              "native": "Ah, la estación, fácil",
               "target": "Oh, the station, easy",
               "phonetic": "OU de STEI-shen II-si",
               "en": "Oh, the station, easy",
-              "es": "Ah, la estacion, facil"
+              "es": "Ah, la estación, fácil"
             },
             {
-              "native": "No, esta cerca",
+              "native": "No, está cerca",
               "target": "No, it's close",
               "phonetic": "NOU ITS KLOUS",
               "en": "No, it's close",
-              "es": "No, esta cerca"
+              "es": "No, está cerca"
             },
             {
               "native": "Mejor caminando, son cinco minutos",
@@ -659,39 +659,39 @@
               "es": "Mejor caminando, son cinco minutos"
             },
             {
-              "native": "Si, segui derecho dos cuadras",
+              "native": "Sí, seguí derecho dos cuadras",
               "target": "Yes, go straight for two blocks",
               "phonetic": "IES GOU STREIT for TUU BLOKS",
               "en": "Yes, go straight for two blocks",
-              "es": "Si, segui derecho dos cuadras"
+              "es": "Sí, seguí derecho dos cuadras"
             },
             {
-              "native": "Exacto, dobla en el semaforo",
+              "native": "Exacto, doblá en el semáforo",
               "target": "Exactly, turn at the traffic light",
               "phonetic": "ig-SAKT-li TERN at de TRA-fik LAIT",
               "en": "Exactly, turn at the traffic light",
-              "es": "Exacto, dobla en el semaforo"
+              "es": "Exacto, doblá en el semáforo"
             },
             {
-              "native": "Mira, es por aca",
+              "native": "Mirá, es por acá",
               "target": "Look, it's this way",
               "phonetic": "LUK ITS dis UEI",
               "en": "Look, it's this way",
-              "es": "Mira, es por aca"
+              "es": "Mirá, es por acá"
             },
             {
-              "native": "Eso, no tiene perdida",
+              "native": "Eso, no tiene pérdida",
               "target": "That's it, you can't miss it",
               "phonetic": "DATS it iuu KANT MIS it",
               "en": "That's it, you can't miss it",
-              "es": "Eso, no tiene perdida"
+              "es": "Eso, no tiene pérdida"
             },
             {
-              "native": "De nada, que la pases bien!",
+              "native": "¡De nada, que la pases bien!",
               "target": "You're welcome, have a good one!",
               "phonetic": "IUR UEL-kem jav e GUD UAN",
               "en": "You're welcome, have a good one!",
-              "es": "De nada, que la pases bien!"
+              "es": "¡De nada, que la pases bien!"
             }
           ]
         }
@@ -708,10 +708,10 @@
           "name": "Pasajero/a",
           "emoji": "🧍",
           "mission": [
-            "Deci a donde vas",
-            "Pregunta el precio",
-            "Charla un poco",
-            "Paga y bajate"
+            "Decí adónde vas",
+            "Preguntá el precio",
+            "Charlá un poco",
+            "Pagá y bajate"
           ],
           "lines": [
             {
@@ -729,25 +729,25 @@
               "es": "Al centro, por favor"
             },
             {
-              "native": "A esta direccion",
+              "native": "A esta dirección",
               "target": "To this address",
               "phonetic": "tuu dis A-dres",
               "en": "To this address",
-              "es": "A esta direccion"
+              "es": "A esta dirección"
             },
             {
-              "native": "Cuanto sale mas o menos?",
+              "native": "¿Cuánto sale más o menos?",
               "target": "How much is it, more or less?",
               "phonetic": "jau MACH is it MOR or LES",
               "en": "How much is it, more or less?",
-              "es": "Cuanto sale mas o menos?"
+              "es": "¿Cuánto sale más o menos?"
             },
             {
-              "native": "Hay mucho trafico?",
+              "native": "¿Hay mucho tráfico?",
               "target": "Is there much traffic?",
               "phonetic": "is der MACH TRA-fik",
               "en": "Is there much traffic?",
-              "es": "Hay mucho trafico?"
+              "es": "¿Hay mucho tráfico?"
             },
             {
               "native": "Estoy un poco apurado",
@@ -757,25 +757,25 @@
               "es": "Estoy un poco apurado"
             },
             {
-              "native": "Podes poner algo de musica?",
+              "native": "¿Podés poner algo de música?",
               "target": "Can you put on some music?",
               "phonetic": "kan iuu PUT on SAM MIUU-sik",
               "en": "Can you put on some music?",
-              "es": "Podes poner algo de musica?"
+              "es": "¿Podés poner algo de música?"
             },
             {
-              "native": "Para aca, por favor",
+              "native": "Pará acá, por favor",
               "target": "Stop here, please",
               "phonetic": "STOP jiir PLIIS",
               "en": "Stop here, please",
-              "es": "Para aca, por favor"
+              "es": "Pará acá, por favor"
             },
             {
-              "native": "Cobras con tarjeta?",
+              "native": "¿Cobrás con tarjeta?",
               "target": "Do you take card?",
               "phonetic": "duu iuu TEIK KARD",
               "en": "Do you take card?",
-              "es": "Cobras con tarjeta?"
+              "es": "¿Cobrás con tarjeta?"
             },
             {
               "native": "Quedate con el vuelto, gracias",
@@ -791,18 +791,18 @@
           "name": "Taxista",
           "emoji": "🧑‍✈️",
           "mission": [
-            "Pregunta a donde",
-            "Deci el precio",
-            "Charla",
-            "Cobra"
+            "Preguntá adónde",
+            "Decí el precio",
+            "Charlá",
+            "Cobrá"
           ],
           "lines": [
             {
-              "native": "Hola! Suba",
+              "native": "¡Hola! Suba",
               "target": "Hi! Hop in",
               "phonetic": "JAI JOP in",
               "en": "Hi! Hop in",
-              "es": "Hola! Suba"
+              "es": "¡Hola! Suba"
             },
             {
               "native": "Al centro, perfecto",
@@ -812,18 +812,18 @@
               "es": "Al centro, perfecto"
             },
             {
-              "native": "Si, la conozco",
+              "native": "Sí, la conozco",
               "target": "Yes, I know it",
               "phonetic": "IES ai NOU it",
               "en": "Yes, I know it",
-              "es": "Si, la conozco"
+              "es": "Sí, la conozco"
             },
             {
-              "native": "Unos diez dolares",
+              "native": "Unos diez dólares",
               "target": "About ten dollars",
               "phonetic": "a-BAUT TEN DO-lers",
               "en": "About ten dollars",
-              "es": "Unos diez dolares"
+              "es": "Unos diez dólares"
             },
             {
               "native": "A esta hora, un poco",
@@ -840,32 +840,32 @@
               "es": "Tranquilo, llegamos bien"
             },
             {
-              "native": "Claro, que te gusta?",
+              "native": "Claro, ¿qué te gusta?",
               "target": "Sure, what do you like?",
               "phonetic": "SHUR uat duu iuu LAIK",
               "en": "Sure, what do you like?",
-              "es": "Claro, que te gusta?"
+              "es": "Claro, ¿qué te gusta?"
             },
             {
-              "native": "Aca estamos",
+              "native": "Acá estamos",
               "target": "Here we are",
               "phonetic": "jiir uii ar",
               "en": "Here we are",
-              "es": "Aca estamos"
+              "es": "Acá estamos"
             },
             {
-              "native": "Si, sin problema",
+              "native": "Sí, sin problema",
               "target": "Yes, no problem",
               "phonetic": "IES NOU PRO-blem",
               "en": "Yes, no problem",
-              "es": "Si, sin problema"
+              "es": "Sí, sin problema"
             },
             {
-              "native": "Gracias, buen viaje!",
+              "native": "¡Gracias, buen viaje!",
               "target": "Thanks, safe travels!",
               "phonetic": "ZANGKS SEIF TRA-vels",
               "en": "Thanks, safe travels!",
-              "es": "Gracias, buen viaje!"
+              "es": "¡Gracias, buen viaje!"
             }
           ]
         }
@@ -882,67 +882,67 @@
           "name": "Vos",
           "emoji": "🙋",
           "mission": [
-            "Saluda",
+            "Saludá",
             "Presentate",
-            "Pregunta sobre la otra persona",
+            "Preguntá sobre la otra persona",
             "Despedite copado"
           ],
           "lines": [
             {
-              "native": "Hola! Como va?",
+              "native": "¡Hola! ¿Cómo va?",
               "target": "Hi! How's it going?",
               "phonetic": "JAI JAUS it GOU-ing",
               "en": "Hi! How's it going?",
-              "es": "Hola! Como va?"
+              "es": "¡Hola! ¿Cómo va?"
             },
             {
-              "native": "Soy nuevo por aca",
+              "native": "Soy nuevo por acá",
               "target": "I'm new around here",
               "phonetic": "AIM NUU er-AUND jiir",
               "en": "I'm new around here",
-              "es": "Soy nuevo por aca"
+              "es": "Soy nuevo por acá"
             },
             {
-              "native": "Lindo lugar, no?",
+              "native": "Lindo lugar, ¿no?",
               "target": "Nice place, right?",
               "phonetic": "NAIS PLEIS RAIT",
               "en": "Nice place, right?",
-              "es": "Lindo lugar, no?"
+              "es": "Lindo lugar, ¿no?"
             },
             {
-              "native": "De donde sos?",
+              "native": "¿De dónde sos?",
               "target": "Where are you from?",
               "phonetic": "UER ar iuu fram",
               "en": "Where are you from?",
-              "es": "De donde sos?"
+              "es": "¿De dónde sos?"
             },
             {
-              "native": "Y a que te dedicas?",
+              "native": "¿Y a qué te dedicás?",
               "target": "And what do you do?",
               "phonetic": "end uat duu iuu duu",
               "en": "And what do you do?",
-              "es": "Y a que te dedicas?"
+              "es": "¿Y a qué te dedicás?"
             },
             {
-              "native": "Que bueno! Me encanta eso",
+              "native": "¡Qué bueno! Me encanta eso",
               "target": "That's cool! I love that",
               "phonetic": "DATS KUUL ai LAV dat",
               "en": "That's cool! I love that",
-              "es": "Que bueno! Me encanta eso"
+              "es": "¡Qué bueno! Me encanta eso"
             },
             {
-              "native": "Que musica te gusta?",
+              "native": "¿Qué música te gusta?",
               "target": "What music do you like?",
               "phonetic": "uat MIUU-sik duu iuu LAIK",
               "en": "What music do you like?",
-              "es": "Que musica te gusta?"
+              "es": "¿Qué música te gusta?"
             },
             {
-              "native": "Conoces a mucha gente aca?",
+              "native": "¿Conocés a mucha gente acá?",
               "target": "Do you know many people here?",
               "phonetic": "duu iuu NOU ME-ni PII-pel jiir",
               "en": "Do you know many people here?",
-              "es": "Conoces a mucha gente aca?"
+              "es": "¿Conocés a mucha gente acá?"
             },
             {
               "native": "Che, fue un gusto charlar",
@@ -952,11 +952,11 @@
               "es": "Che, fue un gusto charlar"
             },
             {
-              "native": "Nos vemos por ahi!",
+              "native": "¡Nos vemos por ahí!",
               "target": "See you around!",
               "phonetic": "SII iuu er-AUND",
               "en": "See you around!",
-              "es": "Nos vemos por ahi!"
+              "es": "¡Nos vemos por ahí!"
             }
           ]
         },
@@ -965,53 +965,53 @@
           "name": "La otra persona",
           "emoji": "🧍",
           "mission": [
-            "Devolve el saludo",
-            "Conta de vos",
-            "Devolve preguntas",
+            "Devolvé el saludo",
+            "Contá de vos",
+            "Devolvé preguntas",
             "Despedite"
           ],
           "lines": [
             {
-              "native": "Hola! Todo bien, vos?",
+              "native": "¡Hola! Todo bien, ¿vos?",
               "target": "Hi! All good, you?",
               "phonetic": "JAI OL GUD iuu",
               "en": "Hi! All good, you?",
-              "es": "Hola! Todo bien, vos?"
+              "es": "¡Hola! Todo bien, ¿vos?"
             },
             {
-              "native": "Ah, bienvenido!",
+              "native": "¡Ah, bienvenido!",
               "target": "Oh, welcome!",
               "phonetic": "OU UEL-kem",
               "en": "Oh, welcome!",
-              "es": "Ah, bienvenido!"
+              "es": "¡Ah, bienvenido!"
             },
             {
-              "native": "Si, esta buenisimo",
+              "native": "Sí, está buenísimo",
               "target": "Yeah, it's great",
               "phonetic": "IA ITS GREIT",
               "en": "Yeah, it's great",
-              "es": "Si, esta buenisimo"
+              "es": "Sí, está buenísimo"
             },
             {
-              "native": "Soy de aca, de la ciudad",
+              "native": "Soy de acá, de la ciudad",
               "target": "I'm from here, from the city",
               "phonetic": "AIM fram jiir fram de SI-ti",
               "en": "I'm from here, from the city",
-              "es": "Soy de aca, de la ciudad"
+              "es": "Soy de acá, de la ciudad"
             },
             {
-              "native": "Soy estudiante, y vos?",
+              "native": "Soy estudiante, ¿y vos?",
               "target": "I'm a student, and you?",
               "phonetic": "AIM e STUU-dent end iuu",
               "en": "I'm a student, and you?",
-              "es": "Soy estudiante, y vos?"
+              "es": "Soy estudiante, ¿y vos?"
             },
             {
-              "native": "Gracias! Hace rato",
+              "native": "¡Gracias! Hace rato",
               "target": "Thanks! For a while now",
               "phonetic": "ZANGKS for e UAIL NAU",
               "en": "Thanks! For a while now",
-              "es": "Gracias! Hace rato"
+              "es": "¡Gracias! Hace rato"
             },
             {
               "native": "Me encanta el rock",
@@ -1021,11 +1021,11 @@
               "es": "Me encanta el rock"
             },
             {
-              "native": "A algunos, si",
+              "native": "A algunos, sí",
               "target": "Some of them, yeah",
               "phonetic": "SAM av DEM IA",
               "en": "Some of them, yeah",
-              "es": "A algunos, si"
+              "es": "A algunos, sí"
             },
             {
               "native": "Igualmente, re copado",
@@ -1035,11 +1035,11 @@
               "es": "Igualmente, re copado"
             },
             {
-              "native": "Dale, chau!",
+              "native": "¡Dale, chau!",
               "target": "Sure, bye!",
               "phonetic": "SHUR BAI",
               "en": "Sure, bye!",
-              "es": "Dale, chau!"
+              "es": "¡Dale, chau!"
             }
           ]
         }
@@ -1056,32 +1056,32 @@
           "name": "Vos",
           "emoji": "🧍",
           "mission": [
-            "Saluda",
-            "Propone un plan",
-            "Acorda dia y lugar",
-            "Cerra el plan"
+            "Saludá",
+            "Proponé un plan",
+            "Acordá día y lugar",
+            "Cerrá el plan"
           ],
           "lines": [
             {
-              "native": "Hola! Como estas?",
+              "native": "¡Hola! ¿Cómo estás?",
               "target": "Hi! How are you?",
               "phonetic": "JAI jau ar iuu",
               "en": "Hi! How are you?",
-              "es": "Hola! Como estas?"
+              "es": "¡Hola! ¿Cómo estás?"
             },
             {
-              "native": "Tenes planes para el finde?",
+              "native": "¿Tenés planes para el finde?",
               "target": "Do you have plans this weekend?",
               "phonetic": "duu iuu jav PLANS dis UII-kend",
               "en": "Do you have plans this weekend?",
-              "es": "Tenes planes para el finde?"
+              "es": "¿Tenés planes para el finde?"
             },
             {
-              "native": "Te gustaria ir a tomar algo?",
+              "native": "¿Te gustaría ir a tomar algo?",
               "target": "Would you like to go for a drink?",
               "phonetic": "uud iuu LAIK tuu GOU for e DRINGK",
               "en": "Would you like to go for a drink?",
-              "es": "Te gustaria ir a tomar algo?"
+              "es": "¿Te gustaría ir a tomar algo?"
             },
             {
               "native": "Conozco un lugar re lindo",
@@ -1091,46 +1091,46 @@
               "es": "Conozco un lugar re lindo"
             },
             {
-              "native": "El sabado te queda bien?",
+              "native": "¿El sábado te queda bien?",
               "target": "Does Saturday work for you?",
               "phonetic": "das SA-ter-di UERK for iuu",
               "en": "Does Saturday work for you?",
-              "es": "El sabado te queda bien?"
+              "es": "¿El sábado te queda bien?"
             },
             {
-              "native": "A la tarde o a la noche?",
+              "native": "¿A la tarde o a la noche?",
               "target": "In the afternoon or at night?",
               "phonetic": "in de af-ter-NUUN or at NAIT",
               "en": "In the afternoon or at night?",
-              "es": "A la tarde o a la noche?"
+              "es": "¿A la tarde o a la noche?"
             },
             {
-              "native": "Dale, a las ocho?",
+              "native": "Dale, ¿a las ocho?",
               "target": "Great, at eight?",
               "phonetic": "GREIT at EIT",
               "en": "Great, at eight?",
-              "es": "Dale, a las ocho?"
+              "es": "Dale, ¿a las ocho?"
             },
             {
-              "native": "Paso a buscarte?",
+              "native": "¿Paso a buscarte?",
               "target": "Should I pick you up?",
               "phonetic": "SHUD ai PIK iuu AP",
               "en": "Should I pick you up?",
-              "es": "Paso a buscarte?"
+              "es": "¿Paso a buscarte?"
             },
             {
-              "native": "Perfecto, nos vemos alla",
+              "native": "Perfecto, nos vemos allá",
               "target": "Perfect, see you there",
               "phonetic": "per-FEKT SII iuu der",
               "en": "Perfect, see you there",
-              "es": "Perfecto, nos vemos alla"
+              "es": "Perfecto, nos vemos allá"
             },
             {
-              "native": "Buenisimo, hasta el sabado!",
+              "native": "¡Buenísimo, hasta el sábado!",
               "target": "Awesome, see you Saturday!",
               "phonetic": "O-sem SII iuu SA-ter-di",
               "en": "Awesome, see you Saturday!",
-              "es": "Buenisimo, hasta el sabado!"
+              "es": "¡Buenísimo, hasta el sábado!"
             }
           ]
         },
@@ -1139,18 +1139,18 @@
           "name": "La otra persona",
           "emoji": "🧍‍♀️",
           "mission": [
-            "Saluda",
-            "Deci si te copa",
-            "Acorda detalles",
-            "Confirma"
+            "Saludá",
+            "Decí si te copa",
+            "Acordá detalles",
+            "Confirmá"
           ],
           "lines": [
             {
-              "native": "Hola! Todo bien",
+              "native": "¡Hola! Todo bien",
               "target": "Hi! All good",
               "phonetic": "JAI OL GUD",
               "en": "Hi! All good",
-              "es": "Hola! Todo bien"
+              "es": "¡Hola! Todo bien"
             },
             {
               "native": "No, estoy libre",
@@ -1160,11 +1160,11 @@
               "es": "No, estoy libre"
             },
             {
-              "native": "Me encantaria!",
+              "native": "¡Me encantaría!",
               "target": "I'd love to!",
               "phonetic": "AID LAV tuu",
               "en": "I'd love to!",
-              "es": "Me encantaria!"
+              "es": "¡Me encantaría!"
             },
             {
               "native": "Ah, que ganas",
@@ -1174,11 +1174,11 @@
               "es": "Ah, que ganas"
             },
             {
-              "native": "El sabado me viene barbaro",
+              "native": "El sábado me viene bárbaro",
               "target": "Saturday works great for me",
               "phonetic": "SA-ter-di UERKS GREIT for mii",
               "en": "Saturday works great for me",
-              "es": "El sabado me viene barbaro"
+              "es": "El sábado me viene bárbaro"
             },
             {
               "native": "Mejor a la tarde",
@@ -1195,25 +1195,25 @@
               "es": "A las ocho dale"
             },
             {
-              "native": "Mejor nos encontramos alla",
+              "native": "Mejor nos encontramos allá",
               "target": "Let's just meet there",
               "phonetic": "LETS YAST MIIT der",
               "en": "Let's just meet there",
-              "es": "Mejor nos encontramos alla"
+              "es": "Mejor nos encontramos allá"
             },
             {
-              "native": "Dale, te paso la direccion",
+              "native": "Dale, te paso la dirección",
               "target": "Sure, I'll send you the address",
               "phonetic": "SHUR AIL SEND iuu de A-dres",
               "en": "Sure, I'll send you the address",
-              "es": "Dale, te paso la direccion"
+              "es": "Dale, te paso la dirección"
             },
             {
-              "native": "Listo, ahi nos vemos!",
+              "native": "¡Listo, ahí nos vemos!",
               "target": "Done, see you there!",
               "phonetic": "DAN SII iuu der",
               "en": "Done, see you there!",
-              "es": "Listo, ahi nos vemos!"
+              "es": "¡Listo, ahí nos vemos!"
             }
           ]
         }
@@ -1227,13 +1227,13 @@
       "roles": [
         {
           "id": "huesped",
-          "name": "Huesped",
+          "name": "Huésped",
           "emoji": "🧳",
           "mission": [
-            "Saluda y deci que tenes reserva",
-            "Pregunta por servicios",
-            "Pedi algo",
-            "Agradece"
+            "Saludá y decí que tenés reserva",
+            "Preguntá por servicios",
+            "Pedí algo",
+            "Agradecé"
           ],
           "lines": [
             {
@@ -1258,74 +1258,74 @@
               "es": "A nombre de dos personas"
             },
             {
-              "native": "Esta incluido el desayuno?",
+              "native": "¿Está incluido el desayuno?",
               "target": "Is breakfast included?",
               "phonetic": "is BREK-fest in-KLUU-ded",
               "en": "Is breakfast included?",
-              "es": "Esta incluido el desayuno?"
+              "es": "¿Está incluido el desayuno?"
             },
             {
-              "native": "A que hora es el check-out?",
+              "native": "¿A qué hora es el check-out?",
               "target": "What time is check-out?",
               "phonetic": "uat TAIM is CHE-kaut",
               "en": "What time is check-out?",
-              "es": "A que hora es el check-out?"
+              "es": "¿A qué hora es el check-out?"
             },
             {
-              "native": "Hay wifi en la habitacion?",
+              "native": "¿Hay wifi en la habitación?",
               "target": "Is there wifi in the room?",
               "phonetic": "is der UAI-fai in de RUUM",
               "en": "Is there wifi in the room?",
-              "es": "Hay wifi en la habitacion?"
+              "es": "¿Hay wifi en la habitación?"
             },
             {
-              "native": "La habitacion no tiene toallas",
+              "native": "La habitación no tiene toallas",
               "target": "The room has no towels",
               "phonetic": "de RUUM jas NOU TAU-els",
               "en": "The room has no towels",
-              "es": "La habitacion no tiene toallas"
+              "es": "La habitación no tiene toallas"
             },
             {
-              "native": "Me pueden guardar las valijas maniana?",
+              "native": "¿Me pueden guardar las valijas mañana?",
               "target": "Can you keep my luggage tomorrow?",
               "phonetic": "kan iuu KIIP mai LA-gey ta-MO-rou",
               "en": "Can you keep my luggage tomorrow?",
-              "es": "Me pueden guardar las valijas maniana?"
+              "es": "¿Me pueden guardar las valijas mañana?"
             },
             {
-              "native": "Tienen estacionamiento?",
+              "native": "¿Tienen estacionamiento?",
               "target": "Do you have parking?",
               "phonetic": "duu iuu jav PAR-king",
               "en": "Do you have parking?",
-              "es": "Tienen estacionamiento?"
+              "es": "¿Tienen estacionamiento?"
             },
             {
-              "native": "Hay un restaurante cerca?",
+              "native": "¿Hay un restaurante cerca?",
               "target": "Is there a restaurant nearby?",
               "phonetic": "is der e RE-ster-ont NIR-bai",
               "en": "Is there a restaurant nearby?",
-              "es": "Hay un restaurante cerca?"
+              "es": "¿Hay un restaurante cerca?"
             },
             {
-              "native": "Me pueden dar una habitacion mas tranquila?",
+              "native": "¿Me pueden dar una habitación más tranquila?",
               "target": "Can I get a quieter room?",
               "phonetic": "kan ai GET e KUAI-a-ter RUUM",
               "en": "Can I get a quieter room?",
-              "es": "Me pueden dar una habitacion mas tranquila?"
+              "es": "¿Me pueden dar una habitación más tranquila?"
             },
             {
-              "native": "A que hora abre la pileta?",
+              "native": "¿A qué hora abre la pileta?",
               "target": "What time does the pool open?",
               "phonetic": "uat TAIM das de PUUL OU-pen",
               "en": "What time does the pool open?",
-              "es": "A que hora abre la pileta?"
+              "es": "¿A qué hora abre la pileta?"
             },
             {
-              "native": "Me pueden despertar a las siete?",
+              "native": "¿Me pueden despertar a las siete?",
               "target": "Can you give me a wake-up call at seven?",
               "phonetic": "kan iuu GIV mii e UEI-kap KOL at SE-ven",
               "en": "Can you give me a wake-up call at seven?",
-              "es": "Me pueden despertar a las siete?"
+              "es": "¿Me pueden despertar a las siete?"
             },
             {
               "native": "Perfecto, muchas gracias",
@@ -1348,10 +1348,10 @@
           "name": "Recepcionista",
           "emoji": "🧑‍💼",
           "mission": [
-            "Recibi",
-            "Pedi los datos",
-            "Informa servicios",
-            "Resolve pedidos"
+            "Recibí",
+            "Pedí los datos",
+            "Informá servicios",
+            "Resolvé pedidos"
           ],
           "lines": [
             {
@@ -1362,25 +1362,25 @@
               "es": "Buenas noches, bienvenido"
             },
             {
-              "native": "A nombre de quien?",
+              "native": "¿A nombre de quién?",
               "target": "Under what name?",
               "phonetic": "AN-der uat NEIM",
               "en": "Under what name?",
-              "es": "A nombre de quien?"
+              "es": "¿A nombre de quién?"
             },
             {
-              "native": "Perfecto, lo encontre",
+              "native": "Perfecto, lo encontré",
               "target": "Perfect, I found it",
               "phonetic": "per-FEKT ai FAUND it",
               "en": "Perfect, I found it",
-              "es": "Perfecto, lo encontre"
+              "es": "Perfecto, lo encontré"
             },
             {
-              "native": "Si, de siete a diez",
+              "native": "Sí, de siete a diez",
               "target": "Yes, from seven to ten",
               "phonetic": "IES fram SE-ven tuu TEN",
               "en": "Yes, from seven to ten",
-              "es": "Si, de siete a diez"
+              "es": "Sí, de siete a diez"
             },
             {
               "native": "El check-out es a las once",
@@ -1390,11 +1390,11 @@
               "es": "El check-out es a las once"
             },
             {
-              "native": "Si, la clave esta en la puerta",
+              "native": "Sí, la clave está en la puerta",
               "target": "Yes, the password is on the door",
               "phonetic": "IES de PAS-uerd is on de DOR",
               "en": "Yes, the password is on the door",
-              "es": "Si, la clave esta en la puerta"
+              "es": "Sí, la clave está en la puerta"
             },
             {
               "native": "Ya le mando toallas",
@@ -1404,32 +1404,32 @@
               "es": "Ya le mando toallas"
             },
             {
-              "native": "Si, no hay problema",
+              "native": "Sí, no hay problema",
               "target": "Yes, no problem",
               "phonetic": "IES NOU PRO-blem",
               "en": "Yes, no problem",
-              "es": "Si, no hay problema"
+              "es": "Sí, no hay problema"
             },
             {
-              "native": "Si, tenemos, en el subsuelo",
+              "native": "Sí, tenemos, en el subsuelo",
               "target": "Yes, we do, in the basement",
               "phonetic": "IES uii duu in de BEIS-ment",
               "en": "Yes, we do, in the basement",
-              "es": "Si, tenemos, en el subsuelo"
+              "es": "Sí, tenemos, en el subsuelo"
             },
             {
-              "native": "Si, hay uno a una cuadra",
+              "native": "Sí, hay uno a una cuadra",
               "target": "Yes, there's one a block away",
               "phonetic": "IES DERS UAN e BLOK a-UEI",
               "en": "Yes, there's one a block away",
-              "es": "Si, hay uno a una cuadra"
+              "es": "Sí, hay uno a una cuadra"
             },
             {
-              "native": "Claro, le cambio la habitacion",
+              "native": "Claro, le cambio la habitación",
               "target": "Sure, I'll change your room",
               "phonetic": "SHUR AIL CHEINY ior RUUM",
               "en": "Sure, I'll change your room",
-              "es": "Claro, le cambio la habitacion"
+              "es": "Claro, le cambio la habitación"
             },
             {
               "native": "La pileta abre a las ocho",
@@ -1439,25 +1439,25 @@
               "es": "La pileta abre a las ocho"
             },
             {
-              "native": "Si, le dejo el aviso",
+              "native": "Sí, le dejo el aviso",
               "target": "Yes, I'll set the wake-up call",
               "phonetic": "IES AIL SET de UEI-kap KOL",
               "en": "Yes, I'll set the wake-up call",
-              "es": "Si, le dejo el aviso"
+              "es": "Sí, le dejo el aviso"
             },
             {
-              "native": "Aca tiene su llave",
+              "native": "Acá tiene su llave",
               "target": "Here's your key",
               "phonetic": "JIRS ior KII",
               "en": "Here's your key",
-              "es": "Aca tiene su llave"
+              "es": "Acá tiene su llave"
             },
             {
-              "native": "Que disfrute su estadia",
+              "native": "Que disfrute su estadía",
               "target": "Enjoy your stay",
               "phonetic": "en-YOI ior STEI",
               "en": "Enjoy your stay",
-              "es": "Que disfrute su estadia"
+              "es": "Que disfrute su estadía"
             }
           ]
         }
@@ -1474,25 +1474,25 @@
           "name": "Viajero/a",
           "emoji": "🧳",
           "mission": [
-            "Saluda",
-            "Entrega documentos",
-            "Responde el motivo",
+            "Saludá",
+            "Entregá documentos",
+            "Respondé el motivo",
             "Despedite"
           ],
           "lines": [
             {
-              "native": "Buenos dias",
+              "native": "Buenos días",
               "target": "Good morning",
               "phonetic": "GUD MOR-ning",
               "en": "Good morning",
-              "es": "Buenos dias"
+              "es": "Buenos días"
             },
             {
-              "native": "Aca esta mi pasaporte",
+              "native": "Acá está mi pasaporte",
               "target": "Here's my passport",
               "phonetic": "JIRS mai PA-sport",
               "en": "Here's my passport",
-              "es": "Aca esta mi pasaporte"
+              "es": "Acá está mi pasaporte"
             },
             {
               "native": "Vengo de vacaciones",
@@ -1516,11 +1516,11 @@
               "es": "En un hotel del centro"
             },
             {
-              "native": "Es mi primera vez aca",
+              "native": "Es mi primera vez acá",
               "target": "It's my first time here",
               "phonetic": "ITS mai FERST TAIM jiir",
               "en": "It's my first time here",
-              "es": "Es mi primera vez aca"
+              "es": "Es mi primera vez acá"
             },
             {
               "native": "Solo llevo equipaje de mano",
@@ -1537,11 +1537,11 @@
               "es": "No, nada para declarar"
             },
             {
-              "native": "Claro, aca tiene",
+              "native": "Claro, acá tiene",
               "target": "Sure, here you go",
               "phonetic": "SHUR jiir iuu GOU",
               "en": "Sure, here you go",
-              "es": "Claro, aca tiene"
+              "es": "Claro, acá tiene"
             },
             {
               "native": "Muchas gracias",
@@ -1557,18 +1557,18 @@
           "name": "Oficial",
           "emoji": "👮",
           "mission": [
-            "Pedi documentos",
-            "Pregunta el motivo",
-            "Confirma datos",
-            "Deja pasar"
+            "Pedí documentos",
+            "Preguntá el motivo",
+            "Confirmá datos",
+            "Dejá pasar"
           ],
           "lines": [
             {
-              "native": "Buenos dias, pasaporte por favor",
+              "native": "Buenos días, pasaporte por favor",
               "target": "Good morning, passport please",
               "phonetic": "GUD MOR-ning PA-sport PLIIS",
               "en": "Good morning, passport please",
-              "es": "Buenos dias, pasaporte por favor"
+              "es": "Buenos días, pasaporte por favor"
             },
             {
               "native": "Gracias",
@@ -1578,53 +1578,53 @@
               "es": "Gracias"
             },
             {
-              "native": "Cual es el motivo de su viaje?",
+              "native": "¿Cuál es el motivo de su viaje?",
               "target": "What's the purpose of your trip?",
               "phonetic": "UATS de PER-pes av ior TRIP",
               "en": "What's the purpose of your trip?",
-              "es": "Cual es el motivo de su viaje?"
+              "es": "¿Cuál es el motivo de su viaje?"
             },
             {
-              "native": "Cuanto tiempo se queda?",
+              "native": "¿Cuánto tiempo se queda?",
               "target": "How long are you staying?",
               "phonetic": "jau LONG ar iuu STEI-ing",
               "en": "How long are you staying?",
-              "es": "Cuanto tiempo se queda?"
+              "es": "¿Cuánto tiempo se queda?"
             },
             {
-              "native": "Donde se va a hospedar?",
+              "native": "¿Dónde se va a hospedar?",
               "target": "Where are you staying?",
               "phonetic": "UER ar iuu STEI-ing",
               "en": "Where are you staying?",
-              "es": "Donde se va a hospedar?"
+              "es": "¿Dónde se va a hospedar?"
             },
             {
-              "native": "Habia estado antes?",
+              "native": "¿Había estado antes?",
               "target": "Have you been here before?",
               "phonetic": "jav iuu bin jiir bi-FOR",
               "en": "Have you been here before?",
-              "es": "Habia estado antes?"
+              "es": "¿Había estado antes?"
             },
             {
-              "native": "Cuantas valijas lleva?",
+              "native": "¿Cuántas valijas lleva?",
               "target": "How many bags do you have?",
               "phonetic": "jau ME-ni BAGS duu iuu jav",
               "en": "How many bags do you have?",
-              "es": "Cuantas valijas lleva?"
+              "es": "¿Cuántas valijas lleva?"
             },
             {
-              "native": "Algo para declarar?",
+              "native": "¿Algo para declarar?",
               "target": "Anything to declare?",
               "phonetic": "E-ni-zing tuu di-KLER",
               "en": "Anything to declare?",
-              "es": "Algo para declarar?"
+              "es": "¿Algo para declarar?"
             },
             {
-              "native": "Mire la camara, por favor",
+              "native": "Mire la cámara, por favor",
               "target": "Look at the camera, please",
               "phonetic": "LUK at de KA-mer-e PLIIS",
               "en": "Look at the camera, please",
-              "es": "Mire la camara, por favor"
+              "es": "Mire la cámara, por favor"
             },
             {
               "native": "Todo en orden, puede pasar",
@@ -1648,10 +1648,10 @@
           "name": "Cliente",
           "emoji": "🧍",
           "mission": [
-            "Saluda",
-            "Explica el sintoma",
-            "Pregunta como tomarlo",
-            "Paga"
+            "Saludá",
+            "Explicá el síntoma",
+            "Preguntá cómo tomarlo",
+            "Pagá"
           ],
           "lines": [
             {
@@ -1669,53 +1669,53 @@
               "es": "No me siento muy bien"
             },
             {
-              "native": "Me duele la cabeza hace dos dias",
+              "native": "Me duele la cabeza hace dos días",
               "target": "I've had a headache for two days",
               "phonetic": "AIV jad e JE-deik for TUU DEIS",
               "en": "I've had a headache for two days",
-              "es": "Me duele la cabeza hace dos dias"
+              "es": "Me duele la cabeza hace dos días"
             },
             {
-              "native": "Tambien tengo un poco de fiebre",
+              "native": "También tengo un poco de fiebre",
               "target": "I also have a bit of a fever",
               "phonetic": "ai OL-sou jav e BIT av e FII-ver",
               "en": "I also have a bit of a fever",
-              "es": "Tambien tengo un poco de fiebre"
+              "es": "También tengo un poco de fiebre"
             },
             {
-              "native": "Tenes algo para eso?",
+              "native": "¿Tenés algo para eso?",
               "target": "Do you have anything for that?",
               "phonetic": "duu iuu jav E-ni-zing for dat",
               "en": "Do you have anything for that?",
-              "es": "Tenes algo para eso?"
+              "es": "¿Tenés algo para eso?"
             },
             {
-              "native": "Necesito receta?",
+              "native": "¿Necesito receta?",
               "target": "Do I need a prescription?",
               "phonetic": "duu ai NIID e pras-KRIP-shen",
               "en": "Do I need a prescription?",
-              "es": "Necesito receta?"
+              "es": "¿Necesito receta?"
             },
             {
-              "native": "Como lo tomo?",
+              "native": "¿Cómo lo tomo?",
               "target": "How do I take it?",
               "phonetic": "jau duu ai TEIK it",
               "en": "How do I take it?",
-              "es": "Como lo tomo?"
+              "es": "¿Cómo lo tomo?"
             },
             {
-              "native": "Lo puedo tomar con comida?",
+              "native": "¿Lo puedo tomar con comida?",
               "target": "Can I take it with food?",
               "phonetic": "kan ai TEIK it uid FUUD",
               "en": "Can I take it with food?",
-              "es": "Lo puedo tomar con comida?"
+              "es": "¿Lo puedo tomar con comida?"
             },
             {
-              "native": "Cuanto cuesta?",
+              "native": "¿Cuánto cuesta?",
               "target": "How much is it?",
               "phonetic": "jau MACH is it",
               "en": "How much is it?",
-              "es": "Cuanto cuesta?"
+              "es": "¿Cuánto cuesta?"
             },
             {
               "native": "Perfecto, me lo llevo, gracias",
@@ -1728,49 +1728,49 @@
         },
         {
           "id": "farmaceutico",
-          "name": "Farmaceutico/a",
+          "name": "Farmacéutico/a",
           "emoji": "🧑‍⚕️",
           "mission": [
-            "Pregunta que pasa",
-            "Recomenda algo",
-            "Explica como tomarlo",
-            "Cobra"
+            "Preguntá qué pasa",
+            "Recomendá algo",
+            "Explicá cómo tomarlo",
+            "Cobrá"
           ],
           "lines": [
             {
-              "native": "Hola, en que te ayudo?",
+              "native": "Hola, ¿en qué te ayudo?",
               "target": "Hi, how can I help?",
               "phonetic": "JAI jau kan ai JELP",
               "en": "Hi, how can I help?",
-              "es": "Hola, en que te ayudo?"
+              "es": "Hola, ¿en qué te ayudo?"
             },
             {
-              "native": "Que te pasa?",
+              "native": "¿Qué te pasa?",
               "target": "What's wrong?",
               "phonetic": "UATS RONG",
               "en": "What's wrong?",
-              "es": "Que te pasa?"
+              "es": "¿Qué te pasa?"
             },
             {
-              "native": "Entiendo, desde cuando?",
+              "native": "Entiendo, ¿desde cuándo?",
               "target": "I see, since when?",
               "phonetic": "ai SII SINS UEN",
               "en": "I see, since when?",
-              "es": "Entiendo, desde cuando?"
+              "es": "Entiendo, ¿desde cuándo?"
             },
             {
-              "native": "Tomaste algo ya?",
+              "native": "¿Tomaste algo ya?",
               "target": "Have you taken anything yet?",
               "phonetic": "jav iuu TEI-ken E-ni-zing IET",
               "en": "Have you taken anything yet?",
-              "es": "Tomaste algo ya?"
+              "es": "¿Tomaste algo ya?"
             },
             {
-              "native": "Si, esto te va a servir",
+              "native": "Sí, esto te va a servir",
               "target": "Yes, this will help",
               "phonetic": "IES dis uil JELP",
               "en": "Yes, this will help",
-              "es": "Si, esto te va a servir"
+              "es": "Sí, esto te va a servir"
             },
             {
               "native": "No, sin receta",
@@ -1787,25 +1787,25 @@
               "es": "Uno cada ocho horas"
             },
             {
-              "native": "Si, mejor con comida",
+              "native": "Sí, mejor con comida",
               "target": "Yes, better with food",
               "phonetic": "IES BE-ter uid FUUD",
               "en": "Yes, better with food",
-              "es": "Si, mejor con comida"
+              "es": "Sí, mejor con comida"
             },
             {
-              "native": "Son cinco dolares",
+              "native": "Son cinco dólares",
               "target": "That's five dollars",
               "phonetic": "DATS FAIV DO-lers",
               "en": "That's five dollars",
-              "es": "Son cinco dolares"
+              "es": "Son cinco dólares"
             },
             {
-              "native": "Que te mejores!",
+              "native": "¡Que te mejores!",
               "target": "Get well soon!",
               "phonetic": "GET UEL SUUN",
               "en": "Get well soon!",
-              "es": "Que te mejores!"
+              "es": "¡Que te mejores!"
             }
           ]
         }
@@ -1822,32 +1822,32 @@
           "name": "Alumno/a",
           "emoji": "🧑‍🎓",
           "mission": [
-            "Saluda al profe",
-            "Entrega y explica",
-            "Pregunta dudas",
+            "Saludá al profe",
+            "Entregá y explicá",
+            "Preguntá dudas",
             "Despedite"
           ],
           "lines": [
             {
-              "native": "Hola profe, buenos dias",
+              "native": "Hola profe, buenos días",
               "target": "Hi teacher, good morning",
               "phonetic": "JAI TII-cher GUD MOR-ning",
               "en": "Hi teacher, good morning",
-              "es": "Hola profe, buenos dias"
+              "es": "Hola profe, buenos días"
             },
             {
-              "native": "Aca esta mi tarea",
+              "native": "Acá está mi tarea",
               "target": "Here's my homework",
               "phonetic": "JIRS mai JOUM-uerk",
               "en": "Here's my homework",
-              "es": "Aca esta mi tarea"
+              "es": "Acá está mi tarea"
             },
             {
-              "native": "Perdon por entregarla tarde",
+              "native": "Perdón por entregarla tarde",
               "target": "Sorry for handing it in late",
               "phonetic": "SO-ri for JAN-ding it in LEIT",
               "en": "Sorry for handing it in late",
-              "es": "Perdon por entregarla tarde"
+              "es": "Perdón por entregarla tarde"
             },
             {
               "native": "Tuve un problema en casa",
@@ -1857,32 +1857,32 @@
               "es": "Tuve un problema en casa"
             },
             {
-              "native": "Entendi bien la consigna?",
+              "native": "¿Entendí bien la consigna?",
               "target": "Did I understand the task right?",
               "phonetic": "did ai an-der-STAND de TASK RAIT",
               "en": "Did I understand the task right?",
-              "es": "Entendi bien la consigna?"
+              "es": "¿Entendí bien la consigna?"
             },
             {
-              "native": "No estaba seguro de la ultima parte",
+              "native": "No estaba seguro de la última parte",
               "target": "I wasn't sure about the last part",
               "phonetic": "ai UO-sent SHUR a-BAUT de LAST PART",
               "en": "I wasn't sure about the last part",
-              "es": "No estaba seguro de la ultima parte"
+              "es": "No estaba seguro de la última parte"
             },
             {
-              "native": "Para cuando es la proxima?",
+              "native": "¿Para cuándo es la próxima?",
               "target": "When is the next one due?",
               "phonetic": "UEN is de NEKST UAN DUU",
               "en": "When is the next one due?",
-              "es": "Para cuando es la proxima?"
+              "es": "¿Para cuándo es la próxima?"
             },
             {
-              "native": "La puedo mandar por mail?",
+              "native": "¿La puedo mandar por mail?",
               "target": "Can I send it by email?",
               "phonetic": "kan ai SEND it BAI i-MEIL",
               "en": "Can I send it by email?",
-              "es": "La puedo mandar por mail?"
+              "es": "¿La puedo mandar por mail?"
             },
             {
               "native": "Gracias por la ayuda",
@@ -1905,18 +1905,18 @@
           "name": "Profe",
           "emoji": "🧑‍🏫",
           "mission": [
-            "Recibi",
-            "Pregunta por la demora",
-            "Da devolucion",
+            "Recibí",
+            "Preguntá por la demora",
+            "Da devolución",
             "Despedite"
           ],
           "lines": [
             {
-              "native": "Hola! Buenos dias",
+              "native": "¡Hola! Buenos días",
               "target": "Hi! Good morning",
               "phonetic": "JAI GUD MOR-ning",
               "en": "Hi! Good morning",
-              "es": "Hola! Buenos dias"
+              "es": "¡Hola! Buenos días"
             },
             {
               "native": "Gracias, la recibo",
@@ -1926,46 +1926,46 @@
               "es": "Gracias, la recibo"
             },
             {
-              "native": "Por que la entregas tarde?",
+              "native": "¿Por qué la entregás tarde?",
               "target": "Why are you handing it in late?",
               "phonetic": "UAI ar iuu JAN-ding it in LEIT",
               "en": "Why are you handing it in late?",
-              "es": "Por que la entregas tarde?"
+              "es": "¿Por qué la entregás tarde?"
             },
             {
-              "native": "Esta bien, pero avisa la proxima",
+              "native": "Está bien, pero avisá la próxima",
               "target": "It's okay, but let me know next time",
               "phonetic": "ITS ou-KEI BAT LET mii NOU NEKST TAIM",
               "en": "It's okay, but let me know next time",
-              "es": "Esta bien, pero avisa la proxima"
+              "es": "Está bien, pero avisá la próxima"
             },
             {
-              "native": "Si, lo entendiste bien",
+              "native": "Sí, lo entendiste bien",
               "target": "Yes, you understood it well",
               "phonetic": "IES iuu an-der-STUD it UEL",
               "en": "Yes, you understood it well",
-              "es": "Si, lo entendiste bien"
+              "es": "Sí, lo entendiste bien"
             },
             {
-              "native": "La ultima parte estaba complicada",
+              "native": "La última parte estaba complicada",
               "target": "The last part was tricky",
               "phonetic": "de LAST PART uos TRI-ki",
               "en": "The last part was tricky",
-              "es": "La ultima parte estaba complicada"
+              "es": "La última parte estaba complicada"
             },
             {
-              "native": "La proxima es para el lunes",
+              "native": "La próxima es para el lunes",
               "target": "The next one is due Monday",
               "phonetic": "de NEKST UAN is DUU MAN-di",
               "en": "The next one is due Monday",
-              "es": "La proxima es para el lunes"
+              "es": "La próxima es para el lunes"
             },
             {
-              "native": "Si, mandamela por mail",
+              "native": "Sí, mandámela por mail",
               "target": "Yes, send it to me by email",
               "phonetic": "IES SEND it tuu mii BAI i-MEIL",
               "en": "Yes, send it to me by email",
-              "es": "Si, mandamela por mail"
+              "es": "Sí, mandámela por mail"
             },
             {
               "native": "Muy buen trabajo",
@@ -1996,39 +1996,39 @@
           "name": "Cliente",
           "emoji": "🧍",
           "mission": [
-            "Pedi mesa",
-            "Ordena la comida",
-            "Comenta algo",
-            "Pedi la cuenta"
+            "Pedí mesa",
+            "Ordená la comida",
+            "Comentá algo",
+            "Pedí la cuenta"
           ],
           "lines": [
             {
-              "native": "Hola, mesa para dos?",
+              "native": "Hola, ¿mesa para dos?",
               "target": "Hi, a table for two?",
               "phonetic": "JAI e TEI-bel for TUU",
               "en": "Hi, a table for two?",
-              "es": "Hola, mesa para dos?"
+              "es": "Hola, ¿mesa para dos?"
             },
             {
-              "native": "Nos traes la carta?",
+              "native": "¿Nos traés la carta?",
               "target": "Can you bring the menu?",
               "phonetic": "kan iuu BRING de MEN-iu",
               "en": "Can you bring the menu?",
-              "es": "Nos traes la carta?"
+              "es": "¿Nos traés la carta?"
             },
             {
-              "native": "Que nos recomendas?",
+              "native": "¿Qué nos recomendás?",
               "target": "What do you recommend?",
               "phonetic": "uat duu iuu re-ka-MEND",
               "en": "What do you recommend?",
-              "es": "Que nos recomendas?"
+              "es": "¿Qué nos recomendás?"
             },
             {
-              "native": "Para mi, el pollo",
+              "native": "Para mí, el pollo",
               "target": "For me, the chicken",
               "phonetic": "for mii de CHI-ken",
               "en": "For me, the chicken",
-              "es": "Para mi, el pollo"
+              "es": "Para mí, el pollo"
             },
             {
               "native": "Y una ensalada para compartir",
@@ -2045,32 +2045,32 @@
               "es": "De tomar, agua sin gas"
             },
             {
-              "native": "Tienen menu del dia?",
+              "native": "¿Tienen menú del día?",
               "target": "Do you have a daily special?",
               "phonetic": "duu iuu jav e DEI-li SPE-shel",
               "en": "Do you have a daily special?",
-              "es": "Tienen menu del dia?"
+              "es": "¿Tienen menú del día?"
             },
             {
-              "native": "El pollo viene con guarnicion?",
+              "native": "¿El pollo viene con guarnición?",
               "target": "Does the chicken come with a side?",
               "phonetic": "das de CHI-ken KAM uid e SAID",
               "en": "Does the chicken come with a side?",
-              "es": "El pollo viene con guarnicion?"
+              "es": "¿El pollo viene con guarnición?"
             },
             {
-              "native": "Me lo pueden hacer sin sal?",
+              "native": "¿Me lo pueden hacer sin sal?",
               "target": "Can you make it without salt?",
               "phonetic": "kan iuu MEIK it ui-ZAUT SOLT",
               "en": "Can you make it without salt?",
-              "es": "Me lo pueden hacer sin sal?"
+              "es": "¿Me lo pueden hacer sin sal?"
             },
             {
-              "native": "Nos traes un poco mas de pan?",
+              "native": "¿Nos traés un poco más de pan?",
               "target": "Can you bring some more bread?",
               "phonetic": "kan iuu BRING SAM MOR BRED",
               "en": "Can you bring some more bread?",
-              "es": "Nos traes un poco mas de pan?"
+              "es": "¿Nos traés un poco más de pan?"
             },
             {
               "native": "De postre, un flan",
@@ -2080,11 +2080,11 @@
               "es": "De postre, un flan"
             },
             {
-              "native": "Perdon, esto no es lo que pedi",
+              "native": "Perdón, esto no es lo que pedí",
               "target": "Sorry, this isn't what I ordered",
               "phonetic": "SO-ri dis I-sent uat ai OR-derd",
               "en": "Sorry, this isn't what I ordered",
-              "es": "Perdon, esto no es lo que pedi"
+              "es": "Perdón, esto no es lo que pedí"
             },
             {
               "native": "Estaba todo muy rico",
@@ -2094,18 +2094,18 @@
               "es": "Estaba todo muy rico"
             },
             {
-              "native": "Nos traes la cuenta?",
+              "native": "¿Nos traés la cuenta?",
               "target": "Can you bring the check?",
               "phonetic": "kan iuu BRING de CHEK",
               "en": "Can you bring the check?",
-              "es": "Nos traes la cuenta?"
+              "es": "¿Nos traés la cuenta?"
             },
             {
-              "native": "Esta incluida la propina?",
+              "native": "¿Está incluida la propina?",
               "target": "Is the tip included?",
               "phonetic": "is de TIP in-KLUU-ded",
               "en": "Is the tip included?",
-              "es": "Esta incluida la propina?"
+              "es": "¿Está incluida la propina?"
             }
           ]
         },
@@ -2114,39 +2114,39 @@
           "name": "Mozo/a",
           "emoji": "🧑‍🍳",
           "mission": [
-            "Ubica",
-            "Toma el pedido",
-            "Resolve un problema",
-            "Trae la cuenta"
+            "Ubicá",
+            "Tomá el pedido",
+            "Resolvé un problema",
+            "Traé la cuenta"
           ],
           "lines": [
             {
-              "native": "Hola! Si, por aca",
+              "native": "¡Hola! Sí, por acá",
               "target": "Hi! Yes, this way",
               "phonetic": "JAI IES dis UEI",
               "en": "Hi! Yes, this way",
-              "es": "Hola! Si, por aca"
+              "es": "¡Hola! Sí, por acá"
             },
             {
-              "native": "Aca tienen la carta",
+              "native": "Acá tienen la carta",
               "target": "Here's the menu",
               "phonetic": "JIRS de MEN-iu",
               "en": "Here's the menu",
-              "es": "Aca tienen la carta"
+              "es": "Acá tienen la carta"
             },
             {
-              "native": "El pollo esta muy bueno hoy",
+              "native": "El pollo está muy bueno hoy",
               "target": "The chicken is really good today",
               "phonetic": "de CHI-ken is RI-li GUD ta-DEI",
               "en": "The chicken is really good today",
-              "es": "El pollo esta muy bueno hoy"
+              "es": "El pollo está muy bueno hoy"
             },
             {
-              "native": "Excelente eleccion",
+              "native": "Excelente elección",
               "target": "Excellent choice",
               "phonetic": "EK-sa-lent CHOIS",
               "en": "Excellent choice",
-              "es": "Excelente eleccion"
+              "es": "Excelente elección"
             },
             {
               "native": "Perfecto, una ensalada",
@@ -2163,18 +2163,18 @@
               "es": "Enseguida"
             },
             {
-              "native": "Si, esta en la pizarra",
+              "native": "Sí, está en la pizarra",
               "target": "Yes, it's on the board",
               "phonetic": "IES ITS on de BORD",
               "en": "Yes, it's on the board",
-              "es": "Si, esta en la pizarra"
+              "es": "Sí, está en la pizarra"
             },
             {
-              "native": "Si, con pure o ensalada",
+              "native": "Sí, con puré o ensalada",
               "target": "Yes, with mashed potatoes or salad",
               "phonetic": "IES uid MASHT pa-TEI-tous or SA-led",
               "en": "Yes, with mashed potatoes or salad",
-              "es": "Si, con pure o ensalada"
+              "es": "Sí, con puré o ensalada"
             },
             {
               "native": "Claro, sin sal",
@@ -2198,25 +2198,25 @@
               "es": "Excelente, un flan"
             },
             {
-              "native": "Uy, perdon, ya lo cambio",
+              "native": "Uy, perdón, ya lo cambio",
               "target": "Oh, sorry, I'll change it right away",
               "phonetic": "OU SO-ri AIL CHEINY it RAIT a-UEI",
               "en": "Oh, sorry, I'll change it right away",
-              "es": "Uy, perdon, ya lo cambio"
+              "es": "Uy, perdón, ya lo cambio"
             },
             {
-              "native": "Que bueno! Me alegro",
+              "native": "¡Qué bueno! Me alegro",
               "target": "Great! I'm glad",
               "phonetic": "GREIT AIM GLAD",
               "en": "Great! I'm glad",
-              "es": "Que bueno! Me alegro"
+              "es": "¡Qué bueno! Me alegro"
             },
             {
-              "native": "Si, aca la tienen",
+              "native": "Sí, acá la tienen",
               "target": "Yes, here it is",
               "phonetic": "IES jiir it is",
               "en": "Yes, here it is",
-              "es": "Si, aca la tienen"
+              "es": "Sí, acá la tienen"
             },
             {
               "native": "No, la propina va aparte",
@@ -2240,10 +2240,10 @@
           "name": "Cliente",
           "emoji": "🧍",
           "mission": [
-            "Explica que queres",
-            "Deci el motivo",
-            "Mostra el ticket",
-            "Pedi la solucion"
+            "Explicá qué querés",
+            "Decí el motivo",
+            "Mostrá el ticket",
+            "Pedí la solución"
           ],
           "lines": [
             {
@@ -2254,53 +2254,53 @@
               "es": "Hola, buenas"
             },
             {
-              "native": "Queria devolver esto",
+              "native": "Quería devolver esto",
               "target": "I'd like to return this",
               "phonetic": "AID LAIK tuu ri-TERN dis",
               "en": "I'd like to return this",
-              "es": "Queria devolver esto"
+              "es": "Quería devolver esto"
             },
             {
-              "native": "Lo compre ayer",
+              "native": "Lo compré ayer",
               "target": "I bought it yesterday",
               "phonetic": "ai BOT it IE-ster-dei",
               "en": "I bought it yesterday",
-              "es": "Lo compre ayer"
+              "es": "Lo compré ayer"
             },
             {
-              "native": "No me quedo bien el talle",
+              "native": "No me quedó bien el talle",
               "target": "It doesn't fit me",
               "phonetic": "it DA-sent FIT mii",
               "en": "It doesn't fit me",
-              "es": "No me quedo bien el talle"
+              "es": "No me quedó bien el talle"
             },
             {
-              "native": "Esta sin usar, con la etiqueta",
+              "native": "Está sin usar, con la etiqueta",
               "target": "It's unused, with the tag",
               "phonetic": "ITS an-IUUSD uid de TAG",
               "en": "It's unused, with the tag",
-              "es": "Esta sin usar, con la etiqueta"
+              "es": "Está sin usar, con la etiqueta"
             },
             {
-              "native": "Aca esta el ticket",
+              "native": "Acá está el ticket",
               "target": "Here's the receipt",
               "phonetic": "JIRS de ri-SIIT",
               "en": "Here's the receipt",
-              "es": "Aca esta el ticket"
+              "es": "Acá está el ticket"
             },
             {
-              "native": "Lo puedo cambiar por otro?",
+              "native": "¿Lo puedo cambiar por otro?",
               "target": "Can I exchange it for another?",
               "phonetic": "kan ai iks-CHEINY it for a-NA-der",
               "en": "Can I exchange it for another?",
-              "es": "Lo puedo cambiar por otro?"
+              "es": "¿Lo puedo cambiar por otro?"
             },
             {
-              "native": "Y si no hay mi talle?",
+              "native": "¿Y si no hay mi talle?",
               "target": "And if my size isn't available?",
               "phonetic": "end IF mai SAIS I-sent a-VEI-la-bel",
               "en": "And if my size isn't available?",
-              "es": "Y si no hay mi talle?"
+              "es": "¿Y si no hay mi talle?"
             },
             {
               "native": "Prefiero que me devuelvan la plata",
@@ -2323,32 +2323,32 @@
           "name": "Vendedor/a",
           "emoji": "🧑‍💼",
           "mission": [
-            "Pregunta que pasa",
-            "Pedi el ticket",
-            "Ofrece opciones",
-            "Resolve"
+            "Preguntá qué pasa",
+            "Pedí el ticket",
+            "Ofrecé opciones",
+            "Resolvé"
           ],
           "lines": [
             {
-              "native": "Hola, en que te ayudo?",
+              "native": "Hola, ¿en qué te ayudo?",
               "target": "Hi, how can I help?",
               "phonetic": "JAI jau kan ai JELP",
               "en": "Hi, how can I help?",
-              "es": "Hola, en que te ayudo?"
+              "es": "Hola, ¿en qué te ayudo?"
             },
             {
-              "native": "Claro, que problema tuvo?",
+              "native": "Claro, ¿qué problema tuvo?",
               "target": "Sure, what was the problem?",
               "phonetic": "SHUR uat uos de PRO-blem",
               "en": "Sure, what was the problem?",
-              "es": "Claro, que problema tuvo?"
+              "es": "Claro, ¿qué problema tuvo?"
             },
             {
-              "native": "Tiene el ticket?",
+              "native": "¿Tiene el ticket?",
               "target": "Do you have the receipt?",
               "phonetic": "duu iuu jav de ri-SIIT",
               "en": "Do you have the receipt?",
-              "es": "Tiene el ticket?"
+              "es": "¿Tiene el ticket?"
             },
             {
               "native": "Entiendo",
@@ -2358,11 +2358,11 @@
               "es": "Entiendo"
             },
             {
-              "native": "Perfecto, esta todo bien",
+              "native": "Perfecto, está todo bien",
               "target": "Perfect, everything's fine",
               "phonetic": "per-FEKT EV-ri-zings FAIN",
               "en": "Perfect, everything's fine",
-              "es": "Perfecto, esta todo bien"
+              "es": "Perfecto, está todo bien"
             },
             {
               "native": "Dejame ver",
@@ -2372,11 +2372,11 @@
               "es": "Dejame ver"
             },
             {
-              "native": "Si, lo cambiamos",
+              "native": "Sí, lo cambiamos",
               "target": "Yes, we can exchange it",
               "phonetic": "IES uii kan iks-CHEINY it",
               "en": "Yes, we can exchange it",
-              "es": "Si, lo cambiamos"
+              "es": "Sí, lo cambiamos"
             },
             {
               "native": "Entonces le devuelvo la plata",
@@ -2386,18 +2386,18 @@
               "es": "Entonces le devuelvo la plata"
             },
             {
-              "native": "Con tarjeta o efectivo?",
+              "native": "¿Con tarjeta o efectivo?",
               "target": "By card or cash?",
               "phonetic": "BAI KARD or KASH",
               "en": "By card or cash?",
-              "es": "Con tarjeta o efectivo?"
+              "es": "¿Con tarjeta o efectivo?"
             },
             {
-              "native": "Listo, ya esta",
+              "native": "Listo, ya está",
               "target": "All set",
               "phonetic": "OL SET",
               "en": "All set",
-              "es": "Listo, ya esta"
+              "es": "Listo, ya está"
             }
           ]
         }
@@ -2414,32 +2414,32 @@
           "name": "Cliente",
           "emoji": "🧍",
           "mission": [
-            "Saluda",
-            "Deci que necesitas",
-            "Mostra documento",
-            "Pregunta por costos"
+            "Saludá",
+            "Decí qué necesitás",
+            "Mostrá documento",
+            "Preguntá por costos"
           ],
           "lines": [
             {
-              "native": "Hola, buenos dias",
+              "native": "Hola, buenos días",
               "target": "Hi, good morning",
               "phonetic": "JAI GUD MOR-ning",
               "en": "Hi, good morning",
-              "es": "Hola, buenos dias"
+              "es": "Hola, buenos días"
             },
             {
-              "native": "Queria cambiar dolares",
+              "native": "Quería cambiar dólares",
               "target": "I'd like to exchange dollars",
               "phonetic": "AID LAIK tuu iks-CHEINY DO-lers",
               "en": "I'd like to exchange dollars",
-              "es": "Queria cambiar dolares"
+              "es": "Quería cambiar dólares"
             },
             {
-              "native": "A cuanto esta hoy?",
+              "native": "¿A cuánto está hoy?",
               "target": "What's the rate today?",
               "phonetic": "UATS de REIT ta-DEI",
               "en": "What's the rate today?",
-              "es": "A cuanto esta hoy?"
+              "es": "¿A cuánto está hoy?"
             },
             {
               "native": "Quiero cambiar cien",
@@ -2449,32 +2449,32 @@
               "es": "Quiero cambiar cien"
             },
             {
-              "native": "Aca esta mi documento",
+              "native": "Acá está mi documento",
               "target": "Here's my ID",
               "phonetic": "JIRS mai ID",
               "en": "Here's my ID",
-              "es": "Aca esta mi documento"
+              "es": "Acá está mi documento"
             },
             {
-              "native": "Hay comision?",
+              "native": "¿Hay comisión?",
               "target": "Is there a fee?",
               "phonetic": "is der e FII",
               "en": "Is there a fee?",
-              "es": "Hay comision?"
+              "es": "¿Hay comisión?"
             },
             {
-              "native": "Puedo abrir una cuenta?",
+              "native": "¿Puedo abrir una cuenta?",
               "target": "Can I open an account?",
               "phonetic": "kan ai OU-pen an a-KAUNT",
               "en": "Can I open an account?",
-              "es": "Puedo abrir una cuenta?"
+              "es": "¿Puedo abrir una cuenta?"
             },
             {
-              "native": "Que necesito para eso?",
+              "native": "¿Qué necesito para eso?",
               "target": "What do I need for that?",
               "phonetic": "uat duu ai NIID for dat",
               "en": "What do I need for that?",
-              "es": "Que necesito para eso?"
+              "es": "¿Qué necesito para eso?"
             },
             {
               "native": "Perfecto, lo pienso",
@@ -2497,18 +2497,18 @@
           "name": "Cajero/a",
           "emoji": "🧑‍💼",
           "mission": [
-            "Saluda",
-            "Informa el cambio",
-            "Pedi documento",
-            "Explica requisitos"
+            "Saludá",
+            "Informá el cambio",
+            "Pedí documento",
+            "Explicá requisitos"
           ],
           "lines": [
             {
-              "native": "Buenos dias, en que lo ayudo?",
+              "native": "Buenos días, ¿en qué lo ayudo?",
               "target": "Good morning, how can I help?",
               "phonetic": "GUD MOR-ning jau kan ai JELP",
               "en": "Good morning, how can I help?",
-              "es": "Buenos dias, en que lo ayudo?"
+              "es": "Buenos días, ¿en qué lo ayudo?"
             },
             {
               "native": "Claro, sin problema",
@@ -2518,18 +2518,18 @@
               "es": "Claro, sin problema"
             },
             {
-              "native": "El cambio esta a mil",
+              "native": "El cambio está a mil",
               "target": "The rate is one thousand",
               "phonetic": "de REIT is UAN ZAU-send",
               "en": "The rate is one thousand",
-              "es": "El cambio esta a mil"
+              "es": "El cambio está a mil"
             },
             {
-              "native": "Perfecto, cien dolares",
+              "native": "Perfecto, cien dólares",
               "target": "Perfect, a hundred dollars",
               "phonetic": "per-FEKT e JAN-dred DO-lers",
               "en": "Perfect, a hundred dollars",
-              "es": "Perfecto, cien dolares"
+              "es": "Perfecto, cien dólares"
             },
             {
               "native": "Gracias, un momento",
@@ -2539,18 +2539,18 @@
               "es": "Gracias, un momento"
             },
             {
-              "native": "Si, una pequenia comision",
+              "native": "Sí, una pequeña comisión",
               "target": "Yes, a small fee",
               "phonetic": "IES e SMOL FII",
               "en": "Yes, a small fee",
-              "es": "Si, una pequenia comision"
+              "es": "Sí, una pequeña comisión"
             },
             {
-              "native": "Si, claro que puede",
+              "native": "Sí, claro que puede",
               "target": "Yes, of course you can",
               "phonetic": "IES av KORS iuu kan",
               "en": "Yes, of course you can",
-              "es": "Si, claro que puede"
+              "es": "Sí, claro que puede"
             },
             {
               "native": "Documento y un comprobante de domicilio",
@@ -2567,11 +2567,11 @@
               "es": "Cuando quiera, lo esperamos"
             },
             {
-              "native": "A usted, que tenga buen dia",
+              "native": "A usted, que tenga buen día",
               "target": "Thank you, have a good day",
               "phonetic": "ZANGK iuu jav e GUD DEI",
               "en": "Thank you, have a good day",
-              "es": "A usted, que tenga buen dia"
+              "es": "A usted, que tenga buen día"
             }
           ]
         }
@@ -2589,18 +2589,18 @@
           "emoji": "🧑‍💼",
           "mission": [
             "Presentate",
-            "Conta tu experiencia",
+            "Contá tu experiencia",
             "Respondé con honestidad",
-            "Pregunta por el puesto",
-            "Cerra bien"
+            "Preguntá por el puesto",
+            "Cerrá bien"
           ],
           "lines": [
             {
-              "native": "Buenos dias, mucho gusto",
+              "native": "Buenos días, mucho gusto",
               "target": "Good morning, nice to meet you",
               "phonetic": "GUD MOR-ning NAIS tuu MIIT iuu",
               "en": "Good morning, nice to meet you",
-              "es": "Buenos dias, mucho gusto"
+              "es": "Buenos días, mucho gusto"
             },
             {
               "native": "Gracias por recibirme",
@@ -2610,46 +2610,46 @@
               "es": "Gracias por recibirme"
             },
             {
-              "native": "Si, encontre la oficina sin problema",
+              "native": "Sí, encontré la oficina sin problema",
               "target": "Yes, I found the office easily",
               "phonetic": "IES ai FAUND de O-fis II-sa-li",
               "en": "Yes, I found the office easily",
-              "es": "Si, encontre la oficina sin problema"
+              "es": "Sí, encontré la oficina sin problema"
             },
             {
-              "native": "Me presento: soy disenador",
+              "native": "Me presento: soy diseñador",
               "target": "Let me introduce myself: I'm a designer",
               "phonetic": "LET mii in-tra-DUUS myself: AIM e di-SAI-ner",
               "en": "Let me introduce myself: I'm a designer",
-              "es": "Me presento: soy disenador"
+              "es": "Me presento: soy diseñador"
             },
             {
-              "native": "Tengo tres anios de experiencia",
+              "native": "Tengo tres años de experiencia",
               "target": "I have three years of experience",
               "phonetic": "ai jav ZRII IIRS av ik-SPI-ri-ens",
               "en": "I have three years of experience",
-              "es": "Tengo tres anios de experiencia"
+              "es": "Tengo tres años de experiencia"
             },
             {
-              "native": "Trabaje en atencion al cliente",
+              "native": "Trabajé en atención al cliente",
               "target": "I worked in customer service",
               "phonetic": "ai UERKT in KA-sta-mer SER-ves",
               "en": "I worked in customer service",
-              "es": "Trabaje en atencion al cliente"
+              "es": "Trabajé en atención al cliente"
             },
             {
-              "native": "Mi ultimo trabajo fue en una agencia",
+              "native": "Mi último trabajo fue en una agencia",
               "target": "My last job was at an agency",
               "phonetic": "mai LAST YOB uos at an EI-yan-si",
               "en": "My last job was at an agency",
-              "es": "Mi ultimo trabajo fue en una agencia"
+              "es": "Mi último trabajo fue en una agencia"
             },
             {
-              "native": "Me fui para buscar un nuevo desafio",
+              "native": "Me fui para buscar un nuevo desafío",
               "target": "I left to look for a new challenge",
               "phonetic": "ai LEFT tuu LUK for e NUU CHA-leny",
               "en": "I left to look for a new challenge",
-              "es": "Me fui para buscar un nuevo desafio"
+              "es": "Me fui para buscar un nuevo desafío"
             },
             {
               "native": "Me gusta trabajar en equipo",
@@ -2659,11 +2659,11 @@
               "es": "Me gusta trabajar en equipo"
             },
             {
-              "native": "Mi fortaleza es la organizacion",
+              "native": "Mi fortaleza es la organización",
               "target": "My strength is being organized",
               "phonetic": "mai STRENGKZ is BII-ing OR-ga-naisd",
               "en": "My strength is being organized",
-              "es": "Mi fortaleza es la organizacion"
+              "es": "Mi fortaleza es la organización"
             },
             {
               "native": "Mi debilidad es que soy perfeccionista",
@@ -2673,11 +2673,11 @@
               "es": "Mi debilidad es que soy perfeccionista"
             },
             {
-              "native": "Manejo ingles y un poco de portugues",
+              "native": "Manejo inglés y un poco de portugués",
               "target": "I speak English and a little Portuguese",
               "phonetic": "ai SPIIK ING-glish end e LI-tel POR-cha-gis",
               "en": "I speak English and a little Portuguese",
-              "es": "Manejo ingles y un poco de portugues"
+              "es": "Manejo inglés y un poco de portugués"
             },
             {
               "native": "Busco crecer profesionalmente",
@@ -2687,39 +2687,39 @@
               "es": "Busco crecer profesionalmente"
             },
             {
-              "native": "En que consiste el puesto?",
+              "native": "¿En qué consiste el puesto?",
               "target": "What does the job involve?",
               "phonetic": "uat das de YOB in-VOLV",
               "en": "What does the job involve?",
-              "es": "En que consiste el puesto?"
+              "es": "¿En qué consiste el puesto?"
             },
             {
-              "native": "Cual seria el horario?",
+              "native": "¿Cuál sería el horario?",
               "target": "What would the hours be?",
               "phonetic": "uat uud de AU-ers bii",
               "en": "What would the hours be?",
-              "es": "Cual seria el horario?"
+              "es": "¿Cuál sería el horario?"
             },
             {
-              "native": "Se puede trabajar desde casa?",
+              "native": "¿Se puede trabajar desde casa?",
               "target": "Is working from home possible?",
               "phonetic": "is UER-king fram JOUM PO-sa-bel",
               "en": "Is working from home possible?",
-              "es": "Se puede trabajar desde casa?"
+              "es": "¿Se puede trabajar desde casa?"
             },
             {
-              "native": "Como es el equipo?",
+              "native": "¿Cómo es el equipo?",
               "target": "What's the team like?",
               "phonetic": "UATS de TIIM LAIK",
               "en": "What's the team like?",
-              "es": "Como es el equipo?"
+              "es": "¿Cómo es el equipo?"
             },
             {
-              "native": "Cuando sabria si quede?",
+              "native": "¿Cuándo sabría si quedé?",
               "target": "When would I know if I got it?",
               "phonetic": "UEN uud ai NOU IF ai GOT it",
               "en": "When would I know if I got it?",
-              "es": "Cuando sabria si quede?"
+              "es": "¿Cuándo sabría si quedé?"
             },
             {
               "native": "Me interesa mucho la oportunidad",
@@ -2729,11 +2729,11 @@
               "es": "Me interesa mucho la oportunidad"
             },
             {
-              "native": "Quedo a disposicion, muchas gracias",
+              "native": "Quedo a disposición, muchas gracias",
               "target": "I'm available if you need anything, thank you",
               "phonetic": "AIM a-VEI-la-bel IF iuu NIID E-ni-zing ZANGK iuu",
               "en": "I'm available if you need anything, thank you",
-              "es": "Quedo a disposicion, muchas gracias"
+              "es": "Quedo a disposición, muchas gracias"
             }
           ]
         },
@@ -2742,19 +2742,19 @@
           "name": "Entrevistador/a",
           "emoji": "🧑‍💼",
           "mission": [
-            "Recibi",
-            "Pregunta por su experiencia",
-            "Indaga fortalezas y debilidades",
-            "Explica el puesto",
-            "Cerra"
+            "Recibí",
+            "Preguntá por su experiencia",
+            "Indagá fortalezas y debilidades",
+            "Explicá el puesto",
+            "Cerrá"
           ],
           "lines": [
             {
-              "native": "Buenos dias, bienvenido",
+              "native": "Buenos días, bienvenido",
               "target": "Good morning, welcome",
               "phonetic": "GUD MOR-ning UEL-kem",
               "en": "Good morning, welcome",
-              "es": "Buenos dias, bienvenido"
+              "es": "Buenos días, bienvenido"
             },
             {
               "native": "Tome asiento, por favor",
@@ -2764,81 +2764,81 @@
               "es": "Tome asiento, por favor"
             },
             {
-              "native": "Encontro la oficina bien?",
+              "native": "¿Encontró la oficina bien?",
               "target": "Did you find the office okay?",
               "phonetic": "did iuu FAIND de O-fis ou-KEI",
               "en": "Did you find the office okay?",
-              "es": "Encontro la oficina bien?"
+              "es": "¿Encontró la oficina bien?"
             },
             {
-              "native": "Cuenteme un poco sobre usted",
+              "native": "Cuénteme un poco sobre usted",
               "target": "Tell me a bit about yourself",
               "phonetic": "TEL mii e BIT a-BAUT ier-SELF",
               "en": "Tell me a bit about yourself",
-              "es": "Cuenteme un poco sobre usted"
+              "es": "Cuénteme un poco sobre usted"
             },
             {
-              "native": "Cuenteme sobre su experiencia",
+              "native": "Cuénteme sobre su experiencia",
               "target": "Tell me about your experience",
               "phonetic": "TEL mii a-BAUT ior ik-SPI-ri-ens",
               "en": "Tell me about your experience",
-              "es": "Cuenteme sobre su experiencia"
+              "es": "Cuénteme sobre su experiencia"
             },
             {
-              "native": "En que empresa trabajo?",
+              "native": "¿En qué empresa trabajó?",
               "target": "What company did you work at?",
               "phonetic": "uat KAM-pa-ni did iuu UERK at",
               "en": "What company did you work at?",
-              "es": "En que empresa trabajo?"
+              "es": "¿En qué empresa trabajó?"
             },
             {
-              "native": "Que tareas tenia alli?",
+              "native": "¿Qué tareas tenía allí?",
               "target": "What tasks did you have there?",
               "phonetic": "uat TASKS did iuu jav der",
               "en": "What tasks did you have there?",
-              "es": "Que tareas tenia alli?"
+              "es": "¿Qué tareas tenía allí?"
             },
             {
-              "native": "Por que dejo ese trabajo?",
+              "native": "¿Por qué dejó ese trabajo?",
               "target": "Why did you leave that job?",
               "phonetic": "UAI did iuu LIIV dat YOB",
               "en": "Why did you leave that job?",
-              "es": "Por que dejo ese trabajo?"
+              "es": "¿Por qué dejó ese trabajo?"
             },
             {
-              "native": "Como trabaja en equipo?",
+              "native": "¿Cómo trabaja en equipo?",
               "target": "How do you work in a team?",
               "phonetic": "jau duu iuu UERK in e TIIM",
               "en": "How do you work in a team?",
-              "es": "Como trabaja en equipo?"
+              "es": "¿Cómo trabaja en equipo?"
             },
             {
-              "native": "Cuales son sus fortalezas?",
+              "native": "¿Cuáles son sus fortalezas?",
               "target": "What are your strengths?",
               "phonetic": "uat ar ior STRENGKZS",
               "en": "What are your strengths?",
-              "es": "Cuales son sus fortalezas?"
+              "es": "¿Cuáles son sus fortalezas?"
             },
             {
-              "native": "Y sus debilidades?",
+              "native": "¿Y sus debilidades?",
               "target": "And your weaknesses?",
               "phonetic": "end ior UIIK-na-ses",
               "en": "And your weaknesses?",
-              "es": "Y sus debilidades?"
+              "es": "¿Y sus debilidades?"
             },
             {
-              "native": "Maneja algun idioma?",
+              "native": "¿Maneja algún idioma?",
               "target": "Do you speak any languages?",
               "phonetic": "duu iuu SPIIK E-ni LANGG-ua-yes",
               "en": "Do you speak any languages?",
-              "es": "Maneja algun idioma?"
+              "es": "¿Maneja algún idioma?"
             },
             {
-              "native": "Donde se ve en cinco anios?",
+              "native": "¿Dónde se ve en cinco años?",
               "target": "Where do you see yourself in five years?",
               "phonetic": "UER duu iuu SII ier-SELF in FAIV IIRS",
               "en": "Where do you see yourself in five years?",
-              "es": "Donde se ve en cinco anios?"
+              "es": "¿Dónde se ve en cinco años?"
             },
             {
               "native": "Le explico el puesto",
@@ -2862,11 +2862,11 @@
               "es": "El horario es de nueve a seis"
             },
             {
-              "native": "Si, dos dias desde casa",
+              "native": "Sí, dos días desde casa",
               "target": "Yes, two days from home",
               "phonetic": "IES TUU DEIS fram JOUM",
               "en": "Yes, two days from home",
-              "es": "Si, dos dias desde casa"
+              "es": "Sí, dos días desde casa"
             },
             {
               "native": "El equipo es de cinco personas",
@@ -2895,7 +2895,7 @@
     },
     {
       "id": "reclamo",
-      "title": "Reclamo por telefono",
+      "title": "Reclamo por teléfono",
       "emoji": "📱",
       "band": 4,
       "roles": [
@@ -2904,10 +2904,10 @@
           "name": "Cliente",
           "emoji": "🧍",
           "mission": [
-            "Explica el problema",
+            "Explicá el problema",
             "Da los datos",
-            "Insisti con calma",
-            "Confirma la solucion"
+            "Insistí con calma",
+            "Confirmá la solución"
           ],
           "lines": [
             {
@@ -2925,39 +2925,39 @@
               "es": "Tengo un problema con mi pedido"
             },
             {
-              "native": "Nunca llego lo que compre",
+              "native": "Nunca llegó lo que compré",
               "target": "What I bought never arrived",
               "phonetic": "uat ai BOT NE-ver er-AIVD",
               "en": "What I bought never arrived",
-              "es": "Nunca llego lo que compre"
+              "es": "Nunca llegó lo que compré"
             },
             {
-              "native": "Lo pedi hace dos semanas",
+              "native": "Lo pedí hace dos semanas",
               "target": "I ordered it two weeks ago",
               "phonetic": "ai OR-derd it TUU UIIKS a-GOU",
               "en": "I ordered it two weeks ago",
-              "es": "Lo pedi hace dos semanas"
+              "es": "Lo pedí hace dos semanas"
             },
             {
-              "native": "Mi numero de pedido es 1234",
+              "native": "Mi número de pedido es 1234",
               "target": "My order number is 1234",
               "phonetic": "mai OR-der NAM-ber is 1234",
               "en": "My order number is 1234",
-              "es": "Mi numero de pedido es 1234"
+              "es": "Mi número de pedido es 1234"
             },
             {
-              "native": "Ya escribi y nadie me respondio",
+              "native": "Ya escribí y nadie me respondió",
               "target": "I already wrote and nobody replied",
               "phonetic": "ai ol-RE-di ROUT end NOU-bo-di ri-PLAID",
               "en": "I already wrote and nobody replied",
-              "es": "Ya escribi y nadie me respondio"
+              "es": "Ya escribí y nadie me respondió"
             },
             {
-              "native": "Entiendo, pero necesito una solucion",
+              "native": "Entiendo, pero necesito una solución",
               "target": "I understand, but I need a solution",
               "phonetic": "ai an-der-STAND BAT ai NIID e sa-LUU-shen",
               "en": "I understand, but I need a solution",
-              "es": "Entiendo, pero necesito una solucion"
+              "es": "Entiendo, pero necesito una solución"
             },
             {
               "native": "Prefiero que me devuelvan la plata",
@@ -2967,11 +2967,11 @@
               "es": "Prefiero que me devuelvan la plata"
             },
             {
-              "native": "Cuanto tarda el reembolso?",
+              "native": "¿Cuánto tarda el reembolso?",
               "target": "How long does the refund take?",
               "phonetic": "jau LONG das de ri-FAND TEIK",
               "en": "How long does the refund take?",
-              "es": "Cuanto tarda el reembolso?"
+              "es": "¿Cuánto tarda el reembolso?"
             },
             {
               "native": "Bueno, gracias por resolverlo",
@@ -2987,10 +2987,10 @@
           "name": "Soporte",
           "emoji": "🧑‍💻",
           "mission": [
-            "Pedi disculpas",
-            "Pedi los datos",
-            "Ofrece una solucion",
-            "Cerra"
+            "Pedí disculpas",
+            "Pedí los datos",
+            "Ofrecé una solución",
+            "Cerrá"
           ],
           "lines": [
             {
@@ -3008,18 +3008,18 @@
               "es": "Lamento el inconveniente"
             },
             {
-              "native": "Me cuenta que paso?",
+              "native": "¿Me cuenta qué pasó?",
               "target": "Can you tell me what happened?",
               "phonetic": "kan iuu TEL mii uat JA-pend",
               "en": "Can you tell me what happened?",
-              "es": "Me cuenta que paso?"
+              "es": "¿Me cuenta qué pasó?"
             },
             {
-              "native": "Me da su numero de pedido?",
+              "native": "¿Me da su número de pedido?",
               "target": "Can I have your order number?",
               "phonetic": "kan ai jav ior OR-der NAM-ber",
               "en": "Can I have your order number?",
-              "es": "Me da su numero de pedido?"
+              "es": "¿Me da su número de pedido?"
             },
             {
               "native": "Un momento, lo busco",
@@ -3029,18 +3029,18 @@
               "es": "Un momento, lo busco"
             },
             {
-              "native": "Tiene razon, me disculpo",
+              "native": "Tiene razón, me disculpo",
               "target": "You're right, I apologize",
               "phonetic": "IUR RAIT ai a-PO-la-yais",
               "en": "You're right, I apologize",
-              "es": "Tiene razon, me disculpo"
+              "es": "Tiene razón, me disculpo"
             },
             {
-              "native": "Le ofrezco un reembolso o un reenvio",
+              "native": "Le ofrezco un reembolso o un reenvío",
               "target": "I can offer a refund or a reshipment",
               "phonetic": "ai kan O-fer e ri-FAND or e rei-SHIP-ment",
               "en": "I can offer a refund or a reshipment",
-              "es": "Le ofrezco un reembolso o un reenvio"
+              "es": "Le ofrezco un reembolso o un reenvío"
             },
             {
               "native": "Perfecto, proceso el reembolso",
@@ -3050,11 +3050,11 @@
               "es": "Perfecto, proceso el reembolso"
             },
             {
-              "native": "Entre cinco y siete dias",
+              "native": "Entre cinco y siete días",
               "target": "Between five and seven days",
               "phonetic": "bi-TUIIN FAIV end SE-ven DEIS",
               "en": "Between five and seven days",
-              "es": "Entre cinco y siete dias"
+              "es": "Entre cinco y siete días"
             },
             {
               "native": "Gracias por su paciencia",
@@ -3069,7 +3069,7 @@
     },
     {
       "id": "medico",
-      "title": "En el medico",
+      "title": "En el médico",
       "emoji": "🏥",
       "band": 4,
       "roles": [
@@ -3078,18 +3078,18 @@
           "name": "Paciente",
           "emoji": "🧍",
           "mission": [
-            "Saluda",
-            "Describi los sintomas",
-            "Responde preguntas",
-            "Pregunta el tratamiento"
+            "Saludá",
+            "Describí los síntomas",
+            "Respondé preguntas",
+            "Preguntá el tratamiento"
           ],
           "lines": [
             {
-              "native": "Hola doctor, buenos dias",
+              "native": "Hola doctor, buenos días",
               "target": "Hi doctor, good morning",
               "phonetic": "JAI DOK-ter GUD MOR-ning",
               "en": "Hi doctor, good morning",
-              "es": "Hola doctor, buenos dias"
+              "es": "Hola doctor, buenos días"
             },
             {
               "native": "No me siento bien",
@@ -3106,46 +3106,46 @@
               "es": "Me duele la garganta"
             },
             {
-              "native": "Empezo hace tres dias",
+              "native": "Empezó hace tres días",
               "target": "It started three days ago",
               "phonetic": "it STAR-tid ZRII DEIS a-GOU",
               "en": "It started three days ago",
-              "es": "Empezo hace tres dias"
+              "es": "Empezó hace tres días"
             },
             {
-              "native": "Tambien tengo tos",
+              "native": "También tengo tos",
               "target": "I also have a cough",
               "phonetic": "ai OL-sou jav e KOF",
               "en": "I also have a cough",
-              "es": "Tambien tengo tos"
+              "es": "También tengo tos"
             },
             {
-              "native": "Si, un poco de fiebre",
+              "native": "Sí, un poco de fiebre",
               "target": "Yes, a bit of a fever",
               "phonetic": "IES e BIT av e FII-ver",
               "en": "Yes, a bit of a fever",
-              "es": "Si, un poco de fiebre"
+              "es": "Sí, un poco de fiebre"
             },
             {
-              "native": "No, no soy alergico a nada",
+              "native": "No, no soy alérgico a nada",
               "target": "No, I'm not allergic to anything",
               "phonetic": "NOU AIM NOT a-LER-yik tuu E-ni-zing",
               "en": "No, I'm not allergic to anything",
-              "es": "No, no soy alergico a nada"
+              "es": "No, no soy alérgico a nada"
             },
             {
-              "native": "Es algo grave?",
+              "native": "¿Es algo grave?",
               "target": "Is it something serious?",
               "phonetic": "is it SAM-zing SI-ri-es",
               "en": "Is it something serious?",
-              "es": "Es algo grave?"
+              "es": "¿Es algo grave?"
             },
             {
-              "native": "Que tengo que tomar?",
+              "native": "¿Qué tengo que tomar?",
               "target": "What should I take?",
               "phonetic": "uat SHUD ai TEIK",
               "en": "What should I take?",
-              "es": "Que tengo que tomar?"
+              "es": "¿Qué tengo que tomar?"
             },
             {
               "native": "Perfecto, muchas gracias",
@@ -3158,49 +3158,49 @@
         },
         {
           "id": "medico",
-          "name": "Medico/a",
+          "name": "Médico/a",
           "emoji": "🧑‍⚕️",
           "mission": [
-            "Saluda",
-            "Pregunta sintomas",
-            "Examina",
-            "Indica tratamiento"
+            "Saludá",
+            "Preguntá síntomas",
+            "Examiná",
+            "Indicá tratamiento"
           ],
           "lines": [
             {
-              "native": "Buenos dias, pase",
+              "native": "Buenos días, pase",
               "target": "Good morning, come in",
               "phonetic": "GUD MOR-ning KAM in",
               "en": "Good morning, come in",
-              "es": "Buenos dias, pase"
+              "es": "Buenos días, pase"
             },
             {
-              "native": "Que lo trae por aca?",
+              "native": "¿Qué lo trae por acá?",
               "target": "What brings you in?",
               "phonetic": "uat BRINGS iuu in",
               "en": "What brings you in?",
-              "es": "Que lo trae por aca?"
+              "es": "¿Qué lo trae por acá?"
             },
             {
-              "native": "Desde cuando le duele?",
+              "native": "¿Desde cuándo le duele?",
               "target": "How long has it hurt?",
               "phonetic": "jau LONG jas it JERT",
               "en": "How long has it hurt?",
-              "es": "Desde cuando le duele?"
+              "es": "¿Desde cuándo le duele?"
             },
             {
-              "native": "Tiene fiebre?",
+              "native": "¿Tiene fiebre?",
               "target": "Do you have a fever?",
               "phonetic": "duu iuu jav e FII-ver",
               "en": "Do you have a fever?",
-              "es": "Tiene fiebre?"
+              "es": "¿Tiene fiebre?"
             },
             {
-              "native": "Es alergico a algun medicamento?",
+              "native": "¿Es alérgico a algún medicamento?",
               "target": "Are you allergic to any medication?",
               "phonetic": "ar iuu a-LER-yik tuu E-ni me-da-KEI-shen",
               "en": "Are you allergic to any medication?",
-              "es": "Es alergico a algun medicamento?"
+              "es": "¿Es alérgico a algún medicamento?"
             },
             {
               "native": "Vamos a revisarlo",
@@ -3217,18 +3217,18 @@
               "es": "Abra la boca, por favor"
             },
             {
-              "native": "Es una infeccion leve",
+              "native": "Es una infección leve",
               "target": "It's a mild infection",
               "phonetic": "ITS e MAILD in-FEK-shen",
               "en": "It's a mild infection",
-              "es": "Es una infeccion leve"
+              "es": "Es una infección leve"
             },
             {
-              "native": "Tome esto dos veces al dia",
+              "native": "Tome esto dos veces al día",
               "target": "Take this twice a day",
               "phonetic": "TEIK dis TUAIS e DEI",
               "en": "Take this twice a day",
-              "es": "Tome esto dos veces al dia"
+              "es": "Tome esto dos veces al día"
             },
             {
               "native": "Si no mejora, vuelva",
@@ -3252,10 +3252,10 @@
           "name": "Vos",
           "emoji": "🧍",
           "mission": [
-            "Presenta el tema",
-            "Explica la idea",
-            "Responde dudas",
-            "Cerra con un acuerdo"
+            "Presentá el tema",
+            "Explicá la idea",
+            "Respondé dudas",
+            "Cerrá con un acuerdo"
           ],
           "lines": [
             {
@@ -3266,18 +3266,18 @@
               "es": "Hola, gracias por venir"
             },
             {
-              "native": "Queria compartir una idea",
+              "native": "Quería compartir una idea",
               "target": "I wanted to share an idea",
               "phonetic": "ai UON-tid tuu SHER an ai-DII-e",
               "en": "I wanted to share an idea",
-              "es": "Queria compartir una idea"
+              "es": "Quería compartir una idea"
             },
             {
-              "native": "Creo que nos ahorraria tiempo",
+              "native": "Creo que nos ahorraría tiempo",
               "target": "I think it would save us time",
               "phonetic": "ai ZINGK it uud SEIV as TAIM",
               "en": "I think it would save us time",
-              "es": "Creo que nos ahorraria tiempo"
+              "es": "Creo que nos ahorraría tiempo"
             },
             {
               "native": "La idea es automatizar el proceso",
@@ -3287,18 +3287,18 @@
               "es": "La idea es automatizar el proceso"
             },
             {
-              "native": "Reduciria los errores",
+              "native": "Reduciría los errores",
               "target": "It would reduce errors",
               "phonetic": "it uud ra-DUUS E-rers",
               "en": "It would reduce errors",
-              "es": "Reduciria los errores"
+              "es": "Reduciría los errores"
             },
             {
-              "native": "Que opinas?",
+              "native": "¿Qué opinás?",
               "target": "What do you think?",
               "phonetic": "uat duu iuu ZINGK",
               "en": "What do you think?",
-              "es": "Que opinas?"
+              "es": "¿Qué opinás?"
             },
             {
               "native": "Entiendo tu punto",
@@ -3308,18 +3308,18 @@
               "es": "Entiendo tu punto"
             },
             {
-              "native": "Podriamos probarlo un mes",
+              "native": "Podríamos probarlo un mes",
               "target": "We could try it for a month",
               "phonetic": "uii kud TRAI it for e MANZ",
               "en": "We could try it for a month",
-              "es": "Podriamos probarlo un mes"
+              "es": "Podríamos probarlo un mes"
             },
             {
-              "native": "Si no funciona, volvemos atras",
+              "native": "Si no funciona, volvemos atrás",
               "target": "If it doesn't work, we go back",
               "phonetic": "IF it DA-sent UERK uii GOU BAK",
               "en": "If it doesn't work, we go back",
-              "es": "Si no funciona, volvemos atras"
+              "es": "Si no funciona, volvemos atrás"
             },
             {
               "native": "Gracias por escucharme",
@@ -3335,10 +3335,10 @@
           "name": "Colega",
           "emoji": "🧑‍💼",
           "mission": [
-            "Escucha",
-            "Pregunta dudas",
-            "Objeta con respeto",
-            "Acorda"
+            "Escuchá",
+            "Preguntá dudas",
+            "Objetá con respeto",
+            "Acordá"
           ],
           "lines": [
             {
@@ -3363,18 +3363,18 @@
               "es": "Ah, interesante"
             },
             {
-              "native": "Como lo implementariamos?",
+              "native": "¿Cómo lo implementaríamos?",
               "target": "How would we implement it?",
               "phonetic": "jau uud uii IM-pla-ment it",
               "en": "How would we implement it?",
-              "es": "Como lo implementariamos?"
+              "es": "¿Cómo lo implementaríamos?"
             },
             {
-              "native": "Y cuanto costaria?",
+              "native": "¿Y cuánto costaría?",
               "target": "And how much would it cost?",
               "phonetic": "end jau MACH uud it KOST",
               "en": "And how much would it cost?",
-              "es": "Y cuanto costaria?"
+              "es": "¿Y cuánto costaría?"
             },
             {
               "native": "Me parece buena idea",
@@ -3384,18 +3384,18 @@
               "es": "Me parece buena idea"
             },
             {
-              "native": "Mi unica duda es el tiempo",
+              "native": "Mi única duda es el tiempo",
               "target": "My only concern is the time",
               "phonetic": "mai OUN-li kan-SERN is de TAIM",
               "en": "My only concern is the time",
-              "es": "Mi unica duda es el tiempo"
+              "es": "Mi única duda es el tiempo"
             },
             {
-              "native": "Dale, probemoslo",
+              "native": "Dale, probémoslo",
               "target": "Alright, let's try it",
               "phonetic": "ol-RAIT LETS TRAI it",
               "en": "Alright, let's try it",
-              "es": "Dale, probemoslo"
+              "es": "Dale, probémoslo"
             },
             {
               "native": "De acuerdo con eso",
@@ -3405,11 +3405,11 @@
               "es": "De acuerdo con eso"
             },
             {
-              "native": "Buenisimo, armemos el plan",
+              "native": "Buenísimo, armemos el plan",
               "target": "Great, let's put together the plan",
               "phonetic": "GREIT LETS PUT ta-GE-der de PLAN",
               "en": "Great, let's put together the plan",
-              "es": "Buenisimo, armemos el plan"
+              "es": "Buenísimo, armemos el plan"
             }
           ]
         }
@@ -3426,10 +3426,10 @@
           "name": "Interesado/a",
           "emoji": "🧍",
           "mission": [
-            "Saluda",
-            "Pregunta por el depto",
-            "Pregunta condiciones",
-            "Coordina una visita"
+            "Saludá",
+            "Preguntá por el depto",
+            "Preguntá condiciones",
+            "Coordiná una visita"
           ],
           "lines": [
             {
@@ -3447,87 +3447,87 @@
               "es": "Vi el aviso del departamento"
             },
             {
-              "native": "Sigue disponible?",
+              "native": "¿Sigue disponible?",
               "target": "Is it still available?",
               "phonetic": "is it STIL a-VEI-la-bel",
               "en": "Is it still available?",
-              "es": "Sigue disponible?"
+              "es": "¿Sigue disponible?"
             },
             {
-              "native": "Cuanto es el alquiler?",
+              "native": "¿Cuánto es el alquiler?",
               "target": "How much is the rent?",
               "phonetic": "jau MACH is de RENT",
               "en": "How much is the rent?",
-              "es": "Cuanto es el alquiler?"
+              "es": "¿Cuánto es el alquiler?"
             },
             {
-              "native": "Incluye expensas?",
+              "native": "¿Incluye expensas?",
               "target": "Does it include maintenance fees?",
               "phonetic": "das it in-KLUUD MEIN-ta-nens FIIS",
               "en": "Does it include maintenance fees?",
-              "es": "Incluye expensas?"
+              "es": "¿Incluye expensas?"
             },
             {
-              "native": "Cuantos ambientes tiene?",
+              "native": "¿Cuántos ambientes tiene?",
               "target": "How many rooms does it have?",
               "phonetic": "jau ME-ni RUUMS das it jav",
               "en": "How many rooms does it have?",
-              "es": "Cuantos ambientes tiene?"
+              "es": "¿Cuántos ambientes tiene?"
             },
             {
-              "native": "Se puede con mascotas?",
+              "native": "¿Se puede con mascotas?",
               "target": "Are pets allowed?",
               "phonetic": "ar PETS a-LAUD",
               "en": "Are pets allowed?",
-              "es": "Se puede con mascotas?"
+              "es": "¿Se puede con mascotas?"
             },
             {
-              "native": "Que requisitos piden?",
+              "native": "¿Qué requisitos piden?",
               "target": "What requirements do you ask for?",
               "phonetic": "uat ri-KUAIR-ments duu iuu ASK for",
               "en": "What requirements do you ask for?",
-              "es": "Que requisitos piden?"
+              "es": "¿Qué requisitos piden?"
             },
             {
-              "native": "Me interesa, lo puedo ver?",
+              "native": "Me interesa, ¿lo puedo ver?",
               "target": "I'm interested, can I see it?",
               "phonetic": "AIM IN-tra-stid kan ai SII it",
               "en": "I'm interested, can I see it?",
-              "es": "Me interesa, lo puedo ver?"
+              "es": "Me interesa, ¿lo puedo ver?"
             },
             {
-              "native": "Perfecto, el sabado entonces",
+              "native": "Perfecto, el sábado entonces",
               "target": "Perfect, Saturday then",
               "phonetic": "per-FEKT SA-ter-di DEN",
               "en": "Perfect, Saturday then",
-              "es": "Perfecto, el sabado entonces"
+              "es": "Perfecto, el sábado entonces"
             }
           ]
         },
         {
           "id": "dueno",
-          "name": "Dueno/a",
+          "name": "Dueño/a",
           "emoji": "🧑‍💼",
           "mission": [
-            "Saluda",
-            "Describi el lugar",
-            "Explica condiciones",
-            "Coordina"
+            "Saludá",
+            "Describí el lugar",
+            "Explicá condiciones",
+            "Coordiná"
           ],
           "lines": [
             {
-              "native": "Hola, que tal?",
+              "native": "Hola, ¿qué tal?",
               "target": "Hi, how are you?",
               "phonetic": "JAI jau ar iuu",
               "en": "Hi, how are you?",
-              "es": "Hola, que tal?"
+              "es": "Hola, ¿qué tal?"
             },
             {
-              "native": "Si, todavia esta",
+              "native": "Sí, todavía está",
               "target": "Yes, it's still available",
               "phonetic": "IES ITS STIL a-VEI-la-bel",
               "en": "Yes, it's still available",
-              "es": "Si, todavia esta"
+              "es": "Sí, todavía está"
             },
             {
               "native": "Es un dos ambientes luminoso",
@@ -3558,18 +3558,18 @@
               "es": "Living, cocina y un dormitorio"
             },
             {
-              "native": "Si, mascotas chicas si",
+              "native": "Sí, mascotas chicas sí",
               "target": "Yes, small pets are fine",
               "phonetic": "IES SMOL PETS ar FAIN",
               "en": "Yes, small pets are fine",
-              "es": "Si, mascotas chicas si"
+              "es": "Sí, mascotas chicas sí"
             },
             {
-              "native": "Garantia y un mes de deposito",
+              "native": "Garantía y un mes de depósito",
               "target": "A guarantor and one month's deposit",
               "phonetic": "e ge-ran-TOR end UAN MANZS da-PO-sit",
               "en": "A guarantor and one month's deposit",
-              "es": "Garantia y un mes de deposito"
+              "es": "Garantía y un mes de depósito"
             },
             {
               "native": "Claro, cuando quiera",
@@ -3579,11 +3579,11 @@
               "es": "Claro, cuando quiera"
             },
             {
-              "native": "Dale, lo espero el sabado",
+              "native": "Dale, lo espero el sábado",
               "target": "Great, see you Saturday",
               "phonetic": "GREIT SII iuu SA-ter-di",
               "en": "Great, see you Saturday",
-              "es": "Dale, lo espero el sabado"
+              "es": "Dale, lo espero el sábado"
             }
           ]
         }
@@ -3600,11 +3600,11 @@
           "name": "Vos",
           "emoji": "🧍",
           "mission": [
-            "Rompe el hielo",
+            "Rompé el hielo",
             "Planteá el tema",
-            "Justifica con datos",
-            "Negocia",
-            "Cerra"
+            "Justificá con datos",
+            "Negociá",
+            "Cerrá"
           ],
           "lines": [
             {
@@ -3615,32 +3615,32 @@
               "es": "Hola, gracias por recibirme"
             },
             {
-              "native": "Como viene el trimestre?",
+              "native": "¿Cómo viene el trimestre?",
               "target": "How's the quarter going?",
               "phonetic": "JAUS de KUOR-ter GOU-ing",
               "en": "How's the quarter going?",
-              "es": "Como viene el trimestre?"
+              "es": "¿Cómo viene el trimestre?"
             },
             {
-              "native": "Queria hablar de mi sueldo",
+              "native": "Quería hablar de mi sueldo",
               "target": "I wanted to talk about my salary",
               "phonetic": "ai UON-tid tuu TOK a-BAUT mai SA-ler-i",
               "en": "I wanted to talk about my salary",
-              "es": "Queria hablar de mi sueldo"
+              "es": "Quería hablar de mi sueldo"
             },
             {
-              "native": "Llevo dos anios en el puesto",
+              "native": "Llevo dos años en el puesto",
               "target": "I've been in the role for two years",
               "phonetic": "AIV bin in de ROUL for TUU IIRS",
               "en": "I've been in the role for two years",
-              "es": "Llevo dos anios en el puesto"
+              "es": "Llevo dos años en el puesto"
             },
             {
-              "native": "Asumi mas responsabilidades",
+              "native": "Asumí más responsabilidades",
               "target": "I took on more responsibilities",
               "phonetic": "ai TUK on MOR ri-spon-sa-BI-la-tis",
               "en": "I took on more responsibilities",
-              "es": "Asumi mas responsabilidades"
+              "es": "Asumí más responsabilidades"
             },
             {
               "native": "Ahora lidero un equipo chico",
@@ -3657,25 +3657,25 @@
               "es": "Mis resultados fueron buenos"
             },
             {
-              "native": "Cerre varios proyectos clave",
+              "native": "Cerré varios proyectos clave",
               "target": "I closed several key projects",
               "phonetic": "ai KLOUSD SEV-rel KII PRO-yekts",
               "en": "I closed several key projects",
-              "es": "Cerre varios proyectos clave"
+              "es": "Cerré varios proyectos clave"
             },
             {
-              "native": "Me capacite por mi cuenta",
+              "native": "Me capacité por mi cuenta",
               "target": "I trained on my own time",
               "phonetic": "ai TREIND on mai OUN TAIM",
               "en": "I trained on my own time",
-              "es": "Me capacite por mi cuenta"
+              "es": "Me capacité por mi cuenta"
             },
             {
-              "native": "Me gustaria revisar un aumento",
+              "native": "Me gustaría revisar un aumento",
               "target": "I'd like to review a raise",
               "phonetic": "AID LAIK tuu riv-IUU e REIS",
               "en": "I'd like to review a raise",
-              "es": "Me gustaria revisar un aumento"
+              "es": "Me gustaría revisar un aumento"
             },
             {
               "native": "Estaba pensando en un diez por ciento",
@@ -3699,18 +3699,18 @@
               "es": "Entiendo que el presupuesto es ajustado"
             },
             {
-              "native": "Y un bono por objetivos?",
+              "native": "¿Y un bono por objetivos?",
               "target": "What about a performance bonus?",
               "phonetic": "uat a-BAUT e per-FOR-mens BOU-nes",
               "en": "What about a performance bonus?",
-              "es": "Y un bono por objetivos?"
+              "es": "¿Y un bono por objetivos?"
             },
             {
-              "native": "Podriamos revisarlo en tres meses?",
+              "native": "¿Podríamos revisarlo en tres meses?",
               "target": "Could we review it in three months?",
               "phonetic": "kud uii riv-IUU it in ZRII MANZS",
               "en": "Could we review it in three months?",
-              "es": "Podriamos revisarlo en tres meses?"
+              "es": "¿Podríamos revisarlo en tres meses?"
             },
             {
               "native": "Me sirve si lo dejamos por escrito",
@@ -3720,11 +3720,11 @@
               "es": "Me sirve si lo dejamos por escrito"
             },
             {
-              "native": "Tambien me interesa capacitarme mas",
+              "native": "También me interesa capacitarme más",
               "target": "I'm also interested in more training",
               "phonetic": "AIM OL-sou IN-tra-stid in MOR TREI-ning",
               "en": "I'm also interested in more training",
-              "es": "Tambien me interesa capacitarme mas"
+              "es": "También me interesa capacitarme más"
             },
             {
               "native": "Agradezco que lo consideres",
@@ -3754,18 +3754,18 @@
           "name": "La otra parte",
           "emoji": "🧑‍💼",
           "mission": [
-            "Recibi",
-            "Escucha los argumentos",
-            "Objeta y contraoferta",
-            "Acorda"
+            "Recibí",
+            "Escuchá los argumentos",
+            "Objetá y contraoferta",
+            "Acordá"
           ],
           "lines": [
             {
-              "native": "Hola, pase, sientese",
+              "native": "Hola, pase, siéntese",
               "target": "Hi, come in, have a seat",
               "phonetic": "JAI KAM in jav e SIIT",
               "en": "Hi, come in, have a seat",
-              "es": "Hola, pase, sientese"
+              "es": "Hola, pase, siéntese"
             },
             {
               "native": "Bien, con mucho trabajo",
@@ -3782,11 +3782,11 @@
               "es": "Claro, te escucho"
             },
             {
-              "native": "Si, lo tengo presente",
+              "native": "Sí, lo tengo presente",
               "target": "Yes, I'm aware of that",
               "phonetic": "IES AIM a-UER av dat",
               "en": "Yes, I'm aware of that",
-              "es": "Si, lo tengo presente"
+              "es": "Sí, lo tengo presente"
             },
             {
               "native": "Es verdad, aportaste mucho",
@@ -3796,18 +3796,18 @@
               "es": "Es verdad, aportaste mucho"
             },
             {
-              "native": "Si, note que tomaste el liderazgo",
+              "native": "Sí, noté que tomaste el liderazgo",
               "target": "Yes, I noticed you took the lead",
               "phonetic": "IES ai NOU-test iuu TUK de LED",
               "en": "Yes, I noticed you took the lead",
-              "es": "Si, note que tomaste el liderazgo"
+              "es": "Sí, noté que tomaste el liderazgo"
             },
             {
-              "native": "Tus numeros fueron buenos",
+              "native": "Tus números fueron buenos",
               "target": "Your numbers were good",
               "phonetic": "ior NAM-bers uer GUD",
               "en": "Your numbers were good",
-              "es": "Tus numeros fueron buenos"
+              "es": "Tus números fueron buenos"
             },
             {
               "native": "Esos proyectos salieron muy bien",
@@ -3831,25 +3831,25 @@
               "es": "Entiendo tu pedido"
             },
             {
-              "native": "Cuanto tenias en mente?",
+              "native": "¿Cuánto tenías en mente?",
               "target": "How much did you have in mind?",
               "phonetic": "jau MACH did iuu jav in MAIND",
               "en": "How much did you have in mind?",
-              "es": "Cuanto tenias en mente?"
+              "es": "¿Cuánto tenías en mente?"
             },
             {
-              "native": "Un diez es dificil ahora",
+              "native": "Un diez es difícil ahora",
               "target": "Ten percent is hard right now",
               "phonetic": "TEN per-SENT is JARD RAIT NAU",
               "en": "Ten percent is hard right now",
-              "es": "Un diez es dificil ahora"
+              "es": "Un diez es difícil ahora"
             },
             {
-              "native": "El presupuesto esta ajustado, si",
+              "native": "El presupuesto está ajustado, sí",
               "target": "The budget is tight, yes",
               "phonetic": "de BA-yit is TAIT IES",
               "en": "The budget is tight, yes",
-              "es": "El presupuesto esta ajustado, si"
+              "es": "El presupuesto está ajustado, sí"
             },
             {
               "native": "El bono lo puedo evaluar",
