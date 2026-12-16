@@ -1,0 +1,4771 @@
+{
+  "generado": "2026-12-15",
+  "idioma": "es",
+  "items": {
+    "00a0bfaaf8": {
+      "a": "Ayer ___ al cine.",
+      "de": "Yesterday I ___ to the movies."
+    },
+    "012a057b98": {
+      "a": "¿Él sabe manejar?",
+      "de": "Does he can drive?"
+    },
+    "015aa7e9a4": {
+      "a": "¿Qué oración sería la más apropiada en un trabajo académico sobre desigualdad económica?",
+      "de": "Which sentence would be most appropriate in an academic paper on economic inequality?"
+    },
+    "0171360476": {
+      "a": "Si ella no toma el remedio, _____ peor.",
+      "de": "If she doesn't take her medication, she _____ worse."
+    },
+    "018351081a": {
+      "a": "'The implementation of austerity measures has disproportionately impacted low-income demographics.' Mejor versión informal:",
+      "de": "'The implementation of austerity measures has disproportionately impacted low-income demographics.' Best informal version:"
+    },
+    "01afd57a0f": {
+      "a": "El médico dijo que _____ (be) una infección viral.",
+      "de": "The doctor said it _____ (be) a viral infection."
+    },
+    "01c74df72b": {
+      "a": "Ella odia ___ temprano a la mañana.",
+      "de": "She hates ___ up early in the morning."
+    },
+    "01dac794f2": {
+      "a": "Él _____ hacer nada de ejercicio antes del infarto.",
+      "de": "He _____ exercise at all before his heart attack."
+    },
+    "02006e1b80": {
+      "a": "No hay hospital en mi pueblo.",
+      "de": "There aren't a hospital in my town."
+    },
+    "02251545ea": {
+      "a": "La escuela está _____ el parque, del otro lado de la calle.",
+      "de": "The school is _____ the park, on the other side of the street."
+    },
+    "023a42d54f": {
+      "a": "Él es ___ médico.",
+      "de": "He is ___ doctor."
+    },
+    "0240c5ea7c": {
+      "a": "La actitud del autor hacia su tema y su público, transmitida con la elección de palabras y el estilo, se llama _____.",
+      "de": "The author's attitude toward their subject and audience, conveyed through word choice and style, is called _____."
+    },
+    "026d98af21": {
+      "a": "___ papás son de España.",
+      "de": "___ parents are from Spain."
+    },
+    "02c2ecfacc": {
+      "a": "Este hotel es _____ cómodo que el anterior.",
+      "de": "This hotel is _____ comfortable than the last one."
+    },
+    "02e7dcf84b": {
+      "a": "Ella ___ bailar muy bien.",
+      "de": "She ___ dance really well."
+    },
+    "02ed283147": {
+      "a": "La lluvia _____ contra las ventanas cuando el desconocido golpeó la puerta.",
+      "de": "Rain _____ against the windows when the stranger knocked."
+    },
+    "035fdd06e7": {
+      "a": "A pesar de las dificultades, lo lograron.",
+      "de": "In spite the difficulties, they succeeded."
+    },
+    "0362565c46": {
+      "a": "La mediación lingüística es simplemente otro nombre para la traducción entre dos idiomas distintos.",
+      "de": "Linguistic mediation is simply another term for translation between two different languages."
+    },
+    "036916fbd4": {
+      "a": "Él es ___ actor.",
+      "de": "He is ___ actor."
+    },
+    "03c8fa9c34": {
+      "a": "Mi hermana ___ el pelo largo.",
+      "de": "My sister ___ long hair."
+    },
+    "04040ec996": {
+      "a": "¿___ tus papás profesores?",
+      "de": "___ your parents teachers?"
+    },
+    "04192c2f99": {
+      "a": "La última letra del alfabeto es _____.",
+      "de": "The last letter of the alphabet is _____."
+    },
+    "04396758f0": {
+      "a": "_____ en las redes desde hace horas y no puedo parar.",
+      "de": "I _____ social media for hours and I can't stop."
+    },
+    "04799c181d": {
+      "a": "No va a cambiar de carrera _____ aparezca algo mejor.",
+      "de": "He won't change careers _____ something better comes along."
+    },
+    "04e7279993": {
+      "a": "El periodista acusó al ministro de 'burning bridges' (quemar los puentes) por mantener buenas relaciones con todos los partidos.",
+      "de": "The journalist accused the minister of burning bridges by maintaining good relationships with all parties."
+    },
+    "050f8814a4": {
+      "a": "¿Cuál de estos saludos es FORMAL?",
+      "de": "Which greeting is FORMAL?"
+    },
+    "051f4c7232": {
+      "a": "El ministro sostuvo que las cifras _____ mal interpretadas.",
+      "de": "The minister claimed that the figures _____ misinterpreted."
+    },
+    "05895b30f3": {
+      "a": "Si no _____ por sus diarios, la historia se habría perdido. (be)",
+      "de": "_____ it not for her diaries, the story would have been lost. (be)"
+    },
+    "05b8c266fc": {
+      "a": "Por más _____ que sean los desafíos geopolíticos, hay que sostener los principios del derecho internacional.",
+      "de": "However _____ the geopolitical challenges, the principles of international law must be upheld."
+    },
+    "05bc81c0e0": {
+      "a": "Los turistas _____ (respect) la cultura del lugar.",
+      "de": "Tourists _____ (respect) the local culture."
+    },
+    "05c1cb260d": {
+      "a": "Te presto el auto _____ lo devuelvas antes de las 8.",
+      "de": "You can borrow my car _____ you return it by 8."
+    },
+    "064e515b54": {
+      "a": "La empresa _____ su huella de carbono _____ (audit) por un tercero antes de publicar el informe.",
+      "de": "The company _____ its carbon footprint _____ (audit) by a third party before the report was published."
+    },
+    "06602952af": {
+      "a": "___ cámara web para las videollamadas. (negativo)",
+      "de": "I ___ got a webcam for video calls. (negativo)"
+    },
+    "066cc78a2e": {
+      "a": "Mi hermano ___ quince años.",
+      "de": "My brother ___ fifteen years old."
+    },
+    "069c025d3a": {
+      "a": "¿_____ rendir una prueba antes de entrar al trabajo?",
+      "de": "Did you _____ take a test before getting the job?"
+    },
+    "06be871b9d": {
+      "a": "_____ trabajó muchísimo, no consiguió el ascenso.",
+      "de": "_____ she worked very hard, she didn't get the promotion."
+    },
+    "071b67a13e": {
+      "a": "En la escritura académica, 'it would seem that' es un ejemplo de lenguaje _____, que evita afirmar algo de forma demasiado absoluta.",
+      "de": "In academic writing, 'it would seem that' is an example of _____ language, which avoids stating a claim too absolutely."
+    },
+    "0760f79aa7": {
+      "a": "Mis papás ___ médicos.",
+      "de": "My parents ___ doctors."
+    },
+    "0762bcc80f": {
+      "a": "El museo tiene dos cafeterías.",
+      "de": "The museum have got two cafés."
+    },
+    "076e6feab5": {
+      "a": "___ nombre es Roberto. (de él)",
+      "de": "His ___ name is Roberto."
+    },
+    "078d2acf4a": {
+      "a": "Los sueldos _____ (increase) dos veces el año pasado.",
+      "de": "The salaries _____ (increase) twice last year."
+    },
+    "07d62a6e7d": {
+      "a": "Sos mi amigo.",
+      "de": "You is my friend."
+    },
+    "0812130262": {
+      "a": "Ayer fui a la plaza.",
+      "de": "I goed to the park yesterday."
+    },
+    "0839410d31": {
+      "a": "Él ya _____ reservado el hotel.",
+      "de": "He _____ already booked the hotel."
+    },
+    "08ad7a633f": {
+      "a": "Hace toda la mañana que está leyendo la nota.",
+      "de": "She has been read the article all morning."
+    },
+    "094d3a3e72": {
+      "a": "En 'We shall fight on the beaches, we shall fight on the landing grounds, we shall fight in the fields', la frase repetida es un ejemplo de _____.",
+      "de": "In 'We shall fight on the beaches, we shall fight on the landing grounds, we shall fight in the fields', the repeated phrase is an example of _____."
+    },
+    "0963fc2deb": {
+      "a": "¿_____ ella un perro?",
+      "de": "_____ she have a dog?"
+    },
+    "09f0bbe651": {
+      "a": "A: 'Nos falta café.' B: 'Tranquilo, _____ (make) un poco.'",
+      "de": "A: 'We need more coffee.' B: 'Don't worry, I _____ (make) some.'"
+    },
+    "0a70781cce": {
+      "a": "Quiere irse a trabajar al exterior.",
+      "de": "She wants going abroad for work."
+    },
+    "0a88b1b0a9": {
+      "a": "¿Cuál representa un cambio de registro apropiado del académico formal al lenguaje llano?",
+      "de": "Which represents an appropriate register shift from formal academic to plain language?"
+    },
+    "0ab995e57d": {
+      "a": "Si _____ (get) la visa, me mudo al exterior.",
+      "de": "If I _____ (get) the visa, I'll move abroad."
+    },
+    "0b62a1ed70": {
+      "a": "Alguien dice 'Nice to meet you.'. Contestás: Nice to meet you _____.",
+      "de": "Someone says 'Nice to meet you.' You reply: Nice to meet you _____."
+    },
+    "0b783bbd9d": {
+      "a": "Ella ___ a la escuela ayer.",
+      "de": "She ___ to school yesterday."
+    },
+    "0be55101c6": {
+      "a": "¿Qué ___ a las 10?",
+      "de": "What ___ at 10 o'clock?"
+    },
+    "0c4e02290f": {
+      "a": "Cuando alguien vuelve a explicar algo de otra manera para que se entienda ('That is to say...', 'In other words...'), está usando _____.",
+      "de": "When a speaker re-explains something differently for clarity — 'That is to say...' / 'In other words...' — they are using _____."
+    },
+    "0c531aa768": {
+      "a": "Buenos días, ¿cómo estás?",
+      "de": "Good morning, how you are?"
+    },
+    "0c751bd353": {
+      "a": "Cuando alguien dice '¡Oh, brillante!' después de que algo sale pésimo, queriendo decir lo contrario, eso es un ejemplo de _____.",
+      "de": "When someone says 'Oh, brilliant!' after something goes terribly wrong, meaning the opposite, this is an example of _____."
+    },
+    "0cab895dbc": {
+      "a": "¿___ tu hermano una bici?",
+      "de": "___ your brother got a bike?"
+    },
+    "0cd32c6967": {
+      "a": "Las sanciones se van a levantar _____ el gobierno demuestre un cumplimiento verificable del tratado.",
+      "de": "The sanctions will be lifted _____ the government demonstrates verifiable compliance with the treaty."
+    },
+    "0d20325c5d": {
+      "a": "Son las 4:15. ¿Cómo se dice?",
+      "de": "It's 4:15. How do you say it?"
+    },
+    "0d4f107c5f": {
+      "a": "Ella sabe tocar la guitarra.",
+      "de": "She can plays the guitar."
+    },
+    "0d61a7c407": {
+      "a": "Ella _____ (never / go) a Europa.",
+      "de": "She _____ (never / go) to Europe."
+    },
+    "0d6a3c0407": {
+      "a": "Si me _____ (tell), te habría ayudado.",
+      "de": "If you _____ (tell) me, I would have helped you."
+    },
+    "0de4a57753": {
+      "a": "Su intención era _____ (challenge) la visión establecida, no repetirla con otras palabras.",
+      "de": "He meant _____ (challenge) the established view, not simply restate it in different terms."
+    },
+    "0e9cad701f": {
+      "a": "___ al gimnasio los lunes.",
+      "de": "They ___ to the gym on Mondays."
+    },
+    "0f5753887d": {
+      "a": "Me encanta ir al cine los viernes.",
+      "de": "I love go to the movies on Fridays."
+    },
+    "0f8c1be88d": {
+      "a": "Nosotros ___ tele ahora mismo.",
+      "de": "We ___ TV right now."
+    },
+    "0f9b47399b": {
+      "a": "Voy a apoyar tu plan _____ sea realista y se pueda pagar.",
+      "de": "I'll support your plan _____ it is realistic and affordable."
+    },
+    "0f9be0c197": {
+      "a": "¿Cuánto hace que ella _____ (follow) a este influencer?",
+      "de": "How long _____ she _____ (follow) this influencer?"
+    },
+    "0facf288f8": {
+      "a": "_____ la situación geopolítica empeora, la comunidad internacional tardó en actuar con decisión.",
+      "de": "_____ the geopolitical situation worsens, the international community has been slow to act decisively."
+    },
+    "10515c2430": {
+      "a": "¿A ella le gusta el café? — No, _____.",
+      "de": "Does she like coffee? — No, _____."
+    },
+    "107c3b8dd1": {
+      "a": "El animal _____ está más afectado por el cambio climático es el oso polar.",
+      "de": "The animal _____ is most affected by climate change is the polar bear."
+    },
+    "109ae2d273": {
+      "a": "Ella recién _____ sido ascendida a gerenta.",
+      "de": "She _____ just been promoted to manager."
+    },
+    "10c64c05c4": {
+      "a": "El alfabeto tiene veintiséis letras.",
+      "de": "The alphabet have twenty-six letters."
+    },
+    "10d2811b32": {
+      "a": "Ella desearía haber estudiado medicina.",
+      "de": "She wishes she would have studied medicine."
+    },
+    "10d6f9e1a3": {
+      "a": "Sé nadar.",
+      "de": "I can to swim."
+    },
+    "110be5cc78": {
+      "a": "Él tiene un teléfono nuevo.",
+      "de": "He have a new phone."
+    },
+    "1197d6fe97": {
+      "a": "_____ era su dolor que no podía hablar. (so great)",
+      "de": "_____ was his grief that he could not speak. (so great)"
+    },
+    "11c476f539": {
+      "a": "Un texto que imita de forma exagerada el estilo de una obra conocida para lograr un efecto cómico se llama _____.",
+      "de": "A text that imitates the style of a well-known work in an exaggerated way for comic effect is called a _____."
+    },
+    "11fbada929": {
+      "a": "_____ la falta de comunicación lo que llevó a la crisis.",
+      "de": "_____ was the failure to communicate that led to the crisis."
+    },
+    "1267404c2b": {
+      "a": "___ afuera.",
+      "de": "It ___ outside."
+    },
+    "1295135b61": {
+      "a": "Si comés sano, te vas a sentir mejor.",
+      "de": "If you will eat healthy, you'll feel better."
+    },
+    "134d8c5c9f": {
+      "a": "A ellos _____ las verduras.",
+      "de": "They _____ vegetables."
+    },
+    "13a466fb07": {
+      "a": "La mejor paráfrasis de 'The proliferation of digital platforms has fundamentally transformed information consumption patterns' es _____.",
+      "de": "The best paraphrase of 'The proliferation of digital platforms has fundamentally transformed information consumption patterns' is _____."
+    },
+    "13ac987a80": {
+      "a": "¿Cuál de estas palabras tiene una letra MUDA?",
+      "de": "Which word has a SILENT letter?"
+    },
+    "13c2523cbb": {
+      "a": "___ hermana es enfermera.",
+      "de": "___ sister is a nurse."
+    },
+    "1409528d30": {
+      "a": "Un colega que termina un proyecto de cualquier manera para llegar a la fecha límite, ¿qué refrán ilustra?",
+      "de": "A colleague who completes a project carelessly to meet a deadline illustrates which proverb?"
+    },
+    "14175d79dd": {
+      "a": "_____ (visit) a mi abuela el fin de semana pasado.",
+      "de": "I _____ (visit) my grandmother last weekend."
+    },
+    "141c8f1197": {
+      "a": "Si me ofrecen el puesto, _____ (accept) al toque.",
+      "de": "If they offer me the position, I _____ (accept) immediately."
+    },
+    "1422aac3fe": {
+      "a": "Ella es de Italia, ¿no?",
+      "de": "She's from Italy, isn't she is?"
+    },
+    "14ea030071": {
+      "a": "Ella es ___ artista.",
+      "de": "She is ___ artist."
+    },
+    "14f320cf90": {
+      "a": "Su argumento fue un ejemplo de 'straw dog': distorsionó la postura de su oponente.",
+      "de": "His argument was an example of a straw dog — he distorted his opponent's position."
+    },
+    "150abfbd87": {
+      "a": "¿___ jugar al ajedrez?",
+      "de": "___ you play chess?"
+    },
+    "1526e40858": {
+      "a": "Ella es ___ ingeniera.",
+      "de": "She is ___ engineer."
+    },
+    "15882d9ae9": {
+      "a": "¿_____ ella de Chile? (¿Es ella...?)",
+      "de": "_____ she from Chile? (¿Es ella...?)"
+    },
+    "158dbf4ca6": {
+      "a": "_____ el gobierno sabido del informe de inteligencia, habría actuado de inmediato.",
+      "de": "_____ the government known about the intelligence report, it would have acted immediately."
+    },
+    "15b974085d": {
+      "a": "El periodista dijo: 'Ayer estuve ahí'.",
+      "de": "The journalist said 'I was there yesterday'."
+    },
+    "15c12dc309": {
+      "a": "Él _____ (not / eat) tanta comida chatarra.",
+      "de": "He _____ (not / eat) so much junk food."
+    },
+    "15c7db9b66": {
+      "a": "Ella _____ tocar el piano.",
+      "de": "She _____ play the piano."
+    },
+    "15e4f4c7e4": {
+      "a": "La estación está ___ de acá. (lejos)",
+      "de": "The station is ___ from here. (lejos)"
+    },
+    "1600c7c785": {
+      "a": "Él tiene veinte dólares.",
+      "de": "He has twoty dollars."
+    },
+    "1628b67bea": {
+      "a": "¿_____ estado alguna vez en Sudamérica?",
+      "de": "_____ you ever been to South America?"
+    },
+    "163a1a6010": {
+      "a": "Él siempre va al gimnasio los lunes.",
+      "de": "He goes always to the gym on Mondays."
+    },
+    "163dd26ffa": {
+      "a": "Los científicos _____ estudian el cambio climático están muy preocupados.",
+      "de": "Scientists _____ study climate change are very concerned."
+    },
+    "164f6d521a": {
+      "a": "El último día de la semana de clases es ___.",
+      "de": "The last day of the school week is ___."
+    },
+    "16c09cd133": {
+      "a": "_____ los costos diplomáticos de corto plazo, los beneficios de largo plazo del acuerdo los superan.",
+      "de": "_____ the short-term diplomatic costs, the long-term benefits of the agreement outweigh them."
+    },
+    "16eb059f96": {
+      "a": "___ un parque cerca de mi casa.",
+      "de": "___ a park near my house."
+    },
+    "178f19ac2e": {
+      "a": "Mis llaves están _____ mi bolso, no en el bolsillo.",
+      "de": "My keys are _____ my bag, not in my pocket."
+    },
+    "1838b2f2dc": {
+      "a": "Directo: 'I found the fake news.' → Ella dijo que _____ la noticia falsa.",
+      "de": "Direct: 'I found the fake news.' → She said she _____ the fake news."
+    },
+    "183c4bfac7": {
+      "a": "_____ la desinformación se difundió tan rápido fue que el algoritmo de recomendación de la plataforma la amplificó.",
+      "de": "It was _____ the misinformation spread so rapidly that the platform's recommendation algorithm amplified it."
+    },
+    "184766cc98": {
+      "a": "Estaba durmiendo cuando sonó el teléfono.",
+      "de": "She were sleeping when the phone rang."
+    },
+    "187831c2a6": {
+      "a": "¿Él sabe cocinar? — No, pero ___ hacer sándwiches.",
+      "de": "Can he cook? — No, but he ___ make sandwiches."
+    },
+    "18f97f1693": {
+      "a": "___ la comida italiana. ¡Es riquísima!",
+      "de": "I ___ Italian food. It's delicious!"
+    },
+    "19105922c7": {
+      "a": "Escribí el número 17 en palabras: _____.",
+      "de": "Write the number 17 in words: _____."
+    },
+    "1933725800": {
+      "a": "Las empresas _____ (be) más responsables de sus residuos.",
+      "de": "Companies _____ (be) more responsible for their waste."
+    },
+    "19644d1500": {
+      "a": "_____ nadar. (negativo, contraído)",
+      "de": "I _____ swim. (negativo, contraído)"
+    },
+    "199fdf902d": {
+      "a": "¿Tu hermana maneja? (no) — No, she _____.",
+      "de": "Does your sister drive? (no) — No, she _____."
+    },
+    "19c60850af": {
+      "a": "La entrevista va a _____ por internet.",
+      "de": "The interview will _____ online."
+    },
+    "19ddaf9512": {
+      "a": "'Una piedra alojada detrás de las costillas, que empujaba hacia afuera con cada respiración' hace sentir el duelo de forma concreta mediante _____.",
+      "de": "'A stone lodged behind her ribs, pressing outward with every breath' makes grief concretely felt through _____."
+    },
+    "1a51376ba3": {
+      "a": "Si fuera más organizado, me _____ acordado del turno.",
+      "de": "If I were more organized, I _____ remembered the appointment."
+    },
+    "1a8fbd65ae": {
+      "a": "Sabés hablar japonés, ¿_____?",
+      "de": "You can speak Japanese, _____?"
+    },
+    "1aa798a72c": {
+      "a": "Ellos _____ (post) noticias falsas desde el año pasado.",
+      "de": "They _____ (post) fake news since last year."
+    },
+    "1aabd93fcd": {
+      "a": "La reunión, _____ duró tres horas, fue agotadora.",
+      "de": "The meeting, _____ lasted three hours, was exhausting."
+    },
+    "1ad1b327f7": {
+      "a": "¿___ tu hermano en casa?",
+      "de": "___ your brother at home?"
+    },
+    "1affedc77b": {
+      "a": "Fue María _____ resolvió el problema.",
+      "de": "It was Maria _____ solved the problem."
+    },
+    "1b2cb42782": {
+      "a": "Roma es más antigua que París.",
+      "de": "Rome is more older than Paris."
+    },
+    "1b5a45e7ce": {
+      "a": "Son las 6:30. ¿Cómo se dice?",
+      "de": "It's 6:30. How do you say it?"
+    },
+    "1ba3448fb3": {
+      "a": "_____ un parque hermoso allá.",
+      "de": "_____ is a beautiful park over there."
+    },
+    "1bcc93f800": {
+      "a": "La entrevista _____ (film) en el estudio.",
+      "de": "The interview _____ (film) in the studio."
+    },
+    "1bfb3e712e": {
+      "a": "¿Cómo se deletrea 'book'?",
+      "de": "How do you spell 'book'?"
+    },
+    "1c07c192ca": {
+      "a": "¿Ella está en casa? — Sí, está.",
+      "de": "Is she at home? — Yes, she's."
+    },
+    "1c49794a00": {
+      "a": "La persona que atiende a los enfermos es un/a _____. (médico/a)",
+      "de": "A person who treats sick people is a _____. (médico/a)"
+    },
+    "1c55965720": {
+      "a": "Intentó _____ conciliar la deontología de Kant con resultados consecuencialistas, pero no pudo.",
+      "de": "She tried _____ reconcile Kant's deontology with consequentialist outcomes but failed."
+    },
+    "1c6a7b37bb": {
+      "a": "Él es de Japón. Es ___ y habla ___.",
+      "de": "He is from Japan. He is ___ and he speaks ___."
+    },
+    "1c8e35b166": {
+      "a": "A ellos no les gusta nada la comida picante.",
+      "de": "They doesn't like spicy food at all."
+    },
+    "1d2f026672": {
+      "a": "_____ (argue) que estos resultados ponen en duda el marco vigente.",
+      "de": "It _____ (argue) that these results challenge the existing framework."
+    },
+    "1d344becf7": {
+      "a": "¿___ andar en bici? (pregunta)",
+      "de": "___ you ride a bicycle? (pregunta)"
+    },
+    "1d5fa0a5d1": {
+      "a": "Ella _____ comer mucha comida rápida cuando era joven.",
+      "de": "She _____ eat a lot of fast food when she was young."
+    },
+    "1d8069b67d": {
+      "a": "La persona que cuida a los pacientes en un hospital es un/a _____. (enfermero/a)",
+      "de": "A person who cares for patients in a hospital is a _____. (enfermero/a)"
+    },
+    "1db37a3d9d": {
+      "a": "No solo _____ la fecha límite, sino que además superó las expectativas.",
+      "de": "Not only _____ the deadline, but he also exceeded expectations."
+    },
+    "1dcda8d25f": {
+      "a": "La escuela está ___ el parque y el hospital.",
+      "de": "The school is ___ the park and the hospital."
+    },
+    "1e073abf33": {
+      "a": "'Let the cat out of the bag' significa guardar un secreto durante muchísimo tiempo.",
+      "de": "'Let the cat out of the bag' means to keep a secret for a very long time."
+    },
+    "1e1021443b": {
+      "a": "La constitución exige que todo candidato _____ nacido dentro de las fronteras del país.",
+      "de": "The constitution requires that every candidate _____ born within the country's borders."
+    },
+    "1e168cc16e": {
+      "a": "¿_____ a la beca si cumplís los requisitos?",
+      "de": "_____ you apply for the scholarship if you qualify?"
+    },
+    "1e48ad9f73": {
+      "a": "Él es ___ arquitecto.",
+      "de": "He is ___ architect."
+    },
+    "1e4cd188e6": {
+      "a": "_____ el desayuno en casa.",
+      "de": "We _____ breakfast at home."
+    },
+    "1e6897d8de": {
+      "a": "Viajar en tren es _____ que viajar en avión.",
+      "de": "Traveling by train is _____ than flying."
+    },
+    "1e82aa1122": {
+      "a": "Él se ___ a las once.",
+      "de": "He ___ to bed at eleven."
+    },
+    "1e8574461b": {
+      "a": "Este estudio demuestra que los supuestos anteriores eran erróneos.",
+      "de": "This study demonstrates that the previous assumptions were wrong."
+    },
+    "1eb2a9d1ec": {
+      "a": "Aprobó el examen _____ casi no estudiar.",
+      "de": "He passed the exam _____ barely studying."
+    },
+    "1eb359d9a8": {
+      "a": "¿Qué oración es la más apropiada para un trabajo académico que informa resultados inciertos?",
+      "de": "Which sentence is most appropriate for an academic paper reporting uncertain results?"
+    },
+    "1ed144a50c": {
+      "a": "Afirma _____ descubierto una contradicción lógica que derriba todo el argumento.",
+      "de": "He claims _____ discovered a logical contradiction that undermines the entire argument."
+    },
+    "1f0d25d086": {
+      "a": "Ella no fue a trabajar.",
+      "de": "She didn't went to work."
+    },
+    "1f0ece3481": {
+      "a": "Hoy estamos contentos.",
+      "de": "We is happy today."
+    },
+    "1f1c79e99f": {
+      "a": "___ son mis papás. (presentando a alguien cercano)",
+      "de": "___ are my parents. (presentando a alguien cercano)"
+    },
+    "1f1d717dcd": {
+      "a": "'I am a student.' ¿Qué contesta el estudiante a 'What do you do?'",
+      "de": "'I am a student.' What does the student answer to 'What do you do?'"
+    },
+    "1f212f234e": {
+      "a": "Se arrepintió de _____ (publish) sus primeras conclusiones antes de terminar el estudio completo.",
+      "de": "He regretted _____ (publish) his early conclusions before completing the full study."
+    },
+    "1f27d43d76": {
+      "a": "Ella es mi amiga María. — ___ conocerte.",
+      "de": "This is my friend Maria. — ___ to meet you."
+    },
+    "1f4b784029": {
+      "a": "El gato está _____ la silla. (debajo)",
+      "de": "The cat is _____ the chair. (debajo)"
+    },
+    "1f78c2da74": {
+      "a": "¿Qué día viene después del lunes?",
+      "de": "Which day comes after Monday?"
+    },
+    "1fee355df6": {
+      "a": "_____ te esfuerces, no vas a lograr tus objetivos.",
+      "de": "_____ you work hard, you won't achieve your goals."
+    },
+    "20a90b3690": {
+      "a": "_____ más de la cobertura fue la ausencia de miradas alternativas.",
+      "de": "What _____ most about the coverage was the absence of alternative perspectives."
+    },
+    "20ae4cb81d": {
+      "a": "_____ al público de la tecnología deepfake es lo difícil que se vuelve detectar contenido fabricado.",
+      "de": "What _____ audiences about deepfake technology is the growing difficulty of detecting fabricated content."
+    },
+    "20b6b66c22": {
+      "a": "Él debería tomar el remedio.",
+      "de": "He oughts to take his medicine."
+    },
+    "216eff2711": {
+      "a": "La ley exige que todo acusado tenga acceso a representación legal.",
+      "de": "The law requires that every defendant has access to legal representation."
+    },
+    "217c8d57be": {
+      "a": "Lo _____ por llegar tarde tres veces.",
+      "de": "He _____ for being late three times."
+    },
+    "21d25e55f1": {
+      "a": "Todavía _____ conocido al director nuevo.",
+      "de": "I _____ met the new director yet."
+    },
+    "21dac992c0": {
+      "a": "_____ que van a hacer falta reformas importantes.",
+      "de": "It _____ that significant reforms will be necessary."
+    },
+    "224b492f0a": {
+      "a": "Hace dos horas que miro tele.",
+      "de": "I have been watch TV for two hours."
+    },
+    "225fc3bbbb": {
+      "a": "Al pasar del registro formal al informal, lo único que hay que cambiar es el vocabulario.",
+      "de": "When converting from formal to informal register, only the vocabulary needs to change."
+    },
+    "2268e1b7b0": {
+      "a": "¡_____ olvidarte el pasaporte!",
+      "de": "You _____ forget your passport!"
+    },
+    "228f8a0d0b": {
+      "a": "Ella sabe hablar tres idiomas.",
+      "de": "She cans speak three languages."
+    },
+    "229415f76f": {
+      "a": "El país _____ nací tiene problemas serios de contaminación.",
+      "de": "The country _____ I was born in has serious pollution problems."
+    },
+    "2298e25b44": {
+      "a": "Él _____ (not / recover) rápido. Depende del tratamiento.",
+      "de": "He _____ (not / recover) quickly — it depends on the treatment."
+    },
+    "229fb11d52": {
+      "a": "Él tiene una familia grande.",
+      "de": "He have a big family."
+    },
+    "22b0b12531": {
+      "a": "El museo ___ abierto hoy.",
+      "de": "The museum ___ open today."
+    },
+    "2350dd09fb": {
+      "a": "La nota se escribió ayer.",
+      "de": "The article were written yesterday."
+    },
+    "2369a943b1": {
+      "a": "La selva amazónica _____ a un ritmo alarmante.",
+      "de": "The Amazon rainforest _____ at an alarming rate."
+    },
+    "2370928820": {
+      "a": "Nunca antes _____ semejante silencio en el pueblo.",
+      "de": "Never before _____ such silence in the village."
+    },
+    "238287e4f9": {
+      "a": "El informe lo escribe el gerente.",
+      "de": "The report is write by the manager."
+    },
+    "23cc3a664a": {
+      "a": "Son las 4:45. ¿Cómo se dice?",
+      "de": "It's 4:45. How do you say it?"
+    },
+    "23de39e7d6": {
+      "a": "Los bosques se destruyen todos los días.",
+      "de": "Forests is destroyed every day."
+    },
+    "24807092df": {
+      "a": "Al otoño también se lo llama ___.",
+      "de": "Autumn is also called ___."
+    },
+    "24de415527": {
+      "a": "'Decís que hay que recortar el presupuesto de defensa, pero está claro que querés dejar al país indefenso.' Eso tergiversa la postura original. Es un _____.",
+      "de": "'You say we should cut the defense budget, but clearly you want the country defenseless.' This misrepresents the original position. It is a _____."
+    },
+    "24e641f4c9": {
+      "a": "Estoy ___ casa.",
+      "de": "I am ___ home."
+    },
+    "250fffe8b2": {
+      "a": "En la escritura académica se evita la pasivización porque hace que los textos suenen impersonales.",
+      "de": "Passivization is avoided in academic writing because it makes texts sound impersonal."
+    },
+    "2557918b8d": {
+      "a": "El aeropuerto está _____ de mi casa. (lejos)",
+      "de": "The airport is _____ from my house. (lejos)"
+    },
+    "25c7b3d58e": {
+      "a": "¿Él juega al fútbol? — Sí, juega.",
+      "de": "Does he play soccer? — Yes, he plays."
+    },
+    "25cd34412e": {
+      "a": "Se propusieron dos teorías: la cognitiva y la social. La _____ tiene más respaldo empírico.",
+      "de": "Two theories were proposed: the cognitive and the social. The _____ has more empirical support."
+    },
+    "2688d8a5b6": {
+      "a": "La nena quiere mucho a ___ gato.",
+      "de": "The girl loves ___ cat."
+    },
+    "26a8e3222f": {
+      "a": "El editor les dijo a los periodistas que _____ verificar las fuentes.",
+      "de": "The editor told reporters they _____ verify their sources."
+    },
+    "26f9d04efa": {
+      "a": "Ella ___ andar en moto pero nunca probó.",
+      "de": "She ___ ride a motorbike but she has never tried."
+    },
+    "27273c9726": {
+      "a": "Me dijo que _____ postularse para el ascenso.",
+      "de": "He told me he _____ apply for the promotion."
+    },
+    "27459a74e2": {
+      "a": "Los resultados son válidos _____ se hayan mantenido las condiciones especificadas en el protocolo original.",
+      "de": "The results are valid _____ the conditions specified in the original protocol were maintained."
+    },
+    "2753c421dd": {
+      "a": "_____ necesitar alguna aclaración sobre el procedimiento electoral, comuníquese con la junta.",
+      "de": "_____ you require any clarification regarding the electoral procedure, please contact the commission."
+    },
+    "2772343732": {
+      "a": "¿Cómo se deletrea 'happy'?",
+      "de": "How do you spell 'happy'?"
+    },
+    "27b17b82f8": {
+      "a": "Son de España. Son _____.",
+      "de": "They are from Spain. They are _____."
+    },
+    "27caa862a8": {
+      "a": "No puedo hablar, ___ la cena.",
+      "de": "I can't talk, I ___ dinner."
+    },
+    "281ad95dc2": {
+      "a": "La parte final de un relato en la que se atan los cabos sueltos y queda claro el desenlace del conflicto se llama _____.",
+      "de": "The final section of a narrative in which loose ends are resolved and the conflict's outcome becomes clear is called the _____."
+    },
+    "2853a1394d": {
+      "a": "Un juego de palabras aprovecha varios _____ de una palabra (varias definiciones o sonidos parecidos) para lograr un efecto humorístico.",
+      "de": "A pun exploits multiple _____ of a word — either multiple definitions or similar sounds — for humorous effect."
+    },
+    "287a87e06b": {
+      "a": "Fue su dedicación lo que impresionó a todos.",
+      "de": "It was her dedication which impressed everyone."
+    },
+    "28eb7d6ec2": {
+      "a": "_____ negocios en el pueblo. (no)",
+      "de": "There _____ any shops in the village. (no)"
+    },
+    "297f162948": {
+      "a": "¿Hay una parada de colectivo cerca de acá? — No, ___ .",
+      "de": "Is there a bus stop near here? — No, ___ ."
+    },
+    "299994f6d2": {
+      "a": "Ella habla castellano.",
+      "de": "She speak Spanish."
+    },
+    "29f675cc12": {
+      "a": "_____ quedarte en cama si tenés fiebre.",
+      "de": "You _____ stay in bed if you have a fever."
+    },
+    "2a1577844d": {
+      "a": "Tengo tres autos.",
+      "de": "I have three car."
+    },
+    "2a23eaab81": {
+      "a": "Afirma haber descubierto una falla de fondo en la lógica original de Aristóteles.",
+      "de": "She claims to discover a fundamental flaw in Aristotle's original logic."
+    },
+    "2a85ea5122": {
+      "a": "Mis papás tienen dos hijos.",
+      "de": "My parents has two children."
+    },
+    "2a8783c5c7": {
+      "a": "En inglés se dice 'make a decision' y no 'do a decision'. Que 'make' vaya naturalmente con 'decision' es un ejemplo de _____.",
+      "de": "In English, we 'make' a decision but not 'do' a decision. The natural pairing of 'make' with 'decision' is an example of _____."
+    },
+    "2a95736df4": {
+      "a": "___ el pelo corto.",
+      "de": "I ___ short hair."
+    },
+    "2ad59f20a1": {
+      "a": "El perro perdió ___ collar.",
+      "de": "The dog lost ___ collar."
+    },
+    "2b13f69d16": {
+      "a": "El tercer día de la semana es _____. (empezando por el lunes)",
+      "de": "The third day of the week is _____. (empezando en lunes)"
+    },
+    "2b4d718aee": {
+      "a": "La forma corta de 'they are' es ___.",
+      "de": "The short form of 'they are' is ___."
+    },
+    "2b4f0a7b4c": {
+      "a": "Son las 3 de la tarde. Decís: Good _____.",
+      "de": "It's 3 pm. You say: Good _____."
+    },
+    "2b664d0b47": {
+      "a": "Ella trabaja de enfermera.",
+      "de": "She work as a nurse."
+    },
+    "2b6ad0dc72": {
+      "a": "La parada del colectivo está ___ la esquina.",
+      "de": "The bus stop is ___ the corner."
+    },
+    "2b86d101a7": {
+      "a": "Si apruebo los exámenes, _____ ir a la universidad.",
+      "de": "If I pass my exams, I _____ go to university."
+    },
+    "2bf2b6823c": {
+      "a": "Si no hubiera abandonado la facultad, ahora _____ (be) médico.",
+      "de": "If he hadn't dropped out of university, he _____ (be) a doctor now."
+    },
+    "2c4ecd2c5b": {
+      "a": "¿Qué oración es un ejemplo de circunloquio que habría que simplificar?",
+      "de": "Which sentence is an example of circumlocution that should be simplified?"
+    },
+    "2ca43392b8": {
+      "a": "Si él _____ la operación, se va a recuperar rápido.",
+      "de": "If he _____ the operation, he'll recover quickly."
+    },
+    "2d20adc2f2": {
+      "a": "_____ se sostenga el alto el fuego, se va a desplegar una fuerza conjunta de paz en un plazo de treinta días.",
+      "de": "_____ the ceasefire holds, a joint peacekeeping force will be deployed within thirty days."
+    },
+    "2d8a397df5": {
+      "a": "No te vas a olvidar de llamar, ¿_____?",
+      "de": "You won't forget to call, _____?"
+    },
+    "2d9f80eafe": {
+      "a": "Él ___ come carne. Es vegetariano.",
+      "de": "He ___ eats meat. He is a vegetarian."
+    },
+    "2daf3f3501": {
+      "a": "Son italianos.",
+      "de": "They is Italian."
+    },
+    "2df5375e42": {
+      "a": "La primera vez fracasó. _____, volvió a intentarlo y lo logró.",
+      "de": "She failed the first time. _____, she tried again and succeeded."
+    },
+    "2e28d931d0": {
+      "a": "Mi papá _____ a casa a las seis. (viene)",
+      "de": "My dad _____ home at six. (come)"
+    },
+    "2e368dc70e": {
+      "a": "_____ la empresa la estaba pasando mal, el director general seguía optimista.",
+      "de": "_____ the company was struggling, the CEO remained optimistic."
+    },
+    "2e71a21717": {
+      "a": "Nosotros _____ visitar el Coliseo mañana.",
+      "de": "We _____ visit the Colosseum tomorrow."
+    },
+    "2e9cc33ad7": {
+      "a": "Ella habla francés, ¿_____?",
+      "de": "She speaks French, _____?"
+    },
+    "2ea9c61d5f": {
+      "a": "Esta teoría, que se comprobó muchas veces, se sigue discutiendo.",
+      "de": "This theory, that has been proved many times, is still debated."
+    },
+    "2eca4faf5a": {
+      "a": "¿En qué estación cae diciembre en la Argentina?",
+      "de": "What season is December in Argentina?"
+    },
+    "2ef5a1291b": {
+      "a": "La farmacia está ___ el primer piso.",
+      "de": "The pharmacy is ___ the first floor."
+    },
+    "2f73ced04c": {
+      "a": "¿Ella es enfermera?",
+      "de": "Are she a nurse?"
+    },
+    "2f82e26b20": {
+      "a": "Estaban jugando cuando empezó a llover.",
+      "de": "They was playing when it started to rain."
+    },
+    "2f956a2dc0": {
+      "a": "_____ estado trabajando toda la noche. El informe estuvo listo a las 6 de la mañana.",
+      "de": "They _____ been working all night. The report was finished by 6 a.m."
+    },
+    "2fa949ef48": {
+      "a": "Ella _____ dos hermanos. (verbo correcto)",
+      "de": "She _____ got two brothers. (verbo correcto)"
+    },
+    "2fbb22675e": {
+      "a": "Si ellos _____ mirado el mapa, no se habrían perdido.",
+      "de": "If they _____ the map, they wouldn't have got lost."
+    },
+    "3010490153": {
+      "a": "Se ve claramente que la pobreza causa delito.",
+      "de": "We can clearly see that poverty causes crime."
+    },
+    "3020136f32": {
+      "a": "La escuela termina ___ las tres y media.",
+      "de": "School finishes ___ half past three."
+    },
+    "3065cda5eb": {
+      "a": "La nota la _____ millones de personas la semana pasada.",
+      "de": "The article _____ by millions of people last week."
+    },
+    "3107b7053f": {
+      "a": "Estoy pensando en _____ a la universidad.",
+      "de": "I'm thinking of _____ back to university."
+    },
+    "310cfd1fdf": {
+      "a": "Él sabe hablar inglés.",
+      "de": "He cans speak English."
+    },
+    "314beaa8d0": {
+      "a": "Ojalá _____ más tiempo para terminar el proyecto.",
+      "de": "I wish I _____ more time to finish the project."
+    },
+    "3162b02bc8": {
+      "a": "Vivimos en una casa grande. _____ casa tiene jardín. (nuestra)",
+      "de": "We live in a big house. _____ house has a garden. (nuestra)"
+    },
+    "31696ad4a6": {
+      "a": "No tengo tablet.",
+      "de": "I have got not a tablet."
+    },
+    "316b722330": {
+      "a": "¿Tenés auto? (no) — No, I _____.",
+      "de": "Have you got a car? (no) — No, I _____."
+    },
+    "31b96e2f92": {
+      "a": "Tenemos ___ primos. (muchos)",
+      "de": "We have got ___ cousins. (muchos)"
+    },
+    "31d379e6ff": {
+      "a": "La ley la firmó el presidente.",
+      "de": "The law was sign by the president."
+    },
+    "3228c13059": {
+      "a": "Si la gente _____ más, habría menos residuos plásticos.",
+      "de": "If people _____ more, there would be less plastic waste."
+    },
+    "3262d3c07c": {
+      "a": "Para el año que viene va a haber terminado el doctorado.",
+      "de": "By next year, she will complete her PhD."
+    },
+    "3266e0f25a": {
+      "a": "Cuando el relato del narrador contradice lo que muestra el resto del texto, se lo llama narrador _____.",
+      "de": "When a narrator's account contradicts evidence elsewhere in the text, they are called an _____ narrator."
+    },
+    "328867fa68": {
+      "a": "Millones de fotos _____ (upload) todos los días.",
+      "de": "Millions of photos _____ (upload) every day."
+    },
+    "329a4ab565": {
+      "a": "El perro perdió _____ collar. (su, del perro)",
+      "de": "The dog lost _____ collar. (su, del perro)"
+    },
+    "32a8f0a018": {
+      "a": "La mamá de mi mamá es mi ___.",
+      "de": "My mother's mother is my ___."
+    },
+    "32edb0a97a": {
+      "a": "Trascendió que la agencia ambiental había ocultado los resultados de su propia investigación.",
+      "de": "It was transpired that the environmental agency had suppressed its own research findings."
+    },
+    "32edb6a8f9": {
+      "a": "El discurso del director general estaba lleno de pathos porque citaba largamente el informe trimestral de ganancias.",
+      "de": "The CEO's speech was full of pathos because it quoted extensively from the quarterly earnings report."
+    },
+    "334bcb0037": {
+      "a": "'After months of arguing, the two companies buried the hatchet and signed a partnership agreement.' Esto significa que _____.",
+      "de": "'After months of arguing, the two companies buried the hatchet and signed a partnership agreement.' This means they _____."
+    },
+    "33594150ed": {
+      "a": "La evidencia es contundente. _____, algunos expertos siguen sin convencerse.",
+      "de": "The evidence is overwhelming. _____, some experts remain unconvinced."
+    },
+    "3361bc713b": {
+      "a": "Hoy ___ contentos.",
+      "de": "We ___ happy today."
+    },
+    "3386f691ab": {
+      "a": "¡Mirá! _____ (snow).",
+      "de": "Look! It _____ (snow)."
+    },
+    "33b2731e0a": {
+      "a": "Si tuviera más tiempo, aprendería algo nuevo.",
+      "de": "If I would have more time, I would learn a new skill."
+    },
+    "347c0928c9": {
+      "a": "En una comedia de enredos, cuando dos personajes se repiten el mismo chiste sin saberlo, eso es ironía dramática.",
+      "de": "In a comedy of errors, when two characters unknowingly repeat the same joke to each other, this is dramatic irony."
+    },
+    "349e3b800e": {
+      "a": "El proyecto _____ (complete) para fin de año, según el director.",
+      "de": "The project _____ (complete) by the end of the year, according to the director."
+    },
+    "3562814382": {
+      "a": "Solo invirtiendo en alfabetización mediática _____ la sociedad más resistente a las campañas de desinformación.",
+      "de": "Only by investing in media literacy _____ society become more resistant to disinformation campaigns."
+    },
+    "3575a54303": {
+      "a": "Antes salía a correr todas las mañanas.",
+      "de": "I use to go jogging every morning."
+    },
+    "3591bb00e3": {
+      "a": "¿Hace frío hoy? (sí) — Yes, it _____.",
+      "de": "Is it cold today? (sí) — Yes, it _____."
+    },
+    "35931d4619": {
+      "a": "¿___ a ella la música pop?",
+      "de": "___ she like pop music?"
+    },
+    "35b527cfb7": {
+      "a": "_____ que todas las partes mantengan un compromiso genuino con el diálogo, es posible un acuerdo duradero.",
+      "de": "_____ that all parties maintain a genuine commitment to dialogue, a lasting settlement is achievable."
+    },
+    "35c64836eb": {
+      "a": "Hoy ___ frío.",
+      "de": "It ___ cold today."
+    },
+    "35caf89ee7": {
+      "a": "_____ (come to light) que varias empresas venían falseando sus datos de emisiones.",
+      "de": "It _____ (come to light) that several corporations had been falsifying their emissions data."
+    },
+    "36016350db": {
+      "a": "Suponiendo que el acuerdo se caiga, la región podría volver al conflicto armado.",
+      "de": "Supposing if the agreement collapses, the region could return to armed conflict."
+    },
+    "360391a7e5": {
+      "a": "Tomá la primera calle a la izquierda.",
+      "de": "Take the left on first road."
+    },
+    "365c2679df": {
+      "a": "Alguien te pregunta: 'How do you spell your name?'. Te llamás Ann. Decís:",
+      "de": "Someone asks: 'How do you spell your name?' Your name is Ann. You say:"
+    },
+    "36dcf6f071": {
+      "a": "Se dice que el texto antiguo _____ escrito por un alumno de Sócrates.",
+      "de": "The ancient text is said _____ written by a student of Socrates."
+    },
+    "36e4dcf97d": {
+      "a": "_____ (see) a un médico por esa tos.",
+      "de": "You _____ (see) a doctor about that cough."
+    },
+    "373577f5ca": {
+      "a": "Si no fuera por la intervención de la oposición, la votación habría salido por unanimidad.",
+      "de": "If it not for the opposition's intervention, the vote would have passed unanimously."
+    },
+    "3760d54cf2": {
+      "a": "Estos son chicos _____. (happy)",
+      "de": "These are _____ children. (happy)"
+    },
+    "378cb7cc6d": {
+      "a": "¿Qué estabas haciendo a las 10?",
+      "de": "What were you do at 10 o'clock?"
+    },
+    "37960b0765": {
+      "a": "¿Ella es profesora? — Sí, _____.",
+      "de": "Is she a teacher? — Yes, _____."
+    },
+    "37a0c8f358": {
+      "a": "El último mes del año es _____.",
+      "de": "The last month of the year is _____."
+    },
+    "37b23b95ca": {
+      "a": "Ella _____ (work) desde casa si pudiera.",
+      "de": "She _____ (work) from home if she could."
+    },
+    "37dd111472": {
+      "a": "El informe _____ con cuidado antes de entregarse.",
+      "de": "The report _____ carefully before being submitted."
+    },
+    "37ef884370": {
+      "a": "Son las cinco y media.",
+      "de": "It's five thirty o'clock."
+    },
+    "37f7dbc6e0": {
+      "a": "Mi hermano no tiene ___ . (ninguna mascota)",
+      "de": "My brother hasn't got ___ . (ninguna mascota)"
+    },
+    "38535ee26b": {
+      "a": "'It was the best of times, it was the worst of times' pone ideas opuestas en estructura paralela. Eso se llama _____.",
+      "de": "'It was the best of times, it was the worst of times' places opposing ideas in parallel structure. This is called _____."
+    },
+    "386a6b67b3": {
+      "a": "Hay cinco libros sobre la mesa.",
+      "de": "There is five books on the table."
+    },
+    "3895083d72": {
+      "a": "¿Llego tarde?",
+      "de": "Are I late?"
+    },
+    "38b13b020a": {
+      "a": "Los resultados fueron pobres; sin embargo, el equipo lo festejó igual.",
+      "de": "The results were poor, however the team celebrated anyway."
+    },
+    "38defae2b2": {
+      "a": "Fue el algoritmo, no el equipo editorial, _____ determinó qué leían millones de usuarios.",
+      "de": "It was the algorithm, not the editorial team, _____ determined what millions of users read."
+    },
+    "38e226d93c": {
+      "a": "Hay dos autos en el garaje.",
+      "de": "There is two cars in the garage."
+    },
+    "398f7eb6ac": {
+      "a": "Un aviso de trabajo que pide 'disponibilidad 24/7' y 'experiencia en entornos de ritmo acelerado' sugiere implícitamente _____.",
+      "de": "A job ad requiring '24/7 availability' and 'fast-paced environment experience' implicitly suggests _____."
+    },
+    "39f69c4ab2": {
+      "a": "Ella es de Alemania. Es _____. (alemana)",
+      "de": "She is from Germany. She is _____. (alemana)"
+    },
+    "3a0660ca25": {
+      "a": "Escribí el número 50 en palabras: _____.",
+      "de": "Write the number 50 in words: _____."
+    },
+    "3a57cc926d": {
+      "a": "¿Cuántas escuelas ___ en tu ciudad?",
+      "de": "How many schools ___ in your city?"
+    },
+    "3abdaf7954": {
+      "a": "Cuando el autor escribe 'the city was a prison without bars', esto es un símil.",
+      "de": "When the author writes 'the city was a prison without bars', this is a simile."
+    },
+    "3c4c673396": {
+      "a": "Desde el escándalo Watergate que la prensa no _____ una presión tan fuerte del gobierno.",
+      "de": "Not since the Watergate scandal _____ the press faced such intense government pressure."
+    },
+    "3c4ddd6694": {
+      "a": "El periodista dijo que la nota _____ cierta.",
+      "de": "The journalist said the story _____ true."
+    },
+    "3c6958a4c2": {
+      "a": "Ella es profesora.",
+      "de": "She is an teacher."
+    },
+    "3c6edf81dd": {
+      "a": "Él se levanta a las seis.",
+      "de": "He get up at six."
+    },
+    "3cd5760627": {
+      "a": "Directo: 'Please send your résumé.' → Ella me pidió _____ el currículum.",
+      "de": "Direct: 'Please send your résumé.' → She asked me _____ my résumé."
+    },
+    "3cd998b66c": {
+      "a": "Ella ___ se acuesta tarde. Elegí el adverbio que hace verdadera esta oración: 'Se acuesta a las 11 de la noche todas las noches, sin excepción.'",
+      "de": "She ___ goes to bed late. Choose the adverb that makes this sentence true: 'She goes to bed at 11pm every night without exception.'"
+    },
+    "3d0939d493": {
+      "a": "Preferiría que los políticos _____ honestos sobre los desafíos fiscales desde el principio.",
+      "de": "I would rather politicians _____ honest about the fiscal challenges from the very beginning."
+    },
+    "3d458c4531": {
+      "a": "Esta vez ella _____ va a perder el vuelo.",
+      "de": "She _____ not going to miss her flight this time."
+    },
+    "3d493ad586": {
+      "a": "El primer ensayo dio resultados poco confiables; el segundo _____ también.",
+      "de": "The first trial produced unreliable results; the second _____ as well."
+    },
+    "3d542a8f83": {
+      "a": "Son las seis y _____. (6:30)",
+      "de": "It's half _____ six. (6:30)"
+    },
+    "3d7f81a5a1": {
+      "a": "No solo _____ las plataformas en quitar el contenido, sino que además lo amplificaron activamente.",
+      "de": "Not only _____ social media platforms failed to remove the content, but they actively amplified it."
+    },
+    "3def675c0b": {
+      "a": "Ella _____ podcasts toda la mañana.",
+      "de": "She _____ podcasts all morning."
+    },
+    "3e246274a8": {
+      "a": "¿Hay parques? — No, there _____.",
+      "de": "Are there any parks? — No, there _____."
+    },
+    "3e2ee0038f": {
+      "a": "_____ gane más experiencia, no la van a ascender.",
+      "de": "_____ she gets more experience, she won't be promoted."
+    },
+    "3e441d6d86": {
+      "a": "Son las 9:15. ¿Cómo se dice?",
+      "de": "It's 9:15. How do you say it?"
+    },
+    "3e6edb03da": {
+      "a": "Un momento de comprensión o revelación repentina, muchas veces sobre uno mismo o sobre el propio mundo, se llama _____.",
+      "de": "A moment of sudden insight or revelation — often about oneself or one's world — is called an _____."
+    },
+    "3e936da1b3": {
+      "a": "Ella es María. _____ hermano es médico. (su, de ella)",
+      "de": "This is Maria. _____ brother is a doctor. (su, de ella)"
+    },
+    "3ed0d86ddd": {
+      "a": "'Inexpensive' y 'cheap' son sinónimos con connotaciones idénticas.",
+      "de": "'Inexpensive' and 'cheap' are synonyms with identical connotations."
+    },
+    "3f0b8aaadf": {
+      "a": "Es una ciudad hermosa, ¿_____?",
+      "de": "It's a beautiful city, _____?"
+    },
+    "3f20a86f38": {
+      "a": "¿Cómo se deletrea 'cat'?",
+      "de": "How do you spell 'cat'?"
+    },
+    "3f34ba935f": {
+      "a": "¿Por qué ___ llorando?",
+      "de": "Why ___ crying?"
+    },
+    "3f62013719": {
+      "a": "Esta es mi hermana, se llama Ana.",
+      "de": "This is my sister, she name is Ana."
+    },
+    "3f7ac84771": {
+      "a": "_____ necesario, el presidente podría invocar poderes constitucionales de emergencia.",
+      "de": "_____ it necessary, the president could invoke emergency constitutional powers."
+    },
+    "3f924889fb": {
+      "a": "Creo que él _____ (pass) el examen. Estudió mucho.",
+      "de": "I think he _____ (pass) the exam — he studied a lot."
+    },
+    "3fdbe6c2d4": {
+      "a": "Este fenómeno _____ atribuirse a una combinación de factores sociales y económicos.",
+      "de": "This phenomenon _____ be attributed to a combination of social and economic factors."
+    },
+    "4006900ba7": {
+      "a": "A mi hermana, que trabaja en finanzas, la ascendieron.",
+      "de": "My sister, that works in finance, got promoted."
+    },
+    "403737ee7e": {
+      "a": "El banco está enfrente del parque.",
+      "de": "The bank is in front the park."
+    },
+    "403912f284": {
+      "a": "A mi hermano ___ las verduras.",
+      "de": "My brother ___ vegetables."
+    },
+    "4083ff8e27": {
+      "a": "Son profesores.",
+      "de": "They is teachers."
+    },
+    "409e1b7bd6": {
+      "a": "Le preguntó al conductor qué _____ a informar después.",
+      "de": "He asked the presenter what _____ going to report next."
+    },
+    "40b909128b": {
+      "a": "El científico que estudió el calentamiento global ganó un premio.",
+      "de": "The scientist what studied global warming won an award."
+    },
+    "41115177f1": {
+      "a": "Si ella _____ la entrevista, conseguiría el trabajo.",
+      "de": "If she _____ the interview, she would get the job."
+    },
+    "416736035c": {
+      "a": "Kennedy usó _____ al repetir 'Let both sides...' al principio de cláusulas sucesivas para dar énfasis rítmico.",
+      "de": "Kennedy used _____ by repeating 'Let both sides...' at the beginning of successive clauses to create rhythmic emphasis."
+    },
+    "4170dde45d": {
+      "a": "¿___ estudiante?",
+      "de": "___ you a student?"
+    },
+    "41840bdb43": {
+      "a": "Yo _____ fumar un atado por día, pero dejé.",
+      "de": "I _____ smoke a pack a day, but I quit."
+    },
+    "418a8dcdc2": {
+      "a": "¿Trabajás acá? (sí) — Yes, I _____.",
+      "de": "Do you work here? (sí) — Yes, I _____."
+    },
+    "41b69e17bd": {
+      "a": "Me ___ a las seis y media.",
+      "de": "I ___ up at six thirty."
+    },
+    "41c1757432": {
+      "a": "Mi casa está _____ la escuela. (al lado)",
+      "de": "My house is _____ the school. (al lado)"
+    },
+    "4265685458": {
+      "a": "Escribí el número 100 en palabras: _____.",
+      "de": "Write the number 100 in words: _____."
+    },
+    "4274b331b1": {
+      "a": "Los animales _____ (not / be) en peligro si protegiéramos sus hábitats.",
+      "de": "Animals _____ (not / be) endangered if we protected their habitats."
+    },
+    "42ca217b32": {
+      "a": "Escribo para quejarme por el mal servicio.",
+      "de": "I'm writing to complain about the bad service."
+    },
+    "42e22aaef3": {
+      "a": "La noticia falsa _____ rápido por los verificadores.",
+      "de": "The fake news story _____ quickly by fact-checkers."
+    },
+    "42e69acd80": {
+      "a": "¿_____ (take) pastillas para dormir todas las noches?",
+      "de": "_____ she _____ (take) sleeping pills every night?"
+    },
+    "43a7c5f4be": {
+      "a": "___ a la derecha en el semáforo.",
+      "de": "___ right at the traffic lights."
+    },
+    "441ec7dc95": {
+      "a": "¿_____ una farmacia cerca de acá?",
+      "de": "_____ there a pharmacy near here?"
+    },
+    "441f6a5fc9": {
+      "a": "Si aprueba el examen, va a ir a la universidad.",
+      "de": "If she passes the exam, she would go to university."
+    },
+    "444b376204": {
+      "a": "Se olvidó de llevar las notas de su argumento y no pudo defender bien su tesis.",
+      "de": "He forgot bringing his argument notes and could not defend his thesis properly."
+    },
+    "446fc7073c": {
+      "a": "Apenas _____ (sit down) cuando sonó la alarma de incendio.",
+      "de": "Hardly _____ (sit down) when the fire alarm went off."
+    },
+    "4488618070": {
+      "a": "La clase es a las nueve.",
+      "de": "The class is in nine o'clock."
+    },
+    "448e154789": {
+      "a": "Cuando el lector sabe que un personaje está entrando en una trampa (algo que el personaje no sabe), el texto usa ironía _____.",
+      "de": "When a reader knows a character is walking into a trap — information the character lacks — the text is using _____ irony."
+    },
+    "44fae8bb8b": {
+      "a": "Hace tiempo que se _____ que la pérdida de biodiversidad es una amenaza tan seria como el propio cambio climático.",
+      "de": "It has long been _____ that biodiversity loss poses as serious a threat as climate change itself."
+    },
+    "4502bbe124": {
+      "a": "Recién cuando salió la nota la gente se enteró de la manipulación.",
+      "de": "It was not until that the story broke that the public became aware of the manipulation."
+    },
+    "450ff14e28": {
+      "a": "¿Cómo se dice 100 en inglés?",
+      "de": "How do you say 100 in English?"
+    },
+    "4512a2230a": {
+      "a": "Se entendía que el esquema de compensación de carbono se iba a revisar después del primer período de cumplimiento.",
+      "de": "It was understood the carbon offset scheme would be reviewed after the first compliance period."
+    },
+    "453bc7ce5b": {
+      "a": "Él es de Francia. Es ___.",
+      "de": "He is from France. He is ___."
+    },
+    "4577f48eb9": {
+      "a": "Tomá la ___ calle a la izquierda.",
+      "de": "Take the ___ road on the left."
+    },
+    "45db859b86": {
+      "a": "Ella _____ al tenis. (afirmativo)",
+      "de": "She _____ tennis. (afirmativo)"
+    },
+    "45e41ddcb3": {
+      "a": "Dijo que _____ trabajando desde casa.",
+      "de": "She said she _____ working from home."
+    },
+    "4606d11490": {
+      "a": "_____ las dificultades, el equipo terminó el proyecto a tiempo.",
+      "de": "_____ the difficulties involved, the team completed the project on time."
+    },
+    "46b28dd442": {
+      "a": "El hijo de mis papás que no soy yo es mi _____. (hermano)",
+      "de": "My parents' son, who isn't me, is my _____. (hermano)"
+    },
+    "46b4d7385f": {
+      "a": "La política nueva _____ (announce) en la reunión.",
+      "de": "The new policy _____ (announce) at the meeting."
+    },
+    "46e4c09463": {
+      "a": "'She had an ace up her sleeve — a witness the prosecution didn't know about.' Un 'ace up one's sleeve' se refiere a una ventaja _____.",
+      "de": "'She had an ace up her sleeve — a witness the prosecution didn't know about.' An ace up one's sleeve refers to a _____ advantage."
+    },
+    "471010f402": {
+      "a": "Hubo _____ (improve) importante en la calidad del aire.",
+      "de": "There has been a significant _____ (improve) in air quality."
+    },
+    "474e3746c7": {
+      "a": "¿Cuánto cuesta ___? (señalando un libro cercano)",
+      "de": "How much is ___? (señalando un libro cercano)"
+    },
+    "475ae26b4d": {
+      "a": "Directo: 'I work here.' → Él dijo que _____ ahí.",
+      "de": "Direct: 'I work here.' → He said he _____ there."
+    },
+    "47e5f78f88": {
+      "a": "La pausa antes del remate, que genera expectativa y maximiza el impacto cómico, es un aspecto del _____.",
+      "de": "The pause before a punchline — which creates anticipation and maximizes comedic impact — is an aspect of _____."
+    },
+    "4836b60cc6": {
+      "a": "Voy a visitar el museo.",
+      "de": "I going to visit the museum."
+    },
+    "4850b16bd8": {
+      "a": "_____ (live) cerca del parque.",
+      "de": "I _____ (live) near the park."
+    },
+    "486c9f614a": {
+      "a": "Ojalá la ley _____ sancionado antes de que la crisis llegara a su pico.",
+      "de": "If only the legislation _____ enacted before the crisis reached its peak."
+    },
+    "486f53f00e": {
+      "a": "Me preguntó dónde _____ trabajando.",
+      "de": "He asked me where _____ working."
+    },
+    "487221cc17": {
+      "a": "Nosotros _____ llegado recién al aeropuerto.",
+      "de": "We _____ just arrived at the airport."
+    },
+    "4955bda908": {
+      "a": "El discurso de un político se puede llamar 'apasionado' (positivo) o _____ (negativo): la misma energía con valoraciones opuestas.",
+      "de": "A politician's speech can be called 'passionate' (positive) or _____ (negative), conveying the same energy with opposite evaluations."
+    },
+    "4957e68dc4": {
+      "a": "_____ que la tasa de deforestación se aceleró bastante después del cambio de gobierno.",
+      "de": "It would _____ that the deforestation rate had accelerated significantly following the change of government."
+    },
+    "49de14b577": {
+      "a": "_____ hizo el editor fue sacar los párrafos críticos sin que el periodista se enterara.",
+      "de": "_____ the editor did was remove the critical paragraphs without the journalist's knowledge."
+    },
+    "4a165c635e": {
+      "a": "¿Cuánta plata ___?",
+      "de": "How much money ___ you got?"
+    },
+    "4a1bce9539": {
+      "a": "Él ___ música.",
+      "de": "He ___ to music."
+    },
+    "4a3a369ef7": {
+      "a": "_____ (report) que los niveles de metano en la región del permafrost superaron todas las proyecciones previas.",
+      "de": "It _____ (report) that methane levels in the permafrost region have exceeded all previous projections."
+    },
+    "4a5d77d854": {
+      "a": "Él tiene el ___ marrón.",
+      "de": "He has got brown ___."
+    },
+    "4a65fb7646": {
+      "a": "El video _____ en varias redes sociales.",
+      "de": "The video _____ on several social media platforms."
+    },
+    "4a76454821": {
+      "a": "Preferiría que no compartas esta información.",
+      "de": "I'd rather you don't share this information."
+    },
+    "4ad5c4ed49": {
+      "a": "_____ recién cuando se publicaron los documentos filtrados que se supo el alcance real del encubrimiento.",
+      "de": "_____ until the leaked documents were published that the full extent of the cover-up became known."
+    },
+    "4b546c335c": {
+      "a": "Ella tiene el pelo ___. (corto)",
+      "de": "She has got ___ hair. (corto)"
+    },
+    "4b83d29acc": {
+      "a": "'Take his investment advice with a grain of salt' significa que conviene ser _____ con lo que dice.",
+      "de": "'Take his investment advice with a grain of salt' means you should be _____ about what he says."
+    },
+    "4bbbbb7711": {
+      "a": "¿Qué reescritura de 'We decided to investigate the problem' ejemplifica mejor el estilo académico formal?",
+      "de": "Which rewrite of 'We decided to investigate the problem' best exemplifies formal academic style?"
+    },
+    "4bf2af29b7": {
+      "a": "¿Ella tiene el pelo enrulado? — No, ___ el pelo lacio.",
+      "de": "Has she got curly hair? — No, she ___ straight hair."
+    },
+    "4c047c95a9": {
+      "a": "Ella revisó la metodología. Su director también.",
+      "de": "She revised the methodology. So her supervisor has."
+    },
+    "4c49977e5d": {
+      "a": "Él ___ tele a la noche.",
+      "de": "He ___ TV at night."
+    },
+    "4c5a7fc0fb": {
+      "a": "Acá ___ estacionar. (está prohibido)",
+      "de": "You ___ park here. (está prohibido)"
+    },
+    "4c87c0263b": {
+      "a": "¿Hay colectivos los domingos?",
+      "de": "Is there any buses on Sunday?"
+    },
+    "4ca86fa87e": {
+      "a": "La película ___ hace dos horas.",
+      "de": "The movie ___ two hours ago."
+    },
+    "4d1b560a88": {
+      "a": "Las pistas sutiles que aparecen temprano en un relato sobre hechos que van a pasar después se llaman _____.",
+      "de": "Subtle hints early in a narrative about events that will happen later is called _____."
+    },
+    "4d5e6333bf": {
+      "a": "Él perdió su teléfono.",
+      "de": "He lost he phone."
+    },
+    "4d8ae6a0a0": {
+      "a": "_____ estudiante. (soy)",
+      "de": "I _____ a student. (soy)"
+    },
+    "4daf574ae7": {
+      "a": "Él es el hermano de mi papá.",
+      "de": "He is my father brother."
+    },
+    "4dc7409946": {
+      "a": "Yo _____ Japón dos veces.",
+      "de": "I _____ Japan twice."
+    },
+    "4e02420722": {
+      "a": "El mes anterior a enero es _____. (diciembre)",
+      "de": "The month before January is _____. (diciembre)"
+    },
+    "4e59f94f28": {
+      "a": "Si yo _____ político, haría leyes ambientales más fuertes.",
+      "de": "If I _____ a politician, I would create stronger environmental laws."
+    },
+    "4e96b9e011": {
+      "a": "_____ de las críticas negativas, la película fue un éxito de taquilla.",
+      "de": "_____ of the negative reviews, the film was a box office success."
+    },
+    "4e9cffc229": {
+      "a": "Tu amigo se va. ¿Qué le decís?",
+      "de": "Your friend is leaving. What do you say?"
+    },
+    "4ec46f06f5": {
+      "a": "Aunque estaba cansada, siguió.",
+      "de": "Although being tired, she kept going."
+    },
+    "4f012db2cb": {
+      "a": "Dijo que la noticia era falsa.",
+      "de": "She told that the news was fake."
+    },
+    "4f494c3cde": {
+      "a": "_____ más me sorprendió fue la calma con la que reaccionó.",
+      "de": "_____ surprised me most was her calm reaction."
+    },
+    "4f7dd34c42": {
+      "a": "Cada uno _____ poner su parte para frenar el cambio climático.",
+      "de": "Everyone _____ do their part to fight climate change."
+    },
+    "4fa763aa66": {
+      "a": "Aristóteles sostenía que la tragedia logra en el público _____: una purga emocional a través de la compasión y el miedo.",
+      "de": "Aristotle argued that tragedy achieves _____ — an emotional purging through pity and fear — in the audience."
+    },
+    "4fc5ef6a77": {
+      "a": "Admitió _____ (make) un error en los cálculos.",
+      "de": "She admitted _____ (make) a mistake in the calculations."
+    },
+    "4ff1adef64": {
+      "a": "_____ valoramos los esfuerzos diplomáticos, la falta de mecanismos de aplicación sigue siendo una preocupación seria.",
+      "de": "_____ we appreciate the diplomatic efforts, the lack of enforcement mechanisms remains a serious concern."
+    },
+    "503c5e670d": {
+      "a": "Ella ___ va a nadar dos veces por semana. (normalmente)",
+      "de": "She ___ goes swimming twice a week. (normalmente)"
+    },
+    "5052b85d2e": {
+      "a": "Nunca antes _____ el público acceso a tantas fuentes de información al mismo tiempo.",
+      "de": "Never before _____ the public had access to so many sources of information simultaneously."
+    },
+    "506f3eb276": {
+      "a": "La fundación _____ que se _____ árboles nativos en la ladera degradada para recuperar la biodiversidad.",
+      "de": "The charity _____ native trees _____ across the degraded hillside to restore biodiversity."
+    },
+    "50eb60d134": {
+      "a": "En Hamlet, Laertes funciona como _____: un personaje cuyos rasgos contrastantes resaltan la parálisis filosófica de Hamlet.",
+      "de": "In Hamlet, Laertes serves as a _____ — a character whose contrasting traits highlight Hamlet's philosophical paralysis."
+    },
+    "512398d36b": {
+      "a": "¿___ buenos restaurantes por acá?",
+      "de": "___ any good restaurants here?"
+    },
+    "515ceff7c1": {
+      "a": "Mi cumpleaños es en julio.",
+      "de": "My birthday is in Julio."
+    },
+    "51b3084152": {
+      "a": "Ella nunca _____ probado sushi.",
+      "de": "She _____ never tried sushi."
+    },
+    "51c5ac4fdc": {
+      "a": "Si _____ (eat) bien, vas a tener más energía.",
+      "de": "If you _____ (eat) well, you'll have more energy."
+    },
+    "52007f2a24": {
+      "a": "_____ la evidencia presentada, la comisión sigue sin convencerse de la relación causal.",
+      "de": "_____ the evidence presented, the committee remains unconvinced of the causal relationship."
+    },
+    "526459f2a2": {
+      "a": "Una evaluación crítica de una fuente va más allá del resumen y _____.",
+      "de": "A critical evaluation of a source goes beyond summary to _____."
+    },
+    "52aaa214bf": {
+      "a": "El estudio pasó por revisión de pares. El estudio de seguimiento _____ también.",
+      "de": "The study was peer-reviewed. The follow-up study _____ too."
+    },
+    "52de8b4516": {
+      "a": "Ellos _____ (not / listen) lo que digo ahora mismo.",
+      "de": "They _____ (not / listen) to me right now."
+    },
+    "53308b7952": {
+      "a": "_____ (understand) que la política nueva va a eximir a las pymes del impuesto al carbono.",
+      "de": "It _____ (understand) that the new policy will exempt small businesses from the carbon tax requirements."
+    },
+    "53372116b9": {
+      "a": "El nene quiere mucho a ___ perro.",
+      "de": "The boy loves ___ dog."
+    },
+    "5357fd156e": {
+      "a": "Dijo que _____ la nota para el lunes.",
+      "de": "She said she _____ the article by Monday."
+    },
+    "53640e537a": {
+      "a": "Ellos ___ profesores.",
+      "de": "They ___ teachers."
+    },
+    "5387ff1b4d": {
+      "a": "___ jugar muy bien al ajedrez.",
+      "de": "We ___ play chess very well."
+    },
+    "538fb87fc6": {
+      "a": "La pregunta '¿Cuándo dejaste de mentirles a tus colegas?' contiene _____: da por sentado que la persona mentía.",
+      "de": "The question 'When did you stop lying to your colleagues?' contains a _____ — it assumes the person was lying."
+    },
+    "53922548bf": {
+      "a": "El ordinal de 2 es: _____.",
+      "de": "The ordinal of 2 is: _____."
+    },
+    "539d82d638": {
+      "a": "Convertir verbos en sustantivos (pasar de 'investigate' a 'investigation') se llama _____.",
+      "de": "Converting verbs into nouns — turning 'investigate' into 'investigation' — is called _____."
+    },
+    "539ef500c5": {
+      "a": "El animal que vive en el Ártico es el oso polar.",
+      "de": "The animal which it lives in the Arctic is the polar bear."
+    },
+    "53bf657748": {
+      "a": "Conocés a alguien por primera vez. ¿Qué decís?",
+      "de": "You meet someone for the first time. What do you say?"
+    },
+    "542c7b4b15": {
+      "a": "Los chicos ___ en el jardín ahora.",
+      "de": "The children ___ in the garden now."
+    },
+    "5467a00867": {
+      "a": "Ella _____ (not / work) horas extra. Es optativo.",
+      "de": "She _____ (not / work) overtime — it's optional."
+    },
+    "547b215ab1": {
+      "a": "En el nivel C2, quien aprende demuestra sofisticación _____ al elegir vocabulario preciso y adecuado al contexto en lugar de palabras generales de alta frecuencia.",
+      "de": "At C2 level, learners demonstrate _____ sophistication by choosing precise, contextually appropriate vocabulary over high-frequency general words."
+    },
+    "5483193688": {
+      "a": "Me postularía a ese trabajo si _____ más experiencia.",
+      "de": "I would apply for that job if I _____ more experience."
+    },
+    "549dcff297": {
+      "a": "Van a visitar el castillo.",
+      "de": "They are going visit the castle."
+    },
+    "553d430b9c": {
+      "a": "Él visitó a su amigo la semana pasada.",
+      "de": "He visit his friend last week."
+    },
+    "555ff56092": {
+      "a": "Las cartas _____ (write) en la cárcel nunca se entregaron.",
+      "de": "The letters _____ (write) in prison were never delivered."
+    },
+    "557230e43a": {
+      "a": "Ella ___ la tarea anoche.",
+      "de": "She ___ her homework last night."
+    },
+    "558d8e83bb": {
+      "a": "¿Cuál de estas oraciones es CORRECTA?",
+      "de": "Which sentence is CORRECT?"
+    },
+    "55b37da3ed": {
+      "a": "¿Sabés cocinar? (no) — No, I _____.",
+      "de": "Can you cook? (no) — No, I _____."
+    },
+    "55eb180672": {
+      "a": "Decir algo absurdo o gracioso sin sonreír ni mostrar emoción es un estilo cómico llamado _____.",
+      "de": "Delivering absurd or funny content without smiling or showing any emotion is a comedic style called _____."
+    },
+    "56113a3fe6": {
+      "a": "Quiero mucho a _____ familia. (mi)",
+      "de": "I love _____ family. (mi)"
+    },
+    "564c0f92c7": {
+      "a": "Anoche estábamos en casa.",
+      "de": "We was at home last night."
+    },
+    "569d083430": {
+      "a": "El sarcasmo y la ironía son lo mismo: los dos consisten en decir lo que uno piensa de forma sutil.",
+      "de": "Sarcasm and irony are the same: both involve saying what you mean in a subtle way."
+    },
+    "56c2b0648e": {
+      "a": "Ella _____ (cook) mientras yo limpiaba la cocina.",
+      "de": "She _____ (cook) while I cleaned the kitchen."
+    },
+    "56e5a58e14": {
+      "a": "La vocal que está entre la 'D' y la 'F' es _____.",
+      "de": "The vowel between 'D' and 'F' is _____."
+    },
+    "570a388131": {
+      "a": "El activista hizo traducir el informe a doce idiomas para difundirlo más.",
+      "de": "The activist got the report to translate into twelve languages for wider distribution."
+    },
+    "574734adee": {
+      "a": "El gobierno _____ que expertos independientes _____ el estudio de impacto ambiental.",
+      "de": "The government _____ independent experts _____ the environmental impact study."
+    },
+    "57786bdb28": {
+      "a": "Aunque trabajó mucho, el negocio fracasó.",
+      "de": "Despite she worked hard, the business failed."
+    },
+    "57d1744e7c": {
+      "a": "La panadería está _____ el banco y el hospital.",
+      "de": "The bakery is _____ the bank and the hospital."
+    },
+    "581f988523": {
+      "a": "Ella ___ médica. (negativo)",
+      "de": "She ___ a doctor. (negativo)"
+    },
+    "582139a8a5": {
+      "a": "_____ (allege) que la empresa engañó a los inversores.",
+      "de": "It _____ (allege) that the company misled investors."
+    },
+    "583aa59c0b": {
+      "a": "¿Cómo se escribe el número 15 en inglés?",
+      "de": "How do you write the number 15 in English?"
+    },
+    "587e2825eb": {
+      "a": "_____ el costo alto, la calidad hace que valga la inversión.",
+      "de": "_____ the high cost, the quality makes it a worthwhile investment."
+    },
+    "589d43c131": {
+      "a": "_____ manzanas están riquísimas. (cerca, plural)",
+      "de": "_____ apples are delicious. (cerca, plural)"
+    },
+    "58e2ff8c09": {
+      "a": "La editora _____ revisa las notas es muy estricta.",
+      "de": "The editor _____ reviews the articles is very strict."
+    },
+    "591bb56352": {
+      "a": "_____ la investigación anterior, este estudio adopta un diseño longitudinal y no transversal.",
+      "de": "_____ the previous research, this study adopts a longitudinal rather than cross-sectional design."
+    },
+    "595ddde96b": {
+      "a": "¿_____ una ambulancia si alguien se desmaya?",
+      "de": "_____ you call an ambulance if someone collapses?"
+    },
+    "59a76a1189": {
+      "a": "María es médica. ___ hermana es profesora.",
+      "de": "Maria is a doctor. ___ sister is a teacher."
+    },
+    "59f13eeace": {
+      "a": "Una pregunta que no se hace para recibir respuesta sino para dar énfasis o marcar un punto se llama pregunta _____.",
+      "de": "A question asked not to receive an answer but to create emphasis or make a point is called a _____ question."
+    },
+    "5a7de50632": {
+      "a": "¿Tenés auto?",
+      "de": "Do you have got a car?"
+    },
+    "5a804da109": {
+      "a": "Él es médico.",
+      "de": "He is doctor."
+    },
+    "5acd080b77": {
+      "a": "¿Qué componente de la competencia comunicativa se refiere a saber cuándo, dónde y cómo usar la lengua de forma apropiada en contextos sociales?",
+      "de": "Which component of communicative competence refers to knowing when, where, and how to use language appropriately in social contexts?"
+    },
+    "5ad90e2a49": {
+      "a": "Cuando los personajes parecen hablar del clima pero el tema real es una tensión o un deseo que no se dice, esa capa de sentido no dicha se llama _____.",
+      "de": "When characters appear to discuss the weather but the real subject is unexpressed tension or desire, the unspoken layer of meaning is called _____."
+    },
+    "5b0347c3ee": {
+      "a": "Tu profe dice: 'Write your name in ___.' (letras grandes para título)",
+      "de": "Your teacher says: 'Write your name in ___.' (letras grandes para título)"
+    },
+    "5ba452f2a4": {
+      "a": "Mi jefe me dijo _____ tarde de nuevo.",
+      "de": "My boss told me _____ late again."
+    },
+    "5bf4eab3ae": {
+      "a": "Nosotros _____ los lunes. (negativo, contraído)",
+      "de": "We _____ Mondays. (negativo, contraído)"
+    },
+    "5bf7c9c4bd": {
+      "a": "Estoy bien, gracias.",
+      "de": "I am fine, thank."
+    },
+    "5bf8238b04": {
+      "a": "Ese es el podcast _____ me cambió la opinión sobre el tema.",
+      "de": "That's the podcast _____ changed my opinion on the topic."
+    },
+    "5c0b285fa2": {
+      "a": "Ellos desearían _____ vendido la casa antes de que se cayera el mercado.",
+      "de": "They wish they _____ their house before the market crashed."
+    },
+    "5c42b0a433": {
+      "a": "El supermercado está ___ la farmacia. (al lado)",
+      "de": "The supermarket is ___ the pharmacy. (al lado)"
+    },
+    "5c706d0085": {
+      "a": "La persona que diseña edificios es un/a _____. (arquitecto/a)",
+      "de": "A person who designs buildings is an _____. (arquitecto/a)"
+    },
+    "5ca0b46cf9": {
+      "a": "Ella no tiene internet en casa.",
+      "de": "She hasn't got no internet at home."
+    },
+    "5cbfa3d306": {
+      "a": "El fluir de la conciencia presenta los hechos externos sin comentario ni interpretación.",
+      "de": "Stream of consciousness presents external events without comment or interpretation."
+    },
+    "5ccb9f25ae": {
+      "a": "Se van a París, ¿_____?",
+      "de": "They're going to Paris, _____?"
+    },
+    "5cdc0774dd": {
+      "a": "_____ la última página, cerró el diario y lloró.",
+      "de": "_____ the last page, she closed the diary and wept."
+    },
+    "5cdf2bbc49": {
+      "a": "Preferiría que el gobierno _____ antes los documentos clasificados al público.",
+      "de": "I would rather the government _____ the classified documents to the public sooner."
+    },
+    "5ce1105c60": {
+      "a": "El sol ___ cuando nos despertamos.",
+      "de": "The sun ___ when we woke up."
+    },
+    "5e26b01001": {
+      "a": "El informe, _____ se publicó ayer, tuvo mucha repercusión.",
+      "de": "The report, _____ was published yesterday, received wide coverage."
+    },
+    "5eab0a7ce5": {
+      "a": "Ella _____ (work) de enfermera desde hace diez años.",
+      "de": "She _____ (work) as a nurse for ten years."
+    },
+    "5ec47e492c": {
+      "a": "El acuerdo se va a sostener _____ todos los firmantes cumplan sus obligaciones conforme al derecho internacional.",
+      "de": "The agreement will hold _____ all signatories honor their obligations under international law."
+    },
+    "5eefec91be": {
+      "a": "___ prender la computadora. ¿Me ayudás?",
+      "de": "I ___ turn on the computer. Can you help me?"
+    },
+    "5f1454e32f": {
+      "a": "¿___ ella una notebook en casa?",
+      "de": "Has she ___ a laptop at home?"
+    },
+    "5f24d287eb": {
+      "a": "Si ella _____ estudiado más, habría aprobado el examen.",
+      "de": "If she _____ harder, she would have passed the exam."
+    },
+    "5f46414687": {
+      "a": "Los movimientos que buscan reemplazar el lenguaje burocrático complejo por una prosa accesible para el público general promueven el uso del lenguaje _____.",
+      "de": "Movements to replace complex bureaucratic language with accessible prose for general audiences promote the use of _____ language."
+    },
+    "5f57e5b7b5": {
+      "a": "_____ (appreciate) su apoyo continuo en este asunto.",
+      "de": "We _____ (appreciate) your continued support in this matter."
+    },
+    "5f9e29d837": {
+      "a": "La casa es casa grande.",
+      "de": "The house is big house."
+    },
+    "5fbfb21cac": {
+      "a": "La política es inútil _____ que no ataca las causas de fondo del problema.",
+      "de": "The policy is ineffective _____ as it fails to address the root causes of the problem."
+    },
+    "5fc5d7decd": {
+      "a": "¿Cuál es _____ ciudad del mundo?",
+      "de": "Which is _____ city in the world?"
+    },
+    "603157162a": {
+      "a": "Las comunicaciones diplomáticas suelen usar un lenguaje muy _____: 'las partes podrían considerar' en lugar de exigencias directas.",
+      "de": "Diplomatic communications typically use highly _____ language — 'the parties may wish to consider' rather than direct demands."
+    },
+    "607423c3ac": {
+      "a": "Ella está ___ la escuela ahora.",
+      "de": "She is ___ school now."
+    },
+    "608bc1923f": {
+      "a": "Me quedo en este trabajo _____ la empresa me dé un aumento.",
+      "de": "I'll stay in this job _____ the company offers me a raise."
+    },
+    "60abf52de4": {
+      "a": "_____ más me frustra de la burocracia es su rigidez.",
+      "de": "_____ I find most frustrating about bureaucracy is its inflexibility."
+    },
+    "60ba253db1": {
+      "a": "Recién cuando leyó el informe _____ (understand) la magnitud del problema.",
+      "de": "Not until she read the report _____ (understand) the scale of the problem."
+    },
+    "60c68100d5": {
+      "a": "_____ estar agotada, aceptó hacer el turno extra.",
+      "de": "_____ being exhausted, she agreed to work the extra shift."
+    },
+    "60fadc7251": {
+      "a": "'Estaba arruinada. ¿Cómo pudo haber confiado en él?'. La narración en tercera persona mezclada con la voz interior del personaje se llama _____.",
+      "de": "'She was ruined. How could she have trusted him?' — third-person narration blending with a character's inner voice is called _____."
+    },
+    "610ccfd76c": {
+      "a": "¿Tus papás tienen una casa grande? — Sí, they ___ .",
+      "de": "Have your parents got a big house? — Yes, they ___ ."
+    },
+    "6110df7d2e": {
+      "a": "Mi hermana ___ tocar la guitarra pero ___ cantar.",
+      "de": "My sister ___ play the guitar but she ___ sing."
+    },
+    "6158f24bec": {
+      "a": "Insistió en que la decisión _____ (not reverse).",
+      "de": "He insisted that the decision _____ (not reverse)."
+    },
+    "6176c0fd43": {
+      "a": "La periodista _____ dio la primicia ganó un premio.",
+      "de": "The journalist _____ broke the story won an award."
+    },
+    "617bb72e20": {
+      "a": "Si toma el remedio, se mejora.",
+      "de": "If she takes the medicine, she get better."
+    },
+    "61821fcb5b": {
+      "a": "Un documento que empieza con 'Dear Sir/Madam' y termina con 'Yours faithfully' sigue las convenciones de _____.",
+      "de": "A document beginning 'Dear Sir/Madam' and ending 'Yours faithfully' follows the conventions of a _____."
+    },
+    "61eabf3ef8": {
+      "a": "Nunca _____ un caso tan complejo en toda mi carrera.",
+      "de": "Never _____ such a complex case in my entire career."
+    },
+    "6202fa2436": {
+      "a": "El editor preguntó _____ la nota estaba lista.",
+      "de": "The editor asked _____ the article was ready."
+    },
+    "6208bcefd5": {
+      "a": "_____ el costo económico de las sanciones, siguen siendo una de las pocas herramientas no militares disponibles.",
+      "de": "_____ the economic cost of sanctions, they remain one of the few non-military tools available."
+    },
+    "627b925057": {
+      "a": "Ya es hora de que _____ (have) esta conversación.",
+      "de": "It's about time we _____ (have) this conversation."
+    },
+    "62dce71db6": {
+      "a": "___ el almuerzo en la escuela.",
+      "de": "We ___ lunch at school."
+    },
+    "630282e366": {
+      "a": "_____ respecto a la metodología, los investigadores eligieron un enfoque mixto.",
+      "de": "_____ respect to the methodology, the researchers chose a mixed-methods approach."
+    },
+    "6340ee9e17": {
+      "a": "Los hijos de mi tío son mis ___.",
+      "de": "My uncle's children are my ___."
+    },
+    "6422625c7b": {
+      "a": "Ellos planean _____ al exterior después de recibirse.",
+      "de": "They plan _____ abroad after graduation."
+    },
+    "64644483d2": {
+      "a": "Un tono narrativo que trata temas serios con una diversión socarrona y emocionalmente distante se llama distancia _____.",
+      "de": "A narrative tone that treats serious subjects with wry, emotionally detached amusement is called _____ detachment."
+    },
+    "64754cddbd": {
+      "a": "Él ___ al trabajo cuando vio el accidente.",
+      "de": "He ___ to work when he saw the accident."
+    },
+    "64aa6d05e8": {
+      "a": "Ella _____ tener una alergia. Todavía no estamos seguros.",
+      "de": "She _____ have an allergy — we're not sure yet."
+    },
+    "64f37ccc2f": {
+      "a": "Ellos ___ en París en 2020.",
+      "de": "They ___ in Paris in 2020."
+    },
+    "6501eba9c7": {
+      "a": "Tengo dos hermanos.",
+      "de": "I have two brother."
+    },
+    "65cb110d84": {
+      "a": "Describir a los mismos manifestantes como 'luchadores por la libertad' o como 'terroristas' ejemplifica el poder del lenguaje _____.",
+      "de": "Describing protesters as 'freedom fighters' versus 'terrorists' for the same group exemplifies the power of _____ language."
+    },
+    "65d33d7cf6": {
+      "a": "¿Ella es profesora? — Sí, ___.",
+      "de": "Is she a teacher? — Yes, ___."
+    },
+    "661c3b2dc7": {
+      "a": "Los viajeros _____ respetar las costumbres del lugar.",
+      "de": "Travelers _____ respect local customs."
+    },
+    "67125cb3d1": {
+      "a": "Si _____ (not / drink) agua, te vas a deshidratar.",
+      "de": "If you _____ (not / drink) water, you'll get dehydrated."
+    },
+    "6713304401": {
+      "a": "La organización _____ objetivo es proteger la fauna necesita más fondos.",
+      "de": "The organization _____ goal is to protect wildlife needs more funding."
+    },
+    "67524ee778": {
+      "a": "El ingenio de Oscar Wilde suele describirse como _____: agudo, mordaz y a veces cruel, pero siempre elegante.",
+      "de": "Oscar Wilde's wit is often described as _____ — sharp, biting, and occasionally cruel, but always elegant."
+    },
+    "6773f8f637": {
+      "a": "¡Mirá esas nubes! _____ llover.",
+      "de": "Look at those clouds. It _____ rain!"
+    },
+    "6789f46616": {
+      "a": "El experimento original se replicó tres veces. Cada réplica _____ la misma metodología.",
+      "de": "The original experiment was replicated three times. Each replication _____ the same methodology."
+    },
+    "678da76853": {
+      "a": "No habría perdido el tren si _____ salido antes.",
+      "de": "He wouldn't have missed the train if he _____ earlier."
+    },
+    "6792dce71c": {
+      "a": "La publicación _____ se hizo viral era falsa.",
+      "de": "The social media post _____ went viral was a fake."
+    },
+    "67a4b7bf84": {
+      "a": "¿_____ tus papás en la ciudad?",
+      "de": "_____ your parents live in the city?"
+    },
+    "67e2896086": {
+      "a": "_____ enfoque tome la comunidad internacional, hay que atacar las causas de fondo del conflicto.",
+      "de": "_____ approach is taken by the international community, the root causes of the conflict must be addressed."
+    },
+    "67f42ec226": {
+      "a": "'What do you do?' pregunta por tu _____.",
+      "de": "'What do you do?' asks about your _____."
+    },
+    "682d3b7faf": {
+      "a": "Hacer chistes sobre los propios defectos o momentos vergonzosos para hacer reír al público se llama _____.",
+      "de": "Joking about your own failings or embarrassing moments to make an audience laugh is called _____."
+    },
+    "6903239ddd": {
+      "a": "¿Hablan inglés? — Sí, _____.",
+      "de": "Do they speak English? — Yes, _____."
+    },
+    "690e2c77f4": {
+      "a": "Son las 3:00. ¿Cómo se dice?",
+      "de": "It's 3:00. How do you say it?"
+    },
+    "691aa2efd9": {
+      "a": "Yo ___ como comida rápida. Tal vez una vez por mes. (a veces)",
+      "de": "I ___ eat fast food. Maybe once a month. (a veces)"
+    },
+    "69271b58ec": {
+      "a": "La parada del colectivo está _____ el supermercado. (cerca)",
+      "de": "The bus stop is _____ the supermarket. (cerca)"
+    },
+    "69642bf0cc": {
+      "a": "¿Tenés mascota? — No, _____.",
+      "de": "Have you got a pet? — No, _____."
+    },
+    "69950c27e7": {
+      "a": "El humor inexpresivo funciona porque el comediante usa gestos exagerados para avisar que es un chiste.",
+      "de": "Deadpan humor is effective because the comedian uses exaggerated facial expressions to signal the joke."
+    },
+    "69a82a77b6": {
+      "a": "Usar estadísticas, datos y argumentos de causa y efecto para sostener una postura es sobre todo una apelación a _____.",
+      "de": "Using statistics, data, and cause-effect arguments to make a case is primarily an appeal to _____."
+    },
+    "69a87ab122": {
+      "a": "Él _____ trabajar los domingos. No es obligatorio.",
+      "de": "He _____ work on Sundays. It's not required."
+    },
+    "69e7d822ef": {
+      "a": "Él trabaja acá _____ 2019.",
+      "de": "He has worked here _____ 2019."
+    },
+    "6a46f1d4f4": {
+      "a": "El orador usó pathos al presentar un análisis estadístico detallado de datos económicos.",
+      "de": "The speaker used pathos by presenting a detailed statistical analysis of economic data."
+    },
+    "6a7d43742e": {
+      "a": "¿Cuánto hace que _____ mirando esa serie?",
+      "de": "How long _____ you been watching that series?"
+    },
+    "6aec1c7803": {
+      "a": "Si ella _____ el ascenso, va a estar chocha.",
+      "de": "If she _____ the promotion, she'll be thrilled."
+    },
+    "6aef447219": {
+      "a": "Ojalá _____ (choose) otra carrera.",
+      "de": "I wish I _____ (choose) a different career."
+    },
+    "6b0c8e3893": {
+      "a": "El primer mes del año es _____.",
+      "de": "The first month of the year is _____."
+    },
+    "6b2f65c379": {
+      "a": "_____ tirar tanta comida. Suma emisiones.",
+      "de": "We _____ waste so much food — it contributes to emissions."
+    },
+    "6b6737d54c": {
+      "a": "El noticiero _____ a las 9 de la noche todos los días.",
+      "de": "The news _____ at 9 pm every evening."
+    },
+    "6b80294234": {
+      "a": "¿Cómo se deletrea 'book'?",
+      "de": "How do you spelling 'book'?"
+    },
+    "6bc668f0cd": {
+      "a": "_____ (read) un libro buenísimo ahora mismo.",
+      "de": "I _____ (read) a great book right now."
+    },
+    "6bd20d3994": {
+      "a": "Es esencial que el poder judicial _____ independiente de toda injerencia política.",
+      "de": "It is essential that the judiciary _____ independent of all political interference."
+    },
+    "6bfa78bbe0": {
+      "a": "Los resultados _____ publicarse el mes que viene.",
+      "de": "The results _____ to be published next month."
+    },
+    "6cab20fd85": {
+      "a": "Hoy es lunes.",
+      "de": "Today are Monday."
+    },
+    "6d330b7ea4": {
+      "a": "Son las 7:00. La clase empieza ___ las siete.",
+      "de": "It's 7:00. The class starts ___ seven o'clock."
+    },
+    "6d45abc3ee": {
+      "a": "¿___ tu hermana nadar?",
+      "de": "___ your sister swim?"
+    },
+    "6d4970d763": {
+      "a": "_____ sea el resultado de las negociaciones de paz, tiene que haber mecanismos de cumplimiento desde el inicio.",
+      "de": "_____ outcome the peace talks produce, compliance mechanisms must be in place from the outset."
+    },
+    "6dea560c83": {
+      "a": "Él es de México. Habla ___.",
+      "de": "He is from Mexico. He speaks ___."
+    },
+    "6e6c6a5f21": {
+      "a": "Ella _____ el trabajo si se hubiera postulado.",
+      "de": "She _____ the job if she had applied."
+    },
+    "6e73a8f545": {
+      "a": "La científica _____ descubrió esta especie ganó el Premio Nobel.",
+      "de": "The scientist _____ discovered this species won the Nobel Prize."
+    },
+    "6f7c7e9108": {
+      "a": "La casa _____ grande.",
+      "de": "The house _____ big."
+    },
+    "6fd0a1585c": {
+      "a": "¿___ tus llaves? (cerca, varias llaves)",
+      "de": "___ your keys? (cerca, varias llaves)"
+    },
+    "701cb3f7fd": {
+      "a": "¿Cuáles de estas letras son vocales?",
+      "de": "Which letters are vowels?"
+    },
+    "703183b371": {
+      "a": "Él ___ al ajedrez con su abuelo.",
+      "de": "He ___ chess with his grandfather."
+    },
+    "70ad57068c": {
+      "a": "¡Mirá esas nubes! _____ nevar.",
+      "de": "Look at those clouds. It _____ snow!"
+    },
+    "70adaee131": {
+      "a": "Directo: 'Stop spreading misinformation!' → Él les dijo _____ desinformación.",
+      "de": "Direct: 'Stop spreading misinformation!' → He told them _____ misinformation."
+    },
+    "70d9f870dc": {
+      "a": "Mientras ella ___ , sonó el teléfono.",
+      "de": "While she ___ , the phone rang."
+    },
+    "714f9ed45a": {
+      "a": "La elección deliberada de un poeta de usar palabras de raíz latina y polisílabas para dar grandiosidad refleja una atención consciente a _____.",
+      "de": "A poet's deliberate choice to use Latinate, polysyllabic words to create grandeur reflects conscious attention to _____."
+    },
+    "71588a2e60": {
+      "a": "A él no le gustan las verduras.",
+      "de": "He doesn't likes vegetables."
+    },
+    "716ffecbf5": {
+      "a": "Ella a veces llega tarde a clase.",
+      "de": "She sometimes is late for class."
+    },
+    "71a5a50354": {
+      "a": "Buenas noches, nos vemos mañana.",
+      "de": "Good night, see you tomorrow you."
+    },
+    "71c64566ff": {
+      "a": "_____ la ley aplicado diez años antes, hoy la situación sería distinta.",
+      "de": "_____ the legislation been implemented ten years earlier, the situation today would be different."
+    },
+    "71cddfeac6": {
+      "a": "Los datos sugieren que la correlación entre las variables _____ estadísticamente significativa.",
+      "de": "The data suggests that the correlation between the variables _____ statistically significant."
+    },
+    "71ebc53516": {
+      "a": "Me ___ a las 7 esta mañana.",
+      "de": "I ___ up at 7 this morning."
+    },
+    "721a69ca99": {
+      "a": "El primer estudio encontró un efecto significativo, y _____.",
+      "de": "The first study found a significant effect, and _____."
+    },
+    "72b118f545": {
+      "a": "_____ (drink) por lo menos ocho vasos de agua por día.",
+      "de": "You _____ (drink) at least eight glasses of water a day."
+    },
+    "72b723dd46": {
+      "a": "Recién cuando la evidencia se verificó de forma independiente _____ el editor en publicar la nota.",
+      "de": "Only when the evidence had been independently verified _____ the editor agree to publish the story."
+    },
+    "743a9efdba": {
+      "a": "Lamentamos informarle que no podemos ayudar.",
+      "de": "We are sorry to inform you that we can't help."
+    },
+    "7462d97ea1": {
+      "a": "Este es el río _____ agua está contaminada.",
+      "de": "This is the river _____ water has been contaminated."
+    },
+    "751a19d192": {
+      "a": "Si hubiéramos salido antes, habríamos llegado a tiempo.",
+      "de": "If we had left earlier, we would arrived on time."
+    },
+    "752126efc8": {
+      "a": "Para cuando llegues, yo ya _____ el informe.",
+      "de": "By the time you arrive, I _____ the report."
+    },
+    "753f584149": {
+      "a": "Un elemento que se repite (imagen, símbolo, frase o idea) y refuerza los temas centrales a lo largo del texto se llama _____.",
+      "de": "A recurring element — image, symbol, phrase, or idea — that reinforces central themes throughout a text is called a _____."
+    },
+    "7565b0c943": {
+      "a": "Ella tiene un perro.",
+      "de": "She have a dog."
+    },
+    "75e88e63e5": {
+      "a": "Tokio es _____ de lo que esperaba.",
+      "de": "Tokyo is _____ than I expected."
+    },
+    "766a8efb7d": {
+      "a": "A él no le gusta la pizza.",
+      "de": "He don't like pizza."
+    },
+    "76950a30d8": {
+      "a": "Ella es de Brasil. Habla _____. (portugués)",
+      "de": "She is from Brazil. She speaks _____. (portugués)"
+    },
+    "76c3a91907": {
+      "a": "¿Disfrutás ___? Me encanta ir a lugares nuevos.",
+      "de": "Do you enjoy ___? I love going to new places."
+    },
+    "76c56dcbaf": {
+      "a": "___ nombre es Carlos.",
+      "de": "___ name is Carlos."
+    },
+    "7754e76873": {
+      "a": "El hotel ___ gimnasio y pileta.",
+      "de": "The hotel ___ a gym and a swimming pool."
+    },
+    "7756a1660f": {
+      "a": "¿Tu hermana sabe hablar francés? — Sí, _____.",
+      "de": "Can your sister speak French? — Yes, _____."
+    },
+    "77708ebb23": {
+      "a": "¿Qué tipo de comida ___?",
+      "de": "What kind of food ___ you like?"
+    },
+    "779aa1573c": {
+      "a": "Me dijo que nunca _____ visto algo así en su carrera.",
+      "de": "She told me she _____ never seen anything like it in her career."
+    },
+    "77b0e37049": {
+      "a": "Por más difíciles que hayan sido las negociaciones, las dos partes hicieron concesiones importantes.",
+      "de": "Much as that the negotiations have been difficult, both parties have made substantial concessions."
+    },
+    "77ee8bb777": {
+      "a": "¿___ un supermercado cerca de acá? — Sí, hay.",
+      "de": "___ a supermarket near here? — Yes, there is."
+    },
+    "77f55360f5": {
+      "a": "Los resultados del metaanálisis contradicen _____ de los estudios individuales.",
+      "de": "The findings of the meta-analysis contradict _____ of the individual studies."
+    },
+    "7823becc9e": {
+      "a": "Él ___ tele después de cenar.",
+      "de": "He ___ TV after dinner."
+    },
+    "783f697ed0": {
+      "a": "Escribo para _____ mi disconformidad con el servicio prestado.",
+      "de": "I am writing to _____ my dissatisfaction with the service provided."
+    },
+    "786f4fc82e": {
+      "a": "_____ las negociaciones de paz prosperen, se va a establecer un marco para un alto el fuego permanente.",
+      "de": "_____ the peace talks succeed, a framework for a permanent ceasefire will be established."
+    },
+    "789259692f": {
+      "a": "Las postulaciones _____ (accept) hasta el 30.",
+      "de": "Applications _____ (accept) until the 30th."
+    },
+    "78eeb70958": {
+      "a": "Mi papá ___ hablar tres idiomas.",
+      "de": "My father ___ speak three languages."
+    },
+    "790e554b94": {
+      "a": "Su última novela, _____ terminé anoche, es brillante.",
+      "de": "Her latest novel, _____ I finished last night, was brilliant."
+    },
+    "791474d657": {
+      "a": "¿Tenés mascotas? — No, I ___ .",
+      "de": "Have you got any pets? — No, I ___ ."
+    },
+    "79850bb207": {
+      "a": "___ andar a caballo.",
+      "de": "They ___ ride a horse."
+    },
+    "7a0a729cdc": {
+      "a": "Ella no tiene auto. ¿___ una bici?",
+      "de": "She hasn't got a car. ___ she got a bike?"
+    },
+    "7a3cf86de6": {
+      "a": "Mi hermano _____ (have) el desayuno a las 7.",
+      "de": "My brother _____ (have) breakfast at 7."
+    },
+    "7a8e1d3503": {
+      "a": "_____ más me preocupa es la falta de planificación a largo plazo.",
+      "de": "_____ concerns me most is the lack of long-term planning."
+    },
+    "7ae4b43077": {
+      "a": "Negó _____ los documentos.",
+      "de": "He denied _____ the documents."
+    },
+    "7b8a3fd8fc": {
+      "a": "_____ (come to light) que varios países venían exagerando de forma sistemática su aporte de energía renovable.",
+      "de": "It _____ (come to light) that several nations had systematically overstated their renewable energy contributions."
+    },
+    "7c315ef3b2": {
+      "a": "El algoritmo _____ contenido se les muestra a los usuarios se llama burbuja de filtro.",
+      "de": "The algorithm _____ content is shown to users is called a filter bubble."
+    },
+    "7d2ca9921e": {
+      "a": "Reservaste el hotel, ¿no?",
+      "de": "You booked the hotel, did you?"
+    },
+    "7d511fb3bf": {
+      "a": "Son las 2:30. ¿Cómo se dice?",
+      "de": "It's 2:30. How do you say it?"
+    },
+    "7d737f0116": {
+      "a": "Surgió que el esquema de topes y comercio de emisiones estaba mal diseñado desde el principio.",
+      "de": "It emerges that the cap-and-trade scheme had been poorly designed from the outset."
+    },
+    "7d86fd7348": {
+      "a": "Ya debería haber terminado.",
+      "de": "She should has finished by now."
+    },
+    "7d91a7b202": {
+      "a": "Un resumen analítico (précis) exige _____.",
+      "de": "A précis requires you to _____."
+    },
+    "7e323a146e": {
+      "a": "En la escritura académica habría que evitar los atenuadores como 'it seems' porque debilitan los argumentos.",
+      "de": "In academic writing, hedging language such as 'it seems' should be avoided because it makes arguments sound weak."
+    },
+    "7e3b35516c": {
+      "a": "Ellos _____ tomar el tren de la noche.",
+      "de": "They _____ take the night train."
+    },
+    "7e99799153": {
+      "a": "El concierto al que fui anoche se suspendió.",
+      "de": "The concert which I attended last night, was canceled."
+    },
+    "7ec493b39f": {
+      "a": "¿Tu perro hace trucos? — No, it ___ .",
+      "de": "Can your dog do tricks? — No, it ___ ."
+    },
+    "7efdeb97e0": {
+      "a": "¿Son ___ tus anteojos? (los que están en la mesa cerca tuyo)",
+      "de": "Are ___ your glasses? (las que están en la mesa cerca tuyo)"
+    },
+    "7f27db77cb": {
+      "a": "El mercado está _____ el cine. (cruzando la calle)",
+      "de": "The market is _____ the movie theater. (cruzando la calle)"
+    },
+    "7f45375806": {
+      "a": "Un narrador que conoce los pensamientos de todos los personajes y todos los hechos se llama narrador _____.",
+      "de": "A narrator who knows the thoughts of all characters and all events is called an _____ narrator."
+    },
+    "7f4a8e2715": {
+      "a": "Vas a bajar de peso si _____ más.",
+      "de": "You'll lose weight if you _____ more."
+    },
+    "7ffbaac47b": {
+      "a": "_____ comer más verduras.",
+      "de": "You _____ eat more vegetables."
+    },
+    "8014101a2e": {
+      "a": "Cuando quien media explica no solo las palabras sino el contexto cultural, el humor o las referencias para un público de otra cultura, está haciendo mediación _____.",
+      "de": "When a mediator explains not just words but cultural context, humor, or references for a different cultural audience, they are performing _____ mediation."
+    },
+    "8021613b9d": {
+      "a": "Pocas veces _____ una sola nota un impacto tan inmediato y duradero en las políticas públicas.",
+      "de": "Rarely _____ a single story have such an immediate and lasting impact on public policy."
+    },
+    "805008691a": {
+      "a": "Ella _____ (have) que operarse si el remedio no funciona.",
+      "de": "She _____ (have) surgery if the medication doesn't work."
+    },
+    "805f6afb90": {
+      "a": "_____ (work) cuando se cortó la luz.",
+      "de": "I _____ (work) when the power went out."
+    },
+    "807c4970a5": {
+      "a": "Se cree que el manuscrito _____ (write) de forma anónima en el siglo XVII.",
+      "de": "The manuscript is believed _____ (write) anonymously in the seventeenth century."
+    },
+    "80c32bb5e0": {
+      "a": "Vivo _____ Buenos Aires.",
+      "de": "I live _____ Buenos Aires."
+    },
+    "8178ac15fa": {
+      "a": "¿Tus papás están en casa? (sí) — Yes, they _____.",
+      "de": "Are your parents at home? (sí) — Yes, they _____."
+    },
+    "81a130ed66": {
+      "a": "La ironía dramática ocurre cuando un personaje dice lo contrario de lo que quiere decir.",
+      "de": "Dramatic irony occurs when a character says the opposite of what they mean."
+    },
+    "81a76824f4": {
+      "a": "Dijo que _____ terminado el informe.",
+      "de": "She said she _____ finished the report."
+    },
+    "81f05fca43": {
+      "a": "El contrato se firmó el lunes pasado.",
+      "de": "The contract was sign last Monday."
+    },
+    "823c9b727f": {
+      "a": "Son las tres menos _____. (2:45)",
+      "de": "It's quarter _____ three. (2:45)"
+    },
+    "828ef74da0": {
+      "a": "Directo: 'I will send the email.' → Ella dijo que _____ mandar el mail.",
+      "de": "Direct: 'I will send the email.' → She said she _____ send the email."
+    },
+    "82994439b7": {
+      "a": "El gato está ___ la caja.",
+      "de": "The cat is ___ the box."
+    },
+    "82a9287160": {
+      "a": "_____ plantas nuevas de energía renovable en todo el país.",
+      "de": "New renewable energy plants _____ across the country."
+    },
+    "82d6b55408": {
+      "a": "La ayuda se va a liberar _____ los corredores humanitarios se mantengan abiertos y accesibles.",
+      "de": "The aid will be released _____ the humanitarian corridors are kept open and accessible."
+    },
+    "830e4850bd": {
+      "a": "Nosotros _____ ir caminando a la escuela todos los días cuando éramos chicos.",
+      "de": "We _____ walk to school every day when we were kids."
+    },
+    "83a8e08a57": {
+      "a": "Ella _____ (buy) un teléfono nuevo ayer.",
+      "de": "She _____ (buy) a new phone yesterday."
+    },
+    "83d0582df7": {
+      "a": "Cuando objetos, personajes o hechos representan ideas abstractas más allá de su sentido literal a lo largo de todo un texto, eso se llama _____.",
+      "de": "When objects, characters, or events represent abstract ideas beyond their literal meaning throughout a whole text, this is called _____."
+    },
+    "8403afa758": {
+      "a": "Se acordó de _____ exactamente este argumento en su primer seminario de filosofía hace muchos años.",
+      "de": "She remembered _____ this exact argument in her first philosophy seminar many years ago."
+    },
+    "84067dbf11": {
+      "a": "Disculpá, ¿___ sale la entrada al zoológico?",
+      "de": "Excuse me, ___ is the ticket for the zoo?"
+    },
+    "841d810087": {
+      "a": "Ella _____ (cook) la cena en este momento.",
+      "de": "She _____ (cook) dinner at the moment."
+    },
+    "842bc61013": {
+      "a": "Se cree que el concepto _____ (originate) en la filosofía griega antigua antes de que Aristóteles lo codificara.",
+      "de": "The concept is thought _____ (originate) in ancient Greek philosophy before being codified by Aristotle."
+    },
+    "8430593023": {
+      "a": "¿Él es de España? — No, ___ de Italia.",
+      "de": "Is he from Spain? — No, ___ from Italy."
+    },
+    "843ab9762f": {
+      "a": "¿_____ estudiantes? (¿Son ellos...?)",
+      "de": "_____ they students? (¿Son ellos...?)"
+    },
+    "8478eb0329": {
+      "a": "Hoy es ___. (lunes)",
+      "de": "Today is ___. (lunes)"
+    },
+    "849dc31202": {
+      "a": "Se dice que el sospechoso _____ (flee) del país.",
+      "de": "The suspect is said _____ (flee) the country."
+    },
+    "84cf8a2466": {
+      "a": "El puente, _____ construcción llevó cinco años, se inauguró el mes pasado.",
+      "de": "The bridge, _____ construction took five years, opened last month."
+    },
+    "84e74bb351": {
+      "a": "A mí _____ (not / like) las verduras, pero ahora me encantan.",
+      "de": "I _____ (not / like) vegetables, but now I love them."
+    },
+    "84fc43d6d1": {
+      "a": "Fue la falta de comunicación _____ causó el conflicto.",
+      "de": "It was the lack of communication _____ caused the conflict."
+    },
+    "852a3d323a": {
+      "a": "El día después del domingo es _____.",
+      "de": "The day after Sunday is _____."
+    },
+    "85606e0c5a": {
+      "a": "¿A ella le gusta la pizza?",
+      "de": "Does she likes pizza?"
+    },
+    "85ba419bae": {
+      "a": "¿Cómo se dice el número 0?",
+      "de": "How do you say the number 0?"
+    },
+    "85ef6307d0": {
+      "a": "_____ ser algo serio. Deberías ver a un médico.",
+      "de": "It _____ be serious — you should see a doctor."
+    },
+    "860c838b83": {
+      "a": "Él es de Estados Unidos. Es _____. (estadounidense)",
+      "de": "He is from the United States. He is _____. (estadounidense)"
+    },
+    "860dda7627": {
+      "a": "Me _____ a las siete todos los días.",
+      "de": "I _____ up at seven every day."
+    },
+    "861ccaffa4": {
+      "a": "Creo que los autos eléctricos _____ reemplazar a los de nafta en algún momento.",
+      "de": "I think electric cars _____ replace gas-powered cars eventually."
+    },
+    "8620680df5": {
+      "a": "¿Son de Italia? — No, ___.",
+      "de": "Are they from Italy? — No, ___."
+    },
+    "8631df368e": {
+      "a": "_____ más me cuesta es escribir claro bajo presión.",
+      "de": "_____ I find most challenging is writing clearly under pressure."
+    },
+    "86610a954d": {
+      "a": "Entre el enfoque conductual y el cognitivo, el _____ se centra en los procesos mentales internos.",
+      "de": "Between behavioral and cognitive approaches, the _____ focuses on internal mental processes."
+    },
+    "866ef32385": {
+      "a": "¡Mirá! El bebé ___ en este momento.",
+      "de": "Look! The baby ___ right now."
+    },
+    "869ba0691e": {
+      "a": "¿Cuánto hace que _____ trabajado acá?",
+      "de": "How long _____ you worked here?"
+    },
+    "86c449ff45": {
+      "a": "_____ querían era más tiempo, no más plata.",
+      "de": "_____ they wanted was more time, not more money."
+    },
+    "86fcd83823": {
+      "a": "Nosotros _____ (drive) a la costa cuando empezó a llover.",
+      "de": "We _____ (drive) to the coast when it started to rain."
+    },
+    "873b01f31a": {
+      "a": "_____ que el punto de no retorno de la pérdida de hielo ártico tal vez ya se haya alcanzado.",
+      "de": "It _____ that the tipping point for irreversible Arctic ice loss may already have been reached."
+    },
+    "8752c7421c": {
+      "a": "Es ampliamente _____ que las metas de cero neto a 2050 van a requerir una cooperación internacional sin precedentes.",
+      "de": "It is widely _____ that the 2050 net zero targets will require unprecedented international cooperation."
+    },
+    "883440ce65": {
+      "a": "Él es actor.",
+      "de": "He is a actor."
+    },
+    "888aeb94da": {
+      "a": "_____ (try) la comida del lugar. ¡Es buenísima!",
+      "de": "You _____ (try) the local food — it's amazing!"
+    },
+    "88a4ff500f": {
+      "a": "A mi papá _____ el café. (no / like)",
+      "de": "My dad _____ coffee. (no / like)"
+    },
+    "88cfdc32fe": {
+      "a": "El cine está ___ el hotel. (detrás)",
+      "de": "The movie theater is ___ the hotel. (detrás)"
+    },
+    "891f221823": {
+      "a": "Mi profesor, _____ respeto muchísimo, se jubiló este año.",
+      "de": "My professor, _____ I respect enormously, retired this year."
+    },
+    "892d35fed6": {
+      "a": "La primera letra del alfabeto es _____.",
+      "de": "The first letter of the alphabet is _____."
+    },
+    "893b767c5c": {
+      "a": "Carlos ___ estudiante.",
+      "de": "Carlos ___ a student."
+    },
+    "893c61d180": {
+      "a": "¿Debería llevar efectivo?",
+      "de": "Should I to bring cash?"
+    },
+    "89a083ae10": {
+      "a": "Si hubiera aceptado la oferta de trabajo, ahora _____ en Londres.",
+      "de": "If she had taken the job offer, she _____ in London now."
+    },
+    "89a39961af": {
+      "a": "Más adelante pasó a _____ (develop) un marco ético más matizado en su obra posterior.",
+      "de": "She went on _____ (develop) a more nuanced ethical framework in her later work."
+    },
+    "89c0f565b5": {
+      "a": "Anoche a las 8 ___ la cena.",
+      "de": "We ___ dinner at 8 last night."
+    },
+    "8a10a8fa6b": {
+      "a": "El arrecife de coral _____ (damage) por la suba de la temperatura del mar.",
+      "de": "The coral reef _____ (damage) by rising sea temperatures."
+    },
+    "8a256a2fd3": {
+      "a": "Ella _____ (move) a Portugal. Ya consiguió departamento.",
+      "de": "She _____ (move) to Portugal. She's already found an apartment."
+    },
+    "8a4566e0b8": {
+      "a": "Él sabe usar muy bien la computadora.",
+      "de": "He can to use a computer very well."
+    },
+    "8aa4c23cc8": {
+      "a": "A él _____ la pizza.",
+      "de": "He _____ pizza."
+    },
+    "8ab529db9e": {
+      "a": "La mayoría de los teóricos del humor coincide en que la risa surge de _____: la brecha entre lo que esperamos y lo que de verdad pasa.",
+      "de": "Most humor theorists agree that laughter arises from _____ — the gap between what we expect and what actually occurs."
+    },
+    "8ad6fe777f": {
+      "a": "___ un auto.",
+      "de": "We ___ a car."
+    },
+    "8ae272c9d1": {
+      "a": "Ellos ___ al fútbol en el parque ahora.",
+      "de": "They ___ soccer in the park now."
+    },
+    "8af4194c18": {
+      "a": "Tengo un _____.",
+      "de": "I have a _____."
+    },
+    "8b26df6a43": {
+      "a": "El podcast lo grabó un profesional.",
+      "de": "The podcast was record by a professional."
+    },
+    "8bc45cc5de": {
+      "a": "Ella ___ va al gimnasio. Una o dos veces al año.",
+      "de": "She ___ goes to the gym. About once or twice a year."
+    },
+    "8bcf308f62": {
+      "a": "¿Alguna vez trabajaste en el exterior?",
+      "de": "Did you ever work abroad?"
+    },
+    "8be31524d0": {
+      "a": "Antes _____ que admitir que me equivoqué.",
+      "de": "I'd sooner _____ than admit I was wrong."
+    },
+    "8bfaed30f2": {
+      "a": "¿_____ alquilar un auto?",
+      "de": "_____ you _____ rent a car?"
+    },
+    "8c0977b962": {
+      "a": "Mi abuelo ___ un jardín grande.",
+      "de": "My grandfather ___ a big garden."
+    },
+    "8c21f1980e": {
+      "a": "Hay un señor _____ la puerta. ¿La podés abrir?",
+      "de": "There's a man _____ the door. Can you open it?"
+    },
+    "8cd246f842": {
+      "a": "El sitio que tiene noticias falsas debería cerrarse.",
+      "de": "The website which it has fake news should be closed."
+    },
+    "8d0c94f594": {
+      "a": "Nosotros _____ (watch) el noticiero toda la noche.",
+      "de": "We _____ (watch) the news all evening."
+    },
+    "8d1129f7c5": {
+      "a": "¿Sos de Chile? (no) — _____",
+      "de": "Are you from Chile? (no) — _____"
+    },
+    "8d11585ac3": {
+      "a": "¿Él tiene un perro? — Sí, ___.",
+      "de": "Has he got a dog? — Yes, ___."
+    },
+    "8d237d01d5": {
+      "a": "Están jugando en el patio.",
+      "de": "They is playing in the yard."
+    },
+    "8d26946d2c": {
+      "a": "¿Cómo se pregunta la hora?",
+      "de": "How do you ask for the time?"
+    },
+    "8d980713d8": {
+      "a": "Tengo veintiun libros.",
+      "de": "I have twenty and one books."
+    },
+    "8ddc0dd9ed": {
+      "a": "Ella es de la Argentina. Es ___.",
+      "de": "She is from Argentina. She is ___."
+    },
+    "8de78b7778": {
+      "a": "___ hablar chino. (no pueden)",
+      "de": "They ___ speak Chinese. (no pueden)"
+    },
+    "8df777931b": {
+      "a": "_____ un banco acá. (no)",
+      "de": "There _____ a bank here. (no)"
+    },
+    "8df8fc4452": {
+      "a": "¿___ mascotas?",
+      "de": "___ they got any pets?"
+    },
+    "8e0f8d9fd6": {
+      "a": "Vivimos en una casa grande. ___ casa tiene jardín.",
+      "de": "We live in a big house. ___ house has a garden."
+    },
+    "8e35369d96": {
+      "a": "Preferiría que _____ (not tell) a nadie de esto todavía.",
+      "de": "I'd rather you _____ (not tell) anyone about this yet."
+    },
+    "8e78fc4f35": {
+      "a": "El informe decía que las redes sociales _____ un impacto enorme en los jóvenes.",
+      "de": "The report stated that social media _____ a huge impact on young people."
+    },
+    "8e855e4f5f": {
+      "a": "Pocas veces _____ tanta creatividad en un alumno de primer año.",
+      "de": "Rarely _____ such creativity in a first-year student."
+    },
+    "8e8866d9fe": {
+      "a": "Ellos todavía _____ (not / receive) mi currículum.",
+      "de": "They _____ (not / receive) my résumé yet."
+    },
+    "8eeb327f69": {
+      "a": "Los chicos _____ (learn) sobre temas ambientales en la escuela.",
+      "de": "Children _____ (learn) about environmental issues at school."
+    },
+    "8eeee49a56": {
+      "a": "Ella es médica.",
+      "de": "She am a doctor."
+    },
+    "8f03dca134": {
+      "a": "_____ avisado del cambio de planes. Me agarró sin nada preparado.",
+      "de": "You _____ told me about the change in plans. I was completely unprepared."
+    },
+    "8f5a38056e": {
+      "a": "El filósofo parece _____ este concepto de la tradición kantiana.",
+      "de": "The philosopher appears _____ this concept from the Kantian tradition."
+    },
+    "8faf43ef94": {
+      "a": "Quieren mucho a sus papás.",
+      "de": "They love its parents."
+    },
+    "8fc5e216c6": {
+      "a": "El alfabeto inglés tiene _____ letras. (veintiséis)",
+      "de": "The English alphabet has _____ letters. (veintiséis)"
+    },
+    "9085f57198": {
+      "a": "Ella se _____ (feel) mejor si descansa.",
+      "de": "She _____ (feel) better if she rests."
+    },
+    "908d55bbc4": {
+      "a": "Los chistes que encuentran comicidad en la muerte, el sufrimiento o la guerra se clasifican como humor _____.",
+      "de": "Jokes that find comedy in death, suffering, or war are categorized as _____ humor."
+    },
+    "90cb71c6a6": {
+      "a": "¿___ las noticias?",
+      "de": "___ the news?"
+    },
+    "90ff5d22d1": {
+      "a": "Me ducho todas las mañanas.",
+      "de": "I make a shower every morning."
+    },
+    "911dac3ebe": {
+      "a": "Ella _____ ver a un especialista por el dolor de espalda.",
+      "de": "She _____ see a specialist for her back pain."
+    },
+    "9136629ef3": {
+      "a": "Varios testigos _____ haber visto al sospechoso cerca del edificio.",
+      "de": "Several witnesses _____ to have seen the suspect near the building."
+    },
+    "9136f8e506": {
+      "a": "¿Lo viste?",
+      "de": "Did you saw him?"
+    },
+    "91398e1a14": {
+      "a": "La plataforma _____ bloqueó la cuenta es la red social más grande.",
+      "de": "The platform _____ banned the account is the largest social network."
+    },
+    "91fcb15b92": {
+      "a": "Mis papás ___ en Buenos Aires.",
+      "de": "My parents ___ in Buenos Aires."
+    },
+    "9295bcfa14": {
+      "a": "'She managed to pull off a remarkable comeback against all odds.' El phrasal verb 'pull off' significa _____.",
+      "de": "'She managed to pull off a remarkable comeback against all odds.' The phrasal verb 'pull off' means _____."
+    },
+    "92b9cbec37": {
+      "a": "___ la cena a las ocho.",
+      "de": "They ___ dinner at eight."
+    },
+    "92bc5c380a": {
+      "a": "La frase 'Live to work or work to live' es un ejemplo de antítesis.",
+      "de": "The phrase 'Live to work or work to live' is an example of antithesis."
+    },
+    "92fb519efa": {
+      "a": "Él _____ (spend) dos semanas en Tailandia.",
+      "de": "He _____ (spend) two weeks in Thailand."
+    },
+    "92fba44c15": {
+      "a": "La extradición va a avanzar _____ los tribunales de ambas jurisdicciones aprueben el traslado.",
+      "de": "The extradition will proceed _____ the courts in both jurisdictions approve the transfer."
+    },
+    "93059653c4": {
+      "a": "El alfabeto inglés tiene ___ letras.",
+      "de": "The English alphabet has ___ letters."
+    },
+    "93414392cd": {
+      "a": "Elegir 'I wonder if you might reconsider' en vez de 'Change your mind' en un correo formal demuestra precisión _____.",
+      "de": "Choosing 'I wonder if you might reconsider' rather than 'Change your mind' in a formal email demonstrates _____ precision."
+    },
+    "934363c8b8": {
+      "a": "_____ del acuerdo llevó meses de negociación.",
+      "de": "The _____ of the agreement took months of negotiation."
+    },
+    "93511c76e1": {
+      "a": "Tengo muchas ganas de _____ (start) mi nuevo trabajo.",
+      "de": "I look forward to _____ (start) my new job."
+    },
+    "93c7704c53": {
+      "a": "¿A él le gusta el fútbol? — Sí, _____.",
+      "de": "Does he like soccer? — Yes, _____."
+    },
+    "940ff789d5": {
+      "a": "El protocolo exige que el embajador _____ sus credenciales dentro de la semana.",
+      "de": "The protocol demands that the ambassador _____ his credentials within one week."
+    },
+    "9410e9cecd": {
+      "a": "¿Cómo se dice 40 en inglés?",
+      "de": "How do you say 40 in English?"
+    },
+    "941a8b82c2": {
+      "a": "¿Qué mes cae en verano (en el hemisferio norte)?",
+      "de": "Which month is in summer (in the northern hemisphere)?"
+    },
+    "941e395aee": {
+      "a": "___ nada de plata.",
+      "de": "They ___ any money."
+    },
+    "944df6d005": {
+      "a": "Me encanta ___. Voy todos los sábados a la mañana.",
+      "de": "I love ___. I go every Saturday morning."
+    },
+    "946425f13f": {
+      "a": "¡Escuchá! Alguien ___ el piano.",
+      "de": "Listen! Someone ___ the piano."
+    },
+    "94908df2af": {
+      "a": "___ dos escuelas en mi calle.",
+      "de": "___ two schools in my street."
+    },
+    "94f5c4e1dc": {
+      "a": "¿En qué mes estamos? ___ March.",
+      "de": "What month is it? ___ March."
+    },
+    "94fd009b73": {
+      "a": "'The committee is kicking the can down the road on pension reform.' Esto significa que el comité está _____.",
+      "de": "'The committee is kicking the can down the road on pension reform.' This means the committee is _____."
+    },
+    "953623f498": {
+      "a": "Él _____ (watch) dibujitos todos los sábados.",
+      "de": "He _____ (watch) cartoons every Saturday."
+    },
+    "954395d251": {
+      "a": "Los hijos de mi tío son mis _____. (primos)",
+      "de": "My uncle's children are my _____. (primos)"
+    },
+    "961ee33395": {
+      "a": "Cuando una novela retoma, responde o transforma a propósito una obra literaria anterior, esa relación entre textos se llama _____.",
+      "de": "When a novel deliberately echoes, responds to, or transforms an earlier literary work, this relationship between texts is called _____."
+    },
+    "9626a72a14": {
+      "a": "_____ es un horario de trenes. (cerca, singular)",
+      "de": "_____ is a train timetable. (cerca, singular)"
+    },
+    "96951cd9c9": {
+      "a": "Nosotros _____ (study) para el examen ahora mismo.",
+      "de": "We _____ (study) for the exam right now."
+    },
+    "96ccf436b5": {
+      "a": "El uso constante y distintivo que hace un escritor del largo de las oraciones, la elección de palabras, las imágenes y el tono constituye su _____.",
+      "de": "A writer's consistent and distinctive use of sentence length, diction, imagery, and tone constitutes their _____."
+    },
+    "96de84258c": {
+      "a": "Ella _____ una bici nueva.",
+      "de": "She _____ a new bike."
+    },
+    "9789ac3f2e": {
+      "a": "___ en una ciudad grande.",
+      "de": "I ___ in a big city."
+    },
+    "979414ac2a": {
+      "a": "Él _____ (be) con sobrepeso, pero cambió la alimentación.",
+      "de": "He _____ (be) overweight, but he changed his diet."
+    },
+    "97a086eef5": {
+      "a": "¿Qué _____ si perdieras el trabajo?",
+      "de": "What _____ you do if you lost your job?"
+    },
+    "97a27167cd": {
+      "a": "Ella es de China, habla chino.",
+      "de": "She is from China, she speak Chinese."
+    },
+    "97a8f2312a": {
+      "a": "Nosotros la ___ muy bien en la fiesta.",
+      "de": "We ___ a great time at the party."
+    },
+    "97e5772e17": {
+      "a": "El mes que viene voy a empezar un curso nuevo.",
+      "de": "I will to start a new course next month."
+    },
+    "97f4bb64ea": {
+      "a": "Mi casa está ___ del centro. (lejos)",
+      "de": "My house is ___ the city center. (lejos)"
+    },
+    "98b53fba29": {
+      "a": "Si _____ lo suficiente, te vas a sentir mejor.",
+      "de": "If you _____ enough, you'll feel better."
+    },
+    "98d7fca165": {
+      "a": "Esta es mi hermana. Se llama Ana.",
+      "de": "This is my sister. Him name is Ana."
+    },
+    "98f330c82b": {
+      "a": "¿Estás cansado? — No, _____ no.",
+      "de": "Are you tired? — No, I _____ not."
+    },
+    "98f7c64f7c": {
+      "a": "Desayuno ___ la mañana.",
+      "de": "I have breakfast ___ the morning."
+    },
+    "98f8cea5ba": {
+      "a": "_____ (visit) diez países hasta ahora.",
+      "de": "I _____ (visit) ten countries so far."
+    },
+    "9927066339": {
+      "a": "Lamento _____ que su trabajo no cumple con los criterios académicos para su publicación.",
+      "de": "I regret _____ you that your paper does not meet the academic standards for publication."
+    },
+    "9a13f40783": {
+      "a": "Los soldados y los médicos suelen desarrollar un humor _____: chistes sobre la muerte o el desastre como forma de sobrellevarlo.",
+      "de": "Soldiers and doctors often develop _____ humor — joking about death or disaster as a coping mechanism."
+    },
+    "9a69e2580e": {
+      "a": "La forma corta de 'she is' es ___.",
+      "de": "The short form of 'she is' is ___."
+    },
+    "9abe17ce2d": {
+      "a": "¿Es ___ el colectivo que va? (el que está acá)",
+      "de": "Is ___ the right bus? (el que está acá)"
+    },
+    "9b78264d7f": {
+      "a": "¿Me deletreás tu nombre?",
+      "de": "Can you spell me your name?"
+    },
+    "9b92cb2320": {
+      "a": "Parece haber entendido la paradoja la primera vez que la leyó, de estudiante.",
+      "de": "She seems to understand the paradox when she first read it as a student."
+    },
+    "9bb5dee496": {
+      "a": "Rebelión en la granja es una metáfora de la Revolución Rusa porque cada animal representa a una figura histórica.",
+      "de": "Animal Farm is a metaphor for the Russian Revolution because each animal represents a historical figure."
+    },
+    "9c1efbbcbb": {
+      "a": "Ella ___ un libro cuando se cortó la luz.",
+      "de": "She ___ a book when the lights went out."
+    },
+    "9c71acf577": {
+      "a": "Habrían ganado el partido si su mejor jugador _____ (play).",
+      "de": "They would have won the match if their best player _____ (play)."
+    },
+    "9c83193db0": {
+      "a": "_____ que no podemos asumir responsabilidad por las pérdidas ocasionadas.",
+      "de": "Please _____ that we cannot accept liability for losses incurred."
+    },
+    "9c98722f53": {
+      "a": "¿Cuánto sale el café?",
+      "de": "How many is the coffee?"
+    },
+    "9cc93a3f06": {
+      "a": "Escribí el número 12 en palabras: _____.",
+      "de": "Write the number 12 in words: _____."
+    },
+    "9cf9052e68": {
+      "a": "Ella es ___ policía.",
+      "de": "She is ___ police officer."
+    },
+    "9d00e3f14f": {
+      "a": "_____ (not / cut) más bosques.",
+      "de": "We _____ (not / cut) down any more forests."
+    },
+    "9d78030009": {
+      "a": "Tengo un ___ y dos ___.",
+      "de": "I have one ___ and two ___."
+    },
+    "9d94dd783b": {
+      "a": "Caminando por la casa vacía, los recuerdos le volvieron.",
+      "de": "Walking through the empty house, the memories came back to her."
+    },
+    "9d9602b617": {
+      "a": "Poco sabía yo de las dificultades que venían.",
+      "de": "Little I did know about the difficulties ahead."
+    },
+    "9e7a2eeeab": {
+      "a": "Ellos _____ (arrive) ya. Me pregunto qué pasó.",
+      "de": "They _____ (arrive) by now. I wonder what happened."
+    },
+    "9e7e4b133b": {
+      "a": "Si hubiera sido más valiente, habría aceptado ese desafío.",
+      "de": "If I had been braver, I would be accepted that challenge."
+    },
+    "9ec419f503": {
+      "a": "Hoy es May ___. (el 3 de mayo)",
+      "de": "Today is May ___. (el 3 de mayo)"
+    },
+    "9efce46f71": {
+      "a": "¿Sabés manejar?",
+      "de": "Do you can drive?"
+    },
+    "9f9e9684da": {
+      "a": "La junta electoral insistió en que todos los votos _____ contados en público.",
+      "de": "The electoral commission insisted that all ballots _____ counted in public."
+    },
+    "9fcf21bba0": {
+      "a": "_____ de la política nueva generó preocupación generalizada.",
+      "de": "The _____ of the new policy caused widespread concern."
+    },
+    "9fd0f4948a": {
+      "a": "'Where are you from?' — Yo ___ de México.",
+      "de": "'Where are you from?' — I ___ from Mexico."
+    },
+    "9fd129cd4b": {
+      "a": "Hoy _____ contentos. (estamos)",
+      "de": "We _____ happy today. (estamos)"
+    },
+    "9fee259138": {
+      "a": "Estoy cocinando la cena ahora.",
+      "de": "I am cook dinner now."
+    },
+    "a020776208": {
+      "a": "¿Qué _____ (do) si fueras activista ambiental?",
+      "de": "What _____ you _____ (do) if you were an environmental activist?"
+    },
+    "a05506bb8f": {
+      "a": "Mientras caminaba, me crucé con un viejo amigo.",
+      "de": "While I walking, I met an old friend."
+    },
+    "a08ed10f88": {
+      "a": "No voy salvo que vos vengas también.",
+      "de": "I won't go unless if you come too."
+    },
+    "a0a4f1190b": {
+      "a": "_____ llegar temprano para hacer el check-in.",
+      "de": "You _____ arrive early to check in."
+    },
+    "a0deb8ebaf": {
+      "a": "El periodista que escribió la nota ganó muchos premios.",
+      "de": "The journalist what wrote the article has won many awards."
+    },
+    "a0f78602cd": {
+      "a": "Ella _____ tres años con este proyecto para cuando esté terminado.",
+      "de": "She _____ this project for three years by the time it's finished."
+    },
+    "a12b316868": {
+      "a": "Un orador que arranca enumerando sus credenciales profesionales y su trayectoria apela sobre todo a _____.",
+      "de": "A speaker who opens by listing their professional credentials and track record is primarily appealing to _____."
+    },
+    "a1332d5dd1": {
+      "a": "Lo que más me preocupa son las consecuencias a largo plazo.",
+      "de": "What concerns me most are the long-term consequences."
+    },
+    "a17f0677c1": {
+      "a": "En un trabajo académico, _____ resume de forma concisa la pregunta de investigación, la metodología, los hallazgos y las conclusiones en 150 a 250 palabras.",
+      "de": "In an academic paper, the _____ concisely summarizes the research question, methodology, findings, and conclusions in 150-250 words."
+    },
+    "a1d52fcd39": {
+      "a": "Tenemos clase el lunes y el martes.",
+      "de": "We have class on Monday and in Tuesday."
+    },
+    "a1ec086432": {
+      "a": "Las autoridades locales deberían _____ la calidad del aire _____ (monitor) de forma continua en las zonas cercanas a plantas industriales.",
+      "de": "Local authorities should _____ air quality _____ (monitor) continuously in areas near industrial sites."
+    },
+    "a1f823fa92": {
+      "a": "¿Cuál es el ordinal de 1?",
+      "de": "What is the ordinal of 1?"
+    },
+    "a231a4b4ac": {
+      "a": "El municipio _____ el río _____ (clean) después de encontrarse pruebas de contaminación industrial.",
+      "de": "The municipality _____ the river _____ (clean) after evidence of industrial contamination was found."
+    },
+    "a254f354b0": {
+      "a": "Si hubiera sabido del plan, habría alertado a las autoridades de inmediato.",
+      "de": "Had I have known about the plan, I would have alerted the authorities immediately."
+    },
+    "a283505c32": {
+      "a": "Él es Carlos. _____ hermana es enfermera. (su, de él)",
+      "de": "This is Carlos. _____ sister is a nurse. (su, de él)"
+    },
+    "a292d07cb4": {
+      "a": "¿Antes trabajaba de noche?",
+      "de": "Did she used to work night shifts?"
+    },
+    "a2f323ca1c": {
+      "a": "¿Qué hora es?",
+      "de": "What time it is?"
+    },
+    "a3453a9f17": {
+      "a": "Tengo un auto nuevo.",
+      "de": "I have a car new."
+    },
+    "a43924e2e8": {
+      "a": "Fui a París el año pasado.",
+      "de": "I have went to Paris last year."
+    },
+    "a450c4e92b": {
+      "a": "La teoría resultó _____ mucho más influyente de lo que sus críticos habían reconocido al principio.",
+      "de": "The theory turned out _____ far more influential than its critics had initially acknowledged."
+    },
+    "a48c3ae6fe": {
+      "a": "Llamar a la misma política 'alivio fiscal' o 'rebaja de impuestos para los ricos' muestra cómo _____ moldea la percepción pública de una información idéntica.",
+      "de": "Referring to the same policy as 'tax relief' versus 'a tax cut for the wealthy' demonstrates how _____ shapes public perception of identical information."
+    },
+    "a4fb797400": {
+      "a": "Igualmente, encantado de conocerte.",
+      "de": "Nice to meet you too much."
+    },
+    "a50428f3ac": {
+      "a": "El estudio es deficiente en la medida en que se apoya en una muestra no representativa.",
+      "de": "The study is flawed inasmuch it relies on a non-representative sample."
+    },
+    "a51cb9eda5": {
+      "a": "Si los gobiernos _____ más, se podría frenar el cambio climático.",
+      "de": "If governments _____ more, climate change could be slowed."
+    },
+    "a53b90757b": {
+      "a": "¿Qué palabra NO suele funcionar como atenuador en la escritura académica?",
+      "de": "Which word does NOT typically function as a hedging device in academic writing?"
+    },
+    "a575c1895c": {
+      "a": "Ella está leyendo una revista.",
+      "de": "She is read a magazine."
+    },
+    "a588d8208b": {
+      "a": "La persona que enseña a los alumnos es un/a _____. (profesor/a)",
+      "de": "A person who teaches students is a _____. (profesor/a)"
+    },
+    "a5e2fe792b": {
+      "a": "La jerga siempre es inapropiada y habría que eliminarla de toda escritura profesional.",
+      "de": "Jargon is always inappropriate and should be eliminated from all professional writing."
+    },
+    "a62207376c": {
+      "a": "Ella decidió _____ un idioma nuevo.",
+      "de": "She decided _____ a new language."
+    },
+    "a63d48b80c": {
+      "a": "_____ en esta empresa desde hace cinco años.",
+      "de": "I _____ in this company for five years."
+    },
+    "a67e1c1a4c": {
+      "a": "Anoche ___ pizza de cena.",
+      "de": "We ___ pizza for dinner last night."
+    },
+    "a68f38b14f": {
+      "a": "_____ (go) a la escuela en colectivo.",
+      "de": "They _____ (go) to school by bus."
+    },
+    "a6d2be0014": {
+      "a": "Ella mira tele todas las noches.",
+      "de": "She watch TV every night."
+    },
+    "a6fbe7d95c": {
+      "a": "Él es de Francia, es francés.",
+      "de": "He is from France, he is French people."
+    },
+    "a705895aef": {
+      "a": "Él está durmiendo.",
+      "de": "He are sleeping."
+    },
+    "a731cc8c70": {
+      "a": "La evidencia _____ (suggest) una relación causal y no de mera correlación.",
+      "de": "The evidence _____ (suggest) a causal rather than correlational relationship."
+    },
+    "a84b7932f8": {
+      "a": "_____ poner mi propio negocio si ahorro lo suficiente.",
+      "de": "I _____ start my own business if I save enough money."
+    },
+    "a86d679c9b": {
+      "a": "Por más difícil que sea la situación, las dos partes tienen que seguir comprometidas con la negociación.",
+      "de": "However the situation may be difficult, both sides must remain committed to the negotiation process."
+    },
+    "a89bcfdbb2": {
+      "a": "_____ fracasen las negociaciones, la comunidad internacional podría recurrir a medidas económicas más duras.",
+      "de": "_____ negotiations fail, the international community may resort to harsher economic measures."
+    },
+    "a8c3cff717": {
+      "a": "El año que viene va a viajar al exterior.",
+      "de": "She going to travel abroad next year."
+    },
+    "a8f47f0416": {
+      "a": "Le gusta la comida ___. (comida de Italia)",
+      "de": "He likes ___ food. (comida de Italia)"
+    },
+    "a92954f370": {
+      "a": "_____ (already / send) mi postulación.",
+      "de": "I _____ (already / send) my application."
+    },
+    "a9613b62b9": {
+      "a": "_____ cocinar pastas. (afirmativo)",
+      "de": "We _____ cook pasta. (afirmativo)"
+    },
+    "a9d0915e26": {
+      "a": "Lo que hizo el denunciante fue exponer un patrón sistemático de censura editorial.",
+      "de": "What the whistleblower done was expose a systematic pattern of editorial suppression."
+    },
+    "aa0a651a65": {
+      "a": "Él ___ un montón de tarea.",
+      "de": "He ___ a lot of homework."
+    },
+    "aa23a6bf96": {
+      "a": "Dejó de _____ el argumento ontológico cuando encontró una falla lógica de fondo.",
+      "de": "She stopped _____ the ontological argument when she found a fundamental logical flaw."
+    },
+    "aa420b8131": {
+      "a": "Ella _____ (speak) francés e inglés.",
+      "de": "She _____ (speak) French and English."
+    },
+    "aa475aff00": {
+      "a": "Las fábricas deberían dejar de contaminar.",
+      "de": "Factories should to stop polluting."
+    },
+    "aac794bc98": {
+      "a": "El periodista _____ entrevista vi fue muy profesional.",
+      "de": "The reporter _____ interview I watched was very professional."
+    },
+    "aacce8c15d": {
+      "a": "Tengo ganas de verte.",
+      "de": "I'm looking forward to see you."
+    },
+    "aacf1bf081": {
+      "a": "Este es _____ (good) hotel de la ciudad.",
+      "de": "This is _____ (good) hotel in the city."
+    },
+    "ab02ac7d19": {
+      "a": "El informe _____ por el equipo todos los meses.",
+      "de": "The report _____ by the team every month."
+    },
+    "ab63420c25": {
+      "a": "El café ___ una terraza con unas vistas bárbaras. (verbo)",
+      "de": "The café ___ got a terrace with great views. (verbo)"
+    },
+    "ab6eacefe0": {
+      "a": "Apenas _____ publicado el desmentido, el periodista inició una demanda por difamación.",
+      "de": "No sooner _____ the retraction been published than the journalist filed a defamation lawsuit."
+    },
+    "ab8cb6a050": {
+      "a": "Los residuos plásticos _____ (dump) al océano todos los días.",
+      "de": "Plastic waste _____ (dump) into the ocean every day."
+    },
+    "abb5e7ebec": {
+      "a": "La política funcionó. _____, tuvo algunas consecuencias no buscadas.",
+      "de": "The policy was effective. _____, it had some unintended consequences."
+    },
+    "abc6ad9423": {
+      "a": "_____ las limitaciones del estudio, los resultados aportan una mirada valiosa sobre el fenómeno.",
+      "de": "_____ the limitations of the study, the findings provide significant insight into the phenomenon."
+    },
+    "abe37b2fe1": {
+      "a": "Mi hermano, _____ vive en Barcelona, viene de visita la semana que viene.",
+      "de": "My brother, _____ lives in Barcelona, is visiting next week."
+    },
+    "ac22e673a4": {
+      "a": "¿Cuánto ___ los sándwiches? (verbo correcto para plural)",
+      "de": "How much ___ the sandwiches cost? (verbo correcto para plural)"
+    },
+    "ac4ff6f033": {
+      "a": "No estoy seguro, pero el turno _____ ser a las 3 de la tarde.",
+      "de": "I'm not sure, but the appointment _____ be at 3 pm."
+    },
+    "ac50c16658": {
+      "a": "Me despierto ___ las siete.",
+      "de": "I wake up ___ seven o'clock."
+    },
+    "ac58cd720d": {
+      "a": "'The economy is a living organism that breathes through its trade networks' usa lenguaje _____ para volver vívido un concepto abstracto.",
+      "de": "'The economy is a living organism that breathes through its trade networks' uses _____ language to make an abstract concept vivid."
+    },
+    "ac797b6191": {
+      "a": "Se van _____ dormir a las once.",
+      "de": "They go _____ bed at eleven."
+    },
+    "accbcbccb1": {
+      "a": "___ colectivos los domingos. (no hay)",
+      "de": "There ___ any buses on Sunday."
+    },
+    "acf6242c79": {
+      "a": "Usar un narrador poco confiable implica siempre que la historia se cuenta en primera persona.",
+      "de": "The use of an unreliable narrator always means the story is told in the first person."
+    },
+    "acf7493a80": {
+      "a": "_____ una casa grande.",
+      "de": "We _____ a big house."
+    },
+    "ad022f8ac6": {
+      "a": "'After the failed launch, the team had to go back to the drawing board.' Esto significa que tuvieron que _____ desde el principio.",
+      "de": "'After the failed launch, the team had to go back to the drawing board.' This means they had to _____ from the beginning."
+    },
+    "ad7e0ab235": {
+      "a": "Los estudiantes están contentos.",
+      "de": "The students is happy."
+    },
+    "ad93061ef3": {
+      "a": "Para cuando llegó la carta, ella ya _____ la casa para siempre.",
+      "de": "By the time the letter arrived, she _____ the house for good."
+    },
+    "ad9fb1733f": {
+      "a": "El libro está _____ la mesa.",
+      "de": "The book is _____ the table."
+    },
+    "adc0af577f": {
+      "a": "Ojalá la oposición se _____ unido antes de la votación; el resultado podría haber sido otro.",
+      "de": "If only the opposition _____ united before the vote; the outcome might have been different."
+    },
+    "ae00441c3c": {
+      "a": "_____ (not / share) tu contraseña con nadie.",
+      "de": "You _____ (not / share) your password with anyone."
+    },
+    "ae0745c210": {
+      "a": "¡Mirá ___ montañas! (lejos, varias)",
+      "de": "Look at ___ mountains! (lejos, varias)"
+    },
+    "ae1fcf92b5": {
+      "a": "En el estilo indirecto libre, “She wondered: will he come tomorrow?” se convierte en:",
+      "de": "In free indirect discourse, “She wondered: will he come tomorrow?” becomes:"
+    },
+    "ae9109c117": {
+      "a": "¡Buenos _____ a todos! (mañana, saludo formal de la mañana)",
+      "de": "Good _____, everyone! (mañana, saludo formal de la mañana)"
+    },
+    "aea20bdf02": {
+      "a": "Van al gimnasio los viernes.",
+      "de": "They goes to the gym on Fridays."
+    },
+    "aeae9f6baa": {
+      "a": "Son las cinco _____. (5:00)",
+      "de": "It's five _____. (5:00)"
+    },
+    "aeb21386d1": {
+      "a": "Me preguntó dónde estaba trabajando.",
+      "de": "She asked where was I working."
+    },
+    "aefa0a67bd": {
+      "a": "¿Qué mes viene antes de diciembre?",
+      "de": "What month comes before December?"
+    },
+    "af3d2f0fda": {
+      "a": "_____ (develop) de vacunas nuevas requiere una inversión importante.",
+      "de": "The _____ (develop) of new vaccines requires significant investment."
+    },
+    "afdc0e2561": {
+      "a": "Por su contraargumento, parece _____ (misunderstand) la premisa central.",
+      "de": "She seems _____ (misunderstand) the central premise based on her counterargument."
+    },
+    "b06f111911": {
+      "a": "'What do you do?' quiere decir:",
+      "de": "'What do you do?' means:"
+    },
+    "b080599e1d": {
+      "a": "¿Cómo se deletrea 'school'?",
+      "de": "How do you spell 'school'?"
+    },
+    "b082439d70": {
+      "a": "_____ es mi libro. (acá, cerca)",
+      "de": "_____ is my book. (acá, cerca)"
+    },
+    "b09e347e6b": {
+      "a": "¿___ ella correr rápido?",
+      "de": "___ she run fast?"
+    },
+    "b0adde4fb5": {
+      "a": "Ella se ___ temprano todas las mañanas.",
+      "de": "She ___ early every morning."
+    },
+    "b0d8bc2163": {
+      "a": "Se va a jubilar temprano _____ encuentre un trabajo que la apasione.",
+      "de": "She'll retire early _____ she finds a new job she loves."
+    },
+    "b15cf5c4df": {
+      "a": "El bosque _____ están talando es la casa de miles de especies.",
+      "de": "The forest _____ is being cut down is home to thousands of species."
+    },
+    "b15ec8ad2a": {
+      "a": "Apenas terminó la entrevista, el conductor recibió una amenaza legal.",
+      "de": "Scarcely had the interview ended when did the presenter receive a legal threat."
+    },
+    "b16e35809d": {
+      "a": "Lo que los analistas venían advirtiendo desde hacía años _____ la falta de control regulatorio en las redes sociales.",
+      "de": "What analysts had warned about for years _____ the lack of regulatory oversight in social media."
+    },
+    "b17550b3dd": {
+      "a": "Me dijo que estaba cansado.",
+      "de": "He said me that he was tired."
+    },
+    "b1a1a500c1": {
+      "a": "Más especies _____ sobrevivir si se protegieran los hábitats.",
+      "de": "More species _____ survive if habitats were protected."
+    },
+    "b1b4725116": {
+      "a": "¿Saben hablar francés? (no) — No, they _____.",
+      "de": "Can they speak French? (no) — No, they _____."
+    },
+    "b204f69387": {
+      "a": "¿_____ manejar?",
+      "de": "_____ you drive?"
+    },
+    "b20675466e": {
+      "a": "¿Cuál de estas preguntas tiene una presuposición oculta que da por sentado que quien escucha dejó de hacer algo?",
+      "de": "Which of these questions contains a hidden presupposition that assumes the listener has stopped a behavior?"
+    },
+    "b21b4a047a": {
+      "a": "Cuando alguien hace un comentario que parece sincero en la superficie pero claramente no hay que tomarlo en serio, decimos que es _____.",
+      "de": "When someone makes a comment that seems earnest on the surface but is clearly not meant to be taken seriously, we say it is _____."
+    },
+    "b254f7e324": {
+      "a": "Le agradeceríamos que _____ a la brevedad.",
+      "de": "We would be grateful if you could _____ at your earliest convenience."
+    },
+    "b26e4cf984": {
+      "a": "Si hubiera menos contaminación, la vida sería mejor.",
+      "de": "If there were less pollution, life will be better."
+    },
+    "b28e202a0e": {
+      "a": "Yo ___ me salteo el desayuno. Desayuno todos los días. (nunca)",
+      "de": "I ___ miss breakfast. I eat it every day. (nunca)"
+    },
+    "b2a6802dbe": {
+      "a": "El perro ___ chiquito.",
+      "de": "The dog ___ small."
+    },
+    "b2eb5e2c21": {
+      "a": "Para fin de la década, la ciudad _____ (transform) por completo.",
+      "de": "By the end of the decade, the city _____ (transform) completely."
+    },
+    "b2ff6edc5b": {
+      "a": "El bathos ocurre cuando un relato construye de forma sostenida hacia un clímax grandioso.",
+      "de": "Bathos occurs when a narrative builds steadily toward a grand climax."
+    },
+    "b392605a50": {
+      "a": "Si me _____ (offer) el trabajo, aceptaría al toque.",
+      "de": "If they _____ (offer) me the job, I would accept immediately."
+    },
+    "b3e8d5110b": {
+      "a": "_____ mi amigo. (eres)",
+      "de": "You _____ my friend. (eres)"
+    },
+    "b418fc05b8": {
+      "a": "Se dio cuenta de que _____ horas sin notar el frío.",
+      "de": "She realized she _____ for hours without noticing the cold."
+    },
+    "b420a1d600": {
+      "a": "Ellos ___ cuando empezó a llover.",
+      "de": "They ___ when it started to rain."
+    },
+    "b4c04e192d": {
+      "a": "_____ un perro. (negativo, sin contracción)",
+      "de": "I _____ got a dog. (negativo, sin contracción)"
+    },
+    "b4f1ec6898": {
+      "a": "La película empieza _____ las ocho.",
+      "de": "The film starts _____ eight."
+    },
+    "b4faa5b22c": {
+      "a": "Ella ___ a la escuela todos los días.",
+      "de": "She ___ to school every day."
+    },
+    "b51535369c": {
+      "a": "Ella tiene que llegar a horario.",
+      "de": "She musts arrive on time."
+    },
+    "b56ce88a66": {
+      "a": "_____ entregar el informe para el viernes. Es la fecha límite.",
+      "de": "You _____ submit your report by Friday. It's the deadline."
+    },
+    "b647d0b16a": {
+      "a": "¿___ sale un café acá?",
+      "de": "___ much is a coffee here?"
+    },
+    "b6bd7e189c": {
+      "a": "_____ llegar tarde a una entrevista de trabajo.",
+      "de": "You _____ arrive late to a job interview."
+    },
+    "b6d7e50bbb": {
+      "a": "_____ (take) un montón de fotos en este viaje.",
+      "de": "I _____ (take) a lot of photos on this trip."
+    },
+    "b702438660": {
+      "a": "En la escritura formal se prefiere 'At this point in time' antes que 'now' porque suena más preciso.",
+      "de": "'At this point in time' is preferred over 'now' in formal writing because it sounds more precise."
+    },
+    "b70df9b427": {
+      "a": "Seguí ___ y doblá a la izquierda en el semáforo.",
+      "de": "Go straight ___ and turn left at the lights."
+    },
+    "b70fa7aeaf": {
+      "a": "Un amigo te pregunta: 'How are you?'. Te sentís muy bien. ¿Qué decís?",
+      "de": "Your friend asks: 'How are you?' You feel great. What do you say?"
+    },
+    "b77b46bc3e": {
+      "a": "El banco está al lado _____ supermercado.",
+      "de": "The bank is next _____ the supermarket."
+    },
+    "b79f527929": {
+      "a": "Ella quiere mucho a su perro.",
+      "de": "She loves she dog."
+    },
+    "b7f2bed070": {
+      "a": "Ella está esperando en la parada del colectivo.",
+      "de": "She is waiting on the bus stop."
+    },
+    "b7faba53d9": {
+      "a": "'You need to read between the lines in this report — the official figures don't tell the whole story.' Esto significa que conviene _____.",
+      "de": "'You need to read between the lines in this report — the official figures don't tell the whole story.' This means you should _____."
+    },
+    "b87b4e90e2": {
+      "a": "Puede ser una enfermedad grave.",
+      "de": "It mights be a serious illness."
+    },
+    "b8e3cf9c3b": {
+      "a": "Cuando la directora dijo 'we need to bite the bullet', quiso decir que el equipo tenía que evitar una decisión difícil.",
+      "de": "When the director said 'we need to bite the bullet', she meant the team should avoid a difficult decision."
+    },
+    "b8f9dc12c1": {
+      "a": "Él evitó _____ decisiones difíciles.",
+      "de": "He avoided _____ difficult decisions."
+    },
+    "b934c2f86d": {
+      "a": "_____ como sean, los protocolos diplomáticos no deben impedir una intervención humanitaria real.",
+      "de": "_____ as they may be, diplomatic protocols must not prevent meaningful humanitarian intervention."
+    },
+    "b97f18a6af": {
+      "a": "¿Él es médico? — Sí, _____.",
+      "de": "Is he a doctor? — Yes, he _____."
+    },
+    "b9ab0ee848": {
+      "a": "Mis papás ___ una casa en el campo.",
+      "de": "My parents ___ a house in the country."
+    },
+    "b9b02d24be": {
+      "a": "Las llaves están ___ la mesa.",
+      "de": "The keys are ___ the table."
+    },
+    "b9d7e7a59a": {
+      "a": "¿Cuál de estas oraciones usa 'get the ball rolling' correctamente?",
+      "de": "Which sentence uses 'get the ball rolling' correctly?"
+    },
+    "b9f41bdb72": {
+      "a": "¿Cómo se escribe 21 en inglés?",
+      "de": "How do you write 21 in English?"
+    },
+    "ba7a716142": {
+      "a": "En la escritura jurídica y oficial se prefiere la voz pasiva porque _____ al agente de la acción.",
+      "de": "In legal and official writing, the passive voice is preferred because it _____ the agent of the action."
+    },
+    "bab480042d": {
+      "a": "El hotel está ___ dos edificios grandes.",
+      "de": "The hotel is ___ two big buildings."
+    },
+    "bb7f1ace79": {
+      "a": "Las fábricas _____ tirar residuos tóxicos a los ríos.",
+      "de": "Factories _____ release toxic waste into rivers."
+    },
+    "bb928ba0f3": {
+      "a": "¿_____ comer carne antes de hacerse vegetarianos?",
+      "de": "_____ they use to eat meat before becoming vegetarian?"
+    },
+    "bbc5fd81c3": {
+      "a": "¿Este es ___ libro? (hablando con alguien)",
+      "de": "Is this ___ book? (hablando con alguien)"
+    },
+    "bc1a746235": {
+      "a": "___ un cine, dos restaurantes y un parque.",
+      "de": "There ___ a movie theater, two restaurants and a park."
+    },
+    "bc42bf707a": {
+      "a": "_____ que el proyecto se va a demorar.",
+      "de": "It _____ that the project will be delayed."
+    },
+    "bc4af52228": {
+      "a": "Fue el periodista de investigación, no el gobierno, _____ reveló primero el escándalo.",
+      "de": "It was the investigative journalist, not the government, _____ first revealed the scandal."
+    },
+    "bc6581dc3c": {
+      "a": "Síntesis y resumen son lo mismo: los dos consisten en condensar varias fuentes en menos palabras.",
+      "de": "Synthesis and summary are the same: both require condensing several sources into fewer words."
+    },
+    "bc94fc77be": {
+      "a": "Es imperioso que el Parlamento _____ sin demora sobre la enmienda propuesta.",
+      "de": "It is imperative that Parliament _____ without delay on the proposed amendment."
+    },
+    "bd1ab67f6e": {
+      "a": "Deberías visitar el casco antiguo.",
+      "de": "You should to visit the old town."
+    },
+    "bd41f4064e": {
+      "a": "Ella ___ a casa a las cinco.",
+      "de": "She ___ home at five o'clock."
+    },
+    "bd95cb6905": {
+      "a": "La ley ambiental nueva _____ el mes pasado.",
+      "de": "The new environmental law _____ last month."
+    },
+    "be07d7e1f3": {
+      "a": "Recién cuando salió la nota _____ la gente del tamaño del programa de vigilancia.",
+      "de": "Not until the story broke _____ the public become aware of the scale of the surveillance program."
+    },
+    "be330c9711": {
+      "a": "Nosotros _____ (not / leave) las valijas sin vigilancia.",
+      "de": "We _____ (not / leave) our bags unattended."
+    },
+    "be76b011f5": {
+      "a": "Vivo en Rosario.",
+      "de": "I lives in Rosario."
+    },
+    "be9f28a5a8": {
+      "a": "Él _____ (warn) de los riesgos. No teníamos ni idea.",
+      "de": "He _____ (warn) us about the risks. We had no idea."
+    },
+    "beb3130db8": {
+      "a": "El tratado estipula que cada firmante _____ sus instrumentos de ratificación dentro de los sesenta días.",
+      "de": "The treaty stipulates that each signatory _____ its ratification documents within sixty days."
+    },
+    "bf01c03a11": {
+      "a": "'Leverage synergies to drive stakeholder value' en un contexto corporativo es un ejemplo de _____.",
+      "de": "'Leverage synergies to drive stakeholder value' in a corporate context is an example of _____."
+    },
+    "bf05292463": {
+      "a": "Trabajar de filósofo moral significa _____ que muchas preguntas de fondo no tienen respuesta definitiva.",
+      "de": "Working as a moral philosopher means _____ that many fundamental questions resist definitive answers."
+    },
+    "bfe3545f79": {
+      "a": "Pocas veces me encontré con tanta honestidad.",
+      "de": "Seldom I have encountered such honesty."
+    },
+    "c08f719874": {
+      "a": "La política _____ que las empresas _____ su contabilidad completa de carbono en un plazo de dos años.",
+      "de": "The policy _____ businesses _____ their full carbon accounting within two years."
+    },
+    "c0d2d97bcc": {
+      "a": "El diario no solo publicó la nota, sino que además sacó un editorial pidiendo una reforma.",
+      "de": "Not only the newspaper published the story, but it also ran an editorial calling for reform."
+    },
+    "c0ffc8ab2a": {
+      "a": "Siempre ___ a las siete.",
+      "de": "I always ___ at seven o'clock."
+    },
+    "c1017bf32e": {
+      "a": "Mi ciudad es _____. (beautiful)",
+      "de": "My city is _____. (beautiful)"
+    },
+    "c10854e889": {
+      "a": "¿A ella le gusta el chocolate?",
+      "de": "Does she likes chocolate?"
+    },
+    "c13b6aed60": {
+      "a": "Sí, lo soy.",
+      "de": "Yes, I'm."
+    },
+    "c1600b6403": {
+      "a": "Describir un huracán devastador como 'un poco de mal tiempo' es _____ extrema, que suele usarse con efecto cómico o irónico.",
+      "de": "Describing a devastating hurricane as 'a bit of bad weather' is extreme _____, often used for comic or ironic effect."
+    },
+    "c17a4e2da6": {
+      "a": "El vuelo se demoró, ¿_____?",
+      "de": "The flight was delayed, _____?"
+    },
+    "c1d338b2fd": {
+      "a": "Reconocerle mérito a una postura contraria antes de rebatirla se llama hacer una _____, que suele presentarse con 'admittedly' o 'while it is true that'.",
+      "de": "Acknowledging merit in an opposing view before countering it is called making a _____, typically introduced by 'admittedly' or 'while it is true that'."
+    },
+    "c20757eb8b": {
+      "a": "Él desearía _____ (not spend) todos sus ahorros.",
+      "de": "He wishes he _____ (not spend) all his savings."
+    },
+    "c22c784972": {
+      "a": "No perdieron el tren, ¿_____?",
+      "de": "They didn't miss the train, _____?"
+    },
+    "c281c375dd": {
+      "a": "Una modesta proposición, de Swift, que sugiere irónicamente comerse a los bebés irlandeses para resolver la pobreza, es una parodia.",
+      "de": "A Modest Proposal by Swift, which ironically suggests eating Irish babies to solve poverty, is a parody."
+    },
+    "c2852f992d": {
+      "a": "¿Puedo abrir la ventana? — ___, por supuesto.",
+      "de": "Can I open the window? — ___, of course."
+    },
+    "c372b9519c": {
+      "a": "¿Qué muestra mejor el registro estilístico de alguien que escribe con soltura?",
+      "de": "Which best demonstrates stylistic range in a proficient writer?"
+    },
+    "c412713ee2": {
+      "a": "Ya es hora de que el gobierno _____ medidas sobre este tema.",
+      "de": "It's high time the government _____ action on this issue."
+    },
+    "c42f786736": {
+      "a": "Tengo dos hermanos ___ una hermana.",
+      "de": "I have two brothers ___ one sister."
+    },
+    "c52bf5f033": {
+      "a": "Dejó de preocuparse por el determinismo después de leer la literatura compatibilista.",
+      "de": "She stopped to worry about determinism after reading the compatibilist literature."
+    },
+    "c54131d28c": {
+      "a": "Tengo un auto _____. (old)",
+      "de": "I have an _____ car. (old)"
+    },
+    "c54c97bd6b": {
+      "a": "Mi hermanito ___ leer todavía, pero dibuja muy bien.",
+      "de": "My little brother ___ read yet but he can draw very well."
+    },
+    "c55a4eb7f1": {
+      "a": "¿Estás cansado? — No, _____.",
+      "de": "Are you tired? — No, _____."
+    },
+    "c575baf519": {
+      "a": "No me voy a postular _____ el sueldo sea bueno.",
+      "de": "I won't apply _____ the salary is good."
+    },
+    "c6008b697c": {
+      "a": "Tenés que mandar el currículum para mañana.",
+      "de": "You must to send your résumé by tomorrow."
+    },
+    "c627a276f6": {
+      "a": "Ella ___ un libro en este momento.",
+      "de": "She ___ a book at the moment."
+    },
+    "c6939b1759": {
+      "a": "Los datos respaldan la hipótesis. Las réplicas _____.",
+      "de": "The data supports the hypothesis. The replications _____."
+    },
+    "c699e7f14a": {
+      "a": "_____ el primer ministro renunciado antes, se podría haber evitado la crisis constitucional.",
+      "de": "_____ the prime minister resigned earlier, the constitutional crisis could have been avoided."
+    },
+    "c69ffece69": {
+      "a": "Si _____ (stop) de usar plástico, los océanos estarían más limpios.",
+      "de": "If we _____ (stop) using plastic, oceans would be cleaner."
+    },
+    "c6b35daa71": {
+      "a": "¿A tu hermana le gustan los deportes? — No, ella ___.",
+      "de": "Does your sister like sports? — No, she ___."
+    },
+    "c6baeab90e": {
+      "a": "¿Cuál es el tercer mes del año?",
+      "de": "What is the third month of the year?"
+    },
+    "c6c73b4856": {
+      "a": "_____ de la Argentina. (es)",
+      "de": "She _____ from Argentina. (es)"
+    },
+    "c70b24467b": {
+      "a": "'Había sobrevivido a la guerra, al hambre, al exilio… y ahora no encontraba las llaves.' Esa caída repentina de lo grave a lo trivial se llama _____.",
+      "de": "'She had survived war, famine, exile — and now she couldn't find her keys.' The sudden drop from serious to trivial is called _____."
+    },
+    "c745b54b5e": {
+      "a": "El activista _____ encabezó la campaña fue detenido.",
+      "de": "The activist _____ led the campaign was arrested."
+    },
+    "c7a7833a7c": {
+      "a": "Querés pasar al lado de alguien en la calle. ¿Qué decís?",
+      "de": "You want to pass someone in the street. What do you say?"
+    },
+    "c7c9115f34": {
+      "a": "El hostel es _____ (cheap) que el hotel.",
+      "de": "The hostel is _____ (cheap) than the hotel."
+    },
+    "c8bc56b25c": {
+      "a": "Miles de animales _____ (kill) por la contaminación cada año.",
+      "de": "Thousands of animals _____ (kill) by pollution each year."
+    },
+    "c8d52ff8cf": {
+      "a": "A pesar de las dificultades, el equipo de investigación mantuvo criterios rigurosos todo el tiempo.",
+      "de": "Notwithstanding to the challenges, the research team maintained rigorous standards throughout."
+    },
+    "c96000512c": {
+      "a": "'Ask not what your country can do for you — ask what you can do for your country' invierte la estructura. Eso se llama _____.",
+      "de": "'Ask not what your country can do for you — ask what you can do for your country' inverts the structure. This is called _____."
+    },
+    "c9dab67622": {
+      "a": "___ cinco alumnos en el aula.",
+      "de": "___ five students in the classroom."
+    },
+    "ca3017818e": {
+      "a": "Él es ___ enfermero.",
+      "de": "He is ___ nurse."
+    },
+    "ca5ca42818": {
+      "a": "¿Tu papá sabe cocinar? — No, _____.",
+      "de": "Can your father cook? — No, _____."
+    },
+    "ca70fc6ad3": {
+      "a": "El acceso a los beneficios comerciales va a seguir suspendido _____ mejore la situación de los derechos humanos.",
+      "de": "Access to trade benefits will remain suspended _____ the human rights situation improves."
+    },
+    "ca830e51f4": {
+      "a": "Disfruto _____ cosas nuevas en mi tiempo libre.",
+      "de": "I enjoy _____ new things in my free time."
+    },
+    "caa9a8a11e": {
+      "a": "Ya es hora de que el electorado les _____ a los políticos un nivel más alto de rendición de cuentas.",
+      "de": "It is high time the electorate _____ politicians to a higher standard of accountability."
+    },
+    "cad91977b7": {
+      "a": "Quien está en C2 debería concentrarse solo en el sentido explícito y literal de los textos para no malinterpretarlos.",
+      "de": "A C2 learner should focus exclusively on the explicit, literal meaning of texts to avoid misinterpretation."
+    },
+    "cb65d248ba": {
+      "a": "La biblioteca está ___ la calle. (justo enfrente)",
+      "de": "The library is ___ the street. (justo enfrente)"
+    },
+    "cb9d862792": {
+      "a": "Ella habla ___. (idioma de Brasil)",
+      "de": "She speaks ___. (idioma de Brasil)"
+    },
+    "cbf8247425": {
+      "a": "¿Alguna vez fuiste al exterior?",
+      "de": "Have you ever went abroad?"
+    },
+    "cc05cad9af": {
+      "a": "Esta es la hermana de mi papá. Es mi ___.",
+      "de": "This is my father's sister. She is my ___."
+    },
+    "cc90ebd24f": {
+      "a": "Ella ___ tres idiomas.",
+      "de": "She ___ three languages."
+    },
+    "cc9eadf00e": {
+      "a": "Van a haber terminado para cuando lleguemos.",
+      "de": "They would have finished by the time we arrive."
+    },
+    "ccb4967ade": {
+      "a": "Apenas llegó, empezó la reunión.",
+      "de": "No sooner had she arrived when the meeting started."
+    },
+    "cd11472cb9": {
+      "a": "Ya es hora de que los ciudadanos exijan más transparencia a sus representantes.",
+      "de": "It is time that citizens demand greater transparency from their elected representatives."
+    },
+    "cd3abb48e0": {
+      "a": "Quisiera llamar su _____ sobre el documento adjunto.",
+      "de": "I would like to draw your _____ to the attached document."
+    },
+    "cd48873180": {
+      "a": "_____ la transparencia lo que más le exige la gente a los políticos.",
+      "de": "_____ is transparency that the public demands most from politicians."
+    },
+    "cd6c33b351": {
+      "a": "Soy ingeniero.",
+      "de": "I are an engineer."
+    },
+    "cd8873f7d9": {
+      "a": "_____ ganado si no hubiera cometido ese error al final.",
+      "de": "I _____ won if I hadn't made that mistake at the end."
+    },
+    "cd9a72b05a": {
+      "a": "Se cree que la investigación se completó con éxito.",
+      "de": "The research is believed to completed successfully."
+    },
+    "ce795c443f": {
+      "a": "Él terminó de _____ (write) su novela el mes pasado.",
+      "de": "He finished _____ (write) his novel last month."
+    },
+    "ce8c27ec75": {
+      "a": "_____ reservar los pasajes con anticipación.",
+      "de": "You _____ book your tickets in advance."
+    },
+    "ceac55acfc": {
+      "a": "Habría aprobado la prueba si se hubiera esforzado más.",
+      "de": "He had passed the test if he had tried harder."
+    },
+    "cee646941e": {
+      "a": "El director general, _____ decisión fue polémica, renunció el mes pasado.",
+      "de": "The CEO, _____ decision was controversial, resigned last month."
+    },
+    "cf197e4522": {
+      "a": "Ella se acuesta a las diez.",
+      "de": "She go to bed at ten."
+    },
+    "cf2265d49a": {
+      "a": "No llames a las 9 de la noche. Para esa hora _____ (sleep).",
+      "de": "Don't call at 9 p.m. — I _____ (sleep) by then."
+    },
+    "cf2f9d0772": {
+      "a": "París es _____ (beautiful) de lo que pensaba.",
+      "de": "Paris is _____ (beautiful) than I thought."
+    },
+    "cf65c85fdb": {
+      "a": "Ella _____ (be) agotada después de correr la maratón.",
+      "de": "She _____ (be) exhausted after running the marathon."
+    },
+    "cf79413f0c": {
+      "a": "No tengo auto.",
+      "de": "I don't have got a car."
+    },
+    "cfd37efd8e": {
+      "a": "Un argumento bien construido usa recursos _____ como 'furthermore', 'nevertheless' y 'by contrast' para fluir.",
+      "de": "A well-constructed argument uses _____ devices such as 'furthermore', 'nevertheless', and 'by contrast' to flow smoothly."
+    },
+    "d019d0d9e3": {
+      "a": "Es esencial que la comisión considere toda la prueba antes de emitir su veredicto.",
+      "de": "It is essential that the committee considers all the evidence before delivering its verdict."
+    },
+    "d059a69491": {
+      "a": "No tengo ___ hermanos.",
+      "de": "I haven't got ___ brothers."
+    },
+    "d0ec429af9": {
+      "a": "Ella _____ una familia grande. (have)",
+      "de": "She _____ a big family. (have)"
+    },
+    "d1af4dc0f4": {
+      "a": "Parece _____ (arrive) a esta conclusión por su cuenta, sin conocer investigaciones previas.",
+      "de": "He appears _____ (arrive) at this conclusion independently, without knowledge of prior research."
+    },
+    "d1ba42e655": {
+      "a": "Tenemos que cuidar el medio ambiente.",
+      "de": "We must to protect the environment."
+    },
+    "d1baabb219": {
+      "a": "Un buen précis cita largamente el texto original para preservar el sentido exacto del autor.",
+      "de": "A good précis uses extensive quotation from the original text to preserve the author's exact meaning."
+    },
+    "d1d6d143b4": {
+      "a": "Para 2050, los científicos _____ una cura para varias enfermedades hoy incurables.",
+      "de": "By 2050, scientists _____ a cure for several currently incurable diseases."
+    },
+    "d2363ff061": {
+      "a": "Esta es nuestra casa.",
+      "de": "This is we house."
+    },
+    "d2901532ea": {
+      "a": "Ellos _____ (not / listen) cuando llamé.",
+      "de": "They _____ (not / listen) when I called."
+    },
+    "d2a9c9528a": {
+      "a": "La mamá de mi mamá es mi _____. (abuela)",
+      "de": "My mother's mother is my _____. (abuela)"
+    },
+    "d2c0494976": {
+      "a": "¿_____ llevar paraguas?",
+      "de": "_____ take an umbrella?"
+    },
+    "d34a916453": {
+      "a": "Cuando el público sabe algo clave que un personaje no sabe (por ejemplo, que su aliado de confianza en realidad es un enemigo), eso se llama _____.",
+      "de": "When the audience knows something crucial that a character does not — such as knowing their trusted ally is actually an enemy — this is called _____."
+    },
+    "d34ce906aa": {
+      "a": "Si no _____ por las garantías constitucionales, la enmienda habría pasado sin objeciones.",
+      "de": "_____ it not for the constitutional safeguards, the amendment would have passed unchallenged."
+    },
+    "d381f75080": {
+      "a": "Ella tiene _____ teléfono.",
+      "de": "She has _____ phone."
+    },
+    "d398db2fb7": {
+      "a": "La investigación del incidente sigue en curso.",
+      "de": "The investigate of the incident is ongoing."
+    },
+    "d3dab27509": {
+      "a": "La app _____ usuarios compartían más contenido fue prohibida.",
+      "de": "The app _____ users shared the most content was banned."
+    },
+    "d3fe49766d": {
+      "a": "Para cuando publiquen los resultados, el panorama _____ (change) muchísimo.",
+      "de": "By the time they publish the findings, the landscape _____ (change) dramatically."
+    },
+    "d4435fa26d": {
+      "a": "Nosotros _____ (not / have) tiempo para terminar.",
+      "de": "We _____ (not / have) time to finish."
+    },
+    "d447f735b6": {
+      "a": "Completá la presentación: '___ name is Maria.'",
+      "de": "Complete the introduction: '___ name is Maria.'"
+    },
+    "d465095682": {
+      "a": "El supermercado está ___ la escuela. (detrás)",
+      "de": "The supermarket is ___ the school. (detrás)"
+    },
+    "d4824b641f": {
+      "a": "Ellos _____ (arrive) tarde anoche.",
+      "de": "They _____ (arrive) late last night."
+    },
+    "d4d79fd620": {
+      "a": "Ella es la primera de la clase.",
+      "de": "She is the one student in the class."
+    },
+    "d53998df61": {
+      "a": "Ella _____ usar uniforme en el trabajo.",
+      "de": "She _____ wear a uniform at work."
+    },
+    "d547aeb62e": {
+      "a": "Si yo _____ (be) vos, pediría un aumento.",
+      "de": "If I _____ (be) you, I would ask for a raise."
+    },
+    "d55667a9a3": {
+      "a": "Él es de Japón. Es _____.",
+      "de": "He is from Japan. He is _____."
+    },
+    "d57aa6cd20": {
+      "a": "Los resultados _____ no estar listos hasta mañana.",
+      "de": "The test results _____ not be ready until tomorrow."
+    },
+    "d58bb129ed": {
+      "a": "La decisión de la directora general de 'move the goalposts' después de firmado el contrato significa que _____ las reglas una vez hecho el acuerdo.",
+      "de": "The CEO's decision to 'move the goalposts' after the contract was signed means she _____ the rules after the agreement was made."
+    },
+    "d61a61c826": {
+      "a": "Mi mamá es profesora. ___ es muy inteligente.",
+      "de": "My mother is a teacher. ___ is very smart."
+    },
+    "d61cb30677": {
+      "a": "¿Cómo se escribe 2nd en palabras?",
+      "de": "What is 2nd in words?"
+    },
+    "d639291c0c": {
+      "a": "Preferiría que me _____ antes de tomar esa decisión.",
+      "de": "I'd rather you _____ me before making that decision."
+    },
+    "d64d36c639": {
+      "a": "___ cargador. ¿Me prestás el tuyo?",
+      "de": "I ___ a charger. Can I borrow yours?"
+    },
+    "d66cdf02b3": {
+      "a": "La entrada ___ tres libras.",
+      "de": "The ticket ___ three pounds."
+    },
+    "d68e3f6acb": {
+      "a": "¿Qué _____ (do) a la medianoche?",
+      "de": "What _____ you _____ (do) at midnight?"
+    },
+    "d755fe6ef5": {
+      "a": "¿Es _____ el colectivo a Oxford?",
+      "de": "Is _____ the bus to Oxford?"
+    },
+    "d7748838ba": {
+      "a": "¿Están en casa?",
+      "de": "Is they at home?"
+    },
+    "d7a9d85bf5": {
+      "a": "Estaba mirando tele cuando llamaste.",
+      "de": "I were watching TV when you called."
+    },
+    "d85149597b": {
+      "a": "Ellos ___ fuerte, así que no pude dormir.",
+      "de": "They ___ loudly, so I couldn't sleep."
+    },
+    "d93d233ec7": {
+      "a": "El documental _____ el mes que viene.",
+      "de": "The documentary _____ next month."
+    },
+    "d940e33194": {
+      "a": "Querés pasar al lado de alguien en la calle. Decís: _____ me.",
+      "de": "You want to pass someone in the street. You say: _____ me."
+    },
+    "d996c1a061": {
+      "a": "¿Cuál de estas es una letra MAYÚSCULA?",
+      "de": "Which of these is a CAPITAL letter?"
+    },
+    "d9bfbb3363": {
+      "a": "La letra 'A' es una vocal.",
+      "de": "The letter 'A' are a vowel."
+    },
+    "da33c28bba": {
+      "a": "Los alumnos tienen ___ libros.",
+      "de": "The students have ___ books."
+    },
+    "da51e7e5ad": {
+      "a": "_____ estudiar medicina. Ya me postulé.",
+      "de": "I _____ study medicine. I already applied."
+    },
+    "da85a9ada3": {
+      "a": "Alguien te choca sin querer. Te dice ___.",
+      "de": "Someone bumps into you. They say ___."
+    },
+    "db0679df11": {
+      "a": "Seguí ___ y doblá a la derecha.",
+      "de": "Go straight ___ and turn right."
+    },
+    "db4bd71772": {
+      "a": "¿Sos del Perú?",
+      "de": "Is you from Peru?"
+    },
+    "db5a04e42d": {
+      "a": "Las conclusiones anteriores son provisorias. Los resultados preliminares también.",
+      "de": "The above conclusions are tentative. So the preliminary findings are."
+    },
+    "db93120ae7": {
+      "a": "'The project has been on thin ice since the funding was cut.' Esto significa que el proyecto está en una situación _____.",
+      "de": "'The project has been on thin ice since the funding was cut.' This means the project is in a _____ situation."
+    },
+    "dbd333324b": {
+      "a": "Ellos _____ su documental desde hace tres años.",
+      "de": "They _____ their documentary for three years."
+    },
+    "dc159fdbfd": {
+      "a": "Un cuartel de bomberos que se incendia es un ejemplo de ironía _____: cuando el resultado es lo contrario de lo esperable.",
+      "de": "A fire station that burns down is an example of _____ irony — when the outcome is the opposite of what would be expected."
+    },
+    "dc1a08922d": {
+      "a": "La fiesta es el sábado.",
+      "de": "The party is in Saturday."
+    },
+    "dc5aeb8799": {
+      "a": "Él _____ renunciar si el jefe lo tratara mejor.",
+      "de": "He _____ resign if the boss treated him better."
+    },
+    "dd278d6124": {
+      "a": "La 'B' es una consonante.",
+      "de": "'B' are a consonant."
+    },
+    "dd73391ea7": {
+      "a": "La capacidad de comunicarse bien con personas de otras culturas, adaptando la conducta y el estilo, se llama competencia _____.",
+      "de": "The ability to communicate effectively with people from different cultural backgrounds — adapting behavior and style — is called _____ competence."
+    },
+    "dd88e2c573": {
+      "a": "Él ___ el partido ayer.",
+      "de": "He ___ the match yesterday."
+    },
+    "dd9f9202b6": {
+      "a": "Capaz se olvidaron de la reunión.",
+      "de": "They might have been forget the meeting."
+    },
+    "ddb5b23eca": {
+      "a": "Deberías hacer más ejercicio.",
+      "de": "You should to exercise more."
+    },
+    "ddd794ef99": {
+      "a": "_____ sentir mareo después del remedio.",
+      "de": "You _____ feel dizzy after the medication."
+    },
+    "de2b49bac8": {
+      "a": "Un discurso político que arranca con la historia conmovedora de una familia en la pobreza busca sobre todo apelar a _____.",
+      "de": "A political speech that opens with a moving personal story of a family in poverty is designed primarily to appeal to _____."
+    },
+    "deab28e3e2": {
+      "a": "Acordate de _____ tus fuentes primarias cada vez que presentes una tesis filosófica.",
+      "de": "Remember _____ your primary sources whenever you present a philosophical claim."
+    },
+    "deeea63127": {
+      "a": "Septiembre tiene treinta días.",
+      "de": "September have thirty days."
+    },
+    "df6af7f820": {
+      "a": "Si me saco buena nota, lo festejo.",
+      "de": "If I will get a good grade, I'll celebrate."
+    },
+    "dfbec7844e": {
+      "a": "Doblá a la izquierda ___ el semáforo.",
+      "de": "Turn left ___ the traffic lights."
+    },
+    "e015d536f5": {
+      "a": "¿_____ profesor? (¿Sos...?)",
+      "de": "_____ you a teacher? (¿Eres...?)"
+    },
+    "e032f6588b": {
+      "a": "Nosotros _____ (not / fly). Preferimos el tren.",
+      "de": "We _____ (not / fly). We prefer the train."
+    },
+    "e046e62987": {
+      "a": "Está sonando el teléfono. _____ atender.",
+      "de": "The phone is ringing. I _____ answer it."
+    },
+    "e0b67aad5a": {
+      "a": "Apenas _____ publicado el informe cuando los periodistas empezaron a cuestionar su metodología.",
+      "de": "Scarcely _____ the report been published when journalists began raising questions about its methodology."
+    },
+    "e0f0767441": {
+      "a": "¿Sabés nadar? — No, no sé.",
+      "de": "Can you swim? — No, I don't."
+    },
+    "e101ec4ab6": {
+      "a": "Muchas especies _____ por la pérdida de su hábitat.",
+      "de": "Many species _____ due to habitat loss."
+    },
+    "e15a0c2fdf": {
+      "a": "Ellos ___ estudiantes. (negativo)",
+      "de": "They ___ students. (negativo)"
+    },
+    "e186e13d89": {
+      "a": "Los abogados ambientalistas les recomiendan a las comunidades _____ los impactos en la salud _____ (study) de forma independiente.",
+      "de": "Environmental lawyers are advising communities to _____ the health impacts _____ (study) independently."
+    },
+    "e1bda927dc": {
+      "a": "La mayoría de los científicos cree que los resultados son exactos.",
+      "de": "It is believed by most scientists that the results are accurate."
+    },
+    "e1c19ba79c": {
+      "a": "Explicó que hacía meses que trabajaba en eso.",
+      "de": "She explained that she has been working on it for months."
+    },
+    "e1df6ae194": {
+      "a": "Son las 8 de la noche. Saludás a tu vecino. ¿Qué decís?",
+      "de": "It is 8 pm. You greet your neighbor. What do you say?"
+    },
+    "e20e86ab86": {
+      "a": "Vivimos ___ un pueblito ___ las montañas.",
+      "de": "We live ___ a small town ___ the mountains."
+    },
+    "e22039d6d5": {
+      "a": "Soy estudiante.",
+      "de": "I is a student."
+    },
+    "e27fec8961": {
+      "a": "Se ha _____ que el gobierno conocía los niveles de contaminación años antes de actuar.",
+      "de": "It has been _____ that the government was aware of the pollution levels years before taking action."
+    },
+    "e28d18c62a": {
+      "a": "La ciudad hizo que un contratista local instalara la nueva infraestructura verde.",
+      "de": "The city got the new green infrastructure to install by a local contractor."
+    },
+    "e32c5fb111": {
+      "a": "Una novela que ridiculiza la corrupción política mostrando a los políticos como animales de granja que traicionan sus principios es un ejemplo de _____.",
+      "de": "A novel that ridicules political corruption by depicting politicians as barnyard animals betraying their principles is an example of _____."
+    },
+    "e338e786bd": {
+      "a": "Los empleados _____ (sign) un contrato antes de empezar a trabajar.",
+      "de": "Employees _____ (sign) a contract before starting work."
+    },
+    "e35c20b441": {
+      "a": "La sección breve al principio de un informe de negocios que resume los hallazgos clave para la alta dirección se llama resumen _____.",
+      "de": "The brief section at the beginning of a business report that summarizes key findings for senior readers is called an _____ summary."
+    },
+    "e386a6149b": {
+      "a": "_____ abrir una oficina nueva en Brasil el año que viene. Está planeado desde hace meses.",
+      "de": "They _____ open a new office in Brazil next year. It's been planned for months."
+    },
+    "e44589c73b": {
+      "a": "Los costos son altos. _____, los beneficios a largo plazo justifican la inversión.",
+      "de": "The costs are high. _____, the long-term benefits justify the investment."
+    },
+    "e4b344ecb4": {
+      "a": "El café está al lado del banco.",
+      "de": "The café is next the bank."
+    },
+    "e4c11ab160": {
+      "a": "___ andar en bici pero ___ manejar un auto.",
+      "de": "I ___ ride a bike but I ___ drive a car."
+    },
+    "e4d27884cc": {
+      "a": "Dijo que el informe se iba a demorar.",
+      "de": "He told that the report would be delayed."
+    },
+    "e4de9935c6": {
+      "a": "Hoy _____ frío. (está)",
+      "de": "It _____ cold today. (está)"
+    },
+    "e4e85b2edc": {
+      "a": "El hermano de mi papá es mi _____. (tío)",
+      "de": "My father's brother is my _____. (tío)"
+    },
+    "e52e23308a": {
+      "a": "Ella _____ (not / quit) el trabajo salvo que encuentre algo mejor.",
+      "de": "She _____ (not / quit) her job unless she finds something better."
+    },
+    "e5cbe6d027": {
+      "a": "_____ los horarios de los colectivos, al lado de la puerta.",
+      "de": "_____ are bus timetables, next to the door."
+    },
+    "e5fec3d851": {
+      "a": "Si ella fuera la jefa, cambiaría todo.",
+      "de": "If she was the boss, she will change everything."
+    },
+    "e6e121f52d": {
+      "a": "Ella ya _____ haberse ido. No está su abrigo.",
+      "de": "She _____ left already. Her coat isn't here."
+    },
+    "e75802337d": {
+      "a": "Ella espera _____ (travel) por el mundo antes de cumplir 30.",
+      "de": "She hopes _____ (travel) the world before she turns 30."
+    },
+    "e78a607bae": {
+      "a": "Miles de árboles _____ todos los años.",
+      "de": "Thousands of trees _____ every year."
+    },
+    "e805f1cf36": {
+      "a": "_____ tres dormitorios en el departamento.",
+      "de": "There _____ three bedrooms in the apartment."
+    },
+    "e86d3eb8e9": {
+      "a": "Si hubiera estudiado, habría aprobado.",
+      "de": "If she would have studied, she would have passed."
+    },
+    "e882d1ed80": {
+      "a": "Todos los empleados nuevos _____ un curso de capacitación.",
+      "de": "All new employees _____ a training course."
+    },
+    "e886b2f5a4": {
+      "a": "El parque está ___ de la estación. (cerca)",
+      "de": "The park is ___ to the station. (cerca)"
+    },
+    "e8aa805de7": {
+      "a": "No estuviste acá antes, ¿_____?",
+      "de": "You haven't been here before, _____?"
+    },
+    "e8d2891dcb": {
+      "a": "La normativa nueva _____ (implement) para enero.",
+      "de": "The new regulations _____ (implement) by January."
+    },
+    "e90852d93c": {
+      "a": "Si yo _____ el gerente, le daría un aumento a todos.",
+      "de": "If I _____ the manager, I would give everyone a pay rise."
+    },
+    "e948781f6a": {
+      "a": "A ella la _____ la semana pasada.",
+      "de": "She _____ last week."
+    },
+    "e94ad2df80": {
+      "a": "El planeta _____ más sano si usáramos menos combustibles fósiles.",
+      "de": "The planet _____ healthier if we used fewer fossil fuels."
+    },
+    "e97a4caa87": {
+      "a": "Él es mexicano.",
+      "de": "He are Mexican."
+    },
+    "e9f58b79ac": {
+      "a": "'The government is beating around the bush on tax reform.' Esto significa que el gobierno está _____.",
+      "de": "'The government is beating around the bush on tax reform.' This means the government is _____."
+    },
+    "e9feb176b8": {
+      "a": "Recién cuando el denunciante dio la cara salió a la luz toda la verdad.",
+      "de": "Only after the whistleblower came forward did the full truth came to light."
+    },
+    "eaa0e930c8": {
+      "a": "Te encontrás con tu profe a la mañana. ¿Qué decís?",
+      "de": "You meet your teacher in the morning. What do you say?"
+    },
+    "eb269838a1": {
+      "a": "A condición de que se levanten las sanciones, el gobierno aceptó permitir inspectores de la ONU.",
+      "de": "On condition of that the sanctions are removed, the government has agreed to allow UN inspectors."
+    },
+    "eb323dfa97": {
+      "a": "A ella le gusta cocinar para su familia.",
+      "de": "She enjoy cooking for her family."
+    },
+    "eb62090af8": {
+      "a": "Cuando alguien con dominio produce gramática y vocabulario complejos sin pensarlo, porque ya le sale automático, eso se llama _____.",
+      "de": "When a proficient speaker produces complex grammar and vocabulary without conscious attention — because it has become automatic — this is called _____."
+    },
+    "ebd1ed1bd9": {
+      "a": "Decir 'The Holocaust was not exactly a minor administrative issue' usa _____ deliberada para lograr impacto retórico.",
+      "de": "Saying 'The Holocaust was not exactly a minor administrative issue' uses deliberate _____ for rhetorical impact."
+    },
+    "ebd2408440": {
+      "a": "El médico dijo que _____ tomar el remedio dos veces por día.",
+      "de": "The doctor said I _____ take the medication twice a day."
+    },
+    "ebd3858c1d": {
+      "a": "_____ son mis fotos. (cerca, varias)",
+      "de": "_____ are my photos. (cerca, varias)"
+    },
+    "ec21b751b9": {
+      "a": "Él _____ nadar.",
+      "de": "He _____ swim."
+    },
+    "ec403ac33a": {
+      "a": "'O aplicamos estas medidas de austeridad o la economía se derrumba.' Presentar solo dos opciones cuando hay más es un _____.",
+      "de": "'Either we implement these austerity measures or the economy will collapse.' Presenting only two options when others exist is a _____."
+    },
+    "ec54d40bc6": {
+      "a": "Puede que tenga que operarse.",
+      "de": "She may to have an operation."
+    },
+    "ec678cad60": {
+      "a": "La nota _____ (not / verify) antes de publicarse.",
+      "de": "The story _____ (not / verify) before publication."
+    },
+    "eca7c3bfe8": {
+      "a": "Cuando él llegó, ella ya se había ido.",
+      "de": "When he arrived, she already left."
+    },
+    "ed17260f47": {
+      "a": "Le debés haber dicho la verdad.",
+      "de": "You must to have told her the truth."
+    },
+    "ed67ff6714": {
+      "a": "La mediación lingüística consiste en _____.",
+      "de": "Linguistic mediation involves _____."
+    },
+    "ed6c632391": {
+      "a": "Mi hermano disfruta ___ videojuegos en su tiempo libre.",
+      "de": "My brother enjoys ___ video games in his free time."
+    },
+    "ed74d48698": {
+      "a": "Este es _____ viaje que hice en mi vida.",
+      "de": "This is _____ trip I have ever taken."
+    },
+    "ed9f1ac8f3": {
+      "a": "¿Ya _____ (book) los vuelos?",
+      "de": "_____ they _____ (book) the flights yet?"
+    },
+    "eda7591585": {
+      "a": "La política nueva _____ reducir el desempleo un 5 % en dos años.",
+      "de": "The new policy _____ to reduce unemployment by 5% within two years."
+    },
+    "eda7604c42": {
+      "a": "Si _____ (know) de la reunión, habría ido.",
+      "de": "If I _____ (know) about the meeting, I would have come."
+    },
+    "edd1771e32": {
+      "a": "Se usaron las dos metodologías, la cuantitativa y la cualitativa. La _____ dio datos de contexto más ricos.",
+      "de": "The quantitative and qualitative methodologies were both used. The _____ yielded richer contextual data."
+    },
+    "edeb1e6447": {
+      "a": "Ella _____ que el abogado ambientalista _____ su caso antes de presentar el litigio climático.",
+      "de": "She _____ the environmental lawyer _____ her case before submitting the climate litigation."
+    },
+    "ee35512ecb": {
+      "a": "Ella es la hermana de mi mamá.",
+      "de": "She is my mother sister."
+    },
+    "ee522d6f6b": {
+      "a": "¡___ zapatos son carísimos! (los de allá, varios)",
+      "de": "___ shoes are expensive! (los de allá, varios)"
+    },
+    "ee7e65ee90": {
+      "a": "La fórmula jurídica 'notwithstanding the foregoing provisions' en lenguaje llano significa _____.",
+      "de": "The legal phrase 'notwithstanding the foregoing provisions' in plain language means _____."
+    },
+    "eea9a8a799": {
+      "a": "La letra que viene después de la 'M' es _____.",
+      "de": "The letter that comes after 'M' is _____."
+    },
+    "eee2a159aa": {
+      "a": "Identificar visualmente la tesis principal, las subtesis, la evidencia y los contraargumentos antes de escribir se llama mapeo _____.",
+      "de": "Visually identifying the main claim, sub-claims, evidence, and counter-arguments before writing is called _____ mapping."
+    },
+    "ef343a8d70": {
+      "a": "Alguien dice 'Thank you.'. Contestás: You're _____.",
+      "de": "Someone says 'Thank you.' You reply: You're _____."
+    },
+    "ef4ce1fe29": {
+      "a": "'The prime minister threw in the towel after losing the confidence vote.' Esto significa que el primer ministro _____.",
+      "de": "'The prime minister threw in the towel after losing the confidence vote.' This means the prime minister _____."
+    },
+    "ef6a64455c": {
+      "a": "Terminó cada párrafo con la misma frase para dar énfasis; esto es un ejemplo de anáfora.",
+      "de": "She ended each paragraph with the same phrase to create emphasis — this is an example of anaphora."
+    },
+    "efba80e078": {
+      "a": "¿Qué hora _____?",
+      "de": "What time _____ it?"
+    },
+    "efc5fdc861": {
+      "a": "Los estudiantes _____ contentos.",
+      "de": "The students _____ happy."
+    },
+    "efc621999f": {
+      "a": "Ella ___ un celular nuevo con muy buena cámara.",
+      "de": "She ___ a new smartphone with a great camera."
+    },
+    "efef0052a5": {
+      "a": "Mientras ___ , me crucé con un viejo amigo.",
+      "de": "While I ___ , I met an old friend."
+    },
+    "eff710a8cb": {
+      "a": "¿_____ (see) esa película?",
+      "de": "_____ you _____ (see) that movie?"
+    },
+    "f01a8061bf": {
+      "a": "Ellos son ___ España.",
+      "de": "They are ___ Spain."
+    },
+    "f01bebe442": {
+      "a": "Si no estudiás, no vas a aprobar.",
+      "de": "Unless you will study, you won't pass."
+    },
+    "f053f226e4": {
+      "a": "¿Cómo te llamás?",
+      "de": "What's your name is?"
+    },
+    "f0980c0a1f": {
+      "a": "Las cláusulas contractuales estándar que se usan una y otra vez sin cambios, como las de fuerza mayor, se llaman texto _____.",
+      "de": "Standard contractual clauses used repeatedly without modification — such as force majeure clauses — are called _____ text."
+    },
+    "f09fd7b0fd": {
+      "a": "Mis papás ___ de España.",
+      "de": "My parents ___ from Spain."
+    },
+    "f0f98ce00b": {
+      "a": "_____ reducir nuestra huella de carbono ya mismo.",
+      "de": "We _____ reduce our carbon footprint immediately."
+    },
+    "f0faaa99fd": {
+      "a": "Ya es hora de que tomes una decisión.",
+      "de": "It's high time you will make a decision."
+    },
+    "f140920ea0": {
+      "a": "Los gobiernos _____ invertir más en energía renovable.",
+      "de": "Governments _____ invest more in renewable energy."
+    },
+    "f2517ad46a": {
+      "a": "Él _____ mucho últimamente. Tiene los ojos rojos.",
+      "de": "He _____ a lot lately — his eyes are red."
+    },
+    "f287a633c2": {
+      "a": "Si _____ este proyecto a tiempo, el cliente va a estar contento.",
+      "de": "If we _____ this project on time, the client will be happy."
+    },
+    "f294505554": {
+      "a": "Ella ___ el almuerzo en la escuela.",
+      "de": "She ___ lunch at school."
+    },
+    "f2a2774b33": {
+      "a": "Fue el mejor viaje de mi vida.",
+      "de": "It was the most best trip of my life."
+    },
+    "f2cc2db81e": {
+      "a": "_____ la anciana, callada y quieta.",
+      "de": "_____ the old woman, silent and unmoving."
+    },
+    "f2ef3e6c94": {
+      "a": "¿Cuál es la forma correcta de escribir 33?",
+      "de": "Which is the correct way to write 33?"
+    },
+    "f4200fff5a": {
+      "a": "Se informa que el sospechoso huyó del país.",
+      "de": "The suspect is reported to fled the country."
+    },
+    "f4738f488c": {
+      "a": "Si redujéramos las emisiones, el planeta se recuperaría.",
+      "de": "If we would reduce emissions, the planet would recover."
+    },
+    "f4a9ca680b": {
+      "a": "¿Cómo se dice 5th en palabras?",
+      "de": "How do you say 5th in words?"
+    },
+    "f4d4dd3a69": {
+      "a": "¿Tu hermano sabe manejar? — Sí, _____.",
+      "de": "Can your brother drive? — Yes, _____."
+    },
+    "f4d8998e85": {
+      "a": "Seguí ___ y tomá la primera a la izquierda. (sigue recto)",
+      "de": "Go ___ ahead and take the first left. (sigue recto)"
+    },
+    "f5b98f0017": {
+      "a": "Mi primo tiene la cara ___. (redonda)",
+      "de": "My cousin has got a ___ face. (redonda)"
+    },
+    "f620efa147": {
+      "a": "Las expresiones idiomáticas se pueden usar libremente en todos los registros, incluida la escritura académica.",
+      "de": "Idiomatic expressions should be used freely in all registers, including academic writing."
+    },
+    "f63ab74490": {
+      "a": "___ tele cuando llamaste.",
+      "de": "I ___ TV when you called."
+    },
+    "f647a9d40d": {
+      "a": "Él _____ un hermano.",
+      "de": "He _____ a brother."
+    },
+    "f6a0f3fb01": {
+      "a": "Cuando sintetizás información de varias fuentes, hay que _____.",
+      "de": "When you synthesize information from multiple sources, you should _____."
+    },
+    "f6ab842333": {
+      "a": "La ley nueva fue polémica. _____, se aprobó por amplia mayoría.",
+      "de": "The new law was controversial. _____, it passed with a large majority."
+    },
+    "f6e1a91262": {
+      "a": "Probó _____ el marco utilitarista, pero los resultados fueron contraintuitivos.",
+      "de": "He tried _____ the utilitarian framework, but the results were counterintuitive."
+    },
+    "f6e48ee860": {
+      "a": "Él se _____ una ducha después del gimnasio.",
+      "de": "He _____ a shower after the gym."
+    },
+    "f6eea180f4": {
+      "a": "___ es mi escuela. (señalando un edificio lejos)",
+      "de": "___ is my school. (señalando un edificio lejos)"
+    },
+    "f7522f106d": {
+      "a": "El libro está sobre la mesa.",
+      "de": "The book is in the table."
+    },
+    "f7bf94dd30": {
+      "a": "Ella desearía _____ la oportunidad cuando era joven.",
+      "de": "She wishes she _____ the opportunity when she was young."
+    },
+    "f7ea345348": {
+      "a": "Si se rechaza la hipótesis nula, la alternativa _____.",
+      "de": "If the null hypothesis is rejected, the alternative _____."
+    },
+    "f8275232e3": {
+      "a": "Alguien dice 'Thank you'. ¿Qué contestás?",
+      "de": "Someone says 'Thank you'. What do you reply?"
+    },
+    "f835a7a55d": {
+      "a": "Trabajo acá desde hace cinco años.",
+      "de": "I have worked here since five years."
+    },
+    "f873e1d17d": {
+      "a": "La hija de mi hermana es mi _____. (sobrina)",
+      "de": "My sister's daughter is my _____. (sobrina)"
+    },
+    "f87a7b6e57": {
+      "a": "¿Él es tu hermano?",
+      "de": "Am he your brother?"
+    },
+    "f894d26bed": {
+      "a": "El auto está _____ el garaje.",
+      "de": "The car is _____ the garage."
+    },
+    "f8baa54d66": {
+      "a": "¿Qué palabra tiene la connotación más POSITIVA para describir a alguien decidido a lograr sus objetivos?",
+      "de": "Which word has the most POSITIVE connotation when describing a person determined to achieve their goals?"
+    },
+    "f8e672867c": {
+      "a": "El grupo de control tampoco _____ un resultado estadísticamente significativo.",
+      "de": "Neither _____ the control group show a statistically significant result."
+    },
+    "f906262fec": {
+      "a": "No sabe hablar francés, pero ___ hablar inglés.",
+      "de": "He can't speak French, but he ___ speak English."
+    },
+    "f9236560bc": {
+      "a": "Yo ___ de la Argentina.",
+      "de": "I ___ from Argentina."
+    },
+    "f9251c4f74": {
+      "a": "Yo ___ desayuno cereales. Los como todas las mañanas.",
+      "de": "I ___ have cereal for breakfast. I eat it every single morning."
+    },
+    "f933a4f9d1": {
+      "a": "_____ fumar. Hace muy mal.",
+      "de": "You _____ smoke — it's very harmful."
+    },
+    "fa49258354": {
+      "a": "Los resultados de este estudio _____ con los de investigaciones anteriores.",
+      "de": "The findings of this study _____ with those of earlier research."
+    },
+    "fa5719256d": {
+      "a": "Estamos mirando tele ahora mismo.",
+      "de": "We watching TV right now."
+    },
+    "fa68dfd2b6": {
+      "a": "¿___ tarde? — No, ___ no.",
+      "de": "___ I late? — No, you ___ not."
+    },
+    "fac4ae4f20": {
+      "a": "¿Es ___ tu libro o aquel?",
+      "de": "Is ___ your book or that one?"
+    },
+    "fb4352be2d": {
+      "a": "El equipo A terminó el análisis y el equipo B _____ también.",
+      "de": "Team A completed the analysis and Team B _____ too."
+    },
+    "fc4176ab0d": {
+      "a": "_____ significativo que sea el avance en las negociaciones multilaterales, las disputas de fondo siguen sin resolverse.",
+      "de": "_____ significant the progress in multilateral negotiations may be, the core disputes remain unresolved."
+    },
+    "fc99fac6a5": {
+      "a": "¿_____ auto?",
+      "de": "_____ you got a car?"
+    },
+    "fd23afd13c": {
+      "a": "Ella es de China. Es ___.",
+      "de": "She is from China. She is ___."
+    },
+    "fd3a014b85": {
+      "a": "Ella toca la guitarra todos los días.",
+      "de": "She play the guitar every day."
+    },
+    "fe18444a27": {
+      "a": "Ella tiene los ojos ___. (azules)",
+      "de": "She has got ___ eyes. (azules)"
+    },
+    "ff01e36244": {
+      "a": "¿_____ le gusta el café?",
+      "de": "_____ she like coffee?"
+    },
+    "ff13f1accb": {
+      "a": "El museo está ___ el parque. (justo enfrente)",
+      "de": "The museum is ___ the park. (justo enfrente)"
+    },
+    "ff4527f6a8": {
+      "a": "No ___ hospital en el pueblo.",
+      "de": "There isn't ___ hospital in the village."
+    },
+    "ffcd243312": {
+      "a": "¿Cuál es la pregunta CORRECTA?",
+      "de": "Which is the CORRECT question?"
+    }
+  },
+  "version": 1
+}

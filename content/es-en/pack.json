@@ -1,6 +1,6 @@
 {
   "pair": "es-en",
-  "version": 20,
+  "version": 21,
   "l1": "es",
   "l2": "en",
   "title": "Español → Inglés",
@@ -14,7 +14,8 @@
     "listening": "listening.json",
     "writing": "writing.json",
     "phrases": "phrases.json",
-    "conversation": "conversation.json"
+    "conversation": "conversation.json",
+    "traducciones": "traducciones.json"
   },
   "asset_filenames": {
     "regional": "regional.json",
@@ -34,6 +35,7 @@
     "crucigrama_descripciones": "crucigrama_descripciones_data.json",
     "karaoke": "karaoke_data.json",
     "tutifruti": "tutifruti_data.json",
+    "traducciones": "traducciones.json",
     "ingles": "ingles.json"
   },
   "pending_modules": [],

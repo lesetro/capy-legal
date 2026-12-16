@@ -295,6 +295,12 @@
       "category": "food",
       "phonetic": "ba-NAN",
       "en": "banana",
+      "tambien": [
+        "plátano",
+        "guineo",
+        "banano",
+        "cambur"
+      ],
       "es": "banana"
     },
     {
@@ -331,6 +337,9 @@
       "category": "food",
       "phonetic": "ZHÜ-de-FRÜI",
       "en": "fruit juice",
+      "tambien": [
+        "zumo de fruta"
+      ],
       "es": "jugo de fruta"
     },
     {
@@ -781,6 +790,9 @@
       "category": "verb",
       "phonetic": "kõ-DÜIR",
       "en": "drive",
+      "tambien": [
+        "conducir"
+      ],
       "es": "manejar"
     },
     {
@@ -880,6 +892,11 @@
       "category": "object",
       "phonetic": "lü-NET",
       "en": "glasses",
+      "tambien": [
+        "lentes",
+        "gafas",
+        "espejuelos"
+      ],
       "es": "anteojos"
     },
     {
@@ -952,6 +969,10 @@
       "category": "technology",
       "phonetic": "or-di-na-TÖR-por-TABL",
       "en": "laptop",
+      "tambien": [
+        "computador portátil",
+        "ordenador portátil"
+      ],
       "es": "computadora portátil"
     },
     {
@@ -1501,6 +1522,9 @@
       "category": "food",
       "phonetic": "POM-de-TER",
       "en": "potato",
+      "tambien": [
+        "patata"
+      ],
       "es": "papa"
     },
     {
@@ -1600,6 +1624,9 @@
       "category": "food",
       "phonetic": "PESH",
       "en": "peach",
+      "tambien": [
+        "melocotón"
+      ],
       "es": "durazno"
     },
     {
@@ -1807,6 +1834,10 @@
       "category": "greeting",
       "phonetic": "sa-LÜ / tsha-O",
       "en": "bye",
+      "tambien": [
+        "chao",
+        "adiós"
+      ],
       "es": "chau"
     },
     {
@@ -1987,6 +2018,9 @@
       "category": "general",
       "phonetic": "por-TABL",
       "en": "cell phone",
+      "tambien": [
+        "móvil"
+      ],
       "es": "celular"
     },
     {
@@ -2365,6 +2399,10 @@
       "category": "transport",
       "phonetic": "vua-TÜR",
       "en": "car",
+      "tambien": [
+        "carro",
+        "coche"
+      ],
       "es": "auto"
     },
     {
@@ -3355,6 +3393,10 @@
       "category": "technology",
       "phonetic": "su-RI",
       "en": "mouse",
+      "tambien": [
+        "ratón (de computador)",
+        "ratón (de ordenador)"
+      ],
       "es": "ratón (de computadora)"
     },
     {
@@ -12319,6 +12361,9 @@
       "category": "greeting",
       "phonetic": "e-TUA",
       "en": "and you?",
+      "tambien": [
+        "¿y tú?"
+      ],
       "es": "¿y vos?"
     },
     {
@@ -12337,6 +12382,9 @@
       "category": "greeting",
       "phonetic": "tü-A-KE-LAZH",
       "en": "how old are you?",
+      "tambien": [
+        "¿cuántos años tienes?"
+      ],
       "es": "¿cuántos años tenés?"
     },
     {
@@ -12688,6 +12736,11 @@
       "category": "travel",
       "phonetic": "lü-NET-de-so-LEY",
       "en": "sunglasses",
+      "tambien": [
+        "lentes de sol",
+        "gafas de sol",
+        "espejuelos de sol"
+      ],
       "es": "anteojos de sol"
     },
     {
@@ -12904,6 +12957,13 @@
       "category": "object",
       "phonetic": "sti-LO",
       "en": "pen",
+      "tambien": [
+        "lápiz pasta / bolígrafo",
+        "bolígrafo / bolígrafo",
+        "lapicero / bolígrafo",
+        "esfero / bolígrafo",
+        "pluma / bolígrafo"
+      ],
       "es": "lapicera / bolígrafo"
     },
     {
@@ -12940,6 +13000,10 @@
       "category": "food",
       "phonetic": "lar-DÕ / be-KON",
       "en": "bacon",
+      "tambien": [
+        "tocino",
+        "beicon"
+      ],
       "es": "panceta"
     },
     {
@@ -13030,6 +13094,9 @@
       "category": "food",
       "phonetic": "BÖR",
       "en": "butter",
+      "tambien": [
+        "mantequilla"
+      ],
       "es": "manteca"
     },
     {
@@ -13048,6 +13115,9 @@
       "category": "food",
       "phonetic": "ZHÜ",
       "en": "juice",
+      "tambien": [
+        "zumo"
+      ],
       "es": "jugo"
     },
     {
@@ -13687,6 +13757,10 @@
       "category": "travel",
       "phonetic": "ROD-TRIP",
       "en": "road trip",
+      "tambien": [
+        "viaje en carro",
+        "viaje en coche"
+      ],
       "es": "viaje en auto"
     },
     {
@@ -15685,6 +15759,10 @@
       "category": "environment",
       "phonetic": "vua-TÜ-re-lek-TRIK",
       "en": "electric car",
+      "tambien": [
+        "carro eléctrico",
+        "coche eléctrico"
+      ],
       "es": "auto eléctrico"
     },
     {
@@ -18448,6 +18526,15 @@
       "category": "society",
       "phonetic": "ko-lek-TIF",
       "en": "collective",
+      "tambien": [
+        "ómnibus",
+        "micro",
+        "bus",
+        "autobús",
+        "camioneta",
+        "camión",
+        "guagua"
+      ],
       "es": "colectivo"
     },
     {
@@ -19969,6 +20056,10 @@
       "category": "technology",
       "phonetic": "vua-TÜ-ro-to-NOM",
       "en": "self-driving car",
+      "tambien": [
+        "carro autónomo",
+        "coche autónomo"
+      ],
       "es": "auto autónomo"
     },
     {
@@ -24397,6 +24488,9 @@
       "category": "science",
       "phonetic": "di-vi-SYÕ-se-lü-LER",
       "en": "cell division",
+      "tambien": [
+        "división móvil"
+      ],
       "es": "división celular"
     },
     {
@@ -25036,6 +25130,9 @@
       "category": "science",
       "phonetic": "strük-TÜR-se-lü-LER",
       "en": "cellular structure",
+      "tambien": [
+        "estructura móvil"
+      ],
       "es": "estructura celular"
     },
     {
@@ -25405,6 +25502,9 @@
       "category": "science",
       "phonetic": "mã-BRAN-se-lü-LER",
       "en": "cell membrane",
+      "tambien": [
+        "membrana móvil"
+      ],
       "es": "membrana celular"
     },
     {
@@ -33460,6 +33560,10 @@
       "category": "law",
       "phonetic": "or-do-NÃS",
       "en": "writ",
+      "tambien": [
+        "carro judicial",
+        "coche judicial"
+      ],
       "es": "auto judicial"
     },
     {
@@ -39067,6 +39171,12 @@
       "category": "humour",
       "phonetic": "BLAG-de-la-PO-de-ba-NAN",
       "en": "banana peel joke",
+      "tambien": [
+        "chiste de cáscara de plátano",
+        "chiste de cáscara de guineo",
+        "chiste de cáscara de banano",
+        "chiste de cáscara de cambur"
+      ],
       "es": "chiste de cáscara de banana"
     },
     {
@@ -43063,6 +43173,9 @@
       "category": "idioms",
       "phonetic": "PA-SI-VIT",
       "en": "hold your horses",
+      "tambien": [
+        "frena un poco / espera"
+      ],
       "es": "frená un poco / esperá"
     },
     {
@@ -44881,6 +44994,10 @@
       "category": "mastery",
       "phonetic": "a-prã-ti-SAZH-de-LÃ-ga-sis-TE-pa-ror-di-na-TÖR",
       "en": "computer-assisted language learning",
+      "tambien": [
+        "aprendizaje de idiomas asistido por computador",
+        "aprendizaje de idiomas asistido por ordenador"
+      ],
       "es": "aprendizaje de idiomas asistido por computadora"
     },
     {
@@ -45664,6 +45781,12 @@
       "category": "animal",
       "phonetic": "ko-SHÕ",
       "en": "pig",
+      "tambien": [
+        "cerdo / marrano",
+        "cerdo / cochino",
+        "cerdo / cerdo",
+        "cerdo / puerco"
+      ],
       "es": "cerdo / chancho"
     },
     {
@@ -46123,6 +46246,10 @@
       "category": "house",
       "phonetic": "sa-LÕ",
       "en": "living room",
+      "tambien": [
+        "sala / sala",
+        "salón / sala"
+      ],
       "es": "living / sala"
     },
     {
@@ -46276,6 +46403,10 @@
       "category": "house",
       "phonetic": "ar-MUAR",
       "en": "closet",
+      "tambien": [
+        "clóset / ropero",
+        "armario / ropero"
+      ],
       "es": "placard / ropero"
     },
     {
@@ -46510,6 +46641,14 @@
       "category": "kitchen",
       "phonetic": "ro-bi-NE",
       "en": "faucet",
+      "tambien": [
+        "llave / grifo",
+        "caño / grifo",
+        "grifo / grifo",
+        "pluma / grifo",
+        "chorro / grifo",
+        "pila / grifo"
+      ],
       "es": "canilla / grifo"
     },
     {
@@ -46546,6 +46685,12 @@
       "category": "appliance",
       "phonetic": "fri-GO",
       "en": "fridge",
+      "tambien": [
+        "refrigerador / nevera",
+        "refrigeradora / nevera",
+        "nevera / nevera",
+        "refri / nevera"
+      ],
       "es": "heladera / nevera"
     },
     {
@@ -46600,6 +46745,10 @@
       "category": "appliance",
       "phonetic": "buy-UAR",
       "en": "kettle",
+      "tambien": [
+        "hervidor eléctrica",
+        "tetera eléctrica"
+      ],
       "es": "pava eléctrica"
     },
     {
@@ -46726,6 +46875,10 @@
       "category": "technology",
       "phonetic": "or-di-na-TÖR",
       "en": "computer",
+      "tambien": [
+        "computador",
+        "ordenador"
+      ],
       "es": "computadora"
     },
     {
@@ -46888,6 +47041,9 @@
       "category": "vehicle",
       "phonetic": "me-TRO",
       "en": "subway",
+      "tambien": [
+        "metro / metro"
+      ],
       "es": "subte / metro"
     },
     {
@@ -46942,6 +47098,10 @@
       "category": "vehicle",
       "phonetic": "e-SÃS",
       "en": "gas",
+      "tambien": [
+        "bencina / gasolina",
+        "gasolina / gasolina"
+      ],
       "es": "nafta / gasolina"
     },
     {
@@ -47212,6 +47372,10 @@
       "category": "gym",
       "phonetic": "bas-KET",
       "en": "trainer",
+      "tambien": [
+        "zapato deportivo deportiva",
+        "tenis deportiva"
+      ],
       "es": "zapatilla deportiva"
     },
     {
@@ -47266,6 +47430,9 @@
       "category": "pronoun",
       "phonetic": "tü / vu",
       "en": "you",
+      "tambien": [
+        "tú / tú / ustedes"
+      ],
       "es": "vos / tú / ustedes"
     },
     {
@@ -47464,6 +47631,9 @@
       "category": "pronoun",
       "phonetic": "tua-MEM",
       "en": "yourself",
+      "tambien": [
+        "tú mismo"
+      ],
       "es": "vos mismo"
     },
     {

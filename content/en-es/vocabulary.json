@@ -261,6 +261,12 @@
       "native": "banana",
       "unit": 4,
       "category": "food",
+      "tambien": [
+        "plátano",
+        "guineo",
+        "banano",
+        "cambur"
+      ],
       "en": "banana",
       "es": "banana"
     },
@@ -293,6 +299,9 @@
       "native": "fruit juice",
       "unit": 4,
       "category": "food",
+      "tambien": [
+        "zumo de fruta"
+      ],
       "en": "jugo de fruta",
       "es": "fruit juice"
     },
@@ -693,6 +702,9 @@
       "native": "drive",
       "unit": 5,
       "category": "verb",
+      "tambien": [
+        "conducir"
+      ],
       "en": "manejar",
       "es": "drive"
     },
@@ -781,6 +793,11 @@
       "native": "glasses",
       "unit": 5,
       "category": "object",
+      "tambien": [
+        "lentes",
+        "gafas",
+        "espejuelos"
+      ],
       "en": "anteojos",
       "es": "glasses"
     },
@@ -845,6 +862,10 @@
       "native": "laptop",
       "unit": 5,
       "category": "technology",
+      "tambien": [
+        "computador portátil",
+        "ordenador portátil"
+      ],
       "en": "computadora portátil",
       "es": "laptop"
     },
@@ -1333,6 +1354,9 @@
       "native": "potato",
       "unit": 6,
       "category": "food",
+      "tambien": [
+        "patata"
+      ],
       "en": "papa",
       "es": "potato"
     },
@@ -1421,6 +1445,9 @@
       "native": "peach",
       "unit": 6,
       "category": "food",
+      "tambien": [
+        "melocotón"
+      ],
       "en": "durazno",
       "es": "peach"
     },
@@ -1605,6 +1632,10 @@
       "native": "bye",
       "unit": 1,
       "category": "greeting",
+      "tambien": [
+        "chao",
+        "adiós"
+      ],
       "en": "chau",
       "es": "bye"
     },
@@ -1765,6 +1796,9 @@
       "native": "cell phone",
       "unit": 1,
       "category": "general",
+      "tambien": [
+        "móvil"
+      ],
       "en": "celular",
       "es": "cell phone"
     },
@@ -2101,6 +2135,10 @@
       "native": "car",
       "unit": 2,
       "category": "transport",
+      "tambien": [
+        "carro",
+        "coche"
+      ],
       "en": "auto",
       "es": "car"
     },
@@ -2981,6 +3019,10 @@
       "native": "mouse",
       "unit": 5,
       "category": "technology",
+      "tambien": [
+        "ratón (de computador)",
+        "ratón (de ordenador)"
+      ],
       "en": "ratón (de computadora)",
       "es": "mouse"
     },
@@ -10949,6 +10991,9 @@
       "native": "and you?",
       "unit": 1,
       "category": "greeting",
+      "tambien": [
+        "¿y tú?"
+      ],
       "en": "¿y vos?",
       "es": "and you?"
     },
@@ -10965,6 +11010,9 @@
       "native": "how old are you?",
       "unit": 1,
       "category": "greeting",
+      "tambien": [
+        "¿cuántos años tienes?"
+      ],
       "en": "¿cuántos años tenés?",
       "es": "how old are you?"
     },
@@ -11285,6 +11333,11 @@
       "native": "sunglasses",
       "unit": 2,
       "category": "travel",
+      "tambien": [
+        "lentes de sol",
+        "gafas de sol",
+        "espejuelos de sol"
+      ],
       "en": "anteojos de sol",
       "es": "sunglasses"
     },
@@ -11477,6 +11530,13 @@
       "native": "pen",
       "unit": 5,
       "category": "object",
+      "tambien": [
+        "lápiz pasta / bolígrafo",
+        "bolígrafo / bolígrafo",
+        "lapicero / bolígrafo",
+        "esfero / bolígrafo",
+        "pluma / bolígrafo"
+      ],
       "en": "lapicera / bolígrafo",
       "es": "pen"
     },
@@ -11509,6 +11569,10 @@
       "native": "bacon",
       "unit": 6,
       "category": "food",
+      "tambien": [
+        "tocino",
+        "beicon"
+      ],
       "en": "panceta",
       "es": "bacon"
     },
@@ -11589,6 +11653,9 @@
       "native": "butter",
       "unit": 6,
       "category": "food",
+      "tambien": [
+        "mantequilla"
+      ],
       "en": "manteca",
       "es": "butter"
     },
@@ -11605,6 +11672,9 @@
       "native": "juice",
       "unit": 6,
       "category": "food",
+      "tambien": [
+        "zumo"
+      ],
       "en": "jugo",
       "es": "juice"
     },
@@ -12181,6 +12251,10 @@
       "native": "road trip",
       "unit": 7,
       "category": "travel",
+      "tambien": [
+        "viaje en carro",
+        "viaje en coche"
+      ],
       "en": "viaje en auto",
       "es": "road trip"
     },
@@ -13997,6 +14071,10 @@
       "native": "electric car",
       "unit": 10,
       "category": "environment",
+      "tambien": [
+        "carro eléctrico",
+        "coche eléctrico"
+      ],
       "en": "auto eléctrico",
       "es": "electric car"
     },
@@ -16469,6 +16547,15 @@
       "native": "collective",
       "unit": 13,
       "category": "society",
+      "tambien": [
+        "ómnibus",
+        "micro",
+        "bus",
+        "autobús",
+        "camioneta",
+        "camión",
+        "guagua"
+      ],
       "en": "colectivo",
       "es": "collective"
     },
@@ -17829,6 +17916,10 @@
       "native": "self-driving car",
       "unit": 14,
       "category": "technology",
+      "tambien": [
+        "carro autónomo",
+        "coche autónomo"
+      ],
       "en": "auto autónomo",
       "es": "self-driving car"
     },
@@ -21765,6 +21856,9 @@
       "native": "cell division",
       "unit": 18,
       "category": "science",
+      "tambien": [
+        "división móvil"
+      ],
       "en": "división celular",
       "es": "cell division"
     },
@@ -22333,6 +22427,9 @@
       "native": "cellular structure",
       "unit": 18,
       "category": "science",
+      "tambien": [
+        "estructura móvil"
+      ],
       "en": "estructura celular",
       "es": "cellular structure"
     },
@@ -22661,6 +22758,9 @@
       "native": "cell membrane",
       "unit": 18,
       "category": "science",
+      "tambien": [
+        "membrana móvil"
+      ],
       "en": "membrana celular",
       "es": "cell membrane"
     },
@@ -29821,6 +29921,10 @@
       "native": "writ",
       "unit": 24,
       "category": "law",
+      "tambien": [
+        "carro judicial",
+        "coche judicial"
+      ],
       "en": "auto judicial",
       "es": "writ"
     },
@@ -34805,6 +34909,12 @@
       "native": "banana peel joke",
       "unit": 27,
       "category": "humour",
+      "tambien": [
+        "chiste de cáscara de plátano",
+        "chiste de cáscara de guineo",
+        "chiste de cáscara de banano",
+        "chiste de cáscara de cambur"
+      ],
       "en": "chiste de cáscara de banana",
       "es": "banana peel joke"
     },
@@ -38357,6 +38467,9 @@
       "native": "hold your horses",
       "unit": 29,
       "category": "idioms",
+      "tambien": [
+        "frena un poco / espera"
+      ],
       "en": "frená un poco / esperá",
       "es": "hold your horses"
     },
@@ -39973,6 +40086,10 @@
       "native": "computer-assisted language learning",
       "unit": 30,
       "category": "mastery",
+      "tambien": [
+        "aprendizaje de idiomas asistido por computador",
+        "aprendizaje de idiomas asistido por ordenador"
+      ],
       "en": "aprendizaje de idiomas asistido por computadora",
       "es": "computer-assisted language learning"
     },
@@ -40669,6 +40786,12 @@
       "native": "pig",
       "unit": 4,
       "category": "animal",
+      "tambien": [
+        "cerdo / marrano",
+        "cerdo / cochino",
+        "cerdo / cerdo",
+        "cerdo / puerco"
+      ],
       "en": "cerdo / chancho",
       "es": "pig"
     },
@@ -41077,6 +41200,10 @@
       "native": "living room",
       "unit": 5,
       "category": "house",
+      "tambien": [
+        "sala / sala",
+        "salón / sala"
+      ],
       "en": "living / sala",
       "es": "living room"
     },
@@ -41213,6 +41340,10 @@
       "native": "closet",
       "unit": 5,
       "category": "house",
+      "tambien": [
+        "clóset / ropero",
+        "armario / ropero"
+      ],
       "en": "placard / ropero",
       "es": "closet"
     },
@@ -41421,6 +41552,14 @@
       "native": "faucet",
       "unit": 6,
       "category": "kitchen",
+      "tambien": [
+        "llave / grifo",
+        "caño / grifo",
+        "grifo / grifo",
+        "pluma / grifo",
+        "chorro / grifo",
+        "pila / grifo"
+      ],
       "en": "canilla / grifo",
       "es": "faucet"
     },
@@ -41453,6 +41592,12 @@
       "native": "fridge",
       "unit": 7,
       "category": "appliance",
+      "tambien": [
+        "refrigerador / nevera",
+        "refrigeradora / nevera",
+        "nevera / nevera",
+        "refri / nevera"
+      ],
       "en": "heladera / nevera",
       "es": "fridge"
     },
@@ -41501,6 +41646,10 @@
       "native": "kettle",
       "unit": 7,
       "category": "appliance",
+      "tambien": [
+        "hervidor eléctrica",
+        "tetera eléctrica"
+      ],
       "en": "pava eléctrica",
       "es": "kettle"
     },
@@ -41613,6 +41762,10 @@
       "native": "computer",
       "unit": 8,
       "category": "technology",
+      "tambien": [
+        "computador",
+        "ordenador"
+      ],
       "en": "computadora",
       "es": "computer"
     },
@@ -41757,6 +41910,9 @@
       "native": "subway",
       "unit": 9,
       "category": "vehicle",
+      "tambien": [
+        "metro / metro"
+      ],
       "en": "subte / metro",
       "es": "subway"
     },
@@ -41805,6 +41961,10 @@
       "native": "gas",
       "unit": 9,
       "category": "vehicle",
+      "tambien": [
+        "bencina / gasolina",
+        "gasolina / gasolina"
+      ],
       "en": "nafta / gasolina",
       "es": "gas"
     },
@@ -42045,6 +42205,10 @@
       "native": "trainer",
       "unit": 6,
       "category": "gym",
+      "tambien": [
+        "zapato deportivo deportiva",
+        "tenis deportiva"
+      ],
       "en": "zapatilla deportiva",
       "es": "trainer"
     },
@@ -42109,6 +42273,9 @@
       "native": "you",
       "unit": 1,
       "category": "pronoun",
+      "tambien": [
+        "tú / tú / ustedes"
+      ],
       "en": "vos / tú / ustedes",
       "es": "you"
     },
@@ -42293,6 +42460,9 @@
       "native": "yourself",
       "unit": 1,
       "category": "pronoun",
+      "tambien": [
+        "tú mismo"
+      ],
       "en": "vos mismo",
       "es": "yourself"
     },

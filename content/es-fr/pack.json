@@ -1,6 +1,6 @@
 {
   "pair": "es-fr",
-  "version": 2,
+  "version": 3,
   "l1": "es",
   "l2": "fr",
   "title": "Español → Francés",
@@ -23,7 +23,8 @@
     "crucigrama_descripciones": "crucigrama_descripciones.json",
     "karaoke": "karaoke.json",
     "tutifruti": "tutifruti.json",
-    "regional": "regional.json"
+    "regional": "regional.json",
+    "traducciones": "traducciones.json"
   },
   "credits": [
     "La pronunciación del francés (vocabulario, profe y karaoke) está derivada de Lexique 3.83 — Boris New y Christophe Pallier, www.lexique.org — con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)."
@@ -45,7 +46,8 @@
     "crucigrama_pistas": "crucigrama_pistas_data.json",
     "crucigrama_descripciones": "crucigrama_descripciones_data.json",
     "karaoke": "karaoke_data.json",
-    "tutifruti": "tutifruti_data.json"
+    "tutifruti": "tutifruti_data.json",
+    "traducciones": "traducciones.json"
   },
   "min_app": 15
 }
