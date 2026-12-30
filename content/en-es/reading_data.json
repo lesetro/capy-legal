@@ -6004,6 +6004,46 @@
       "es": "We have to make a clear plan."
     },
     {
+      "id": "reading_u12_s051",
+      "target": "Mi abuela me va a regalar las diecisiete cucharas de madera que guarda en una vieja lata de galletas.",
+      "native": "My grandmother is going to give me the seventeen wooden spoons she keeps in an old cookie tin.",
+      "unit": 12,
+      "level": 3,
+      "topic": "review_b1",
+      "en": "Mi abuela me va a regalar las diecisiete cucharas de madera que guarda en una vieja lata de galletas.",
+      "es": "My grandmother is going to give me the seventeen wooden spoons she keeps in an old cookie tin."
+    },
+    {
+      "id": "reading_u12_s052",
+      "target": "El autobús nocturno a la costa probablemente llegará tarde porque una cabra perdida está durmiendo en la carretera.",
+      "native": "The night bus to the coast will probably be late because a lost goat is sleeping on the road.",
+      "unit": 12,
+      "level": 3,
+      "topic": "review_b1",
+      "en": "El autobús nocturno a la costa probablemente llegará tarde porque una cabra perdida está durmiendo en la carretera.",
+      "es": "The night bus to the coast will probably be late because a lost goat is sleeping on the road."
+    },
+    {
+      "id": "reading_u12_s053",
+      "target": "Si llueve el jueves, el club de ajedrez se reunirá en la panadería detrás de la estación de tren.",
+      "native": "If it rains on Thursday, the chess club will meet in the bakery behind the train station.",
+      "unit": 12,
+      "level": 3,
+      "topic": "review_b1",
+      "en": "Si llueve el jueves, el club de ajedrez se reunirá en la panadería detrás de la estación de tren.",
+      "es": "If it rains on Thursday, the chess club will meet in the bakery behind the train station."
+    },
+    {
+      "id": "reading_u12_s054",
+      "target": "A ella le encanta coleccionar botones azules de cada ciudad que visita, y planea abrir un museo diminuto.",
+      "native": "She loves collecting blue buttons from every city she visits, and she plans to open a tiny museum.",
+      "unit": 12,
+      "level": 3,
+      "topic": "review_b1",
+      "en": "A ella le encanta coleccionar botones azules de cada ciudad que visita, y planea abrir un museo diminuto.",
+      "es": "She loves collecting blue buttons from every city she visits, and she plans to open a tiny museum."
+    },
+    {
       "id": "reading_u13_s001",
       "target": "Mis padres querían que yo estudiara una profesión estable.",
       "native": "My parents wanted me to study a stable profession.",

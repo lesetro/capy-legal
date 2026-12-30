@@ -237,7 +237,7 @@
     {
       "id": "rcp_u3_01",
       "unit": 3,
-      "level": 2,
+      "level": 1,
       "title": "My family",
       "text": "I have a big family. I have two brothers and one sister. My father is a doctor and my mother is a teacher. My grandmother lives with us. She is seventy years old. We eat dinner together every night.",
       "questions": [
@@ -276,7 +276,7 @@
     {
       "id": "rcp_u3_02",
       "unit": 3,
-      "level": 2,
+      "level": 1,
       "title": "A typical Sunday",
       "text": "On Sundays, my family gets up late. My mother makes breakfast for everyone. My father reads the newspaper. In the afternoon, we all go to the park. My dog loves to run and play there. In the evening, we watch a film together.",
       "questions": [
@@ -315,7 +315,7 @@
     {
       "id": "rcp_u3_03",
       "unit": 3,
-      "level": 2,
+      "level": 1,
       "title": "My sister's birthday",
       "text": "My sister is twenty-five years old today. We are making a special dinner for her. She loves pasta and chocolate cake. My brother is buying flowers. My parents are very happy. It is a wonderful day for our family.",
       "questions": [
@@ -354,7 +354,7 @@
     {
       "id": "rcp_u4_01",
       "unit": 4,
-      "level": 2,
+      "level": 1,
       "title": "The city center",
       "text": "Our city has a beautiful center. There is a big park with many trees and flowers. Next to the park, there is a library. The library is open from nine to six. Behind the library, there is a modern movie theater. We go to the movies every Friday evening.",
       "questions": [
@@ -393,7 +393,7 @@
     {
       "id": "rcp_u4_02",
       "unit": 4,
-      "level": 2,
+      "level": 1,
       "title": "Shopping for clothes",
       "text": "Yesterday I went shopping with my friend. We went to a big shop in the center. I was looking for a new jacket. I found a blue jacket I liked, but it was too expensive. My friend bought a pair of red shoes. We had coffee before going home.",
       "questions": [
@@ -432,7 +432,7 @@
     {
       "id": "rcp_u4_03",
       "unit": 4,
-      "level": 2,
+      "level": 1,
       "title": "At the hotel",
       "text": "We arrived at the hotel in the evening. The hotel had twenty rooms. Our room was on the third floor. It had a big bed, a bathroom, and a balcony. From the balcony, we could see the sea. The hotel also had a swimming pool and a restaurant.",
       "questions": [
@@ -471,7 +471,7 @@
     {
       "id": "rcp_u5_01",
       "unit": 5,
-      "level": 3,
+      "level": 1,
       "title": "My daily routine",
       "text": "I wake up at seven every morning. First, I take a shower and get dressed. Then I have breakfast with my family. I take the bus to work at eight fifteen. I work from nine to five. In the evening, I cook dinner and watch the news on TV.",
       "questions": [
@@ -510,7 +510,7 @@
     {
       "id": "rcp_u5_02",
       "unit": 5,
-      "level": 3,
+      "level": 1,
       "title": "A busy office",
       "text": "I work in a big office in the city. There are thirty people in my team. We use computers all day. We have meetings every Monday morning. My boss is very good at explaining things clearly. I really enjoy working there.",
       "questions": [
@@ -549,7 +549,7 @@
     {
       "id": "rcp_u5_03",
       "unit": 5,
-      "level": 3,
+      "level": 1,
       "title": "My new phone",
       "text": "I got a new phone for my birthday. It is very modern and fast. I can take photos, listen to music, and use the internet. My favorite feature is the camera. I take photos of my food and my friends every day. The battery is excellent and lasts all day.",
       "questions": [
@@ -588,7 +588,7 @@
     {
       "id": "rcp_u6_01",
       "unit": 6,
-      "level": 3,
+      "level": 2,
       "title": "Weekly shopping",
       "text": "Every weekend I go to the supermarket. I always make a shopping list before I go. This week I need fruit, vegetables and meat. The total for all my shopping was sixty euros. I paid with my debit card. I love cooking fresh food at home.",
       "questions": [
@@ -627,7 +627,7 @@
     {
       "id": "rcp_u6_02",
       "unit": 6,
-      "level": 3,
+      "level": 2,
       "title": "Dinner at the restaurant",
       "text": "Last Saturday, we went to an Italian restaurant for dinner. I ordered pasta with tomato sauce. My sister ordered a salad and chicken. The food was delicious. The waiter was very friendly and helpful. The bill was forty-five euros for two people.",
       "questions": [
@@ -666,7 +666,7 @@
     {
       "id": "rcp_u6_03",
       "unit": 6,
-      "level": 3,
+      "level": 2,
       "title": "Saving for a vacation",
       "text": "I want to save money for a vacation. Every month I put aside one hundred euros. I cook at home instead of going to restaurants. I buy clothes only when they are on sale. In eight months, I will have eight hundred euros. Then I can go on my dream vacation.",
       "questions": [
@@ -705,22 +705,22 @@
     {
       "id": "rcp_u7_01",
       "unit": 7,
-      "level": 3,
+      "level": 2,
       "title": "Planning a trip to Japan",
-      "text": "My partner and I have been planning a trip to Japan for a long time. We finally decided to go in spring because Japan is famous for its cherry blossom season. The trees are usually in bloom between late March and mid-April. We want to visit three cities: Tokyo, Kyoto, and Hiroshima. We also plan to take a day trip to Mount Fuji, the highest mountain in Japan. My partner has already started studying basic Japanese phrases to show respect for the local culture.",
+      "text": "My friend and I are planning a trip to Japan. We want to go in spring, because in spring the trees have pink flowers and the parks are beautiful. The flowers open between the end of March and the middle of April. We are going to visit three cities: Tokyo, Kyoto and Hiroshima. We also want to take a day trip to Mount Fuji, the highest mountain in the country. My friend is learning some easy words in Japanese, because people like it when you try.",
       "questions": [
         {
-          "q": "Why did they choose spring for the trip?",
+          "q": "Why do they want to go in spring?",
           "options": [
-            "The flights are cheaper",
-            "Because of the cherry blossom season",
-            "To avoid the summer heat",
-            "The museums are open"
+            "Because the flights are cheaper",
+            "Because the trees have flowers then",
+            "Because it is not hot in spring",
+            "Because the museums are open"
           ],
-          "answer": "Because of the cherry blossom season"
+          "answer": "Because the trees have flowers then"
         },
         {
-          "q": "How many cities do they plan to visit?",
+          "q": "How many cities are they going to visit?",
           "options": [
             "Two",
             "Three",
@@ -730,221 +730,221 @@
           "answer": "Three"
         },
         {
-          "q": "Why is the partner studying basic Japanese phrases?",
+          "q": "Why is the friend learning Japanese words?",
           "options": [
-            "To pass an exam",
-            "To get a job in Japan",
-            "To show respect for the local culture",
-            "Because they have to"
+            "For an exam",
+            "To find work in Japan",
+            "Because people like it when you try",
+            "Because it is cheaper"
           ],
-          "answer": "To show respect for the local culture"
+          "answer": "Because people like it when you try"
         }
       ]
     },
     {
       "id": "rcp_u7_02",
       "unit": 7,
-      "level": 3,
+      "level": 2,
       "title": "A delayed flight",
-      "text": "A passenger arrived at the airport to catch a flight to Barcelona, but the flight had been delayed by two hours due to a technical problem with the aircraft. The passenger had an important business meeting at seven o'clock that evening and was worried about missing it. The airline offered a meal voucher worth fifteen pounds. They also gave the passenger complimentary access to the Silver Lounge on Level 3, where phone calls could be made. The airline promised to send a text message thirty minutes before boarding.",
+      "text": "Ana was at the airport. Her flight to Barcelona was two hours late because the plane had a problem with the engine. Ana had a work meeting at seven in the evening and she was worried. She went to the airline desk and the woman there gave her a ticket for a free meal. She also told Ana that she could wait in the Silver Room, on floor three, and make her phone calls there. The airline is going to send Ana a message half an hour before boarding.",
       "questions": [
         {
-          "q": "Why was the flight delayed?",
+          "q": "Why was the flight late?",
           "options": [
-            "Bad weather",
-            "A technical problem with the aircraft",
-            "Too many passengers",
-            "A strike by airport workers"
+            "The weather was bad",
+            "The plane had a problem with the engine",
+            "There were too many passengers",
+            "The airport workers were on strike"
           ],
-          "answer": "A technical problem with the aircraft"
+          "answer": "The plane had a problem with the engine"
         },
         {
-          "q": "What was the passenger worried about?",
+          "q": "Why was Ana worried?",
           "options": [
-            "Missing a connecting flight",
-            "Losing their luggage",
-            "Missing an important business meeting",
-            "Running out of money"
+            "She was going to miss her work meeting",
+            "She lost her baggage",
+            "She did not have her passport",
+            "She had no money"
           ],
-          "answer": "Missing an important business meeting"
+          "answer": "She was going to miss her work meeting"
         },
         {
-          "q": "What did the airline offer the passenger?",
+          "q": "What did the airline give her?",
           "options": [
-            "A full refund",
-            "A free hotel room",
-            "A meal voucher and lounge access",
+            "All her money back",
+            "A hotel room",
+            "A free meal and a room to wait in",
             "A seat on another airline"
           ],
-          "answer": "A meal voucher and lounge access"
+          "answer": "A free meal and a room to wait in"
         }
       ]
     },
     {
       "id": "rcp_u7_03",
       "unit": 7,
-      "level": 3,
-      "title": "Cultural differences when traveling",
-      "text": "Traveling to different countries teaches you that not everyone does things the same way. In Japan, it is considered rude to eat or drink while walking. You must remove your shoes when entering someone's home. In Thailand, the head is considered sacred, so you should never touch anyone on the head, even a child. The feet are seen as the least dignified part of the body, so pointing them at people is disrespectful. Before traveling anywhere, it is a good idea to research local customs to avoid embarrassing situations.",
+      "level": 2,
+      "title": "Things people do in other countries",
+      "text": "When you travel, you learn that people do things in different ways. In Japan, you must not eat or drink in the street, and you have to take your shoes off when you go into a house. In Thailand, you must never touch a person's head, not even a child's head. The feet are the opposite: they are the dirty part of the body, so you must not point at people with your feet. Before a trip, it is a good idea to read a little about the country.",
       "questions": [
         {
-          "q": "What is considered rude in Japan?",
+          "q": "What can you not do in the street in Japan?",
           "options": [
-            "Using public transport",
-            "Eating or drinking while walking",
-            "Wearing bright colors",
-            "Speaking quietly"
+            "Eat or drink",
+            "Wear bright clothes",
+            "Talk on the phone",
+            "Take photos"
           ],
-          "answer": "Eating or drinking while walking"
+          "answer": "Eat or drink"
         },
         {
-          "q": "In Thailand, why should you not touch someone's head?",
+          "q": "Why must you not touch a person's head in Thailand?",
           "options": [
-            "It is illegal",
-            "The head is considered sacred",
-            "It spreads disease",
-            "It is a sign of aggression"
+            "It is against the law",
+            "The head is the most important part of the body there",
+            "It is dirty",
+            "People get ill"
           ],
-          "answer": "The head is considered sacred"
+          "answer": "The head is the most important part of the body there"
         },
         {
-          "q": "What does the text recommend before traveling?",
+          "q": "What does the text say you should do before a trip?",
           "options": [
-            "Learning the local language fluently",
-            "Packing light",
-            "Researching local customs",
-            "Booking guided tours"
+            "Learn the language well",
+            "Take a small bag",
+            "Read a little about the country",
+            "Book a guided tour"
           ],
-          "answer": "Researching local customs"
+          "answer": "Read a little about the country"
         }
       ]
     },
     {
       "id": "rcp_u8_01",
       "unit": 8,
-      "level": 3,
+      "level": 2,
       "title": "A job interview",
-      "text": "The candidate had studied Business Administration and had been working in marketing for five years. In the interview, she explained that her team had increased online engagement by forty percent. When asked about her greatest weakness, she admitted that she used to struggle with delegating tasks. However, she had worked hard to trust her team members and give them more responsibility. She was currently serving a four-week notice period and could start the new job in early October.",
+      "text": "Marta studied business and she has worked in marketing for five years. In the interview she said that her team got forty percent more people to visit the company website. The manager asked her about her weak point. Marta said that before she wanted to do everything herself and it was hard for her to give work to other people. Now she trusts her team more. She has a notice period of four weeks, so she can start the new job at the beginning of October.",
       "questions": [
         {
-          "q": "What was the candidate's most significant achievement?",
+          "q": "What did Marta's team do?",
           "options": [
-            "Winning a company award",
-            "Increasing online engagement by 40%",
-            "Managing a team of 20 people",
-            "Launching a new product"
+            "They won a prize",
+            "They got forty percent more visits to the website",
+            "They hired twenty people",
+            "They opened a new office"
           ],
-          "answer": "Increasing online engagement by 40%"
+          "answer": "They got forty percent more visits to the website"
         },
         {
-          "q": "What did the candidate say was her greatest weakness?",
+          "q": "What was her weak point?",
           "options": [
-            "Missing deadlines",
-            "Struggling to delegate tasks",
-            "Poor communication skills",
-            "Difficulty working in teams"
+            "She arrived late",
+            "It was hard for her to give work to other people",
+            "She did not speak in meetings",
+            "She did not like teams"
           ],
-          "answer": "Struggling to delegate tasks"
+          "answer": "It was hard for her to give work to other people"
         },
         {
-          "q": "When could the candidate start the new job?",
+          "q": "When can she start the new job?",
           "options": [
-            "Immediately",
+            "Tomorrow",
             "In two weeks",
-            "In early October",
+            "At the beginning of October",
             "In January"
           ],
-          "answer": "In early October"
+          "answer": "At the beginning of October"
         }
       ]
     },
     {
       "id": "rcp_u8_02",
       "unit": 8,
-      "level": 3,
+      "level": 2,
       "title": "Working from home",
-      "text": "Since the pandemic, many companies have adopted hybrid working models, where employees work from home two or three days a week and come to the office for the rest. This arrangement has significant benefits. Employees save time and money on commuting, and many find they are more productive at home with fewer interruptions. However, there are also disadvantages. The boundary between work and personal life can become blurred, and physical separation from colleagues can feel lonely. Creative collaboration and spontaneous conversations also suffer. Most experts agree that a genuine hybrid model is the best solution.",
+      "text": "In many companies people now work from home two or three days a week, and they go to the office the other days. This is good for the worker: you do not travel every morning, so you save time and money, and at home there is less noise. But there are bad things too. It is difficult to stop working when your desk is in your house, and you see your colleagues much less. Many people say that two or three days at home and the rest in the office is the best way.",
       "questions": [
         {
-          "q": "What is a hybrid working model?",
+          "q": "How many days a week do these people work from home?",
           "options": [
-            "Working only from home",
-            "Working only in the office",
-            "Working partly from home and partly in the office",
-            "Working four days a week"
+            "Every day",
+            "Two or three days",
+            "One day",
+            "Four days"
           ],
-          "answer": "Working partly from home and partly in the office"
+          "answer": "Two or three days"
         },
         {
-          "q": "What is one advantage of working from home mentioned in the text?",
+          "q": "What is good about working from home?",
           "options": [
-            "Better pay",
-            "More vacation days",
-            "Saving time and money on commuting",
-            "Access to better equipment"
+            "You earn more money",
+            "You have more holidays",
+            "You save time and money on traveling",
+            "You get a better computer"
           ],
-          "answer": "Saving time and money on commuting"
+          "answer": "You save time and money on traveling"
         },
         {
-          "q": "What do most experts agree is the best solution?",
+          "q": "What is difficult about it?",
           "options": [
-            "Full remote work",
-            "Full office work",
-            "A genuine hybrid model",
-            "Flexible self-employed work"
+            "The computer is slow",
+            "It is difficult to stop working",
+            "You have to pay for the office",
+            "You cannot use the phone"
           ],
-          "answer": "A genuine hybrid model"
+          "answer": "It is difficult to stop working"
         }
       ]
     },
     {
       "id": "rcp_u8_03",
       "unit": 8,
-      "level": 3,
-      "title": "A career change at 35",
-      "text": "For many years, the writer worked as an accountant in a financial firm. Although the salary was good, every Sunday evening he felt dread about going to work. He was passionate about nutrition and decided to change careers at the age of thirty-five. While still working full-time, he enrolled in a part-time nutrition course that took two years to complete. He built up a client base gradually, and when he had enough clients to cover his expenses, he resigned from his accounting job. The first year in his new career was financially difficult, but he was genuinely happy for the first time in years.",
+      "level": 2,
+      "title": "A new career at 35",
+      "text": "For many years Pablo worked with numbers in a bank. The money was good, but every Sunday evening he felt bad because he did not want to go to work on Monday. He was very interested in food and health, so at thirty-five he decided to change. He kept his job in the bank and in the evenings he studied nutrition for two years. Slowly he got his first clients. When he had enough clients to pay his bills, he left the bank. The first year he earned less, but he was happy.",
       "questions": [
         {
-          "q": "How did the writer feel every Sunday evening?",
+          "q": "How did Pablo feel on Sunday evenings?",
           "options": [
-            "Excited about work",
-            "Dread about going to work",
-            "Proud of his job",
-            "Relieved it was Sunday"
+            "Happy",
+            "Bad, because of Monday",
+            "Tired after the weekend",
+            "Proud of his job"
           ],
-          "answer": "Dread about going to work"
+          "answer": "Bad, because of Monday"
         },
         {
-          "q": "What did he do while still working as an accountant?",
+          "q": "What did he do while he was still working at the bank?",
           "options": [
-            "Started looking for accounting jobs abroad",
-            "Enrolled in a part-time nutrition course",
-            "Asked his employer for a pay rise",
-            "Began volunteering at a hospital"
+            "He looked for a job in another bank",
+            "He studied nutrition in the evenings",
+            "He asked for more money",
+            "He worked in a hospital"
           ],
-          "answer": "Enrolled in a part-time nutrition course"
+          "answer": "He studied nutrition in the evenings"
         },
         {
-          "q": "What happened in his first year in the new career?",
+          "q": "How was his first year in the new job?",
           "options": [
             "He earned more than before",
-            "It was financially difficult but he was happy",
-            "He quickly regretted the change",
-            "His clients were dissatisfied"
+            "He earned less, but he was happy",
+            "He wanted his old job back",
+            "His clients were angry"
           ],
-          "answer": "It was financially difficult but he was happy"
+          "answer": "He earned less, but he was happy"
         }
       ]
     },
     {
       "id": "rcp_u9_01",
       "unit": 9,
-      "level": 3,
+      "level": 2,
       "title": "A visit to the doctor",
-      "text": "A patient visited her doctor because she had been feeling unwell for ten days. She had a persistent cough, felt tired all the time, and had experienced some chest tightness. She had taken over-the-counter cough syrup, but it had not helped. After examining her, the doctor found slight wheezing in her lower lungs. He diagnosed a respiratory infection and prescribed a course of antibiotics. He also gave her an inhaler to use three times a day. He advised her to rest for two or three days and to avoid smoky environments.",
+      "text": "Laura went to the doctor because she had felt ill for ten days. She had a cough all the time, she was very tired, and her chest hurt a little. She bought some cough medicine at the pharmacy, but it did not help. The doctor listened to her chest and heard a strange noise in her lungs. He said she had an infection and he gave her antibiotics. He also gave her an inhaler for three times a day. He told her to rest for two or three days and to stay away from smoke.",
       "questions": [
         {
-          "q": "How long had the patient been feeling unwell?",
+          "q": "How long had Laura felt ill?",
           "options": [
             "Three days",
             "Five days",
@@ -954,22 +954,22 @@
           "answer": "Ten days"
         },
         {
-          "q": "What did the doctor find when examining the patient?",
+          "q": "What did the doctor hear?",
           "options": [
-            "A broken rib",
-            "A heart problem",
-            "Slight wheezing in the lower lungs",
-            "An ear infection"
+            "A fast heart",
+            "A strange noise in her lungs",
+            "Nothing at all",
+            "A problem in her ear"
           ],
-          "answer": "Slight wheezing in the lower lungs"
+          "answer": "A strange noise in her lungs"
         },
         {
-          "q": "What did the doctor prescribe?",
+          "q": "What did the doctor give her?",
           "options": [
-            "Rest and fluids only",
+            "Only water and rest",
             "Antibiotics and an inhaler",
-            "Pain medication only",
-            "Vitamins and supplements"
+            "Only pills for the pain",
+            "Vitamins"
           ],
           "answer": "Antibiotics and an inhaler"
         }
@@ -978,51 +978,51 @@
     {
       "id": "rcp_u9_02",
       "unit": 9,
-      "level": 3,
-      "title": "Mental health awareness",
-      "text": "Mental health is just as important as physical health, yet many people still feel uncomfortable talking about it. Good mental health does not mean being happy all the time. It means being able to cope with the normal challenges of life and having a sense of purpose and resilience. Regular physical exercise is one of the best ways to protect mental health, as it releases endorphins that improve mood. Sleep is also fundamental — chronic sleep deprivation is strongly linked to anxiety and depression. If you are struggling, seeking professional support is a sign of strength, not weakness.",
+      "level": 2,
+      "title": "Talking about mental health",
+      "text": "Our head is as important as our body, but many people do not like to talk about it. Being well in your head does not mean being happy all the time. It means that you can live with the normal problems of every day and that you know why you get up in the morning. Exercise helps a lot, because when you move your body you feel better after. Sleep is important too: people who sleep badly for a long time feel sad and worried more often. If you are not well, asking for help is a strong thing to do, not a weak one.",
       "questions": [
         {
-          "q": "According to the text, what does good mental health mean?",
+          "q": "What does good mental health mean, in this text?",
           "options": [
             "Being happy all the time",
-            "Having no negative emotions",
-            "Being able to cope with normal life challenges",
-            "Never needing help from others"
+            "Never feeling angry",
+            "Being able to live with the normal problems of every day",
+            "Never needing other people"
           ],
-          "answer": "Being able to cope with normal life challenges"
+          "answer": "Being able to live with the normal problems of every day"
         },
         {
-          "q": "What effect does regular exercise have on mood?",
+          "q": "Why does exercise help?",
           "options": [
-            "It makes you physically stronger",
-            "It releases endorphins that improve mood",
-            "It reduces appetite",
-            "It lowers body temperature"
+            "Because you lose weight",
+            "Because you feel better after you move your body",
+            "Because you eat less",
+            "Because you sleep less"
           ],
-          "answer": "It releases endorphins that improve mood"
+          "answer": "Because you feel better after you move your body"
         },
         {
-          "q": "What does the text say about seeking professional support?",
+          "q": "What does the text say about asking for help?",
           "options": [
-            "It should be avoided if possible",
-            "It is embarrassing",
-            "It is a sign of strength, not weakness",
-            "It rarely helps"
+            "You should not do it",
+            "It makes people laugh",
+            "It is a strong thing to do",
+            "It never works"
           ],
-          "answer": "It is a sign of strength, not weakness"
+          "answer": "It is a strong thing to do"
         }
       ]
     },
     {
       "id": "rcp_u9_03",
       "unit": 9,
-      "level": 3,
-      "title": "Building an exercise habit",
-      "text": "According to the World Health Organization, adults should do at least one hundred and fifty minutes of moderate aerobic activity per week. Despite knowing this, only a small percentage of people meet this recommendation. The key principle for building an exercise habit is to start small. Many people try to do too much too soon and burn out within weeks. Exercise does not have to mean going to a gym — dancing, swimming, cycling, and hiking all count. Finding an activity you enjoy makes it much more likely that you will continue. Consistency over months and years matters far more than occasional bursts of intense effort.",
+      "level": 2,
+      "title": "Doing exercise every week",
+      "text": "Doctors say that adults should move their body for at least one hundred and fifty minutes a week. Most people know this, but they do not do it. The best way to start is to start small. A lot of people do too much in the first week, they get very tired and after a month they stop. You do not have to go to a gym: dancing, swimming, cycling and walking in the hills are all good. If you find something you like, it is much easier to continue. Thirty minutes every week for years is better than three hard days and then nothing.",
       "questions": [
         {
-          "q": "How many minutes of exercise per week does the WHO recommend?",
+          "q": "How many minutes a week do doctors say we need?",
           "options": [
             "At least 60 minutes",
             "At least 100 minutes",
@@ -1032,134 +1032,134 @@
           "answer": "At least 150 minutes"
         },
         {
-          "q": "What is described as the key principle for building an exercise habit?",
+          "q": "What is the best way to start?",
           "options": [
-            "Joining a gym",
-            "Working with a personal trainer",
-            "Starting small",
-            "Exercising every single day"
+            "Go to a gym",
+            "Pay a trainer",
+            "Start small",
+            "Do exercise every single day"
           ],
-          "answer": "Starting small"
+          "answer": "Start small"
         },
         {
-          "q": "What matters more than occasional bursts of intense effort?",
+          "q": "What is better, in this text?",
           "options": [
-            "Working out for long sessions",
-            "Consistency over months and years",
-            "Having the right equipment",
-            "Following a strict diet"
+            "Three hard days and then nothing",
+            "A little every week for years",
+            "Only going to the gym",
+            "Eating less food"
           ],
-          "answer": "Consistency over months and years"
+          "answer": "A little every week for years"
         }
       ]
     },
     {
       "id": "rcp_u10_01",
       "unit": 10,
-      "level": 3,
+      "level": 2,
       "title": "Climate change",
-      "text": "Greenhouse gases such as carbon dioxide act like a blanket around the Earth, trapping heat from the sun. In their natural form, these gases are essential for life on our planet. However, human activities such as burning fossil fuels and cutting down forests have significantly increased their concentration in the atmosphere. As a result, global average temperatures have risen by approximately 1.2 degrees Celsius since pre-industrial times. Scientists warn that this is causing more frequent extreme weather events, rising sea levels, and threats to countless species. Human activity is now widely recognized as the primary driver of this change.",
+      "text": "Some gases in the air, like carbon dioxide, keep the heat of the sun near the Earth, like a blanket. We need them: without them the planet would be too cold for us. The problem is that we burn a lot of gas, oil and coal, and we cut down forests, so now there is much more of this gas in the air than before. The Earth is now 1.2 degrees hotter than a hundred and fifty years ago. Scientists say that this is why we have more storms, more floods and more very hot days, and why the sea is higher.",
       "questions": [
         {
-          "q": "What do greenhouse gases do in their natural form?",
+          "q": "What do gases like carbon dioxide do?",
           "options": [
-            "Cause acid rain",
-            "Deplete the ozone layer",
-            "Trap heat essential for life on Earth",
-            "Produce oxygen for living organisms"
+            "They make acid rain",
+            "They keep the heat of the sun near the Earth",
+            "They clean the air",
+            "They make oxygen"
           ],
-          "answer": "Trap heat essential for life on Earth"
+          "answer": "They keep the heat of the sun near the Earth"
         },
         {
-          "q": "By how much have global temperatures risen since pre-industrial times?",
+          "q": "How much hotter is the Earth now?",
           "options": [
-            "0.5 degrees Celsius",
-            "1.2 degrees Celsius",
-            "2.5 degrees Celsius",
-            "3.0 degrees Celsius"
+            "0.5 degrees",
+            "1.2 degrees",
+            "2.5 degrees",
+            "3.0 degrees"
           ],
-          "answer": "1.2 degrees Celsius"
+          "answer": "1.2 degrees"
         },
         {
-          "q": "What does the text identify as the primary driver of climate change?",
+          "q": "Why is there more of this gas in the air?",
           "options": [
-            "Natural volcanic activity",
-            "Changes in the Earth's orbit",
-            "Human activity",
-            "Solar flares"
+            "Because of volcanoes",
+            "Because the sun is hotter",
+            "Because we burn gas, oil and coal and cut down forests",
+            "Because there are more animals"
           ],
-          "answer": "Human activity"
+          "answer": "Because we burn gas, oil and coal and cut down forests"
         }
       ]
     },
     {
       "id": "rcp_u10_02",
       "unit": 10,
-      "level": 3,
+      "level": 2,
       "title": "The Amazon rainforest",
-      "text": "The Amazon rainforest is the largest tropical rainforest on Earth and is often called the lungs of the planet because its billions of trees produce around twenty percent of the world's oxygen. It is home to approximately ten percent of all species on Earth, including over forty thousand plant species and hundreds of animal species. Many of the medicines used today were originally derived from Amazon plants. Scientists fear that if deforestation continues at current rates, the Amazon could reach a tipping point beyond which it could no longer sustain itself as a forest. Around seventeen percent of the Amazon has already been destroyed.",
+      "text": "The Amazon is the biggest rainforest in the world. People call it the lungs of the planet, because its millions of trees make about twenty percent of the oxygen we breathe. One animal or plant in ten on Earth lives there: more than forty thousand different plants and hundreds of animals. Many of the medicines we take today come from plants of the Amazon. Today people cut the trees to sell the wood and to make fields for cows. Scientists are worried: about seventeen percent of the forest is gone, and a forest that is too small cannot live.",
       "questions": [
         {
-          "q": "Why is the Amazon called the lungs of the planet?",
+          "q": "Why do people call the Amazon the lungs of the planet?",
           "options": [
-            "Because it absorbs all the world's pollution",
-            "Because its trees produce about 20% of the world's oxygen",
-            "Because it is the largest ecosystem in the world",
-            "Because animals breathe more easily there"
+            "Because it takes all the pollution of the world",
+            "Because its trees make about twenty percent of our oxygen",
+            "Because it is the biggest place in the world",
+            "Because the air there is cold"
           ],
-          "answer": "Because its trees produce about 20% of the world's oxygen"
+          "answer": "Because its trees make about twenty percent of our oxygen"
         },
         {
-          "q": "What percentage of Earth's species live in the Amazon?",
+          "q": "How many of the animals and plants of the Earth live there?",
           "options": [
-            "About 5 percent",
-            "About 10 percent",
-            "About 20 percent",
-            "About 30 percent"
+            "About one in twenty",
+            "About one in ten",
+            "About one in five",
+            "About one in three"
           ],
-          "answer": "About 10 percent"
+          "answer": "About one in ten"
         },
         {
-          "q": "What has already happened to around 17 percent of the Amazon?",
+          "q": "What has happened to seventeen percent of the forest?",
           "options": [
-            "It has been flooded",
-            "It has been turned into national parks",
-            "It has been destroyed",
-            "It has been replanted"
+            "It is under water",
+            "It is now a national park",
+            "It is gone",
+            "It has new trees"
           ],
-          "answer": "It has been destroyed"
+          "answer": "It is gone"
         }
       ]
     },
     {
       "id": "rcp_u10_03",
       "unit": 10,
-      "level": 3,
-      "title": "Plastic pollution in the ocean",
-      "text": "Every year, around eight million metric tons of plastic waste enter the world's oceans. Plastics do not biodegrade. Instead, they break into tiny pieces called microplastics, which are now found in deep ocean trenches, Arctic ice, and even in human blood. Marine animals suffer greatly — sea turtles mistake plastic bags for jellyfish, while seabirds feed plastic fragments to their chicks. The Great Pacific Garbage Patch, a concentration of plastic waste in the Pacific Ocean, now covers an area three times the size of France. Reducing single-use plastics and supporting stronger government regulation are key steps towards solving this crisis.",
+      "level": 2,
+      "title": "Plastic in the ocean",
+      "text": "Every year about eight million tons of plastic go into the sea. Plastic does not go away like a leaf or a piece of bread: it only breaks into very small pieces. Today we find these small pieces deep in the ocean, in the ice of the Arctic and even in the blood of people. Animals suffer: turtles eat plastic bags because they look like their food, and sea birds give pieces of plastic to their babies. In the Pacific Ocean there is an area of plastic three times the size of France. We can help: use less plastic and ask governments for stronger laws.",
       "questions": [
         {
-          "q": "What happens to plastics instead of biodegrading?",
+          "q": "What happens to plastic in the sea?",
           "options": [
-            "They sink to the ocean floor and disappear",
-            "They break into tiny pieces called microplastics",
-            "They turn into natural fertilizer",
-            "They are eaten by fish harmlessly"
+            "It goes down to the bottom and disappears",
+            "It breaks into very small pieces",
+            "It becomes food for plants",
+            "Fish eat it and nothing happens"
           ],
-          "answer": "They break into tiny pieces called microplastics"
+          "answer": "It breaks into very small pieces"
         },
         {
-          "q": "What do sea turtles mistake plastic bags for?",
+          "q": "Why do turtles eat plastic bags?",
           "options": [
-            "Fish",
-            "Seaweed",
-            "Jellyfish",
-            "Coral"
+            "Because they are hungry and there is no food",
+            "Because the bags look like their food",
+            "Because the bags are warm",
+            "Because other animals eat them"
           ],
-          "answer": "Jellyfish"
+          "answer": "Because the bags look like their food"
         },
         {
-          "q": "How large is the Great Pacific Garbage Patch?",
+          "q": "How big is the area of plastic in the Pacific?",
           "options": [
             "The size of France",
             "Twice the size of France",
@@ -1407,351 +1407,351 @@
     {
       "id": "rcp_u13_01",
       "unit": 13,
-      "level": 4,
-      "title": "The science of social bonds",
-      "text": "For decades, social scientists debated whether friendship was primarily a function of personality compatibility or of structural circumstance. Longitudinal research has increasingly supported the latter: the single strongest predictor of friendship formation is not shared values or similar personalities, but propinquity — the tendency of people who are physically or repeatedly in proximity to develop social bonds. We become friends with the people who happen to share our commutes, our workplaces, our classrooms. This finding has uncomfortable implications: much of what we experience as chosen connection is, to a greater degree than we typically acknowledge, the product of circumstances we did not choose. The research does not suggest that deep friendship cannot exist or that personality is irrelevant. Rather, it suggests that propinquity determines the pool of candidates from which deep friendship is then selected. The quality of friendships that develop is influenced by compatibility; the existence of the opportunity is determined by geography and routine.",
+      "level": 3,
+      "title": "Why we make friends with the people near us",
+      "text": "For years, scientists asked a simple question: why do we become friends with some people and not with others? Many people think the answer is personality. We make friends, they say, with people who are like us. But research that follows people for many years gives a different answer. The best way to guess who your friends will be is to look at who is near you. We become friends with the people we see every day: at work, at school, on the bus. This is not a comfortable idea. We like to think we choose our friends. In part, our city, our job and our routine choose them for us. Personality still matters, of course. It decides which of those people become close friends. But first they have to be there.",
       "questions": [
         {
-          "q": "What does longitudinal research identify as the strongest predictor of friendship formation?",
+          "q": "According to the research, what is the best way to guess who your friends will be?",
           "options": [
-            "Shared values and beliefs",
-            "Compatible personalities",
-            "Propinquity — physical or repeated proximity",
-            "Similar educational backgrounds"
+            "Look at who has the same opinions as you",
+            "Look at who you see every day",
+            "Look at who has a similar personality",
+            "Look at who studied the same subject"
           ],
-          "answer": "Propinquity — physical or repeated proximity"
+          "answer": "Look at who you see every day"
         },
         {
-          "q": "What uncomfortable implication does the speaker draw from this research?",
+          "q": "Why does the writer say this idea is not comfortable?",
           "options": [
-            "That we do not actually choose our closest friends deliberately",
-            "That personality compatibility is the only thing that matters in friendship",
-            "That modern technology has destroyed the possibility of genuine friendship",
-            "That much of what we experience as chosen connection is partly a product of unchosen circumstances"
+            "Because it means friendship is not important",
+            "Because it means we cannot keep our friends for long",
+            "Because we like to think we choose our friends, and in part our routine chooses them",
+            "Because it means people with busy lives have no friends"
           ],
-          "answer": "That much of what we experience as chosen connection is partly a product of unchosen circumstances"
+          "answer": "Because we like to think we choose our friends, and in part our routine chooses them"
         },
         {
-          "q": "What role does personality compatibility play according to the passage?",
+          "q": "What does personality decide, according to the text?",
           "options": [
-            "It determines whether friendship opportunities arise at all",
-            "It influences the quality of friendships once the opportunity exists",
-            "It is completely irrelevant to friendship formation",
-            "It is more important than propinquity in most cases"
+            "Which of the people around us become close friends",
+            "Whether we meet new people at all",
+            "How many friends a person can have",
+            "Nothing at all: it does not matter"
           ],
-          "answer": "It influences the quality of friendships once the opportunity exists"
+          "answer": "Which of the people around us become close friends"
         }
       ]
     },
     {
       "id": "rcp_u13_02",
       "unit": 13,
-      "level": 4,
-      "title": "Meritocracy and social mobility",
-      "text": "The meritocratic ideal holds that social outcomes should be determined by individual talent and effort rather than by inherited privilege or social background. As a principle of justice, it has broad appeal across political traditions. The empirical reality, however, is strikingly different from the ideal. Research on intergenerational social mobility consistently shows that the most powerful single predictor of a person's adult income is their parents' income — not their educational attainment, not their measured intelligence, and not their work ethic as assessed by any available metric. Countries that most ardently embrace meritocratic rhetoric — particularly the United States — tend to have lower rates of intergenerational mobility than countries with stronger welfare states and more equalized educational resources, such as the Scandinavian nations. This suggests a troubling possibility: that meritocratic ideology functions partly as a legitimating narrative for inequality, attributing economic outcomes to desert rather than to structural advantage, thereby obscuring the structural changes that would be necessary to create the genuinely equal opportunity the ideology promises.",
+      "level": 3,
+      "title": "Does hard work decide your future?",
+      "text": "Most people agree with a simple idea: what you get in life should depend on your talent and your work, not on the family you were born into. It sounds fair, and almost everyone accepts it. But when researchers study real families, they find something else. The best way to guess how much money an adult will earn is to look at how much their parents earned. Not their marks at school. Not their intelligence tests. Not how hard they work. Even stranger: the countries that talk most about effort and talent, like the United States, are often the countries where it is hardest to move up. In Scandinavia, where schools get more equal money, children change class more often. So the idea of a fair race may do something it does not promise: it makes an unfair result look deserved.",
       "questions": [
         {
-          "q": "What is the most powerful predictor of adult income according to the research cited?",
+          "q": "What is the best way to guess how much money an adult will earn?",
           "options": [
-            "Educational attainment",
-            "Measured intelligence",
-            "Parents' income",
-            "Work ethic and individual effort"
+            "Their marks at school",
+            "Their intelligence tests",
+            "How much their parents earned",
+            "How many hours they work"
           ],
-          "answer": "Parents' income"
+          "answer": "How much their parents earned"
         },
         {
-          "q": "Which countries tend to have higher rates of social mobility?",
+          "q": "What do researchers find about countries that talk most about effort and talent?",
           "options": [
-            "Countries with strong meritocratic rhetoric like the United States",
-            "Countries with stronger welfare states and more equalized educational resources",
-            "Countries with the most competitive educational systems",
-            "Countries with the highest GDP per capita"
+            "They are the countries where it is easiest to move up",
+            "They are often the countries where it is hardest to move up",
+            "They have the best schools in the world",
+            "They pay their workers the highest salaries"
           ],
-          "answer": "Countries with stronger welfare states and more equalized educational resources"
+          "answer": "They are often the countries where it is hardest to move up"
         },
         {
-          "q": "What troubling function does meritocratic ideology serve according to the passage?",
+          "q": "What does the writer say the idea of a fair race really does?",
           "options": [
-            "It discourages innovation by rewarding conformity",
-            "It causes excessive competition that harms wellbeing",
-            "It legitimizes inequality by attributing outcomes to individual desert rather than structural advantage",
-            "It makes education the only path to social advancement"
+            "It helps poor children get into good universities",
+            "It makes people work harder than they should",
+            "It makes an unfair result look deserved",
+            "It stops governments from spending money on schools"
           ],
-          "answer": "It legitimizes inequality by attributing outcomes to individual desert rather than structural advantage"
+          "answer": "It makes an unfair result look deserved"
         }
       ]
     },
     {
       "id": "rcp_u13_03",
       "unit": 13,
-      "level": 4,
-      "title": "Loneliness as a public health crisis",
-      "text": "The designation of loneliness as a public health crisis rather than a private misfortune reflects a significant shift in how social scientists and health authorities understand the relationship between social connection and biological health. Research over the past two decades has established that chronic loneliness is associated with a range of serious physical health outcomes, including elevated cortisol levels, impaired immune function, disrupted sleep, and increased risk of cardiovascular disease. The effect on mortality is comparable to smoking fifteen cigarettes per day. Despite this evidence, loneliness remains heavily stigmatized, frequently understood as a personal failure or a symptom of introversion rather than as a condition with structural causes. The atomization of contemporary social life — declining participation in civic organizations, the weakening of neighborhood ties, the replacement of physical social interaction with its digital simulacra — has created conditions in which loneliness has become structurally normalized even as it has become individually pathologized.",
+      "level": 3,
+      "title": "Loneliness is a health problem, not just a sad feeling",
+      "text": "For a long time, we thought of loneliness as bad luck, or as something private. Doctors now talk about it in a different way: as a health problem for the whole country. Studies from the last twenty years show that people who feel alone for months or years get ill more often. Their sleep gets worse, their body fights illness less well, and their risk of heart disease goes up. Some researchers say the effect on how long we live is similar to smoking fifteen cigarettes a day. And yet many people are ashamed to say they feel alone. They think it means they failed, or that they are simply quiet people. But the causes are often outside us: fewer clubs and groups, neighbors who do not know each other, and screens that take the place of meeting face to face.",
       "questions": [
         {
-          "q": "What physical health risks are associated with chronic loneliness according to the passage?",
+          "q": "What health effects does the text connect with feeling alone for a long time?",
           "options": [
-            "Only mental health problems such as depression and anxiety",
-            "Elevated cortisol, impaired immune function, disrupted sleep, and cardiovascular disease",
-            "Primarily digestive problems and reduced energy levels",
-            "Mainly increased risk of infectious diseases due to reduced social exposure"
+            "Only sadness and worry",
+            "Worse sleep, a weaker defense against illness and more risk of heart disease",
+            "Mainly problems with the stomach",
+            "Mainly problems with the eyes and the back"
           ],
-          "answer": "Elevated cortisol, impaired immune function, disrupted sleep, and cardiovascular disease"
+          "answer": "Worse sleep, a weaker defense against illness and more risk of heart disease"
         },
         {
-          "q": "How does the mortality effect of loneliness compare according to the passage?",
+          "q": "What comparison do some researchers make?",
           "options": [
-            "It is roughly equivalent to smoking fifteen cigarettes per day",
-            "It is less severe than most physical health conditions",
-            "It is comparable to being severely overweight",
-            "It only affects people over sixty years of age"
+            "The effect on how long we live is similar to smoking fifteen cigarettes a day",
+            "It is less serious than most illnesses of the body",
+            "It is similar to being very overweight",
+            "It only affects people over sixty"
           ],
-          "answer": "It is roughly equivalent to smoking fifteen cigarettes per day"
+          "answer": "The effect on how long we live is similar to smoking fifteen cigarettes a day"
         },
         {
-          "q": "What structural changes does the passage identify as contributing to normalized loneliness?",
+          "q": "What causes does the text give for loneliness today?",
           "options": [
-            "Increased working hours and economic inequality",
-            "Declining civic participation, weakened neighborhood ties, and replacement of physical interaction with digital substitutes",
-            "The breakdown of traditional family structures",
-            "Excessive use of pharmaceutical treatments for social anxiety"
+            "Longer working hours and low salaries",
+            "Fewer clubs and groups, neighbors who do not know each other, and screens instead of meeting in person",
+            "Families that break up",
+            "Too many medicines for worry and fear"
           ],
-          "answer": "Declining civic participation, weakened neighborhood ties, and replacement of physical interaction with digital substitutes"
+          "answer": "Fewer clubs and groups, neighbors who do not know each other, and screens instead of meeting in person"
         }
       ]
     },
     {
       "id": "rcp_u14_01",
       "unit": 14,
-      "level": 4,
-      "title": "Algorithmic decision-making and accountability",
-      "text": "The increasing deployment of automated decision-making systems in high-stakes domains — credit scoring, recidivism prediction, medical diagnosis, welfare eligibility — raises fundamental questions about accountability that existing legal and regulatory frameworks are poorly equipped to address. When a human decision-maker makes an erroneous or discriminatory decision, there exists at least in principle a chain of accountability: the individual, their institution, and potentially the courts. When the same decision is made by an opaque algorithmic system, this chain becomes considerably more difficult to trace. The 'black box' problem — the inability of even the system's creators to explain precisely why a particular output was generated — undermines the basic requirement of procedural justice that decisions affecting individuals be explicable and contestable. Regulatory responses have focused on explainability requirements, impact assessments, and audit mechanisms, but these remain nascent and unevenly applied across jurisdictions.",
+      "level": 3,
+      "title": "When a computer decides about your life",
+      "text": "More and more decisions about people are now made by computer programs. A program can decide if you get a loan, if you get help from the state, or even what a doctor should look for first. When a person makes a bad or unfair decision, you know who to ask: that person, their company, and if it is serious, a judge. When a program makes the same decision, this is much harder. Often nobody can explain why the program said no. Not even the people who built it. Experts call this the 'black box' problem. And it breaks a simple rule of justice: if a decision changes your life, someone should be able to explain it to you, and you should be able to argue against it. Governments are now asking companies to explain their programs and to check them, but these rules are new and very different from one country to another.",
       "questions": [
         {
-          "q": "What does the 'black box' problem refer to in the context of algorithmic systems?",
+          "q": "What is the 'black box' problem?",
           "options": [
-            "The high cost of developing and maintaining AI systems",
-            "The inability to explain precisely why a particular output was generated",
-            "The tendency of AI systems to favor majority groups",
-            "The secrecy around the commercial interests behind AI development"
+            "Programs that cost too much money to build",
+            "Often nobody can explain why the program said no, not even the people who built it",
+            "Programs that always help the same group of people",
+            "Companies that keep their profits secret"
           ],
-          "answer": "The inability to explain precisely why a particular output was generated"
+          "answer": "Often nobody can explain why the program said no, not even the people who built it"
         },
         {
-          "q": "What basic requirement of procedural justice does algorithmic opacity undermine?",
+          "q": "Which rule of justice does the text say is broken?",
           "options": [
-            "The right to a fair hearing before a judge",
-            "The requirement that decisions affecting individuals be explicable and contestable",
-            "The right to compensation when an incorrect decision is made",
-            "The requirement that decision-makers be qualified professionals"
+            "Everyone must be judged by a judge, not by a company",
+            "If a decision changes your life, someone should explain it and you should be able to argue against it",
+            "Everyone should get money back if a decision is wrong",
+            "Only trained professionals should take important decisions"
           ],
-          "answer": "The requirement that decisions affecting individuals be explicable and contestable"
+          "answer": "If a decision changes your life, someone should explain it and you should be able to argue against it"
         },
         {
-          "q": "How does the passage characterize current regulatory responses to algorithmic decision-making?",
+          "q": "How does the text describe the rules that governments are making?",
           "options": [
-            "As comprehensive and effectively enforced across all major economies",
-            "As overly restrictive, slowing beneficial AI development",
-            "As nascent and unevenly applied across jurisdictions",
-            "As focused exclusively on preventing racial discrimination"
+            "Complete and the same in every country",
+            "So strict that they stop useful work",
+            "New and very different from one country to another",
+            "Only about money and loans"
           ],
-          "answer": "As nascent and unevenly applied across jurisdictions"
+          "answer": "New and very different from one country to another"
         }
       ]
     },
     {
       "id": "rcp_u14_02",
       "unit": 14,
-      "level": 4,
-      "title": "The digital divide beyond access",
-      "text": "Discussions of the digital divide have historically focused on access — whether individuals have a device and an internet connection. This framing, while important, understates the complexity of the problem. Research on digital inclusion distinguishes between access, skills, and meaningful use. A person may have a smartphone and an internet connection yet lack the digital literacy to evaluate the credibility of online sources, protect their personal data, or use digital tools productively for work or education. This skills dimension of the divide tends to correlate strongly with existing social inequalities: older adults, people with lower levels of formal education, and those in lower-income brackets are systematically disadvantaged on skills measures even when basic access is available. Furthermore, the content dimension matters: the internet as experienced by a person in a high-income country with high digital literacy is qualitatively different from the internet as experienced by someone with limited connectivity and limited skills — not just quantitatively poorer.",
+      "level": 3,
+      "title": "Having internet is not the same as using it well",
+      "text": "When people talk about the gap between those who have internet and those who do not, they usually talk about one thing: a phone and a connection. That matters, but it is only the start. Researchers now look at three different things: having a connection, knowing how to use it, and getting something useful out of it. A person can have a good phone and still not know how to tell a true news story from a false one, how to keep their data safe, or how to use the internet for work or study. And these skills follow the same lines as other differences in society. Older people, people who left school early and people with less money do worse on these tests, even when their connection is perfectly good. So the internet of someone with money and skills is not simply a bigger internet. It is a different one.",
       "questions": [
         {
-          "q": "What three dimensions of digital inclusion does research distinguish?",
+          "q": "What three things do researchers now look at?",
           "options": [
-            "Hardware, software, and connectivity",
-            "Access, skills, and meaningful use",
-            "Speed, reliability, and affordability",
-            "Individual, community, and national levels"
+            "Phones, computers and televisions",
+            "Having a connection, knowing how to use it, and getting something useful out of it",
+            "Speed, price and safety",
+            "Schools, companies and governments"
           ],
-          "answer": "Access, skills, and meaningful use"
+          "answer": "Having a connection, knowing how to use it, and getting something useful out of it"
         },
         {
-          "q": "Which groups are systematically disadvantaged on digital skills measures?",
+          "q": "Which groups do worse on these skills, even with a good connection?",
           "options": [
-            "Younger generations who rely too heavily on mobile devices",
-            "People in rural areas regardless of their education level",
-            "Older adults, people with less formal education, and those in lower-income brackets",
-            "People who work in non-technical professions"
+            "Young people who use their phones too much",
+            "People who live in the country, whatever their studies",
+            "Older people, people who left school early and people with less money",
+            "People who work outside technology"
           ],
-          "answer": "Older adults, people with less formal education, and those in lower-income brackets"
+          "answer": "Older people, people who left school early and people with less money"
         },
         {
-          "q": "What does the passage argue about the internet as experienced by different users?",
+          "q": "What does the writer say about the internet of someone with money and skills?",
           "options": [
-            "It is essentially the same for all users regardless of skills or location",
-            "High-income users use more data but have the same quality of experience",
-            "The internet as experienced by a high-literacy user is qualitatively, not just quantitatively, different",
-            "Differences in internet experience are determined only by connection speed"
+            "It is exactly the same internet for everyone",
+            "They use more data but see the same things",
+            "It is not simply a bigger internet: it is a different one",
+            "It only depends on how fast the connection is"
           ],
-          "answer": "The internet as experienced by a high-literacy user is qualitatively, not just quantitatively, different"
+          "answer": "It is not simply a bigger internet: it is a different one"
         }
       ]
     },
     {
       "id": "rcp_u14_03",
       "unit": 14,
-      "level": 4,
-      "title": "CRISPR and the governance gap",
-      "text": "The CRISPR-Cas9 gene editing technology has developed faster than the governance frameworks designed to regulate it. When He Jiankui announced in 2018 that he had created the world's first genetically edited human babies — twin girls whose CCR5 gene had been modified in an attempt to confer resistance to HIV — the scientific community responded with near-universal condemnation. His actions were widely characterized as premature, dangerous, and ethically unjustifiable, given that the safety and long-term consequences of germline editing in humans remained unknown. But the incident also exposed the inadequacy of existing regulatory frameworks: He conducted his research in a context where it was not clearly prohibited, and the international scientific community had no enforcement mechanism to prevent it. The governance gap between rapidly developing biotechnology capabilities and the international frameworks to regulate them represents one of the most serious institutional challenges of the current era.",
+      "level": 3,
+      "title": "The scientist who changed the genes of two babies",
+      "text": "New tools let scientists change the genes of a living thing quickly and cheaply. The law has not kept up. In 2018 a Chinese scientist, He Jiankui, told the world that he had changed the genes of two baby girls before they were born, so that they could not catch HIV. Almost every scientist in the world said the same thing: he should not have done it. Nobody knows what these changes will do to the girls in twenty or forty years, or to their own children. But the story showed a second problem, and it is bigger. What he did was not clearly against the law where he worked. And no international group had the power to stop him. Science can now move faster than the rules that control it, and nobody is sure who should write those rules.",
       "questions": [
         {
-          "q": "What did He Jiankui do that provoked near-universal condemnation?",
+          "q": "What did He Jiankui do in 2018?",
           "options": [
-            "He published research on gene editing without peer review",
-            "He created the world's first genetically edited human babies",
-            "He modified the genes of patients without their informed consent",
-            "He sold gene editing technology to governments without regulatory approval"
+            "He published a study without letting other scientists check it",
+            "He changed the genes of two baby girls before they were born",
+            "He treated patients without telling them",
+            "He sold a gene tool to several governments"
           ],
-          "answer": "He created the world's first genetically edited human babies"
+          "answer": "He changed the genes of two baby girls before they were born"
         },
         {
-          "q": "What did the incident expose about existing regulatory frameworks?",
+          "q": "What second problem did the story show?",
           "options": [
-            "That they were too restrictive and slowed beneficial research",
-            "That He's actions were clearly prohibited but enforcement failed",
-            "That the action was not clearly prohibited and there was no international enforcement mechanism",
-            "That scientific self-regulation is sufficient to prevent unethical research"
+            "That the rules were too strict and stopped useful research",
+            "That what he did was clearly against the law but nobody noticed",
+            "That it was not clearly against the law and no international group could stop him",
+            "That scientists can control themselves without any rules"
           ],
-          "answer": "That the action was not clearly prohibited and there was no international enforcement mechanism"
+          "answer": "That it was not clearly against the law and no international group could stop him"
         },
         {
-          "q": "What does the passage describe as one of the most serious institutional challenges of the current era?",
+          "q": "What does the text say at the end?",
           "options": [
-            "The rising cost of genetic research and its impact on access",
-            "The governance gap between rapidly developing biotechnology capabilities and international frameworks to regulate them",
-            "The risk of genetically engineered organisms entering the food supply",
-            "The ethical problem of using human subjects in genetic experiments"
+            "Gene research costs too much money",
+            "Science can move faster than the rules, and nobody is sure who should write them",
+            "Changed plants and animals may get into our food",
+            "Experiments on people should always be forbidden"
           ],
-          "answer": "The governance gap between rapidly developing biotechnology capabilities and international frameworks to regulate them"
+          "answer": "Science can move faster than the rules, and nobody is sure who should write them"
         }
       ]
     },
     {
       "id": "rcp_u15_01",
       "unit": 15,
-      "level": 4,
-      "title": "The postcolonial museum debate",
-      "text": "The debate over the repatriation of cultural objects acquired during colonial periods has intensified significantly in recent years, moving from the margins of academic discourse into mainstream policy discussion. The arguments against repatriation — that objects are better preserved in major international institutions, that they are accessible to a wider international audience, and that ownership should not be determined by historical circumstance — have not disappeared, but they are increasingly contested. Critics point out that the 'universal museum' argument tends to presuppose that the values and interests of the institution holding the object should take precedence over those of the community from which it was taken. The deeper issue is one of epistemic authority: who has the right to interpret and narrate the significance of an object, and for whom? This question cannot be answered by technical conservation arguments alone. Several major European institutions have begun returning specific objects, suggesting that the absolutist defense of existing collections is no longer sustainable.",
+      "level": 3,
+      "title": "Who should keep the objects in museums?",
+      "text": "Many of the famous objects in European museums came from countries that Europe once ruled. For years, only a few experts asked whether they should go back. Now governments discuss it openly. The museums give three reasons to keep them. The objects are safer there. More people from more countries can see them. And who owned what two hundred years ago, they say, should not decide who owns it today. These reasons have not gone away, but more and more people question them. Critics say the argument hides a decision that nobody voted on: that the museum knows better than the people the object came from. In the end the question is not about glass cases and temperature. It is about who gets to tell the story of an object, and who that story is for. Several large European museums have already started to give some pieces back.",
       "questions": [
         {
-          "q": "What has happened to the repatriation debate in recent years?",
+          "q": "What has changed about this debate in recent years?",
           "options": [
-            "It has been resolved by new international law",
-            "It has moved from academic margins into mainstream policy discussion",
-            "It has been abandoned due to practical difficulties",
-            "It has become less politically sensitive as emotions have cooled"
+            "A new international law has settled it",
+            "It has moved from a few experts to open discussion between governments",
+            "People have stopped talking about it",
+            "Museums have won the argument"
           ],
-          "answer": "It has moved from academic margins into mainstream policy discussion"
+          "answer": "It has moved from a few experts to open discussion between governments"
         },
         {
-          "q": "What does the 'universal museum' argument presuppose according to critics?",
+          "q": "What do critics say the museums' argument hides?",
           "options": [
-            "That all cultural objects belong to all of humanity equally",
-            "That the values of the holding institution should take precedence over those of the source community",
-            "That repatriation would endanger the physical preservation of the objects",
-            "That international audiences have more right to access cultural heritage than local ones"
+            "That all objects belong to everyone equally",
+            "A decision nobody voted on: that the museum knows better than the people the object came from",
+            "That the objects would be damaged if they traveled",
+            "That foreign visitors have more right to see them than local people"
           ],
-          "answer": "That the values of the holding institution should take precedence over those of the source community"
+          "answer": "A decision nobody voted on: that the museum knows better than the people the object came from"
         },
         {
-          "q": "What is the deeper issue in the repatriation debate according to the passage?",
+          "q": "What does the writer say the question is really about?",
           "options": [
-            "Who should bear the financial costs of returning objects",
-            "Whether physical preservation standards are higher in Europe than in source countries",
-            "Epistemic authority — who has the right to interpret an object and for whom",
-            "Whether governments or communities should control cultural property"
+            "Who pays for sending the objects back",
+            "Whether European museums look after objects better",
+            "Who gets to tell the story of an object, and who that story is for",
+            "Whether governments or communities should own art"
           ],
-          "answer": "Epistemic authority — who has the right to interpret an object and for whom"
+          "answer": "Who gets to tell the story of an object, and who that story is for"
         }
       ]
     },
     {
       "id": "rcp_u15_02",
       "unit": 15,
-      "level": 4,
-      "title": "Literature and the cultivation of empathy",
-      "text": "The claim that reading literary fiction cultivates empathy has been both celebrated and contested. Experimental research — most notably a series of studies published in Science by Kidd and Castano — found that reading literary fiction, as distinct from popular fiction or non-fiction, produced measurable improvements in 'theory of mind': the ability to attribute mental states to others and to understand that others' beliefs, desires, and intentions may differ from one's own. The mechanism proposed is immersion in the interior lives of complex, morally ambiguous characters — something that literary fiction provides and that other narrative forms do less reliably. Critics of this research point to replication difficulties and question whether laboratory-measured improvements in theory of mind translate to real-world empathetic behavior. Nevertheless, the broader claim — that sustained engagement with serious literature changes how readers understand other people's inner lives — has sufficient support to be taken seriously as a basis for arguments about the social value of literary culture.",
+      "level": 3,
+      "title": "Do novels teach us to understand other people?",
+      "text": "People who love books often say that reading novels makes us kinder. For a long time this was just a nice idea. Then a group of researchers, Kidd and Castano, tested it. They asked some people to read serious novels and others to read popular stories or true accounts. Afterwards, the first group did better at a simple task: guessing what another person was feeling or thinking. The explanation they give is easy to follow. In a serious novel you spend hours inside the head of a character who is difficult, who is not simply good or bad. Other kinds of stories do this less often. Not everyone accepts the result. Later studies did not always find the same thing, and doing well in a test is not the same as behaving well with a real neighbor. Still, the wider idea is taken seriously today.",
       "questions": [
         {
-          "q": "What did the research by Kidd and Castano find about reading literary fiction?",
+          "q": "What did the people who read serious novels do better afterwards?",
           "options": [
-            "It improved vocabulary and grammatical accuracy significantly",
-            "It produced measurable improvements in theory of mind",
-            "It reduced anxiety and improved mental health outcomes",
-            "It was less engaging than popular fiction but more educational"
+            "They remembered more words and used better grammar",
+            "They did better at guessing what another person was feeling or thinking",
+            "They felt calmer and slept better",
+            "They read faster than the other group"
           ],
-          "answer": "It produced measurable improvements in theory of mind"
+          "answer": "They did better at guessing what another person was feeling or thinking"
         },
         {
-          "q": "What mechanism does the research propose for the empathy-building effect of literary fiction?",
+          "q": "What explanation do the researchers give?",
           "options": [
-            "Exposure to historically and culturally diverse situations",
-            "Immersion in the interior lives of complex, morally ambiguous characters",
-            "The challenge of understanding complex narrative structures",
-            "Identification with heroic characters who overcome adversity"
+            "Novels show many countries and periods of history",
+            "In a serious novel you spend hours inside the head of a difficult character",
+            "Serious novels are harder to follow, so the brain works more",
+            "Readers want to be like the hero of the story"
           ],
-          "answer": "Immersion in the interior lives of complex, morally ambiguous characters"
+          "answer": "In a serious novel you spend hours inside the head of a difficult character"
         },
         {
-          "q": "What criticism is raised against this research?",
+          "q": "Why do some people not accept the result?",
           "options": [
-            "The study used only students, not a representative sample",
-            "Literary fiction readers were already more empathetic before the study",
-            "There are replication difficulties and questions about whether results translate to real-world behavior",
-            "The definition of literary fiction used was too broad to be meaningful"
+            "Only students took part in the study",
+            "The readers were already kind before the study began",
+            "Later studies did not always find the same thing, and a test is not the same as real life",
+            "Nobody agreed on what a serious novel is"
           ],
-          "answer": "There are replication difficulties and questions about whether results translate to real-world behavior"
+          "answer": "Later studies did not always find the same thing, and a test is not the same as real life"
         }
       ]
     },
     {
       "id": "rcp_u15_03",
       "unit": 15,
-      "level": 4,
-      "title": "The economics of art and cultural value",
-      "text": "There is a persistent tension between the market valuation of art and its cultural valuation, and the two do not consistently correlate. A painting may command tens of millions at auction while the artist who painted it died in poverty; conversely, works of immense cultural significance — particularly in folk, community, and non-Western traditions — may have negligible market value. The art market as it currently operates is not primarily a mechanism for allocating resources to the production of culturally valuable art; it functions more as a vehicle for storing and transferring wealth among the wealthy, with art's cultural status providing the social legitimacy that makes this function acceptable. This does not mean that markets produce no culturally valuable art — they demonstrably do. But it does mean that market success and cultural value are distinct and imperfectly correlated phenomena, and that policy arguments for arts funding based solely on economic returns systematically undervalue what cultural production actually contributes to a society.",
+      "level": 3,
+      "title": "Why expensive art is not always important art",
+      "text": "The price of a work of art and its value for a culture are two different things, and they often do not match. A painting can sell for forty million while the person who painted it died with nothing. At the same time, music, cloth or pottery that means everything to a community may be worth almost nothing at an auction. This is worth saying clearly: the art market is not mainly a way of paying people to make good art. It works more like a bank for rich buyers, and the beauty of the objects makes that use look respectable. This does not mean the market never pays for great work. It clearly does. But it does mean that price and importance are two separate things. When a government decides how much to spend on culture by looking only at the money it brings back, it is measuring the wrong thing.",
       "questions": [
         {
-          "q": "What does the passage say about the relationship between market valuation and cultural valuation of art?",
+          "q": "What does the text say about price and cultural value?",
           "options": [
-            "They are highly correlated — expensive art is culturally significant",
-            "They do not consistently correlate with each other",
-            "Market valuation is always higher than cultural valuation",
-            "Cultural valuation is determined by market success over time"
+            "They go together: expensive art is important art",
+            "They are two different things that often do not match",
+            "Price is always higher than cultural value",
+            "Time turns expensive art into important art"
           ],
-          "answer": "They do not consistently correlate with each other"
+          "answer": "They are two different things that often do not match"
         },
         {
-          "q": "How does the passage characterize the primary function of the art market?",
+          "q": "How does the writer describe the art market?",
           "options": [
-            "As a mechanism for allocating resources to culturally valuable art production",
-            "As a vehicle for storing and transferring wealth, legitimized by cultural status",
-            "As a democratic system that allows any artwork to reach its true value",
-            "As a system designed to support living artists in competitive economies"
+            "As a way of paying people to make good art",
+            "As something like a bank for rich buyers, made respectable by the beauty of the objects",
+            "As a fair system where any work can reach its true price",
+            "As a system built to support living artists"
           ],
-          "answer": "As a vehicle for storing and transferring wealth, legitimized by cultural status"
+          "answer": "As something like a bank for rich buyers, made respectable by the beauty of the objects"
         },
         {
-          "q": "What does the passage argue about policy arguments for arts funding based on economic returns?",
+          "q": "What does the writer say about judging culture by the money it brings back?",
           "options": [
-            "They are the most persuasive basis for public arts investment",
-            "They accurately capture the full value of cultural production",
-            "They systematically undervalue what cultural production actually contributes to society",
-            "They are only appropriate for commercial cultural sectors like film and music"
+            "It is the best argument for spending public money",
+            "It shows the real value of culture",
+            "It is measuring the wrong thing",
+            "It only works for film and music"
           ],
-          "answer": "They systematically undervalue what cultural production actually contributes to society"
+          "answer": "It is measuring the wrong thing"
         }
       ]
     },
@@ -1838,37 +1838,37 @@
       "unit": 16,
       "level": 4,
       "title": "Startup failure and survivor bias",
-      "text": "The popular narrative surrounding entrepreneurship is shaped disproportionately by exceptional successes — the garage startups that became global corporations, the first-time founders who achieved billion-dollar valuations. This narrative distorts understanding of entrepreneurship in a systematic way: by focusing on the survivors, it renders invisible the vastly larger number of companies that attempted the same things and failed. This is survivor bias, and it affects not only public perception but the practical advice that entrepreneurs receive. If we observe that successful founders shared certain characteristics — high risk tolerance, intense focus, willingness to pivot — we cannot conclude that these characteristics caused success unless we also establish that unsuccessful founders lacked them. In most cases, they did not: the distinguishing factor was not character but circumstance, market timing, and what economists call 'luck' — the confluence of factors outside any individual's control. This does not mean effort and skill are irrelevant; it means their contribution to outcomes is smaller than the survivor narrative suggests.",
+      "text": "The story we are told about starting a company is built almost entirely out of the winners: the business that began in a garage and ended up worth billions, the young founder who got rich on a first try. The problem with that story is not that it is false. It is that we never hear the other one. For every company that made it, hundreds did the same things and closed, and because they closed, nobody wrote about them. This is called survivor bias, and it does real damage, because it shapes the advice that new founders are given. Suppose we look at the people who succeeded and find that they all took big risks, worked long hours and were ready to change direction. We still cannot say that those habits caused their success. For that, we would have to show that the founders who failed did not have them, and in most cases they did. What separated the two groups was usually timing, the state of the market, and plain good fortune. None of this means that effort and skill do not count. It means they count for less than the winners' stories suggest.",
       "questions": [
         {
-          "q": "What is survivor bias in the context of entrepreneurship?",
+          "q": "What is survivor bias in the context of starting a company?",
           "options": [
-            "The tendency for experienced entrepreneurs to mentor younger ones",
-            "The distortion caused by studying successful companies while rendering unsuccessful ones invisible",
-            "The advantage that serial entrepreneurs have over first-time founders",
-            "The belief that persistence always leads to eventual success"
+            "The tendency of older founders to advise younger ones",
+            "The distortion caused by studying the companies that succeeded while the ones that closed stay invisible",
+            "The advantage that founders with experience have over beginners",
+            "The belief that effort always pays off in the end"
           ],
-          "answer": "The distortion caused by studying successful companies while rendering unsuccessful ones invisible"
+          "answer": "The distortion caused by studying the companies that succeeded while the ones that closed stay invisible"
         },
         {
-          "q": "What logical problem does the passage identify in observing characteristics of successful founders?",
+          "q": "What logical problem does the text find in studying the habits of successful founders?",
           "options": [
-            "Successful founders are too few in number to draw reliable conclusions",
-            "We cannot conclude characteristics caused success without establishing that unsuccessful founders lacked them",
-            "The characteristics observed change too much over time to be useful",
-            "Success characteristics are too culturally specific to generalize"
+            "There are too few of them to draw any conclusion",
+            "We cannot say those habits caused the success unless we show that the founders who failed did not have them",
+            "Their habits change too much over the years",
+            "Their habits only work in certain countries"
           ],
-          "answer": "We cannot conclude characteristics caused success without establishing that unsuccessful founders lacked them"
+          "answer": "We cannot say those habits caused the success unless we show that the founders who failed did not have them"
         },
         {
-          "q": "What does the passage say about the role of luck in entrepreneurial outcomes?",
+          "q": "What does the text say about good fortune?",
           "options": [
-            "Luck is completely separate from skill and cannot be cultivated",
-            "Luck is the primary factor — skill and effort are essentially irrelevant",
-            "Luck — the confluence of uncontrollable factors — contributes more to outcomes than the survivor narrative suggests",
-            "Successful entrepreneurs create their own luck through preparation"
+            "It has nothing to do with skill and cannot be prepared for",
+            "It is everything: effort and skill count for nothing",
+            "Together with timing and the market, it separated the two groups more than habits did",
+            "Successful founders make their own luck by preparing well"
           ],
-          "answer": "Luck — the confluence of uncontrollable factors — contributes more to outcomes than the survivor narrative suggests"
+          "answer": "Together with timing and the market, it separated the two groups more than habits did"
         }
       ]
     },
@@ -1876,38 +1876,38 @@
       "id": "rcp_u17_01",
       "unit": 17,
       "level": 4,
-      "title": "Democratic backsliding from within",
-      "text": "The most significant threat to democracy in the early twenty-first century has not come from external military force or dramatic coup d'état, but from the incremental erosion of democratic norms and institutions by leaders who were themselves democratically elected. Political scientists call this process democratic backsliding, and its characteristic feature is that it operates through democratic mechanisms rather than against them: elections are held, courts continue to function, and parliaments remain in session, but each of these institutions is gradually weakened, packed with loyalists, or delegitimized in public discourse. The process typically begins with attacks on institutions perceived as obstacles — independent courts, free media, autonomous electoral commissions — framed as necessary corrections to elite bias or institutional corruption. By the time the damage is severe, the very institutions required to resist and reverse it have been compromised. Reversing democratic backsliding has proven consistently more difficult than preventing it, which places an asymmetric burden on democratic publics: the cost of vigilance is ongoing, but the cost of its absence can be irreversible.",
+      "title": "When democracies are taken apart from the inside",
+      "text": "The biggest danger to democracy in this century has not been an army in the street. It has been elected leaders who take the system apart slowly, from the inside, using the rules of the system itself. Political scientists have a name for it: democratic backsliding. What makes it hard to see is that everything appears to go on as before. Elections are held. Courts open every morning. Parliament meets. But little by little the courts are filled with friends of the government, the news that disagrees is squeezed, and the bodies that count the votes lose their independence. Each step is defended as a repair: this judge was biased, that newspaper was corrupt, these rules were out of date. By the time most people agree that something serious has happened, the institutions that could have stopped it no longer work. And here is the hard part: it has proved far easier to prevent this than to undo it. Staying awake costs a country something every year. Falling asleep can cost it everything once.",
       "questions": [
         {
-          "q": "What distinguishes democratic backsliding from other threats to democracy?",
+          "q": "What makes this kind of damage to democracy hard to see?",
           "options": [
-            "It is caused by foreign interference rather than domestic actors",
-            "It operates through democratic mechanisms rather than against them",
-            "It always involves the suspension of elections and constitutional rights",
-            "It is driven by economic crisis rather than political ambition"
+            "It is organized from another country",
+            "Everything appears to go on as before: elections, courts and parliament all continue",
+            "It happens only after an economic crisis",
+            "It always begins with the army"
           ],
-          "answer": "It operates through democratic mechanisms rather than against them"
+          "answer": "Everything appears to go on as before: elections, courts and parliament all continue"
         },
         {
-          "q": "What is the typical first target of democratic backsliding?",
+          "q": "How is each step defended, according to the text?",
           "options": [
-            "Local government and municipal institutions",
-            "The military and security services",
-            "Institutions perceived as obstacles — independent courts, free media, electoral commissions",
-            "Academic institutions and universities"
+            "As a repair: a biased judge, a corrupt newspaper, old rules",
+            "As a temporary measure during an emergency",
+            "As something the voters asked for directly",
+            "As a requirement of international agreements"
           ],
-          "answer": "Institutions perceived as obstacles — independent courts, free media, electoral commissions"
+          "answer": "As a repair: a biased judge, a corrupt newspaper, old rules"
         },
         {
-          "q": "What asymmetric burden does the passage say falls on democratic publics?",
+          "q": "What is 'the hard part' the writer points to at the end?",
           "options": [
-            "They must fund democratic institutions without receiving direct benefits",
-            "The cost of vigilance is ongoing, but the cost of its absence can be irreversible",
-            "They must participate in elections even when their preferred candidates are excluded",
-            "Democratic publics bear the costs of democratic governance while elites capture the benefits"
+            "Citizens have to pay for democratic institutions without seeing a benefit",
+            "Preventing it has proved far easier than undoing it",
+            "Voters keep electing the same leaders again and again",
+            "International courts are powerless in these cases"
           ],
-          "answer": "The cost of vigilance is ongoing, but the cost of its absence can be irreversible"
+          "answer": "Preventing it has proved far easier than undoing it"
         }
       ]
     },
@@ -1954,38 +1954,38 @@
       "id": "rcp_u17_03",
       "unit": 17,
       "level": 4,
-      "title": "The ethics of humanitarian intervention",
-      "text": "The 'Responsibility to Protect' (R2P) doctrine, adopted by the United Nations in 2005, sought to establish a new norm in international relations: that state sovereignty is not an absolute shield against external intervention when a government is committing or failing to prevent mass atrocities against its own population. The doctrine represented a significant conceptual shift, reframing sovereignty as conditional — contingent on the fulfillment of responsibilities toward citizens rather than as an unconditional right. In practice, the implementation of R2P has been deeply inconsistent, reflecting the political interests and relationships of the permanent members of the UN Security Council rather than any principled application of the doctrine. Interventions have occurred where they were strategically convenient for major powers; they have been blocked where they were not. This inconsistency is itself damaging: a norm that is selectively applied not only fails to protect those it claims to protect but actively delegitimizes the institutions that invoke it.",
+      "title": "When should one country step into another?",
+      "text": "In 2005 the United Nations agreed on an idea known as the Responsibility to Protect. Until then, a government could do almost anything inside its own borders and answer to nobody: that was what being a sovereign state meant. The new idea changed the terms. A state keeps that protection, it said, only while it looks after its people. If a government is killing them on a large scale, or standing by while others do, the rest of the world may step in. On paper it was a deep change. In practice it has worked very unevenly. The decision sits with the five countries that hold a permanent seat on the Security Council, and they have used it when it suited them and blocked it when it did not. That is worse than it sounds. A rule that is applied to some and not to others does not simply fail the people it was written for. It also teaches everyone watching that the rule was never about them in the first place, and that costs the institution far more than doing nothing would have.",
       "questions": [
         {
-          "q": "What did the Responsibility to Protect doctrine establish?",
+          "q": "What did the Responsibility to Protect change?",
           "options": [
-            "That all nations have an absolute right to sovereignty regardless of their treatment of citizens",
-            "That sovereignty is conditional — dependent on fulfilling responsibilities toward citizens",
-            "That the UN Security Council has the right to intervene in any domestic conflict",
-            "That international courts can prosecute any government for human rights violations"
+            "It gave every state complete protection, whatever it did to its people",
+            "It made that protection depend on a government looking after its people",
+            "It gave the Security Council the right to enter any country in conflict",
+            "It created a court to judge governments for human rights"
           ],
-          "answer": "That sovereignty is conditional — dependent on fulfilling responsibilities toward citizens"
+          "answer": "It made that protection depend on a government looking after its people"
         },
         {
-          "q": "What has determined the actual implementation of R2P in practice?",
+          "q": "What has decided when the idea is actually used?",
           "options": [
-            "A consistent principled application of the doctrine by the UN",
-            "The severity and scale of human rights violations in each case",
-            "The political interests and relationships of permanent Security Council members",
-            "The willingness of regional organizations to lead intervention efforts"
+            "A careful and equal reading of the rule by the UN",
+            "How many people were being killed in each case",
+            "What suited the five countries with a permanent seat on the Security Council",
+            "Whether neighboring countries were willing to help"
           ],
-          "answer": "The political interests and relationships of permanent Security Council members"
+          "answer": "What suited the five countries with a permanent seat on the Security Council"
         },
         {
-          "q": "Why does the passage say selective application of R2P is itself damaging?",
+          "q": "Why does the writer say uneven use of the rule is worse than it sounds?",
           "options": [
-            "Because it causes military interventions to be more costly and dangerous",
-            "Because it makes future international agreements on human rights impossible",
-            "Because a norm selectively applied fails those it claims to protect and delegitimizes the institutions invoking it",
-            "Because it gives permanent Security Council members too much power"
+            "Because stepping in costs money and lives",
+            "Because it makes future agreements impossible to sign",
+            "Because it fails the people it was written for and teaches everyone that the rule was never about them",
+            "Because it gives the five permanent members too much power"
           ],
-          "answer": "Because a norm selectively applied fails those it claims to protect and delegitimizes the institutions invoking it"
+          "answer": "Because it fails the people it was written for and teaches everyone that the rule was never about them"
         }
       ]
     },
@@ -1993,38 +1993,38 @@
       "id": "rcp_u18_01",
       "unit": 18,
       "level": 4,
-      "title": "The neuroscience of creativity and the default mode network",
-      "text": "The dominant cognitive model of the early twenty-first century positioned focused, analytical attention as the paradigmatic form of productive mental activity. Work environments, educational systems, and productivity culture were all organized around the principle that sustained, undistracted concentration is the condition under which valuable cognitive work occurs. Neuroscientific research has complicated this picture significantly. The Default Mode Network — a set of brain regions including the medial prefrontal cortex, the posterior cingulate cortex, and the temporoparietal junction — was long dismissed as the brain's resting state. It is now understood to be among the most metabolically active networks in the brain during undirected mental states, and to be critically implicated in autobiographical memory, theory of mind, prospective thought, and — most relevantly for creativity — the spontaneous generation of novel associations between conceptually distant domains. The practical implication is counterintuitive: the conditions most conducive to creative insight are precisely the conditions that contemporary work culture most systematically eliminates — boredom, undirected reverie, and the perceptual freedom of an undemanding environment.",
+      "title": "Why good ideas arrive when you stop working",
+      "text": "For most of the last century we believed one thing about thinking: that it works best when it is tight, focused and free of interruption. Offices, schools and whole industries of advice were built on that belief. Brain research has made the picture far more complicated. There is a group of brain areas that switches on when we are doing nothing in particular — daydreaming on a train, walking without a destination, staring out of a window. For years scientists treated it as the brain at rest and paid it little attention. We now know that it is one of the busiest systems we have, and that it does serious work: it goes over our own past, it imagines what other people are thinking, it plans ahead, and — this is the part that matters for new ideas — it joins together things we had never put side by side before. The conclusion is uncomfortable for the way we organize our days. The state in which good ideas are most likely to arrive is exactly the one that modern work removes first: being bored, being unbusy, having nothing in particular to look at.",
       "questions": [
         {
-          "q": "What was the earlier scientific understanding of the Default Mode Network?",
+          "q": "How did scientists see this group of brain areas for years?",
           "options": [
-            "That it was the primary network for analytical and focused thought",
-            "That it was the brain's resting state — essentially inactive during valuable cognitive work",
-            "That it was responsible for emotional regulation and stress response",
-            "That it was active only during sleep and deep meditation"
+            "As the system behind focused, analytical thought",
+            "As the brain at rest, doing nothing worth studying",
+            "As the part that controls emotion and stress",
+            "As a system that only works during sleep"
           ],
-          "answer": "That it was the brain's resting state — essentially inactive during valuable cognitive work"
+          "answer": "As the brain at rest, doing nothing worth studying"
         },
         {
-          "q": "What cognitive functions is the Default Mode Network now understood to support?",
+          "q": "What work does the text say this system actually does?",
           "options": [
-            "Language processing, mathematical reasoning, and spatial navigation",
-            "Autobiographical memory, theory of mind, prospective thought, and novel association generation",
-            "Motor control, sensory perception, and reaction time",
-            "Executive function, working memory, and decision-making under pressure"
+            "It handles language, numbers and finding our way",
+            "It goes over the past, imagines what others think, plans ahead and joins together distant ideas",
+            "It controls movement, the senses and how fast we react",
+            "It manages decisions taken under pressure"
           ],
-          "answer": "Autobiographical memory, theory of mind, prospective thought, and novel association generation"
+          "answer": "It goes over the past, imagines what others think, plans ahead and joins together distant ideas"
         },
         {
-          "q": "What is the counterintuitive practical implication of this research?",
+          "q": "Why is the conclusion uncomfortable?",
           "options": [
-            "Focused work is more productive than most people assume",
-            "The conditions most conducive to creativity are precisely those contemporary work culture eliminates",
-            "Creativity requires formal training that most education systems do not provide",
-            "The most creative people work longer hours than their less creative counterparts"
+            "Because focused work turns out to be more useful than we thought",
+            "Because the state where good ideas arrive is the one modern work removes first",
+            "Because creativity has to be taught at school and rarely is",
+            "Because the most creative people work the longest hours"
           ],
-          "answer": "The conditions most conducive to creativity are precisely those contemporary work culture eliminates"
+          "answer": "Because the state where good ideas arrive is the one modern work removes first"
         }
       ]
     },
@@ -2109,46 +2109,46 @@
     {
       "id": "rcp_u19_01",
       "unit": 19,
-      "level": 5,
-      "title": "Democratic backsliding and the erosion of constitutional norms",
-      "text": "Democratic backsliding — the gradual erosion of democratic institutions, norms, and practices — has emerged as one of the most pressing concerns in comparative politics. Unlike the abrupt military coups of the twentieth century, contemporary democratic erosion typically occurs incrementally, through the accumulation of individually defensible measures that collectively undermine the checks and balances on executive power. Incumbents exploit the formal mechanisms of democracy — electoral majorities, legislative procedures, judicial appointments — to entrench their hold on power while maintaining the outward appearance of democratic legitimacy. The judiciary is typically targeted first: constitutional courts are packed with loyalists, tenure protections are weakened, and independent prosecutors are removed. Electoral bodies follow: redistricting is manipulated, voter eligibility rules are tightened for communities likely to oppose the government, and media regulation is used to disadvantage opposition voices. The process is most insidious precisely because it proceeds legally, making it difficult for citizens and international actors to identify a clear moment at which democratic governance has been extinguished. Scholars have coined the term 'constitutional hardball' to describe the use of technically legal but constitutionally questionable tactics that stretch the boundaries of accepted political conduct. The cumulative effect, however, is the systematic dismantling of the accountability mechanisms that distinguish democracy from competitive authoritarianism.",
+      "level": 4,
+      "title": "Why people stop voting",
+      "text": "In many countries, fewer people vote now than forty years ago, and the fall is not spread evenly. Among people with higher incomes and more years of study, turnout has held up. Among younger voters, people on low wages and those in places that lost their industries, it has dropped sharply. The usual explanation is that these voters are lazy or do not care. The research points somewhere else. Ask them and they will tell you, often in detail, what is wrong with their town and their hospital. What they have stopped believing is that marking a paper will change any of it. That belief did not come from nowhere. In many of these places, governments of every color came, promised much the same things and left little behind. This creates a loop that is hard to break. Parties study who actually votes and write their programs for those people, which gives the ones who stayed at home one more reason to stay at home next time. Countries that have turned this around did not do it with advertising campaigns. They did it by making voting easier and by giving people something near them that visibly changed.",
       "questions": [
         {
-          "q": "How does contemporary democratic backsliding differ from earlier forms of democratic collapse?",
+          "q": "Where has turnout fallen most?",
           "options": [
-            "It involves foreign interference rather than domestic actors",
-            "It occurs gradually through the accumulation of individually defensible measures rather than through sudden coups",
-            "It is led by military forces rather than elected officials",
-            "It primarily affects economic rather than political institutions"
+            "Among people with higher incomes and more years of study",
+            "Among younger voters, people on low wages and places that lost their industries",
+            "Evenly across all groups of the population",
+            "Among people who live in capital cities"
           ],
-          "answer": "It occurs gradually through the accumulation of individually defensible measures rather than through sudden coups"
+          "answer": "Among younger voters, people on low wages and places that lost their industries"
         },
         {
-          "q": "Why does the passage describe the process of democratic backsliding as 'most insidious'?",
+          "q": "What does the research find about these voters?",
           "options": [
-            "Because it is supported by large sections of the population",
-            "Because it targets economic institutions rather than political ones",
-            "Because it proceeds legally, making it difficult to identify a clear moment of democratic collapse",
-            "Because it is coordinated by external actors rather than domestic politicians"
+            "They do not know who the candidates are",
+            "They do not care about politics at all",
+            "They can say in detail what is wrong, but have stopped believing that voting changes it",
+            "They support parties that do not appear on the ballot"
           ],
-          "answer": "Because it proceeds legally, making it difficult to identify a clear moment of democratic collapse"
+          "answer": "They can say in detail what is wrong, but have stopped believing that voting changes it"
         },
         {
-          "q": "What does the term 'constitutional hardball' refer to, as used in the passage?",
+          "q": "Why does the text call this a loop that is hard to break?",
           "options": [
-            "Violent confrontations between political parties over constitutional changes",
-            "The use of technically legal but constitutionally questionable tactics that stretch acceptable political conduct",
-            "The practice of holding referendums on constitutional amendments",
-            "The strategy of challenging electoral results through the court system"
+            "Because parties write their programs for the people who already vote, giving the others another reason to stay home",
+            "Because elections are held too often for people to pay attention",
+            "Because young people move away and lose the right to vote",
+            "Because the rules for registering keep changing"
           ],
-          "answer": "The use of technically legal but constitutionally questionable tactics that stretch acceptable political conduct"
+          "answer": "Because parties write their programs for the people who already vote, giving the others another reason to stay home"
         }
       ]
     },
     {
       "id": "rcp_u19_02",
       "unit": 19,
-      "level": 5,
+      "level": 4,
       "title": "Populism, rhetoric, and the politics of resentment",
       "text": "Populism is best understood not as an ideology in the conventional sense but as a political logic — a way of framing political conflict as a moral struggle between a virtuous, homogeneous 'people' and a corrupt, self-serving 'elite'. This Manichean vision, which simplifies complex social realities into a binary opposition, has proven remarkably durable across diverse cultural and political contexts, from Latin American left-wing movements to European right-wing nationalist parties. The rhetorical power of populism derives partly from its capacity to give voice to legitimate grievances — economic insecurity, cultural displacement, distrust of institutions — while channeling them toward scapegoating rather than structural reform. Populist leaders exploit the gap between formal democratic procedures and the lived experience of democratic exclusion, presenting themselves as the authentic embodiment of popular will in opposition to the procedural constraints of liberal constitutionalism. This creates an inherent tension between populism and representative democracy: while populists invoke the language of democratic legitimacy, their hostility to institutional constraints, media scrutiny, and judicial independence tends to corrode the very mechanisms by which democratic accountability is maintained. Analysts have distinguished between a 'thin' populism — the core anti-establishment appeal — and the varying 'thick' ideological content with which it is combined in different contexts, whether left-wing redistributionism, right-wing nativism, or technocratic efficiency discourse.",
       "questions": [
@@ -2187,7 +2187,7 @@
     {
       "id": "rcp_u19_03",
       "unit": 19,
-      "level": 5,
+      "level": 4,
       "title": "The separation of powers and the rule of law",
       "text": "The doctrine of the separation of powers — the institutional division of government authority among the legislative, executive, and judicial branches — was conceived as a structural safeguard against the concentration of power in any single set of hands. Montesquieu's classical formulation, which influenced the framers of the American constitution and countless subsequent constitutional designers, held that liberty could only be preserved when the power to make laws, the power to execute them, and the power to adjudicate disputes were distributed among distinct and mutually checking institutions. In practice, no modern democracy has achieved a pure separation; what constitutional systems aspire to instead is a system of checks and balances in which each branch possesses tools to constrain the others. The independence of the judiciary is particularly crucial: courts must be able to review executive action for legality and assess whether legislation conforms to constitutional requirements without fear of political retribution. The rule of law — the principle that all persons and institutions, including the government itself, are accountable to laws that are publicly promulgated, equally enforced, and independently adjudicated — depends fundamentally on this judicial independence. Where courts are subordinated to executive preferences, the rule of law collapses into the rule of men, and the formal procedures of democracy become instruments of power rather than constraints upon it. The formal subjunctive, still common in legal English, reflects this culture of institutional obligation: it is essential that every constitutional actor remain within the boundaries of their constitutionally assigned authority.",
       "questions": [
@@ -2226,7 +2226,7 @@
     {
       "id": "rcp_u20_01",
       "unit": 20,
-      "level": 5,
+      "level": 4,
       "title": "The nature of moral knowledge and ethical relativism",
       "text": "The question of whether moral knowledge is possible in the same sense as scientific or mathematical knowledge is among the most contested in philosophy. Moral realists hold that there are objective moral facts — facts about what is right, wrong, good, or evil — that exist independently of what any individual or culture believes. On this view, moral claims can be true or false in precisely the way that empirical claims can, and moral progress consists in bringing our beliefs into better alignment with these objective facts. Moral relativists, by contrast, maintain that moral standards are culturally contingent: what is right in one society or historical period may be wrong in another, and there is no neutral standpoint from which one culture's moral framework can be judged superior to another's. This position has the virtue of appearing tolerant and non-imperialist, but it generates a troubling implication: if morality is merely a function of cultural consensus, then the moral reforms achieved by figures such as Wilberforce or Mandela — who challenged the prevailing moral consensus of their times — were not moral improvements at all but simply changes in preference. A third position, moral constructivism, attempts to navigate between these extremes by grounding moral norms in the procedures of rational deliberation rather than in external facts or cultural consensus. Kantian constructivism, for instance, holds that the categorical imperative is not discovered but constructed through the application of pure practical reason, generating norms that are both rationally necessary and universally binding.",
       "questions": [
@@ -2265,7 +2265,7 @@
     {
       "id": "rcp_u20_02",
       "unit": 20,
-      "level": 5,
+      "level": 4,
       "title": "Free will, determinism, and moral responsibility",
       "text": "The problem of free will — whether human beings are genuinely capable of acting otherwise than they do — bears directly on our practices of praise, blame, reward, and punishment. Hard determinists argue that every human action is the inevitable product of prior causes — genetic predispositions, environmental conditioning, neurological states — and that, because these causes themselves are not chosen, genuine moral responsibility is an illusion. If determinism is true, they contend, then punishing wrongdoers for their actions is as irrational as blaming a stone for falling. Libertarian free will theorists respond that this conclusion is unacceptable and that human beings possess a form of agency — the capacity for genuinely undetermined choice — that transcends the causal order described by physics. Compatibilists, who represent the majority position among professional philosophers, reject both horns of this dilemma. They argue that the sense of freedom required for moral responsibility does not require the ability to have done otherwise in the metaphysical sense that hard determinists target; it requires only that action flow from the agent's own reasons, desires, and deliberative processes without external coercion or internal compulsion. On the compatibilist view, a person who acts freely when they act on the basis of their own values, even if those values were themselves causally determined. This position preserves the coherence of moral responsibility while accommodating the scientific picture of the world as a causally closed system.",
       "questions": [
@@ -2304,7 +2304,7 @@
     {
       "id": "rcp_u20_03",
       "unit": 20,
-      "level": 5,
+      "level": 4,
       "title": "Utilitarianism and its critics",
       "text": "Utilitarianism, the ethical theory associated with Jeremy Bentham and developed by John Stuart Mill, holds that the morally right action in any situation is the one that produces the greatest aggregate welfare for the greatest number of people affected. Its appeal lies in its democratic spirit — every individual's welfare counts equally — and its apparent alignment with our intuition that suffering is bad and wellbeing is good. Critics, however, have identified a series of powerful objections. The first concerns justice: classical utilitarianism can, in principle, justify the punishment of an innocent person if doing so would produce sufficient aggregate benefit, or the exploitation of a minority for the majority's advantage. This seems to violate a fundamental moral intuition that individuals possess rights that cannot be traded off against aggregate calculations. The second objection concerns integrity: utilitarian demands may require us to abandon our deepest personal commitments whenever doing so would produce marginally greater aggregate welfare, threatening the stable sense of self that meaningful human life requires. Bernard Williams argued that a moral theory that could require a pacifist to commit an act of violence to prevent slightly greater violence committed by others fails to respect the agent's right to be the author of their own moral history. Preference utilitarianism, associated with Peter Singer, attempts to address some of these concerns by focusing on the satisfaction of informed preferences rather than raw sensations of pleasure and pain, but it generates its own counterintuitive implications when applied to questions of animal welfare and population ethics.",
       "questions": [
@@ -2811,7 +2811,7 @@
     {
       "id": "rcp_u25_01",
       "unit": 25,
-      "level": 6,
+      "level": 5,
       "title": "The rhetorical triangle and the limits of pure logic",
       "text": "The Aristotelian framework of ethos, pathos, and logos — the three modes of persuasion — remains the most durable analytical tool in the rhetorical tradition precisely because it captures something that centuries of subsequent philosophical work on argumentation have struggled to dislodge: the recognition that human beings are not purely rational agents who evaluate arguments on their logical merits alone. Logos — the appeal to reason through evidence and valid inference — is necessary but insufficient for persuasion in most real-world contexts. A perfectly valid syllogism presented by a speaker the audience distrusts, or in a context of high emotional salience, may fail entirely, while a comparatively weak argument delivered with appropriate emotional calibration and evident personal integrity may succeed. This is not a defect in human psychology that better education could correct; it is a structural feature of how human beings make decisions under conditions of complexity, time pressure, and incomplete information. Ethos — the speaker's credibility, trustworthiness, and demonstrated commitment to the audience's interests — functions as an epistemic shorthand: in a world where audiences cannot evaluate every claim from first principles, the credibility of the source becomes a rational heuristic for deciding which claims to accept. Pathos — the emotional engagement of the audience — is not manipulation but orientation: emotions like anger, fear, pride, and compassion direct attention toward what is morally or practically at stake and thereby enable rather than disable rational evaluation. The sophisticated rhetorician understands that ethos, pathos, and logos are not competing strategies but interdependent dimensions of a single persuasive act: each reinforces or undermines the others.",
       "questions": [
@@ -2850,7 +2850,7 @@
     {
       "id": "rcp_u25_02",
       "unit": 25,
-      "level": 6,
+      "level": 5,
       "title": "Framing effects and the politics of language",
       "text": "The phenomenon of framing — the observation that how a choice, event, or argument is described systematically influences how it is evaluated — represents one of the most consequential findings in the behavioral sciences for our understanding of political discourse. The canonical demonstration, by Kahneman and Tversky, showed that identical information about mortality outcomes from a public health intervention generated different choices depending on whether it was presented in terms of lives saved or lives lost — a result that cannot be explained by any model of purely rational decision-making. In the political domain, framing operates at every level of language choice. The decision to refer to the same policy as a 'wealth tax', a 'success penalty', or an 'investment levy' is not a merely semantic matter: each label activates a different network of associations and thereby predisposes the listener toward a different evaluation before any substantive argument has been advanced. Similarly, whether immigration is described as a 'crisis', a 'challenge', a 'flow', or an 'opportunity' both reflects and reinforces profoundly different normative presuppositions about the nature of the phenomenon and the appropriate policy response. Critics of framing theory argue that sophisticated audiences can and do resist frame effects when they are alert to them — a finding that itself has practical implications for the design of political communication. However, the evidence suggests that the capacity to resist framing is itself unevenly distributed and depends on cognitive resources that are not equally available under conditions of stress, time pressure, or information overload.",
       "questions": [
@@ -2889,7 +2889,7 @@
     {
       "id": "rcp_u25_03",
       "unit": 25,
-      "level": 6,
+      "level": 5,
       "title": "Propaganda, persuasion, and the ethics of rhetoric",
       "text": "The boundary between legitimate persuasion and propaganda has proved deeply difficult to draw with conceptual precision, yet the inability to do so does not mean the distinction is illusory. At one extreme, the propagandist conceals the persuasive intent, selects only confirming evidence, deploys emotional manipulation that bypasses rather than engages rational evaluation, and exploits psychological vulnerabilities that the audience would not endorse if they understood how they were being exploited. At the other extreme, the transparent persuader presents their argument openly, acknowledges counter-evidence, appeals to emotions in ways that are proportionate to the actual stakes, and trusts the audience to evaluate their claims independently. Most actual political communication falls somewhere between these poles. The distinction that emerges most clearly from examination of these cases is not between rational and emotional appeals — both legitimate persuasion and propaganda make liberal use of emotion — but between those that respect and those that undermine the audience's epistemic autonomy. Propaganda, on this account, is not characterized by what it argues but by how it argues: it seeks to cause belief without enabling rational evaluation, to create the appearance of conviction without its substance. The practical problem, however, is that the same rhetorical technique — the emotionally evocative image, the personal narrative, the carefully chosen statistic — can serve either function depending on whether the claim it supports is true, whether the selection of evidence is representative, and whether the audience is equipped to interrogate it. Rhetorical education, understood as training in the recognition and production of these techniques, is therefore a civic as much as a linguistic accomplishment.",
       "questions": [

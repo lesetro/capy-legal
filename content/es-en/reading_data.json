@@ -3001,6 +3001,66 @@
       "es": "Es el vuelo más largo que he tomado en mi vida. Estaba agotado cuando finalmente llegué."
     },
     {
+      "id": "reading_u7_s031",
+      "target": "You have been to Italy before, haven't you?",
+      "native": "Ya estuviste en Italia antes, ¿verdad?",
+      "unit": 7,
+      "level": 3,
+      "topic": "travel_question_tags",
+      "en": "You have been to Italy before, haven't you?",
+      "es": "Ya estuviste en Italia antes, ¿verdad?"
+    },
+    {
+      "id": "reading_u7_s032",
+      "target": "The flight leaves at seven in the morning, doesn't it?",
+      "native": "El vuelo sale a las siete de la mañana, ¿no?",
+      "unit": 7,
+      "level": 3,
+      "topic": "travel_question_tags",
+      "en": "The flight leaves at seven in the morning, doesn't it?",
+      "es": "El vuelo sale a las siete de la mañana, ¿no?"
+    },
+    {
+      "id": "reading_u7_s033",
+      "target": "We don't need a visa for this country, do we?",
+      "native": "No necesitamos visa para este país, ¿verdad?",
+      "unit": 7,
+      "level": 3,
+      "topic": "travel_question_tags",
+      "en": "We don't need a visa for this country, do we?",
+      "es": "No necesitamos visa para este país, ¿verdad?"
+    },
+    {
+      "id": "reading_u7_s034",
+      "target": "The hotel was much cheaper than the one in Paris, wasn't it?",
+      "native": "El hotel era mucho más barato que el de París, ¿no?",
+      "unit": 7,
+      "level": 3,
+      "topic": "travel_question_tags",
+      "en": "The hotel was much cheaper than the one in Paris, wasn't it?",
+      "es": "El hotel era mucho más barato que el de París, ¿no?"
+    },
+    {
+      "id": "reading_u7_s035",
+      "target": "You will send me a photo from the top of the mountain, won't you?",
+      "native": "Me vas a mandar una foto desde la cima de la montaña, ¿no?",
+      "unit": 7,
+      "level": 3,
+      "topic": "travel_question_tags",
+      "en": "You will send me a photo from the top of the mountain, won't you?",
+      "es": "Me vas a mandar una foto desde la cima de la montaña, ¿no?"
+    },
+    {
+      "id": "reading_u7_s036",
+      "target": "Traveling alone is not as frightening as people say, is it?",
+      "native": "Viajar solo no es tan aterrador como dice la gente, ¿no?",
+      "unit": 7,
+      "level": 3,
+      "topic": "travel_question_tags",
+      "en": "Traveling alone is not as frightening as people say, is it?",
+      "es": "Viajar solo no es tan aterrador como dice la gente, ¿no?"
+    },
+    {
       "id": "reading_u8_s001",
       "target": "You must see a doctor if you have had a fever for more than three days.",
       "native": "Debes ver a un médico si has tenido fiebre durante más de tres días.",
@@ -4501,6 +4561,46 @@
       "es": "Si estableces metas claras y alcanzables, te resultará mucho más fácil mantenerte motivado y concentrado."
     },
     {
+      "id": "reading_u12_s031",
+      "target": "My grandmother is going to give me the seventeen wooden spoons she keeps in an old cookie tin.",
+      "native": "Mi abuela me va a regalar las diecisiete cucharas de madera que guarda en una vieja lata de galletas.",
+      "unit": 12,
+      "level": 3,
+      "topic": "plans_going_to_will",
+      "en": "My grandmother is going to give me the seventeen wooden spoons she keeps in an old cookie tin.",
+      "es": "Mi abuela me va a regalar las diecisiete cucharas de madera que guarda en una vieja lata de galletas."
+    },
+    {
+      "id": "reading_u12_s032",
+      "target": "The night bus to the coast will probably be late because a lost goat is sleeping on the road.",
+      "native": "El autobús nocturno a la costa probablemente llegará tarde porque una cabra perdida está durmiendo en la carretera.",
+      "unit": 12,
+      "level": 3,
+      "topic": "plans_going_to_will",
+      "en": "The night bus to the coast will probably be late because a lost goat is sleeping on the road.",
+      "es": "El autobús nocturno a la costa probablemente llegará tarde porque una cabra perdida está durmiendo en la carretera."
+    },
+    {
+      "id": "reading_u12_s033",
+      "target": "If it rains on Thursday, the chess club will meet in the bakery behind the train station.",
+      "native": "Si llueve el jueves, el club de ajedrez se reunirá en la panadería detrás de la estación de tren.",
+      "unit": 12,
+      "level": 3,
+      "topic": "plans_first_conditional",
+      "en": "If it rains on Thursday, the chess club will meet in the bakery behind the train station.",
+      "es": "Si llueve el jueves, el club de ajedrez se reunirá en la panadería detrás de la estación de tren."
+    },
+    {
+      "id": "reading_u12_s034",
+      "target": "She loves collecting blue buttons from every city she visits, and she plans to open a tiny museum.",
+      "native": "A ella le encanta coleccionar botones azules de cada ciudad que visita, y planea abrir un museo diminuto.",
+      "unit": 12,
+      "level": 3,
+      "topic": "plans_gerunds_infinitives",
+      "en": "She loves collecting blue buttons from every city she visits, and she plans to open a tiny museum.",
+      "es": "A ella le encanta coleccionar botones azules de cada ciudad que visita, y planea abrir un museo diminuto."
+    },
+    {
       "id": "reading_u13_s001",
       "target": "If she had communicated more openly, they might have avoided the misunderstanding.",
       "native": "Si ella hubiera comunicado más abiertamente, podrían haber evitado el malentendido.",
@@ -5403,12 +5503,12 @@
     {
       "id": "reading_u16_s001",
       "target": "Despite the economic downturn, the company managed to maintain its profit margins through careful restructuring.",
-      "native": "A pesar de la recesión económica, la empresa logró mantener sus márgenes de beneficio mediante una reestructuración cuidadosa.",
+      "native": "A pesar de la recesión económica, la empresa logró mantener sus márgenes de ganancia mediante una reestructuración cuidadosa.",
       "unit": 16,
       "level": 4,
       "topic": "business_concession",
       "en": "Despite the economic downturn, the company managed to maintain its profit margins through careful restructuring.",
-      "es": "A pesar de la recesión económica, la empresa logró mantener sus márgenes de beneficio mediante una reestructuración cuidadosa."
+      "es": "A pesar de la recesión económica, la empresa logró mantener sus márgenes de ganancia mediante una reestructuración cuidadosa."
     },
     {
       "id": "reading_u16_s002",

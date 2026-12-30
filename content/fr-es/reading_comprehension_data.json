@@ -590,7 +590,7 @@
       "unit": 6,
       "level": 2,
       "title": "Comparando dos ciudades",
-      "text": "Buenos Aires es más grande que Montevideo. Sin embargo, Montevideo es más tranquila. Buenos Aires tiene más restaurantes y museos, pero Montevideo tiene playas más cercanas al centro. Las dos ciudades son muy interesantes para visitar.",
+      "text": "Mi prima vive en Montevideo y yo vivo en Buenos Aires, así que pasamos media vida comparando las dos ciudades. Buenos Aires es más grande que Montevideo: tiene más restaurantes y más museos, y siempre hay algo abierto a cualquier hora. Sin embargo, Montevideo es más tranquila, y eso a mí me gusta cada vez más. Lo que más envidio es que tiene playas más cercanas al centro: en veinte minutos caminando estás en la arena. Nunca nos ponemos de acuerdo sobre cuál es mejor, y al final siempre decimos lo mismo: las dos ciudades son muy interesantes para visitar.",
       "questions": [
         {
           "q": "¿Cuál ciudad es más grande?",
@@ -629,7 +629,7 @@
       "unit": 6,
       "level": 2,
       "title": "El auto nuevo de Lucía",
-      "text": "Lucía compró un auto rojo muy rápido. Es más caro que su auto viejo, pero es mucho más cómodo. Siempre lo lava los sábados. Nunca lo maneja por la noche porque le da un poco de miedo la ciudad de noche.",
+      "text": "Lucía trabajó dos años para poder comprar un auto y por fin compró uno rojo muy rápido. Es más caro que su auto viejo, que usaba mucha nafta y se rompía cada dos meses, pero es mucho más cómodo y no hace ningún ruido. Lo cuida muchísimo: siempre lo lava los sábados a la mañana, temprano, antes de que haya gente en la calle. Lo único que nos llama la atención es que nunca lo maneja por la noche. Dice que le da un poco de miedo la ciudad de noche, y que prefiere esperar al día siguiente.",
       "questions": [
         {
           "q": "¿De qué color es el auto nuevo?",
@@ -668,7 +668,7 @@
       "unit": 6,
       "level": 2,
       "title": "El mejor restaurante del barrio",
-      "text": "Este restaurante es el mejor del barrio. La comida es tan buena como en los mejores restaurantes de la ciudad. Los precios son más bajos que en el centro. Normalmente está lleno los fines de semana, así que es mejor reservar mesa.",
+      "text": "Hay un restaurante en la esquina de mi casa que, para mí, es el mejor del barrio. Es chico y sencillo, pero la comida es tan buena como en los mejores restaurantes de la ciudad, y eso lo dice todo el mundo, no solo yo. Los precios son más bajos que en el centro, casi la mitad en algunos platos. El problema es justo ese: ahora lo conoce demasiada gente. Normalmente está lleno los fines de semana, así que es mejor reservar mesa con unos días. Entre semana se entra sin esperar.",
       "questions": [
         {
           "q": "¿Cómo es la comida en comparación con el centro?",
@@ -707,7 +707,7 @@
       "unit": 7,
       "level": 2,
       "title": "Un viaje a Perú",
-      "text": "El año pasado viajé a Perú con mi familia. Llegamos a Lima en avión y nos quedamos en un hotel cerca del centro. Visitamos Machu Picchu, que fue increíble. Compramos muchos recuerdos y comimos platos típicos. Fue el mejor viaje de mi vida.",
+      "text": "El año pasado viajé a Perú con mi familia y todavía lo contamos en cada reunión. Llegamos a Lima en avión, de noche, y nos quedamos tres días en un hotel cerca del centro. Después tomamos un tren muy largo entre montañas y visitamos Machu Picchu, que fue increíble: llegamos temprano, con mucho frío, y de pronto salió el sol sobre las piedras. Compramos muchos recuerdos en los mercados y comimos platos típicos que no conocíamos. Mi hermano se enfermó dos días, pero ni eso nos cambió el viaje. Fue el mejor viaje de mi vida.",
       "questions": [
         {
           "q": "¿Cuándo viajaron a Perú?",
@@ -746,7 +746,7 @@
       "unit": 7,
       "level": 2,
       "title": "El vuelo cancelado",
-      "text": "Ayer fuimos al aeropuerto para tomar un vuelo a Chile. Compramos los boletos hace un mes. Cuando llegamos, la aerolínea canceló el vuelo por el mal tiempo. Esperamos cuatro horas y finalmente nos dieron otro vuelo para el día siguiente.",
+      "text": "Ayer fuimos al aeropuerto para tomar un vuelo a Chile. Teníamos todo listo desde hacía rato: compramos los boletos hace un mes, justo cuando estaban en oferta, y salimos de casa con tres horas de anticipación. Cuando llegamos, el tablero ya decía otra cosa: la aerolínea canceló el vuelo por el mal tiempo en Santiago. Nadie sabía explicarnos bien qué iba a pasar. Esperamos cuatro horas sentados en el piso, al lado de una familia que estaba igual que nosotros, y finalmente nos dieron otro vuelo para el día siguiente y un hotel cerca.",
       "questions": [
         {
           "q": "¿Cuándo compraron los boletos?",
@@ -785,7 +785,7 @@
       "unit": 7,
       "level": 2,
       "title": "Explorando la ciudad",
-      "text": "Cuando llegamos a Barcelona, vimos toda la ciudad en un día. Caminamos por las calles antiguas, tomamos fotos de los edificios famosos y comimos en un restaurante local. Al final del día, estábamos muy cansados, pero felices con lo que descubrimos.",
+      "text": "Cuando llegamos a Barcelona teníamos un solo día libre, así que vimos toda la ciudad en un día. Empezamos temprano: caminamos por las calles antiguas, que son angostas y frescas incluso al mediodía, y nos perdimos dos veces sin querer. Después tomamos fotos de los edificios famosos, aunque en las fotos nunca entra todo. A la tarde comimos en un restaurante local donde no había ningún turista y nadie hablaba inglés. Al final del día, estábamos muy cansados, con los pies hinchados, pero felices con lo que descubrimos. Volveríamos mañana mismo.",
       "questions": [
         {
           "q": "¿Qué ciudad visitaron?",
@@ -824,7 +824,7 @@
       "unit": 8,
       "level": 2,
       "title": "Cuando era joven",
-      "text": "Cuando era joven, trabajaba en una fábrica pequeña. Mi jefe siempre llegaba temprano y era muy estricto. Yo tenía que levantarme a las cinco de la mañana. Con el tiempo, aprendí mucho y hoy tengo mi propio negocio.",
+      "text": "Cuando era joven, trabajaba en una fábrica pequeña que hacía piezas de metal. Éramos doce personas y nos conocíamos todos. Mi jefe siempre llegaba temprano, antes que cualquiera de nosotros, y era muy estricto: si alguien entraba cinco minutos tarde, lo anotaba. Yo tenía que levantarme a las cinco de la mañana para llegar a tiempo, y en invierno todavía estaba oscuro. En ese momento me parecía durísimo. Con el tiempo, aprendí mucho, sobre todo a organizarme y a no dejar nada para después, y hoy tengo mi propio negocio.",
       "questions": [
         {
           "q": "¿Dónde trabajaba cuando era joven?",
@@ -863,7 +863,7 @@
       "unit": 8,
       "level": 2,
       "title": "El día que sonó el teléfono",
-      "text": "Mientras trabajaba en mi oficina, sonó el teléfono. Era mi hermana. Ella me dijo que había una emergencia familiar. Yo debía terminar un informe urgente, pero decidí ir a ayudarla de inmediato. Mi jefe entendió la situación.",
+      "text": "Mientras trabajaba en mi oficina, un martes cualquiera, sonó el teléfono. Era mi hermana, y por la voz entendí enseguida que algo pasaba. Ella me dijo que había una emergencia familiar y que no podía explicarme por teléfono. Yo debía terminar un informe urgente para esa misma tarde y estaba a la mitad. Me quedé unos segundos mirando la pantalla, pero decidí ir a ayudarla de inmediato. Agarré el abrigo y avisé al salir. Mi jefe entendió la situación y me dijo que el informe podía esperar hasta el lunes.",
       "questions": [
         {
           "q": "¿Quién llamó por teléfono?",
@@ -902,7 +902,7 @@
       "unit": 8,
       "level": 2,
       "title": "Mi primer trabajo",
-      "text": "Mi primer trabajo fue en una tienda de ropa. Tenía muchos clientes cada día. Debía atender a las personas, organizar la ropa y cerrar la caja al final del día. No ganaba mucho dinero, pero aprendí mucho sobre el trabajo en equipo.",
+      "text": "Mi primer trabajo fue en una tienda de ropa del centro, cuando todavía estudiaba. Entraba a las nueve y tenía muchos clientes cada día, sobre todo los sábados. Debía atender a las personas, buscar el talle que pedían, organizar la ropa que quedaba sobre las sillas y cerrar la caja al final del día, que era la parte que más me costaba porque nunca me daba bien la primera vez. No ganaba mucho dinero, casi todo se me iba en el transporte, pero aprendí mucho sobre el trabajo en equipo.",
       "questions": [
         {
           "q": "¿Dónde fue su primer trabajo?",
@@ -941,7 +941,7 @@
       "unit": 9,
       "level": 2,
       "title": "Consejos del médico",
-      "text": "El médico me dijo: bebe mucha agua y descansa. No fumes y evita el estrés. Toma esta medicina cada ocho horas. Si el dolor no mejora en tres días, ven de nuevo a la clínica. Es importante seguir estos consejos.",
+      "text": "Fui a la clínica porque llevaba varios días con dolor y fiebre baja. Después de revisarme, el médico me dijo: bebe mucha agua y descansa, que es lo que más te va a ayudar. No fumes y evita el estrés al menos esta semana. Toma esta medicina cada ocho horas, siempre después de comer, y no la dejes aunque te sientas mejor el segundo día. Si el dolor no mejora en tres días, ven de nuevo a la clínica y te hacemos un análisis. Es importante seguir estos consejos.",
       "questions": [
         {
           "q": "¿Qué debe evitar el paciente?",
@@ -980,7 +980,7 @@
       "unit": 9,
       "level": 2,
       "title": "Un dolor de espalda",
-      "text": "Me duele mucho la espalda desde hace una semana. Fui al médico por este dolor. Él me dijo que necesito hacer más ejercicio y sentarme correctamente. En esta clínica, se recomienda también hacer yoga para relajar los músculos.",
+      "text": "Me duele mucho la espalda desde hace una semana. Empezó un lunes, al levantar una caja en la mudanza de un amigo, y desde entonces no me deja dormir boca arriba. Fui al médico por este dolor, más que nada porque no mejoraba solo. Él me revisó y me dijo que no es nada grave, pero que necesito hacer más ejercicio y sentarme correctamente, con la espalda apoyada y los pies en el piso. En esta clínica se recomienda también hacer yoga para relajar los músculos, y hay clases dos veces por semana.",
       "questions": [
         {
           "q": "¿Desde cuándo le duele la espalda?",
@@ -1019,7 +1019,7 @@
       "unit": 9,
       "level": 2,
       "title": "En la sala de espera",
-      "text": "En este hospital se habla español e inglés. Los pacientes esperan su turno en la sala. Una enfermera llama a cada persona por su nombre. Si tienes fiebre, debes decírselo a la enfermera de inmediato. La atención es rápida y amable.",
+      "text": "En este hospital se habla español e inglés, y en los carteles está todo escrito en los dos idiomas, así que nadie se pierde. Los pacientes esperan su turno en la sala, que es grande y tiene ventanas. Una enfermera llama a cada persona por su nombre desde la puerta, y si alguien no responde, lo vuelve a llamar un poco después. Hay una regla importante: si tienes fiebre, debes decírselo a la enfermera de inmediato, sin esperar tu turno. La atención es rápida y amable, también cuando hay mucha gente.",
       "questions": [
         {
           "q": "¿Qué idiomas se hablan en el hospital?",
@@ -1058,7 +1058,7 @@
       "unit": 10,
       "level": 2,
       "title": "El futuro del planeta",
-      "text": "En el futuro, habrá menos contaminación si todos reciclamos más. Las ciudades serán más verdes y usaremos más energía solar. Si cada persona plantara un árbol, el aire sería mucho más limpio. Todos debemos cuidar el medioambiente.",
+      "text": "Los científicos repiten lo mismo desde hace años, y cada vez se entiende mejor. En el futuro, habrá menos contaminación si todos reciclamos más y dejamos de tirar lo que todavía sirve. Las ciudades serán más verdes, con árboles en las calles y menos autos en el centro, y usaremos más energía solar, que hoy ya cuesta mucho menos que hace diez años. Los cambios chicos también suman: si cada persona plantara un árbol, el aire sería mucho más limpio en pocos años. Nadie puede hacerlo solo. Todos debemos cuidar el medioambiente.",
       "questions": [
         {
           "q": "¿Qué habrá si reciclamos más?",
@@ -1097,7 +1097,7 @@
       "unit": 10,
       "level": 2,
       "title": "Reciclaje en la fábrica",
-      "text": "En esta fábrica, el plástico se recicla todos los días. Las botellas de vidrio también se reciclan aquí. El río que pasa cerca de la fábrica estaba contaminado, pero ahora está mucho más limpio gracias a estos cambios.",
+      "text": "En esta fábrica cambiaron casi todo en los últimos cinco años. El plástico se recicla todos los días: lo separan por color y lo mandan a una planta que está a treinta kilómetros. Las botellas de vidrio también se reciclan aquí, en el mismo galpón, y con eso se hacen botellas nuevas. Antes nada de esto existía y se tiraba todo junto. El río que pasa cerca de la fábrica estaba contaminado, tanto que no se podía pescar, pero ahora está mucho más limpio gracias a estos cambios, y el año pasado volvieron los pájaros a la orilla.",
       "questions": [
         {
           "q": "¿Qué se recicla todos los días?",
@@ -1136,7 +1136,7 @@
       "unit": 10,
       "level": 2,
       "title": "Un bosque que vimos",
-      "text": "El bosque que vimos el año pasado era enorme y muy verde. Si pudiera, viviría cerca de allí. En diez años, dicen que este bosque será un parque nacional protegido. Espero que eso ayude a proteger a los animales que viven allí.",
+      "text": "El bosque que vimos el año pasado era enorme y muy verde, con árboles tan altos que desde abajo no se veía el cielo. Caminamos tres horas y no nos cruzamos con nadie. Si pudiera, viviría cerca de allí, aunque sé que en invierno debe ser durísimo. En diez años, dicen que este bosque será un parque nacional protegido: ya hay un proyecto presentado y varias organizaciones apoyándolo. Espero que eso ayude a proteger a los animales que viven allí, que son muchos más de los que uno imagina cuando camina.",
       "questions": [
         {
           "q": "¿Cómo era el bosque?",
@@ -1175,7 +1175,7 @@
       "unit": 11,
       "level": 3,
       "title": "Las noticias de hoy",
-      "text": "Ya he visto las noticias de hoy. El periodista dijo que la economía había mejorado un poco. Es posible que las cosas sigan mejorando el próximo año. Ahora estoy leyendo un artículo interesante sobre la nueva tecnología.",
+      "text": "Ya he visto las noticias de hoy y, por una vez, no todas eran malas. El periodista dijo que la economía había mejorado un poco en los últimos tres meses: hay más gente trabajando que el año pasado y los precios subieron menos de lo que se esperaba. No habló de milagros, aclaró varias veces que la mejora es chica y que no se nota todavía en los sueldos. Aun así, es posible que las cosas sigan mejorando el próximo año, sobre todo si no hay sorpresas afuera. Después de ver el noticiero apagué el televisor y me quedé con el teléfono: ahora estoy leyendo un artículo interesante sobre la nueva tecnología que, según dicen, va a cambiar la forma en que trabajamos.",
       "questions": [
         {
           "q": "¿Qué dijo el periodista?",
@@ -1214,7 +1214,7 @@
       "unit": 11,
       "level": 3,
       "title": "Un video viral",
-      "text": "Ellos han publicado un video en las redes sociales que se ha vuelto muy popular. Ya millones de personas lo han visto. Espero que hayas visto la entrevista completa, porque explica todo el contexto de la noticia.",
+      "text": "Ellos han publicado un video en las redes sociales que se ha vuelto muy popular en dos días. Es un fragmento de apenas cuarenta segundos, cortado de una entrevista mucho más larga, y ya millones de personas lo han visto. El problema de los fragmentos es justamente ese: se entienden mal. En el video la persona parece decir una cosa, y en la entrevista completa dice casi la contraria. Espero que hayas visto la entrevista completa, porque explica todo el contexto de la noticia y deja claro de qué estaba hablando. Dura veinte minutos, lo cual en estos tiempos parece una eternidad, pero vale la pena antes de opinar.",
       "questions": [
         {
           "q": "¿Dónde publicaron el video?",
@@ -1253,7 +1253,7 @@
       "unit": 11,
       "level": 3,
       "title": "El programa de radio",
-      "text": "Todavía no hemos escuchado el nuevo programa de radio, pero dicen que es muy bueno. El periodista dijo que la próxima semana entrevistará a un escritor famoso. Es posible que el programa se transmita también por internet.",
+      "text": "Todavía no hemos escuchado el nuevo programa de radio, aunque lo tenemos anotado desde la semana pasada. Dicen que es muy bueno: una hora, sin publicidad en el medio, con una conversación larga por programa en vez de cinco temas apurados. El periodista dijo que la próxima semana entrevistará a un escritor famoso que casi nunca da entrevistas, y eso solo ya justifica escucharlo. Lo que todavía no está claro es el horario: sale muy temprano, cuando mucha gente está viajando al trabajo. Por suerte es posible que el programa se transmita también por internet, así que quien no lo pueda escuchar en vivo lo va a poder buscar después.",
       "questions": [
         {
           "q": "¿Qué dicen del nuevo programa?",
@@ -1292,7 +1292,7 @@
       "unit": 12,
       "level": 3,
       "title": "Planes para el verano",
-      "text": "Ojalá tengamos un buen verano este año. Pienso viajar a la costa con mi familia. Cuando termine mis exámenes, empezaré a hacer las maletas. Espero que todo salga bien y que el clima sea agradable durante el viaje.",
+      "text": "Ojalá tengamos un buen verano este año, porque el anterior llovió casi todo enero y terminamos encerrados. Pienso viajar a la costa con mi familia, al mismo lugar de siempre: un pueblo chico donde conocemos al panadero y a la mitad del barrio. Todavía no compramos los pasajes, pero ya miramos las fechas. Cuando termine mis exámenes, que son los primeros días de diciembre, empezaré a hacer las maletas, y mi hermana dice que esta vez va a llevar menos ropa, cosa que nadie le cree. Espero que todo salga bien y que el clima sea agradable durante el viaje, aunque con el clima nunca se sabe.",
       "questions": [
         {
           "q": "¿Qué espera la persona para el verano?",
@@ -1331,7 +1331,7 @@
       "unit": 12,
       "level": 3,
       "title": "Un consejo para un amigo",
-      "text": "Yo sugeriría que estudies un poco cada día en vez de todo junto al final. Deberías descansar más y organizar mejor tu tiempo. Cuando tengas dudas, escríbeme un mensaje y te ayudaré con gusto.",
+      "text": "Te escribo porque me contaste que estás estudiando doce horas seguidas los días antes del examen y después no te acordás de nada. Yo sugeriría que estudies un poco cada día en vez de todo junto al final: media hora bien hecha todos los días rinde más que una noche entera, y además no te deja agotado. Deberías descansar más, dormir las horas que te hacen falta y organizar mejor tu tiempo, aunque sea con una lista simple en el teléfono. No hace falta un sistema complicado. Cuando tengas dudas, escríbeme un mensaje y te ayudaré con gusto, que para eso estamos.",
       "questions": [
         {
           "q": "¿Qué sugiere la persona?",
@@ -1370,7 +1370,7 @@
       "unit": 12,
       "level": 3,
       "title": "Esperando buenas noticias",
-      "text": "Esperamos verte pronto en la fiesta de graduación. Ojalá todo salga bien con tus planes de estudiar en el extranjero. Cuando llegues a tu nuevo país, envíanos un mensaje para saber que estás bien.",
+      "text": "Esperamos verte pronto en la fiesta de graduación. Va a ser el viernes a la noche, en el patio de la facultad, y van casi todos los del curso, incluso los que hace meses que no aparecen. Ojalá todo salga bien con tus planes de estudiar en el extranjero: sabemos que lo venís pensando desde hace años y que no fue una decisión fácil. Nos vas a hacer falta acá, pero nadie te va a decir que no vayas. Cuando llegues a tu nuevo país, envíanos un mensaje para saber que estás bien, aunque sea una foto del aeropuerto. Después nos contás todo con calma.",
       "questions": [
         {
           "q": "¿A qué evento esperan que vaya?",
@@ -1409,7 +1409,7 @@
       "unit": 13,
       "level": 3,
       "title": "Una comunidad unida",
-      "text": "La comunidad es pobre; sin embargo, está muy unida. Cuando llegamos al barrio, la reunión ya había terminado, pero los vecinos nos contaron todo. Dudo que exista otro lugar donde la gente se ayude tanto entre sí.",
+      "text": "La comunidad es pobre; sin embargo, está muy unida, y eso se nota apenas uno entra. Fuimos un sábado a la tarde para conocer el comedor que armaron entre varias familias. Cuando llegamos al barrio, la reunión ya había terminado, pero los vecinos nos contaron todo con detalle: cómo se organizan los turnos de cocina, quién consigue la verdura, qué hacen cuando falta plata a fin de mes. Nadie cobra nada. Una señora nos explicó que empezaron siendo tres y que ahora son más de treinta. Dudo que exista otro lugar donde la gente se ayude tanto entre sí, y lo digo después de haber trabajado en muchos barrios distintos.",
       "questions": [
         {
           "q": "¿Cómo es la comunidad además de pobre?",
@@ -1448,7 +1448,7 @@
       "unit": 13,
       "level": 3,
       "title": "Desigualdad en la ciudad",
-      "text": "Nunca había visto tanta desigualdad como en esta ciudad. Aunque la ley es estricta, poca gente la respeta de verdad. Era necesario que el gobierno hiciera algo, pero por ahora nada ha cambiado realmente.",
+      "text": "Nunca había visto tanta desigualdad como en esta ciudad. En veinte cuadras se pasa de edificios con portero y cocheras a casas sin agua corriente, y las dos cosas conviven sin que nadie parezca verlas. Aunque la ley es estricta, poca gente la respeta de verdad: hay normas sobre vivienda, sobre salarios, sobre transporte, y casi ninguna se controla. Los que podrían reclamar no tienen tiempo ni dinero para hacerlo. Era necesario que el gobierno hiciera algo, y en campaña lo prometieron tres veces, pero por ahora nada ha cambiado realmente. Lo único que cambió es que ahora se habla más del tema, lo cual no es poco, pero tampoco alcanza.",
       "questions": [
         {
           "q": "¿Qué nunca había visto la persona?",
@@ -1487,7 +1487,7 @@
       "unit": 13,
       "level": 3,
       "title": "Un cambio social",
-      "text": "Aunque protestamos durante meses, al principio nada cambió. Deseábamos que las cosas fueran diferentes, pero el proceso fue muy lento. Con el tiempo, y sin que nadie lo esperara, las autoridades escucharon nuestras demandas.",
+      "text": "Aunque protestamos durante meses, al principio nada cambió. Éramos pocos, llovía casi siempre y la respuesta era siempre la misma: que el tema estaba en estudio. Deseábamos que las cosas fueran diferentes y que alguien nos recibiera de una vez, pero el proceso fue muy lento y hubo semanas en las que casi dejamos todo. Lo que nos sostuvo fue que cada vez venía alguien nuevo, casi siempre porque le había pasado lo mismo. Con el tiempo, y sin que nadie lo esperara, las autoridades escucharon nuestras demandas: nos llamaron un martes cualquiera, sin aviso. No conseguimos todo, pero sí lo más importante.",
       "questions": [
         {
           "q": "¿Qué pasó al principio de las protestas?",
@@ -1526,7 +1526,7 @@
       "unit": 14,
       "level": 3,
       "title": "El lanzamiento de la aplicación",
-      "text": "Ella me dijo que enviaría el archivo al día siguiente. Trabajando desde casa, el equipo terminó la aplicación mucho antes de lo esperado. La empresa para la cual trabajan desarrolla software para pequeños negocios.",
+      "text": "El lunes a la mañana hablé con la coordinadora del proyecto. Ella me dijo que enviaría el archivo al día siguiente, y lo cumplió. Lo sorprendente fue lo que vino después: trabajando desde casa, con reuniones cortas dos veces por semana, el equipo terminó la aplicación mucho antes de lo esperado. Nadie se lo explica del todo. Algunos dicen que es porque se ahorraron los viajes y las interrupciones; otros, que el proyecto estaba mejor pensado desde el principio. La empresa para la cual trabajan desarrolla software para pequeños negocios: cajas, control de stock, turnos. No son programas grandes, pero tienen que funcionar todos los días sin fallar.",
       "questions": [
         {
           "q": "¿Qué prometió enviar la persona?",
@@ -1565,7 +1565,7 @@
       "unit": 14,
       "level": 3,
       "title": "Una actualización importante",
-      "text": "El ingeniero cuyo proyecto ganó el premio explicó que la mejora del sistema tomó meses de trabajo. Si hubieran invertido más dinero al principio, la aplicación habría tenido éxito mucho antes. Aun así, ahora funciona perfectamente.",
+      "text": "El ingeniero cuyo proyecto ganó el premio explicó, en una charla de media hora, que la mejora del sistema tomó meses de trabajo y que la mitad de ese tiempo se fue en entender por qué el programa viejo andaba mal. Contó también la parte incómoda: si hubieran invertido más dinero al principio, la aplicación habría tenido éxito mucho antes, y probablemente no habrían perdido a los primeros clientes. En su momento pareció una forma de ahorrar y resultó al revés. Aun así, ahora funciona perfectamente: no se cae, responde rápido y la usan empresas de cinco países.",
       "questions": [
         {
           "q": "¿Qué ganó el ingeniero?",
@@ -1604,7 +1604,7 @@
       "unit": 14,
       "level": 3,
       "title": "La creación de nueva tecnología",
-      "text": "La creación de nueva tecnología cambia todo cada año. Al seguir haciendo clic en las actualizaciones, los usuarios aceptan nuevos términos. Para cuando termine este proyecto, habremos aprendido mucho sobre inteligencia artificial.",
+      "text": "La creación de nueva tecnología cambia todo cada año, y no siempre para mejor. Lo que casi nadie mira son las condiciones. Al seguir haciendo clic en las actualizaciones, los usuarios aceptan nuevos términos que nunca leyeron: permisos sobre sus datos, cambios en lo que la empresa puede hacer con ellos, a veces renuncias a reclamar. Aceptar es un botón; leer son cuarenta páginas. En el equipo decidimos hacerlo al revés y escribir nuestras condiciones en una página, en idioma común. Para cuando termine este proyecto, habremos aprendido mucho sobre inteligencia artificial, pero sobre todo sobre cómo explicar lo que un programa hace con la información de la gente.",
       "questions": [
         {
           "q": "¿Qué cambia cada año según el texto?",
@@ -1643,7 +1643,7 @@
       "unit": 15,
       "level": 3,
       "title": "Un festival popularísimo",
-      "text": "Me alegra que te guste esta tradición tan antigua. Este festival es popularísimo en todo el país. Antes de que empiece el espectáculo, la gente compra las entradas con semanas de anticipación porque siempre se agotan rápido.",
+      "text": "Me alegra que te guste esta tradición tan antigua, porque acá la discutimos bastante. Este festival es popularísimo en todo el país: vienen de provincias enteras y el pueblo pasa de ocho mil personas a cuarenta mil en tres días. Antes de que empiece el espectáculo, la gente compra las entradas con semanas de anticipación porque siempre se agotan rápido, y los que llegan sin entrada se quedan afuera escuchando. Hay quien dice que se volvió demasiado grande y que perdió lo que tenía. Otros contestan que gracias a eso el pueblo tiene trabajo todo el año. Las dos cosas son ciertas al mismo tiempo.",
       "questions": [
         {
           "q": "¿Qué le alegra a la persona?",
@@ -1682,17 +1682,17 @@
       "unit": 15,
       "level": 3,
       "title": "El museo más hermoso",
-      "text": "Este cuadro es el más hermoso de todos los que hay en el museo. Me sorprende que haya venido tanta gente hoy, ya que normalmente está más tranquilo. Esta costumbre de visitar el museo los domingos es más antigua que la ciudad misma.",
+      "text": "Este cuadro es el más hermoso de todos los que hay en el museo, y lo digo sabiendo que es una opinión: es el retrato chico de la sala tres, el de la mujer de verde, que la mayoría pasa de largo porque está al lado de uno mucho más grande. Me sorprende que haya venido tanta gente hoy, ya que normalmente está más tranquilo y uno puede quedarse diez minutos frente a una pared sin que nadie lo empuje. Esta costumbre de visitar el museo los domingos es más antigua que la ciudad misma: la trajeron los primeros vecinos y nunca se perdió del todo, ni siquiera en los años en que el museo casi cierra.",
       "questions": [
         {
-          "q": "¿Qué cuadro es el más hermoso?",
+          "q": "¿Cuál es el cuadro que más le gusta?",
           "options": [
-            "El de la entrada",
-            "El mencionado en el texto",
-            "Ninguno en particular",
-            "No se sabe"
+            "El retrato de la mujer de verde, en la sala tres",
+            "El cuadro más grande de la sala tres",
+            "El que está en la entrada del museo",
+            "El texto no lo dice"
           ],
-          "answer": "El mencionado en el texto"
+          "answer": "El retrato de la mujer de verde, en la sala tres"
         },
         {
           "q": "¿Qué sorprende a la persona?",
@@ -1721,7 +1721,7 @@
       "unit": 15,
       "level": 3,
       "title": "Una exposición inolvidable",
-      "text": "Es una pena que la exposición haya cerrado tan pronto, porque era realmente extraordinaria. En cuanto termine el concierto de esta noche, iremos a ver la última muestra del artista. Este museo es peor que el del centro, pero tiene obras únicas.",
+      "text": "Es una pena que la exposición haya cerrado tan pronto, porque era realmente extraordinaria: tres salas, cuarenta obras y ninguna de relleno. Duró cinco semanas y la mitad de la gente se enteró cuando ya había terminado. En cuanto termine el concierto de esta noche, iremos a ver la última muestra del artista, que está en el museo del barrio y abre hasta tarde los viernes. Este museo es peor que el del centro —el edificio es viejo, la luz no ayuda y hay que subir por escalera—, pero tiene obras únicas que no están en ningún otro lado, y eso termina importando más que la comodidad.",
       "questions": [
         {
           "q": "¿Qué es una pena según el texto?",
@@ -1760,7 +1760,7 @@
       "unit": 16,
       "level": 4,
       "title": "Una decisión de negocios",
-      "text": "Si yo fuera el gerente, cambiaría la estrategia de la empresa. Las ventas bajaron debido a la crisis económica y necesitamos un empleado que hable varios idiomas para expandirnos al mercado internacional. Dado que las ganancias cayeron, debemos actuar rápido.",
+      "text": "La reunión del lunes dejó a todos callados. Si yo fuera el gerente, cambiaría la estrategia de la empresa, y lo diría en voz alta aunque incomode: llevamos dos años vendiendo lo mismo al mismo público y ese público se achicó. Las ventas bajaron debido a la crisis económica, eso es cierto y nadie lo discute, pero no explica todo. Nuestros competidores cayeron la mitad que nosotros, y la diferencia es que ellos empezaron a vender afuera hace tres años. Para eso necesitamos un empleado que hable varios idiomas y pueda negociar sin intérprete, porque hoy dependemos de una sola persona que además está por jubilarse. Dado que las ganancias cayeron, debemos actuar rápido: cada mes que pasa es un mes que el competidor usa para ocupar el lugar que dejamos libre. No se trata de inventar nada, sino de hacer lo que ya hicieron otros.",
       "questions": [
         {
           "q": "¿Qué haría la persona si fuera gerente?",
@@ -1799,7 +1799,7 @@
       "unit": 16,
       "level": 4,
       "title": "El contrato perdido",
-      "text": "Si hubiéramos firmado el contrato antes, habríamos ganado mucho más dinero este año. Firmando el acuerdo con el otro socio, aseguraron una inversión importante. No hay nadie que quiera tomar ese riesgo ahora, así que la oportunidad se perdió.",
+      "text": "La historia del contrato se cuenta ahora como un chiste, pero costó caro. Si hubiéramos firmado el contrato antes, habríamos ganado mucho más dinero este año, y probablemente habríamos abierto la sucursal que quedó en el archivo. Estuvimos cuatro meses pidiendo informes y consultando abogados mientras la otra parte esperaba. Firmando el acuerdo con el otro socio, aseguraron una inversión importante y el proyecto arrancó sin nosotros. Lo más duro de aceptar es que el riesgo nunca fue tan grande como lo pintamos en las reuniones: era alto, sí, pero medible. Ahora las condiciones cambiaron y no hay nadie que quiera tomar ese riesgo, ni siquiera los que entonces insistían en avanzar. Así que la oportunidad se perdió, y la lección quedó anotada: decidir tarde también es decidir.",
       "questions": [
         {
           "q": "¿Qué habría pasado si hubieran firmado antes?",
@@ -1838,7 +1838,7 @@
       "unit": 16,
       "level": 4,
       "title": "Como el cliente se quejó",
-      "text": "Como el cliente se quejó por el mal servicio, la empresa cambió toda su política de atención. Leyendo el informe anual, la directora encontró varios errores importantes. Si el mercado creciera el próximo año, contrataríamos más personal.",
+      "text": "Como el cliente se quejó por el mal servicio, la empresa cambió toda su política de atención. No fue una queja cualquiera: era el tercer cliente grande en seis meses y esta vez la carta llegó al directorio. Leyendo el informe anual, la directora encontró varios errores importantes que nadie había visto antes, entre ellos reclamos cerrados sin respuesta y tiempos de espera anotados mal a propósito. Lo que empezó como un problema de un cliente terminó mostrando cómo se medía el trabajo de todo un departamento. Hoy los reclamos se contestan en menos de dos días y los números son reales, aunque sean peores. Si el mercado creciera el próximo año, contrataríamos más personal para sostener ese nivel, porque con el equipo actual se llega justo.",
       "questions": [
         {
           "q": "¿Por qué cambió la empresa su política?",
@@ -1877,7 +1877,7 @@
       "unit": 17,
       "level": 4,
       "title": "La cumbre internacional",
-      "text": "No sé dónde se realizará la próxima cumbre, pero es importante que los países cooperen para resolver el problema climático. El acuerdo anterior fue firmado por casi todos los presidentes, pero algunos países todavía se oponen al tratado.",
+      "text": "No sé dónde se realizará la próxima cumbre, todavía hay tres ciudades discutiendo por ser la sede, y esa discusión ya dice bastante sobre cómo viene el asunto. Lo que sí está claro es que es importante que los países cooperen para resolver el problema climático, porque ningún país lo resuelve solo: las emisiones de uno llegan al aire de todos. El acuerdo anterior fue firmado por casi todos los presidentes, con fotos y discursos, y durante unos meses pareció un punto de inflexión. Después vino la parte difícil, que es cumplirlo. Algunos países todavía se oponen al tratado, sobre todo los que viven de vender combustibles, y otros lo firmaron pero no cambiaron nada. La diferencia entre firmar y cumplir es, en esta materia, toda la cuestión.",
       "questions": [
         {
           "q": "¿Qué no sabe la persona?",
@@ -1916,7 +1916,7 @@
       "unit": 17,
       "level": 4,
       "title": "Refugiados en la comunidad",
-      "text": "Los refugiados fueron acogidos por la comunidad local, aunque al principio hubo cierta resistencia. Por otro lado, algunos vecinos ofrecieron trabajo y vivienda temporal. Primero llegaron las familias, luego llegaron los grupos de jóvenes solteros.",
+      "text": "Los refugiados fueron acogidos por la comunidad local, aunque al principio hubo cierta resistencia, y sería deshonesto contarlo de otro modo. En las primeras reuniones del club hubo gritos y miedo a que faltara trabajo. Lo que cambió el clima fue conocerse: cuando las familias empezaron a mandar a los chicos a la misma escuela, las discusiones se volvieron más concretas y menos abstractas. Por otro lado, algunos vecinos ofrecieron trabajo y vivienda temporal desde el primer día, sin esperar a que nadie organizara nada. Primero llegaron las familias, que eran las que más ayuda necesitaban; luego llegaron los grupos de jóvenes solteros, y con ellos volvió la desconfianza por un tiempo. Dos años después, la mitad trabaja en el pueblo y tres abrieron negocios propios.",
       "questions": [
         {
           "q": "¿Quién acogió a los refugiados?",
@@ -1955,7 +1955,7 @@
       "unit": 17,
       "level": 4,
       "title": "Un tratado comercial",
-      "text": "Me pregunto si el nuevo tratado comercial funcionará como esperan los economistas. Es necesario que se apruebe la resolución antes de fin de año. La economía crece; no obstante, la pobreza persiste en varias regiones del país.",
+      "text": "Me pregunto si el nuevo tratado comercial funcionará como esperan los economistas. Las proyecciones hablan de más exportaciones y de empleo nuevo en tres sectores, pero esas mismas proyecciones se hicieron para el tratado anterior y no se cumplieron ni a la mitad. Mientras tanto, el calendario aprieta: es necesario que se apruebe la resolución antes de fin de año, porque si no vuelve al punto de partida y hay que negociar todo de nuevo. Hay un dato que conviene no perder de vista en medio de la discusión técnica. La economía crece; no obstante, la pobreza persiste en varias regiones del país, y en algunas incluso aumentó mientras el producto subía. Un tratado puede hacer crecer el total sin que eso llegue a esas regiones. Eso no lo arregla la firma: lo arregla lo que se haga después.",
       "questions": [
         {
           "q": "¿Qué se pregunta la persona?",
@@ -1994,7 +1994,7 @@
       "unit": 18,
       "level": 4,
       "title": "La vacuna eficaz",
-      "text": "Se dice que la vacuna es muy eficaz contra la nueva enfermedad. El médico insiste en que nos vacunemos lo antes posible. Para 2030, los científicos habrán descubierto probablemente una cura definitiva para muchas otras enfermedades.",
+      "text": "Se dice que la vacuna es muy eficaz contra la nueva enfermedad: los primeros estudios hablan de una protección alta en los casos graves, que es justamente lo que más importa. Todavía falta saber cuánto dura esa protección, y eso solo lo va a decir el tiempo. El médico insiste en que nos vacunemos lo antes posible, sobre todo los que vivimos con gente mayor, y explica que esperar a tener más datos tiene un costo que no se ve: cada semana de espera son contagios que ya no se pueden evitar. Mirando más lejos, el panorama entusiasma. Para 2030, los científicos habrán descubierto probablemente una cura definitiva para muchas otras enfermedades, porque la técnica que se usó acá sirve para varias a la vez y ya se está probando en otras cinco.",
       "questions": [
         {
           "q": "¿Qué se dice de la vacuna?",
@@ -2033,7 +2033,7 @@
       "unit": 18,
       "level": 4,
       "title": "Resultados del experimento",
-      "text": "Él nos dijo que el experimento había fallado varias veces antes de tener éxito. Ella explicó que los resultados anteriores eran incorrectos debido a un error de cálculo. El comité sugiere que el equipo publique los nuevos datos cuanto antes.",
+      "text": "La charla del jueves fue de las buenas, porque contaron también lo que salió mal. Él nos dijo que el experimento había fallado varias veces antes de tener éxito: cuatro rondas completas, dos años, y en ninguna se entendía por qué no funcionaba. Ella explicó que los resultados anteriores eran incorrectos debido a un error de cálculo en la fórmula que convertía las unidades, un error de una línea que nadie revisó porque venía de un trabajo ya publicado. Cuando lo encontraron, tuvieron que rehacer tres años de mediciones. El comité sugiere que el equipo publique los nuevos datos cuanto antes, y que incluya el error en el artículo, no en una nota al pie: otros grupos están usando la misma fórmula y no lo saben.",
       "questions": [
         {
           "q": "¿Qué pasó con el experimento al principio?",
@@ -2072,7 +2072,7 @@
       "unit": 18,
       "level": 4,
       "title": "Vida en otro planeta",
-      "text": "Se cree que el planeta descubierto recientemente tiene agua en su superficie. El profesor recomienda que leamos el estudio completo antes de sacar conclusiones. Para fines de siglo, habremos resuelto probablemente muchas preguntas sobre el universo.",
+      "text": "Se cree que el planeta descubierto recientemente tiene agua en su superficie, y por eso ocupó todos los titulares de la semana. Conviene leer con cuidado lo que eso significa: lo que se midió no es agua, sino una señal compatible con agua, a sesenta años luz, con un instrumento que trabaja al límite de lo que puede. El profesor recomienda que leamos el estudio completo antes de sacar conclusiones, y sobre todo la sección donde los propios autores enumeran lo que podría explicar la señal sin que haya una gota de agua. Nada de esto le quita mérito al hallazgo. Para fines de siglo, habremos resuelto probablemente muchas preguntas sobre el universo que hoy ni sabemos formular; pero se resuelven así, con mediciones que se discuten, no con titulares.",
       "questions": [
         {
           "q": "¿Qué se cree sobre el planeta?",
@@ -2111,7 +2111,7 @@
       "unit": 19,
       "level": 4,
       "title": "Un candidato polémico",
-      "text": "Aunque es un buen candidato, no ganará las elecciones según las encuestas. Por más que insista en sus propuestas, la ley que él quiere cambiar seguirá igual. El hecho de que renunciara a su cargo anterior sorprendió a todos sus seguidores.",
+      "text": "Aunque es un buen candidato, no ganará las elecciones según las encuestas, y la distancia es demasiado grande para explicarla por el margen de error. Su problema no es lo que propone: varias de sus ideas tienen apoyo incluso entre los votantes del otro partido. El problema es que casi nadie sabe que son suyas. Por más que insista en sus propuestas, la ley que él quiere cambiar seguirá igual, porque para cambiarla hacen falta dos tercios de la cámara y él no va a tener ni la mitad. Hay algo que todavía se discute en su propio espacio. El hecho de que renunciara a su cargo anterior sorprendió a todos sus seguidores: nadie se lo pidió, nunca explicó bien el motivo, y desde entonces arrastra la pregunta en cada entrevista.",
       "questions": [
         {
           "q": "¿Qué dicen las encuestas sobre el candidato?",
@@ -2150,7 +2150,7 @@
       "unit": 19,
       "level": 4,
       "title": "Un país dividido",
-      "text": "Es increíble lo dividido que está el país en este momento. Aunque el debate televisivo fue largo, pocos ciudadanos lo vieron completo. El hecho de que los políticos mintieran repetidamente preocupa profundamente a los votantes jóvenes.",
+      "text": "Es increíble lo dividido que está el país en este momento. No es solo que se vote distinto: es que dos personas miran el mismo hecho y no se ponen de acuerdo en qué pasó. Aunque el debate televisivo fue largo —casi tres horas, con cuatro bloques y una hora final de preguntas—, pocos ciudadanos lo vieron completo. La mayoría vio recortes de treinta segundos, elegidos por quien los subió, y cada lado vio los suyos. Hay un dato que aparece en todas las encuestas y que no depende del partido. El hecho de que los políticos mintieran repetidamente preocupa profundamente a los votantes jóvenes, más que la economía y más que la inseguridad. No piden que piensen como ellos. Piden que no les mientan, que es un piso bastante bajo y aun así no se cumple.",
       "questions": [
         {
           "q": "¿Cómo está el país según el texto?",
@@ -2189,7 +2189,7 @@
       "unit": 19,
       "level": 4,
       "title": "Una joven líder",
-      "text": "Aunque es joven, lidera el partido con gran habilidad. Por más que sus opositores la critiquen, ella sigue ganando apoyo popular. Es admirable lo comprometida que está con las causas sociales que defiende desde hace años.",
+      "text": "Aunque es joven, lidera el partido con gran habilidad, y eso lo reconocen hasta los que no la votarían nunca. Llegó a la conducción hace cuatro años, en el peor momento del espacio, cuando dos dirigentes históricos se habían ido dando un portazo. Por más que sus opositores la critiquen —y la critican todos los días, a veces por lo que hace y a veces por la edad que tiene—, ella sigue ganando apoyo popular, sobre todo en lugares donde el partido no sacaba votos desde hacía veinte años. Es admirable lo comprometida que está con las causas sociales que defiende desde hace años: las mismas que llevaba cuando no tenía cargo ni cámaras, cosa que en política no se ve tan seguido.",
       "questions": [
         {
           "q": "¿Qué lidera la joven?",
@@ -2228,7 +2228,7 @@
       "unit": 20,
       "level": 4,
       "title": "Dudas de un filósofo",
-      "text": "Puede que la teoría de este filósofo esté equivocada, pero sigue siendo muy influyente. Él acabó aceptando ideas que antes rechazaba completamente. Me parece que este argumento es débil, aunque muchos estudiantes lo defienden con pasión.",
+      "text": "Puede que la teoría de este filósofo esté equivocada, pero sigue siendo muy influyente, y las dos cosas pueden ser verdad al mismo tiempo. Nadie usa hoy su sistema completo; casi todos usan la pregunta que lo abrió. Hay además un detalle que suele omitirse en los manuales: él acabó aceptando ideas que antes rechazaba completamente, y lo escribió él mismo en el prólogo de la última edición, veinte años después. Eso dice más de su honestidad que de su error. Sobre el argumento central, mi impresión es otra. Me parece que este argumento es débil, porque se apoya en una premisa que él nunca defiende y que hoy casi nadie aceptaría; aunque muchos estudiantes lo defienden con pasión, sobre todo en el primer año, cuando todavía impresiona la forma antes que el contenido.",
       "questions": [
         {
           "q": "¿Qué puede pasar con la teoría?",
@@ -2267,7 +2267,7 @@
       "unit": 20,
       "level": 4,
       "title": "En busca de la verdad",
-      "text": "Ella llegó a darse cuenta de la verdad después de años de estudio. Puede que nunca sepamos con certeza cuál es el sentido de la vida, pero seguir buscando tiene un valor propio. Este filósofo acabó rechazando su propia teoría inicial.",
+      "text": "Ella llegó a darse cuenta de la verdad después de años de estudio, y lo contó sin ninguna solemnidad: dijo que fue menos un momento de luz que una tarde en la que, releyendo sus propias notas, entendió que llevaba una década contestando la pregunta equivocada. Esa clase de hallazgo no sirve para titulares. Puede que nunca sepamos con certeza cuál es el sentido de la vida, y conviene decirlo sin dramatismo; pero seguir buscando tiene un valor propio, independiente de si se encuentra algo, porque cambia a quien busca. El mismo libro cuenta un caso parecido. Este filósofo acabó rechazando su propia teoría inicial, la que le había dado su reputación, y pasó los últimos años escribiendo en contra de su obra más conocida.",
       "questions": [
         {
           "q": "¿Cuándo se dio cuenta de la verdad?",
@@ -2306,7 +2306,7 @@
       "unit": 20,
       "level": 4,
       "title": "Ética sin respuestas fáciles",
-      "text": "Parece que la ética no tiene respuestas fáciles para los dilemas modernos. Estaba a punto de cambiar de opinión cuando escuchó un nuevo argumento convincente. Espero entender algún día la complejidad de estas preguntas filosóficas tan antiguas.",
+      "text": "Parece que la ética no tiene respuestas fáciles para los dilemas modernos, y cualquiera que diga lo contrario no estuvo nunca frente a uno. Quién recibe el órgano, qué datos puede usar un hospital, cuándo se le dice la verdad a alguien que no quiere escucharla: ninguna regla general alcanza. Durante la charla pasó algo interesante. Estaba a punto de cambiar de opinión cuando escuchó un nuevo argumento convincente, justo del lado que menos esperaba, y en vez de contestar se quedó callada un rato. Dijo después que prefería pensarlo una semana antes de responder, y nadie en la sala tomó eso como debilidad. Espero entender algún día la complejidad de estas preguntas filosóficas tan antiguas, aunque sospecho que entenderlas es justamente aceptar que no se cierran.",
       "questions": [
         {
           "q": "¿Qué parece según el texto?",
@@ -2345,7 +2345,7 @@
       "unit": 21,
       "level": 5,
       "title": "Resultados de la investigación",
-      "text": "En cuanto a los resultados, se necesita más análisis antes de publicar conclusiones definitivas. El autor señala que la muestra era pequeña comparada con estudios similares. Se recomienda que los investigadores verifiquen los datos con más cuidado.",
+      "text": "El trabajo llegó a la revista con buenas credenciales y un resultado llamativo, y sin embargo el informe del revisor fue cauto. En cuanto a los resultados, se necesita más análisis antes de publicar conclusiones definitivas: el efecto aparece, pero aparece una sola vez y en una sola población. El autor señala que la muestra era pequeña comparada con estudios similares —ciento veinte personas frente a varios miles— y lo dice él mismo en la discusión, cosa que habla bien del artículo. El problema es lo que pasa después: la prensa toma el titular y deja la advertencia en el párrafo que nadie lee. Por eso se recomienda que los investigadores verifiquen los datos con más cuidado antes de la segunda publicación, idealmente con otro equipo y en otra ciudad. No es desconfianza: es el único modo que tenemos de distinguir un hallazgo de una casualidad bien presentada.",
       "questions": [
         {
           "q": "¿Qué se necesita antes de publicar conclusiones?",
@@ -2384,7 +2384,7 @@
       "unit": 21,
       "level": 5,
       "title": "Metodología cuestionada",
-      "text": "El investigador afirma que el método utilizado es válido a pesar de las críticas recibidas. La publicación del artículo generó un intenso debate académico en varias universidades. Es fundamental que el comité revise la propuesta antes de aprobar más fondos.",
+      "text": "El investigador afirma que el método utilizado es válido a pesar de las críticas recibidas, y su defensa no es una negación en bloque: acepta dos de las objeciones, responde a una tercera con datos nuevos y sostiene que las demás confunden una decisión de diseño con un error. Hasta ahí, ciencia normal. La publicación del artículo generó un intenso debate académico en varias universidades, con seminarios enteros dedicados a discutir una sola tabla, y eso probablemente sea lo mejor que le podía pasar al tema. Lo que está en juego ahora no es la reputación de nadie sino el dinero: es fundamental que el comité revise la propuesta antes de aprobar más fondos, porque financiar cuatro años de continuación sobre un método en discusión sería comprometer recursos que no sobran. Revisar no es frenar.",
       "questions": [
         {
           "q": "¿Qué afirma el investigador sobre el método?",
@@ -2423,7 +2423,7 @@
       "unit": 21,
       "level": 5,
       "title": "Una hipótesis verificada",
-      "text": "La verificación de la hipótesis tomó dos años de trabajo constante. Conforme al estudio mencionado, los resultados son poco concluyentes todavía. El profesor sostiene que los datos apoyan su teoría, aunque algunos colegas no están de acuerdo.",
+      "text": "La verificación de la hipótesis tomó dos años de trabajo constante, y la expresión «trabajo constante» esconde lo que fue: tres mil mediciones, dos cambios de instrumental y un semestre perdido por una calibración mal anotada. Conforme al estudio mencionado, los resultados son poco concluyentes todavía: la tendencia va en la dirección esperada, pero el intervalo de confianza es lo bastante ancho como para que el efecto pueda ser la mitad de lo que se anuncia, o nulo. El profesor sostiene que los datos apoyan su teoría, y señala que la coincidencia con tres trabajos anteriores no puede ser casual. Algunos colegas no están de acuerdo y contestan algo razonable: que esos tres trabajos comparten el mismo supuesto de base, de modo que coincidir entre ellos no agrega tanta evidencia como parece.",
       "questions": [
         {
           "q": "¿Cuánto tiempo tomó la verificación?",
@@ -2462,7 +2462,7 @@
       "unit": 22,
       "level": 5,
       "title": "El escándalo político",
-      "text": "Fue el ministro quien renunció primero, sorprendiendo a todo el gabinete. Lo que más me preocupa es la falta de transparencia en todo este proceso. En mi opinión, la prensa exageró un poco la magnitud de la noticia.",
+      "text": "La crisis se desarmó en tres días y el orden en que cayeron las piezas importa. Fue el ministro quien renunció primero, sorprendiendo a todo el gabinete: nadie lo esperaba esa misma mañana y su carta llegó a la prensa antes que al presidente. Después vinieron dos secretarios y una directora de área. Lo que más me preocupa es la falta de transparencia en todo este proceso: en ningún momento hubo una explicación oficial de qué se investigaba, y los expedientes se conocieron por filtraciones, no por decisión de nadie. Sobre el tratamiento mediático tengo una reserva. En mi opinión, la prensa exageró un poco la magnitud de la noticia: hubo tapas que hablaban de la caída del gobierno cuando lo que había era un ministerio sin ministro, y esa inflación termina jugando en contra de la propia investigación.",
       "questions": [
         {
           "q": "¿Quién renunció primero?",
@@ -2501,7 +2501,7 @@
       "unit": 22,
       "level": 5,
       "title": "La filtración periodística",
-      "text": "Fue el periódico que publicó la filtración lo que provocó la crisis actual. Lo que sorprendió a todos fue la renuncia repentina del director de comunicaciones. Según fuentes cercanas al caso, vienen más revelaciones en las próximas semanas.",
+      "text": "Conviene ordenar la secuencia, porque se está contando al revés. Fue el periódico que publicó la filtración lo que provocó la crisis actual: los documentos existían desde hacía meses y circulaban entre unas pocas personas, pero nada se movió hasta la publicación del domingo. Lo que sorprendió a todos fue la renuncia repentina del director de comunicaciones, que no figuraba en ninguno de los documentos y que hasta el viernes anterior defendía la posición oficial en televisión. Nadie entendió si se fue por convicción o porque sabía lo que venía. Según fuentes cercanas al caso, vienen más revelaciones en las próximas semanas, y se habla de un segundo paquete de documentos ya en manos de dos redacciones. Si eso es cierto, lo de esta semana fue apenas el principio.",
       "questions": [
         {
           "q": "¿Qué provocó la crisis actual?",
@@ -2540,7 +2540,7 @@
       "unit": 22,
       "level": 5,
       "title": "La periodista que destapó todo",
-      "text": "Fue la periodista quien destapó el escándalo después de meses de investigación secreta. Aunque el artículo fue breve, causó un revuelo enorme en la opinión pública. Por lo que a mí respecta, el informe oficial sigue estando sesgado.",
+      "text": "Fue la periodista quien destapó el escándalo después de meses de investigación secreta, trabajando con dos fuentes que nunca se conocieron entre sí y verificando cada documento con un tercero antes de escribir una línea. Aunque el artículo fue breve —ochocientas palabras, sin adjetivos de más—, causó un revuelo enorme en la opinión pública, y la brevedad fue parte del efecto: no había nada que discutir sobre el tono, solo sobre los hechos. Después vino la respuesta oficial, y acá empieza mi reparo. Por lo que a mí respecta, el informe oficial sigue estando sesgado: contesta tres de las ocho preguntas, deja afuera las dos más incómodas y dedica la mitad de sus páginas a cuestionar cómo se obtuvo la información en vez de discutir si la información es cierta.",
       "questions": [
         {
           "q": "¿Quién destapó el escándalo?",
@@ -2579,7 +2579,7 @@
       "unit": 23,
       "level": 5,
       "title": "Identidad y lengua",
-      "text": "Me reconozco en este idioma cada día más, aunque no sea mi lengua materna. Por más que lo intento, no puedo perder mi acento original, pero ya no me importa tanto como antes. Quienquiera que aprenda un idioma gana una nueva forma de ver el mundo.",
+      "text": "Me reconozco en este idioma cada día más, aunque no sea mi lengua materna y aunque todavía me falten palabras en los momentos importantes. Hay algo que me costó aceptar y que hoy me resulta casi divertido: por más que lo intento, no puedo perder mi acento original. Lo trabajé durante años, con grabaciones y ejercicios, y lo máximo que logré fue moverlo un poco. Pero ya no me importa tanto como antes. El acento no es un error que corregir; es la marca de haber venido de otro lado, y no conozco a nadie que haya aprendido algo importante sin dejar huellas de dónde empezó. Lo que sí tengo claro, después de todo este tiempo, es lo otro: quienquiera que aprenda un idioma gana una nueva forma de ver el mundo, aunque lo hable con acento y aunque lo hable mal.",
       "questions": [
         {
           "q": "¿Qué le pasa a la persona con el idioma?",
@@ -2618,7 +2618,7 @@
       "unit": 23,
       "level": 5,
       "title": "Costumbres compartidas",
-      "text": "Esta costumbre, la tuya, es muy diferente de la mía, y esa diferencia me parece hermosa. Por difícil que parezca, la identidad se construye a diario, con pequeños gestos y decisiones. Cuantos más idiomas aprendas, más se adapta tu mente a nuevas maneras de pensar.",
+      "text": "Estuvimos hablando toda la tarde de cómo se celebra en cada casa, y me quedé pensando en lo mismo que te dije ahí. Esta costumbre, la tuya, es muy diferente de la mía, y esa diferencia me parece hermosa: no porque todo sea igual de válido, que es una frase que no quiere decir nada, sino porque me obliga a mirar la mía como una elección y no como la única posibilidad. Por difícil que parezca, la identidad se construye a diario, con pequeños gestos y decisiones —qué comemos, en qué idioma pensamos las cuentas, a quién saludamos de qué manera— y no con declaraciones. Hay algo parecido con los idiomas: cuantos más idiomas aprendas, más se adapta tu mente a nuevas maneras de pensar, y más difícil se vuelve creer que la forma propia de decir las cosas es la natural.",
       "questions": [
         {
           "q": "¿Qué le parece hermosa a la persona?",
@@ -2657,7 +2657,7 @@
       "unit": 23,
       "level": 5,
       "title": "Raíces y pertenencia",
-      "text": "Me defino a través de mi idioma y mis raíces, aunque a veces sea difícil explicarlo a otros. Quienquiera que hable dos idiomas ve el mundo de otra manera, con más matices y menos certezas absolutas. Esta tradición, la nuestra, debe preservarse para las próximas generaciones.",
+      "text": "Cuando me preguntan de dónde soy, tardo más de lo que debería en contestar. Me defino a través de mi idioma y mis raíces, aunque a veces sea difícil explicarlo a otros: el país en el documento no coincide del todo con el lugar donde aprendí a hablar, y las dos cosas son ciertas al mismo tiempo. Quienquiera que hable dos idiomas ve el mundo de otra manera, con más matices y menos certezas absolutas, porque descubre temprano que la misma idea cambia de peso según con qué palabras se diga. Eso vuelve a uno más prudente, y a veces más lento para opinar. Por eso insisto con lo de siempre, aunque suene a discurso: esta tradición, la nuestra, debe preservarse para las próximas generaciones, y preservarla no es ponerla en un museo sino seguir usándola en la cocina y en las discusiones de todos los días.",
       "questions": [
         {
           "q": "¿A través de qué se define la persona?",
@@ -2696,7 +2696,7 @@
       "unit": 24,
       "level": 5,
       "title": "Un vacío legal",
-      "text": "La ley debe de tener un vacío legal, porque muchas empresas lo aprovechan sin consecuencias. Los ciudadanos deben obedecer las normas, pero también deben poder cuestionarlas cuando son injustas. El documento está redactado en términos legales muy complejos.",
+      "text": "La ley debe de tener un vacío legal, porque muchas empresas lo aprovechan sin consecuencias y lo hacen a la vista de todos: facturan en una jurisdicción, operan en otra y declaran en una tercera, y ningún organismo se considera competente para revisarlo. No hay nada clandestino en la maniobra; es justamente eso lo que llama la atención. Los ciudadanos deben obedecer las normas, y en general lo hacen, pero también deben poder cuestionarlas cuando son injustas, y ahí aparece el segundo problema. El documento está redactado en términos legales muy complejos: cuarenta páginas con remisiones cruzadas a otras cuatro leyes, de modo que entender qué dice exige un abogado, y discutirlo exige dos. Una norma que nadie puede leer se cumple por miedo o se incumple por conveniencia, pero no se discute, y eso también es una forma de dejarla sin control.",
       "questions": [
         {
           "q": "¿Qué debe tener la ley según el texto?",
@@ -2735,7 +2735,7 @@
       "unit": 24,
       "level": 5,
       "title": "Comercio internacional",
-      "text": "La globalización ha cambiado profundamente el comercio internacional en las últimas décadas. De acuerdo con el nuevo tratado, los aranceles se reducirán gradualmente durante los próximos cinco años. A menos que las partes acuerden nuevas condiciones, el caso irá a juicio.",
+      "text": "La globalización ha cambiado profundamente el comercio internacional en las últimas décadas, y no solo por el volumen: cambió la forma en que se fabrica, porque hoy un mismo producto cruza cuatro fronteras antes de llegar a una góndola. Eso vuelve cada acuerdo más complicado de negociar y más difícil de explicar. De acuerdo con el nuevo tratado, los aranceles se reducirán gradualmente durante los próximos cinco años, con un cronograma distinto por sector y con cláusulas de revisión a mitad de camino. La gradualidad no es un detalle: es lo que permite que una industria se adapte en vez de cerrar. Queda abierto el punto más áspero, que es qué pasa con los contratos ya firmados. A menos que las partes acuerden nuevas condiciones, el caso irá a juicio, y un juicio de esta clase se mide en años, no en meses.",
       "questions": [
         {
           "q": "¿Qué ha cambiado la globalización?",
@@ -2774,7 +2774,7 @@
       "unit": 24,
       "level": 5,
       "title": "Fronteras y disputas",
-      "text": "La frontera permanece cerrada debido a la disputa territorial entre ambos países. No está claro si la nueva ley se hará cumplir de manera efectiva. Las empresas deben cumplir con las normas internacionales si quieren operar en el mercado global.",
+      "text": "La frontera permanece cerrada debido a la disputa territorial entre ambos países, y van once meses: lo que empezó como una medida de presión por unas semanas ya tiene efectos propios, con pueblos enteros que vivían del paso diario y hoy no tienen de qué vivir. Del lado de la normativa, el panorama tampoco ayuda. No está claro si la nueva ley se hará cumplir de manera efectiva: se aprobó rápido, no se asignó presupuesto para controlarla y el organismo que debía aplicarla todavía no tiene autoridades designadas. Mientras tanto, la exigencia sobre el sector privado sigue en pie y nadie la discute: las empresas deben cumplir con las normas internacionales si quieren operar en el mercado global, porque ahí el incumplimiento no lo sanciona un inspector sino el cliente que deja de comprar.",
       "questions": [
         {
           "q": "¿Por qué está cerrada la frontera?",
@@ -2813,7 +2813,7 @@
       "unit": 25,
       "level": 5,
       "title": "Un discurso persuasivo",
-      "text": "Digan lo que digan los críticos, los resultados hablan por sí solos. No solo convenció al jurado, sino que además lo inspiró con su pasión. ¿Quién no ha soñado alguna vez con cambiar el mundo con sus propias palabras?",
+      "text": "Digan lo que digan los críticos, los resultados hablan por sí solos: tres años, cuatro provincias y una tasa de deserción que bajó a la mitad en las escuelas donde el programa funcionó completo. Se puede discutir el método, y hay que hacerlo; lo que no se puede es discutir que los chicos volvieron al aula. Vi la presentación entera y entendí por qué se llevó el premio: no solo convenció al jurado, sino que además lo inspiró con su pasión, al punto que dos de los evaluadores pidieron sumarse al proyecto cuando terminó de hablar. No hubo trucos retóricos ni frases armadas. Hubo datos y una convicción que se notaba en cada respuesta. ¿Quién no ha soñado alguna vez con cambiar el mundo con sus propias palabras? Ella hizo algo más difícil: lo cambió un poco, y después vino a explicar cómo.",
       "questions": [
         {
           "q": "¿Qué hablan por sí solos según el orador?",
@@ -2852,7 +2852,7 @@
       "unit": 25,
       "level": 5,
       "title": "Palabras que convencen",
-      "text": "Grande es el sacrificio que exige esta causa, pero mayor será la recompensa. Pase lo que pase, seguiremos luchando por lo que creemos justo. Podría argumentarse que la reforma llegó demasiado tarde, pero nunca es tarde para hacer lo correcto.",
+      "text": "Grande es el sacrificio que exige esta causa, pero mayor será la recompensa, y lo digo sabiendo cuánto cuesta decirlo frente a gente que ya dio mucho. Hubo despidos, hubo familias que se mudaron de ciudad y hubo compañeros que se quedaron en el camino. Nada de eso se compensa con un discurso. Pase lo que pase, seguiremos luchando por lo que creemos justo, no porque tengamos garantía de ganar sino porque la alternativa es aceptar que las cosas son así y quedarnos callados. Reconozco además lo que se nos reprocha y me parece justo discutirlo de frente. Podría argumentarse que la reforma llegó demasiado tarde, y en parte es cierto: llegó después de que el daño estuviera hecho y de que muchos ya no pudieran aprovecharla. Pero nunca es tarde para hacer lo correcto, aunque sea tarde para algunos.",
       "questions": [
         {
           "q": "¿Qué exige la causa según el orador?",
@@ -2891,7 +2891,7 @@
       "unit": 25,
       "level": 5,
       "title": "Ante la injusticia",
-      "text": "¿Cómo podríamos callar ante semejante injusticia sin sentir vergüenza? Profunda es la herida que ha dejado esta crisis en nuestra comunidad. Parecería, entonces, que el plan fracasará si no cambiamos nuestra estrategia de inmediato.",
+      "text": "¿Cómo podríamos callar ante semejante injusticia sin sentir vergüenza? La pregunta no es retórica para quienes vivimos acá: callarse tiene un precio concreto, y lo conocemos. Profunda es la herida que ha dejado esta crisis en nuestra comunidad, y no hablo solo de los números —aunque los números estén—, sino de algo más difícil de reparar: la desconfianza entre vecinos que antes se prestaban cosas y hoy se miran de reojo. Eso no se arregla con una obra ni con un subsidio. Dicho esto, tengo que agregar algo que no va a gustar. Parecería, entonces, que el plan fracasará si no cambiamos nuestra estrategia de inmediato: llevamos ocho meses repitiendo las mismas acciones con los mismos resultados, y la convicción, que nos sobra, no reemplaza a un plan que no está funcionando.",
       "questions": [
         {
           "q": "¿Qué pregunta retórica hace el orador?",
@@ -2928,9 +2928,9 @@
     {
       "id": "rcp_u26_01",
       "unit": 26,
-      "level": 5,
+      "level": 6,
       "title": "La casita del recuerdo",
-      "text": "Llovía aquella tarde cuando todo cambió para siempre. La vieja casita guardaba muchos recuerdos de una infancia feliz. Nunca se había sentido tan sola como en ese momento, mirando las paredes vacías de lo que fue su hogar.",
+      "text": "Llovía aquella tarde cuando todo cambió para siempre, y después, durante años, bastaba el olor a tierra mojada para devolverla entera a ese día. La vieja casita guardaba muchos recuerdos de una infancia feliz: la mesa de la cocina donde su abuela cortaba pan, el escalón flojo que avisaba quién llegaba, el patio donde aprendió a andar en bicicleta chocándose contra el mismo árbol. Nada de eso estaba ya. Habían venido los del camión por la mañana y se habían llevado hasta las cortinas; lo último en salir fue el reloj de pared, que siguió sonando mientras lo envolvían. Nunca se había sentido tan sola como en ese momento, mirando las paredes vacías de lo que fue su hogar, con las marcas claras donde habían estado los cuadros y un eco que la casa nunca había tenido. Se quedó parada un rato largo. Después cerró la puerta sin llave, como se hacía siempre ahí, y caminó hasta la esquina sin darse vuelta.",
       "questions": [
         {
           "q": "¿Qué pasaba con el clima aquella tarde?",
@@ -2967,9 +2967,9 @@
     {
       "id": "rcp_u26_02",
       "unit": 26,
-      "level": 5,
+      "level": 6,
       "title": "Más allá de las montañas",
-      "text": "Más allá de las montañas se alzaba un bosque antiguo que nadie se atrevía a explorar. Aquella tormentona destruyó todo a su paso, dejando solo silencio. Caminaba despacio por las calles vacías, pensando en lo que había perdido.",
+      "text": "Más allá de las montañas se alzaba un bosque antiguo que nadie se atrevía a explorar, y no por una leyenda —en el pueblo nadie creía ya en esas cosas— sino por algo más simple: los que entraban volvían distintos, callados, y no sabían explicar por qué. Los viejos decían que el bosque era anterior al pueblo y que seguiría ahí después. Esa noche quedó claro quién mandaba. Aquella tormenta destruyó todo a su paso, dejando solo silencio: el techo de la escuela, los dos puentes, la mitad de los árboles de la plaza. Amaneció sin un pájaro, sin un perro, sin una radio prendida. Él salió a la calle temprano, antes de que se juntara la gente, y caminaba despacio por las calles vacías, pensando en lo que había perdido, que era menos de lo que había perdido el resto y aun así le pesaba igual. En la esquina del almacén se detuvo, miró hacia las montañas y entendió que el bosque, esta vez, no había sufrido nada.",
       "questions": [
         {
           "q": "¿Qué se alzaba más allá de las montañas?",
@@ -3006,9 +3006,9 @@
     {
       "id": "rcp_u26_03",
       "unit": 26,
-      "level": 5,
+      "level": 6,
       "title": "Una noche oscura",
-      "text": "Era una noche oscura y tormentosa cuando el viajero llegó al pueblo. A lo lejos se alzaba el antiguo castillo, envuelto en niebla y misterio. Una sola lágrima corrió por su mejilla al recordar todo lo que había dejado atrás.",
+      "text": "Era una noche oscura y tormentosa cuando el viajero llegó al pueblo, con el abrigo pesado de agua y los papeles arruinados en el bolsillo interior. No había nadie en la calle principal y las dos únicas luces encendidas estaban demasiado lejos una de la otra como para elegir. A lo lejos se alzaba el antiguo castillo, envuelto en niebla y misterio, y le pareció, aunque sabía que era imposible con esa distancia y esa lluvia, que una ventana del torreón estaba iluminada. Se quedó mirándolo más tiempo del que hacía falta. No era miedo lo que sentía, y tampoco curiosidad; era el reconocimiento de algo que había visto en un dibujo, en otra vida, cuando todavía tenía a quién contárselo. Una sola lágrima corrió por su mejilla al recordar todo lo que había dejado atrás, y se la secó enseguida, con rabia, como quien se saca algo que no le corresponde. Después levantó el bolso y caminó hacia la luz más cercana.",
       "questions": [
         {
           "q": "¿Cómo era la noche cuando llegó el viajero?",
@@ -3045,9 +3045,9 @@
     {
       "id": "rcp_u27_01",
       "unit": 27,
-      "level": 5,
+      "level": 6,
       "title": "Otro lunes más",
-      "text": "Qué bien, otro lunes, pensó con sarcasmo mientras se levantaba a las seis. Ha llorado un millón de veces por eso, al parecer, según cuenta ella misma con humor. Esa broma tuya no fue muy graciosa, pero al menos nos hizo sonreír un poco.",
+      "text": "Qué bien, otro lunes, pensó con sarcasmo mientras se levantaba a las seis, con ese entusiasmo que solo da un despertador que suena cuando todavía es de noche. El café estaba frío, el colectivo venía lleno y el ascensor no andaba: un comienzo de semana impecable. En la oficina se encontró con Ana, que estaba de buen humor y contó la historia de siempre, la del novio que la dejó por mensaje. Ha llorado un millón de veces por eso, al parecer, según cuenta ella misma con humor, y lo cuenta tan seguido y tan exagerado que ya nadie sabe cuánto le dolió de verdad, que es probablemente la idea. Esa broma tuya no fue muy graciosa, le dijo después a Marcos, cuando terminó de reírse igual; pero al menos nos hizo sonreír un poco, y un lunes a las nueve de la mañana eso no es poco. Hay semanas que se salvan así, con una broma mala y un café frío.",
       "questions": [
         {
           "q": "¿Qué tono tiene el comentario sobre el lunes?",
@@ -3084,9 +3084,9 @@
     {
       "id": "rcp_u27_02",
       "unit": 27,
-      "level": 5,
+      "level": 6,
       "title": "Un pequeño errorcito",
-      "text": "Qué genio, olvidando las llaves otra vez, dijo su hermana entre risas. Ese pequeño errorcito nos costó todo el proyecto, pero al menos aprendimos a reírnos de nosotros mismos. No fue el plan más inteligente, digamos, pero fue memorable.",
+      "text": "Qué genio, olvidando las llaves otra vez, dijo su hermana entre risas, y tuvo la decencia de esperar a que estuvieran los dos sentados en el cordón de la vereda antes de decirlo. Eran las once de la noche, llovía apenas y el cerrajero no atendía. La escena tenía su gracia solo porque no era la primera: la tercera en el año, y una de ellas con la comida en el horno. De la otra historia todavía se habla en el trabajo. Ese pequeño errorcito nos costó todo el proyecto —una fecha mal puesta en un formulario, dos dígitos cambiados de lugar—, pero al menos aprendimos a reírnos de nosotros mismos, que era lo único que quedaba cuando se cayó el financiamiento. No fue el plan más inteligente, digamos, presentar la documentación el último día posible y sin revisarla; pero fue memorable, y en la cena de fin de año lo contamos nosotros antes de que lo contara otro.",
       "questions": [
         {
           "q": "¿Qué olvidó la persona otra vez?",
@@ -3123,9 +3123,9 @@
     {
       "id": "rcp_u27_03",
       "unit": 27,
-      "level": 5,
+      "level": 6,
       "title": "Quién lo iba a decir",
-      "text": "Quién lo iba a decir, ¿no?, comentó riendo después de todo lo que había pasado. Bueno, eso salió genial, ¿verdad?, dijo con evidente ironía mirando el desastre en la cocina. Y quién, si se puede saber, pensó que esto era buena idea.",
+      "text": "Quién lo iba a decir, ¿no?, comentó riendo después de todo lo que había pasado, y lo dijo con esa calma que solo se consigue cuando el desastre ya es irreversible y no queda nada que organizar. Habían sido dos horas de improvisación, tres recetas mezcladas y una sartén que no volvería a usarse. Bueno, eso salió genial, ¿verdad?, dijo con evidente ironía mirando el desastre en la cocina: la harina en el piso, la salsa en el techo —nadie supo nunca cómo llegó ahí— y una fuente que había que tirar con el contenido adentro. Los dos se quedaron en la puerta, sin entrar. Y quién, si se puede saber, pensó que esto era buena idea, agregó, aunque los dos sabían perfectamente quién había sido y aunque habían estado de acuerdo a las cuatro de la tarde. Terminaron pidiendo empanadas y comiéndolas de pie, que fue, en los hechos, la mejor parte de la noche.",
       "questions": [
         {
           "q": "¿Qué expresión de sorpresa irónica usa?",
@@ -3162,9 +3162,9 @@
     {
       "id": "rcp_u28_01",
       "unit": 28,
-      "level": 5,
+      "level": 6,
       "title": "Un documento oficial",
-      "text": "El abajo firmante certifica por la presente el cumplimiento de la normativa vigente. En virtud del artículo cinco, el solicitante debe presentar el formulario correspondiente antes del plazo establecido. Cabe señalar que se recomienda una revisión adicional del expediente.",
+      "text": "El abajo firmante certifica por la presente el cumplimiento de la normativa vigente en materia de seguridad e higiene, conforme a las inspecciones realizadas durante el último ejercicio y sin observaciones pendientes de subsanación. En virtud del artículo cinco, el solicitante debe presentar el formulario correspondiente antes del plazo establecido, acompañado de la documentación respaldatoria que en cada caso resulte exigible; la presentación fuera de término habilita el archivo de las actuaciones sin más trámite. A los efectos de evitar dicha consecuencia, se recuerda que el cómputo del plazo se realiza en días hábiles administrativos. Cabe señalar que se recomienda una revisión adicional del expediente con anterioridad a su elevación, atento a que en presentaciones anteriores se han detectado omisiones de carácter formal que, si bien no afectan el fondo de la solicitud, obligan a reiterar el procedimiento desde su inicio con el consiguiente perjuicio para el interesado.",
       "questions": [
         {
           "q": "¿Qué certifica el abajo firmante?",
@@ -3201,9 +3201,9 @@
     {
       "id": "rcp_u28_02",
       "unit": 28,
-      "level": 5,
+      "level": 6,
       "title": "Che, qué quilombo",
-      "text": "Che, ese plan está totalmente al pedo, dijo mi amigo con su típico tono informal. Honestamente, todo esto es un quilombo, agregó, mientras yo trataba de explicarle la situación con más formalidad y calma.",
+      "text": "Che, ese plan está totalmente al pedo, dijo mi amigo con su típico tono informal, sin levantar la vista del teléfono y con la convicción de alguien que no leyó una sola página del expediente. Yo había empezado a explicarle las tres etapas, los plazos y quién firmaba cada cosa, y él ya había decidido. Honestamente, todo esto es un quilombo, agregó, mientras yo trataba de explicarle la situación con más formalidad y calma, buscando las palabras que usaría si tuviera que escribirlo en una nota. Lo gracioso es que teníamos razón los dos, cada uno en su idioma: lo que yo llamaba «una superposición de competencias entre dos organismos» era, efectivamente, un quilombo. Terminamos la charla a los gritos y riéndonos, y a la semana siguiente, cuando tuve que presentar el informe, usé mi versión. La suya era más corta y más exacta, pero no entra en un expediente.",
       "questions": [
         {
           "q": "¿Cómo describe el amigo el plan?",
@@ -3240,9 +3240,9 @@
     {
       "id": "rcp_u28_03",
       "unit": 28,
-      "level": 5,
+      "level": 6,
       "title": "Una carta formal",
-      "text": "Lamentamos informarle que su solicitud ha sido denegada por no cumplir los requisitos establecidos. Con el debido respeto, debemos disentir de la propuesta presentada por su departamento. Le agradeceríamos que reconsiderara la decisión en una futura instancia.",
+      "text": "Lamentamos informarle que su solicitud ha sido denegada por no cumplir los requisitos establecidos en la convocatoria, específicamente en lo relativo a la antigüedad mínima acreditada y a la presentación de los avales en el formato previsto. Dicha decisión fue adoptada por unanimidad y no admite recurso en esta instancia. Con el debido respeto, debemos disentir de la propuesta presentada por su departamento en cuanto al criterio de valoración sugerido, por entender que introduciría un trato desigual respecto de los postulantes de ejercicios anteriores. Somos conscientes del esfuerzo que supuso la preparación del legajo y del tiempo invertido por su equipo. Por ello, y sin que implique reconocimiento alguno de derecho, le agradeceríamos que reconsiderara la decisión de no presentarse en una futura instancia, dado que las observaciones señaladas son de carácter subsanable y la próxima convocatoria se publicará en el mes de marzo.",
       "questions": [
         {
           "q": "¿Qué le informan a la persona?",
@@ -3279,9 +3279,9 @@
     {
       "id": "rcp_u29_01",
       "unit": 29,
-      "level": 5,
+      "level": 6,
       "title": "Ganas de comer pizza",
-      "text": "Tengo ganas de comer pizza esta noche, así que voy a dar el todo por el todo buscando la mejor pizzería de la ciudad. Este proyecto me hace mucha ilusión, aunque tarde una eternidad en tomar la decisión final sobre el menú.",
+      "text": "Tengo ganas de comer pizza esta noche, así que voy a dar el todo por el todo buscando la mejor pizzería de la ciudad, y cuando digo el todo por el todo hablo en serio: tengo una lista de nueve lugares, tres recomendaciones de gente que sabe y un mapa con las distancias. Mi hermano dice que estoy exagerando por una pizza. Puede ser. Pero hay algo que me entusiasma de hacer las cosas así, hasta el final, aunque el asunto sea chico. Este proyecto me hace mucha ilusión, y uso la palabra proyecto a propósito, porque ya dejó de ser una cena. Eso sí, tarde una eternidad en tomar la decisión final sobre el menú: llevo cuarenta minutos entre dos opciones que, honestamente, son casi la misma cosa con distinto nombre. A este ritmo vamos a comer a medianoche, y mi hermano va a tener razón.",
       "questions": [
         {
           "q": "¿Qué tiene ganas de comer la persona?",
@@ -3318,9 +3318,9 @@
     {
       "id": "rcp_u29_02",
       "unit": 29,
-      "level": 5,
+      "level": 6,
       "title": "Se echó atrás",
-      "text": "Se echó atrás a último momento, después de haber prometido tanto durante semanas. Ese comentario cayó muy mal a todos en la reunión, y nadie supo cómo reaccionar. Él siempre trata de causar una buena impresión, pero esta vez falló completamente.",
+      "text": "Se echó atrás a último momento, después de haber prometido tanto durante semanas, y lo hizo por mensaje, media hora antes de la reunión en la que íbamos a anunciarlo. Nadie entendió del todo el motivo; la explicación que dio no coincidía con ninguna de las conversaciones anteriores. Lo que siguió fue peor que la noticia. Ese comentario cayó muy mal a todos en la reunión, y nadie supo cómo reaccionar: hubo diez segundos de silencio, alguien miró el techo y la directora pasó al punto siguiente como si no hubiera pasado nada. De eso no se habló más en público, aunque se habló mucho en los pasillos. Él siempre trata de causar una buena impresión, y en general lo consigue, porque es rápido y cae bien; pero esta vez falló completamente, y falló justo en el único lugar donde ya no alcanza con caer bien.",
       "questions": [
         {
           "q": "¿Cuándo se echó atrás la persona?",
@@ -3357,9 +3357,9 @@
     {
       "id": "rcp_u29_03",
       "unit": 29,
-      "level": 5,
+      "level": 6,
       "title": "Me muero por saber",
-      "text": "Me muero por ver el resultado final después de tanto trabajo. Esta noticia me alegró el día por completo, algo que no pasaba hace mucho tiempo. Esa idea no me cae nada bien, aunque entiendo por qué otros la apoyan con entusiasmo.",
+      "text": "Me muero por ver el resultado final después de tanto trabajo, y faltan dos días que se van a hacer más largos que los ocho meses anteriores. Son esas esperas en las que uno revisa el teléfono por reflejo, sin esperar nada concreto. Y en el medio pasó algo bueno: esta noticia me alegró el día por completo, algo que no pasaba hace mucho tiempo, tanto que me di cuenta de lo acostumbrado que estaba a que nada me alegrara nada. Me quedé con el mensaje abierto un rato largo, leyéndolo dos veces. En la reunión de ayer, en cambio, me tocó morderme la lengua. Esa idea no me cae nada bien, por razones que puedo explicar en detalle y que pienso explicar cuando me pregunten; aunque entiendo por qué otros la apoyan con entusiasmo, porque resuelve rápido algo que viene molestando hace años, y rápido es muy tentador cuando uno está cansado.",
       "questions": [
         {
           "q": "¿Qué quiere ver la persona con ansias?",
@@ -3396,9 +3396,9 @@
     {
       "id": "rcp_u30_01",
       "unit": 30,
-      "level": 5,
+      "level": 6,
       "title": "Reformulando la propuesta",
-      "text": "En otras palabras, el plan necesita más tiempo antes de implementarse por completo. El mediador reformuló ambas posturas para encontrar un punto en común entre las partes. Es decir, la propuesta debe reconsiderarse a la luz de la nueva información disponible.",
+      "text": "La reunión fue larga y terminó sin acuerdo, pero no sin avance. En otras palabras, el plan necesita más tiempo antes de implementarse por completo: lo que una parte presentaba como demora y la otra como prudencia resultó ser, en los hechos, el mismo pedido dicho de dos maneras. Eso no se vio hasta la tercera hora. El mediador reformuló ambas posturas para encontrar un punto en común entre las partes, y su trabajo consistió sobre todo en quitar de cada frase lo que servía para discutir y dejar lo que servía para decidir. Nadie cedió nada; simplemente dejaron de hablar en contra. Al cierre lo resumió así, y quedó en el acta. Es decir, la propuesta debe reconsiderarse a la luz de la nueva información disponible, sin que ello implique descartar el trabajo hecho hasta ahora ni volver a discutir lo ya acordado en las dos primeras sesiones.",
       "questions": [
         {
           "q": "¿Qué necesita el plan según la reformulación?",
@@ -3435,9 +3435,9 @@
     {
       "id": "rcp_u30_02",
       "unit": 30,
-      "level": 5,
+      "level": 6,
       "title": "Dicho de otro modo",
-      "text": "Dicho de otro modo, nadie está realmente satisfecho con el resultado de la negociación. El intérprete transmitió el mensaje sin perder su tono original, algo muy difícil de lograr. Bien mirado, el resultado podría haber sido mucho peor de lo que fue.",
+      "text": "Dicho de otro modo, nadie está realmente satisfecho con el resultado de la negociación, y conviene decirlo antes de que alguien lo presente como un triunfo: cada parte obtuvo menos de lo que pedía y algo más de lo que temía, que es la descripción exacta de un acuerdo. El entusiasmo de los comunicados no se corresponde con las caras de la sala. Hubo un trabajo que casi nadie va a mencionar y que sostuvo todo. El intérprete transmitió el mensaje sin perder su tono original, algo muy difícil de lograr cuando una de las partes habla con ironía y la otra no la usa nunca; un chiste mal traducido en la segunda jornada podría haber costado una semana. Al final, con el acta firmada y la sala vaciándose, la conclusión fue más sobria. Bien mirado, el resultado podría haber sido mucho peor de lo que fue, y hace cuatro meses nadie habría apostado a que hubiera acta.",
       "questions": [
         {
           "q": "¿Cómo está la gente con el resultado?",
@@ -3474,9 +3474,9 @@
     {
       "id": "rcp_u30_03",
       "unit": 30,
-      "level": 5,
+      "level": 6,
       "title": "Un camino de toda la vida",
-      "text": "En síntesis, dominar un idioma es un camino de toda la vida, sin un punto final definitivo. Pase lo que pase, debemos mantener la comunicación abierta entre culturas diferentes. En resumen, la mediación exitosa requiere paciencia, empatía y un dominio profundo de ambas lenguas.",
+      "text": "En síntesis, dominar un idioma es un camino de toda la vida, sin un punto final definitivo, y cualquiera que haya llegado lejos lo sabe mejor que nadie: cuanto más se avanza, más claro queda todo lo que falta, y esa sensación no se va con los años ni con los certificados. No es una mala noticia; es la forma que tiene el asunto. Pase lo que pase, debemos mantener la comunicación abierta entre culturas diferentes, incluso —sobre todo— cuando el clima general empuja para el otro lado y hablar con el de enfrente se vuelve sospechoso. Las lenguas no cierran esas distancias solas, pero sin ellas no se cierran. Y una última cosa sobre el oficio. En resumen, la mediación exitosa requiere paciencia, empatía y un dominio profundo de ambas lenguas, en ese orden: la paciencia se nota en los silencios, la empatía en qué se elige no traducir literalmente, y el dominio en que nada de eso se note.",
       "questions": [
         {
           "q": "¿Cómo se describe dominar un idioma?",

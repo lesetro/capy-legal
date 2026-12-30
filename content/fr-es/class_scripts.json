@@ -14004,21 +14004,21 @@
         },
         {
           "kind": "SHOW",
-          "item": "margen de beneficio",
+          "item": "margen de ganancia",
           "phonetic": "MAR-khénn dé bé-né-FI-sio",
-          "target": "Margen de beneficio.",
+          "target": "Margen de ganancia.",
           "native": "Marge bénéficiaire — ce qui reste après les coûts, en proportion.",
-          "en": "Margen de beneficio.",
+          "en": "Margen de ganancia.",
           "es": "Marge bénéficiaire — ce qui reste après les coûts, en proportion."
         },
         {
           "kind": "MODEL",
-          "item": "margen de beneficio",
+          "item": "margen de ganancia",
           "phonetic": "MAR-khénn dé bé-né-FI-sio"
         },
         {
           "kind": "REPEAT",
-          "item": "margen de beneficio",
+          "item": "margen de ganancia",
           "phonetic": "MAR-khénn dé bé-né-FI-sio",
           "target": "Ahora vos.",
           "native": "À toi.",

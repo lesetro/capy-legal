@@ -237,7 +237,7 @@
     {
       "id": "rcp_u3_01",
       "unit": 3,
-      "level": 2,
+      "level": 1,
       "title": "Ma famille",
       "text": "J'ai une grande famille. J'ai deux frères et une sœur. Mon père est médecin et ma mère est professeure. Ma grand-mère habite avec nous. Elle a soixante-dix ans. Nous dînons ensemble tous les soirs.",
       "questions": [
@@ -276,7 +276,7 @@
     {
       "id": "rcp_u3_02",
       "unit": 3,
-      "level": 2,
+      "level": 1,
       "title": "Un dimanche ordinaire",
       "text": "Le dimanche, ma famille se lève tard. Ma mère prépare le petit-déjeuner pour tout le monde. Mon père lit le journal. L'après-midi, nous allons tous au parc. Mon chien adore y courir et jouer. Le soir, nous regardons un film ensemble.",
       "questions": [
@@ -315,7 +315,7 @@
     {
       "id": "rcp_u3_03",
       "unit": 3,
-      "level": 2,
+      "level": 1,
       "title": "L'anniversaire de ma sœur",
       "text": "Ma sœur a vingt-cinq ans aujourd'hui. Nous lui préparons un dîner spécial. Elle adore les pâtes et le gâteau au chocolat. Mon frère achète des fleurs. Mes parents sont très heureux. C'est une belle journée pour notre famille.",
       "questions": [
@@ -354,7 +354,7 @@
     {
       "id": "rcp_u4_01",
       "unit": 4,
-      "level": 2,
+      "level": 1,
       "title": "Le centre-ville",
       "text": "Notre ville a un beau centre. Il y a un grand parc avec beaucoup d'arbres et de fleurs. À côté du parc, il y a une bibliothèque. La bibliothèque est ouverte de neuf heures à dix-huit heures. Derrière la bibliothèque, il y a un cinéma moderne. Nous allons au cinéma tous les vendredis soir.",
       "questions": [
@@ -393,7 +393,7 @@
     {
       "id": "rcp_u4_02",
       "unit": 4,
-      "level": 2,
+      "level": 1,
       "title": "Acheter des vêtements",
       "text": "Hier, je suis allée faire du shopping avec mon amie. Nous sommes allées dans un grand magasin du centre. Je cherchais une nouvelle veste. J'ai trouvé une veste bleue qui me plaisait, mais elle était trop chère. Mon amie a acheté une paire de chaussures rouges. Nous avons pris un café avant de rentrer.",
       "questions": [
@@ -432,7 +432,7 @@
     {
       "id": "rcp_u4_03",
       "unit": 4,
-      "level": 2,
+      "level": 1,
       "title": "À l'hôtel",
       "text": "Nous sommes arrivés à l'hôtel le soir. L'hôtel avait vingt chambres. Notre chambre était au troisième étage. Elle avait un grand lit, une salle de bains et un balcon. Du balcon, on voyait la mer. L'hôtel avait aussi une piscine et un restaurant.",
       "questions": [
@@ -471,7 +471,7 @@
     {
       "id": "rcp_u5_01",
       "unit": 5,
-      "level": 3,
+      "level": 1,
       "title": "Ma journée",
       "text": "Je me réveille à sept heures tous les matins. D'abord, je prends une douche et je m'habille. Ensuite, je prends le petit-déjeuner avec ma famille. Je prends le bus pour aller au travail à huit heures et quart. Je travaille de neuf heures à dix-sept heures. Le soir, je prépare le dîner et je regarde les informations à la télé.",
       "questions": [
@@ -510,7 +510,7 @@
     {
       "id": "rcp_u5_02",
       "unit": 5,
-      "level": 3,
+      "level": 1,
       "title": "Un bureau animé",
       "text": "Je travaille dans un grand bureau en ville. Il y a trente personnes dans mon équipe. Nous utilisons des ordinateurs toute la journée. Nous avons des réunions tous les lundis matin. Mon chef explique très bien les choses. J'aime vraiment travailler là-bas.",
       "questions": [
@@ -549,7 +549,7 @@
     {
       "id": "rcp_u5_03",
       "unit": 5,
-      "level": 3,
+      "level": 1,
       "title": "Mon nouveau téléphone",
       "text": "On m'a offert un nouveau téléphone pour mon anniversaire. Il est très moderne et rapide. Je peux prendre des photos, écouter de la musique et aller sur internet. Ma fonction préférée, c'est l'appareil photo. Je prends mes plats et mes amis en photo tous les jours. La batterie est excellente et tient toute la journée.",
       "questions": [
@@ -588,7 +588,7 @@
     {
       "id": "rcp_u6_01",
       "unit": 6,
-      "level": 3,
+      "level": 2,
       "title": "Les courses de la semaine",
       "text": "Chaque week-end, je vais au supermarché. Je fais toujours une liste avant de partir. Cette semaine, j'ai besoin de fruits, de légumes et de viande. Mes courses m'ont coûté soixante euros en tout. J'ai payé avec ma carte bancaire. J'adore cuisiner des produits frais à la maison.",
       "questions": [
@@ -627,7 +627,7 @@
     {
       "id": "rcp_u6_02",
       "unit": 6,
-      "level": 3,
+      "level": 2,
       "title": "Un dîner au restaurant",
       "text": "Samedi dernier, nous sommes allés dîner dans un restaurant italien. J'ai commandé des pâtes à la sauce tomate. Ma sœur a pris une salade et du poulet. C'était délicieux. Le serveur était très aimable et serviable. L'addition était de quarante-cinq euros pour deux.",
       "questions": [
@@ -666,7 +666,7 @@
     {
       "id": "rcp_u6_03",
       "unit": 6,
-      "level": 3,
+      "level": 2,
       "title": "Économiser pour des vacances",
       "text": "Je veux économiser pour partir en vacances. Chaque mois, je mets cent euros de côté. Je cuisine à la maison au lieu d'aller au restaurant. J'achète des vêtements seulement pendant les soldes. Dans huit mois, j'aurai huit cents euros. Alors je pourrai partir pour les vacances de mes rêves.",
       "questions": [
@@ -705,22 +705,22 @@
     {
       "id": "rcp_u7_01",
       "unit": 7,
-      "level": 3,
+      "level": 2,
       "title": "Préparer un voyage au Japon",
-      "text": "Mon compagnon et moi préparons un voyage au Japon depuis longtemps. Nous avons enfin décidé de partir au printemps, car le Japon est célèbre pour la floraison des cerisiers. Les arbres fleurissent en général entre fin mars et mi-avril. Nous voulons visiter trois villes : Tokyo, Kyoto et Hiroshima. Nous comptons aussi faire une excursion d'une journée au mont Fuji, la plus haute montagne du pays. Mon compagnon a déjà commencé à apprendre quelques phrases de japonais par respect pour la culture locale.",
+      "text": "Mon amie et moi préparons un voyage au Japon. Nous voulons partir au printemps, parce qu'au printemps les arbres ont des fleurs roses et les parcs sont très beaux. Les fleurs s'ouvrent entre la fin du mois de mars et le milieu du mois d'avril. Nous allons visiter trois villes : Tokyo, Kyoto et Hiroshima. Nous voulons aussi passer une journée au mont Fuji, la plus haute montagne du pays. Mon amie apprend quelques mots faciles en japonais, parce que les gens aiment quand on essaie.",
       "questions": [
         {
-          "q": "Pourquoi ont-ils choisi le printemps ?",
+          "q": "Pourquoi veulent-elles partir au printemps ?",
           "options": [
-            "Les vols sont moins chers",
-            "À cause de la floraison des cerisiers",
-            "Pour éviter la chaleur de l'été",
-            "Les musées sont ouverts"
+            "Parce que les vols sont moins chers",
+            "Parce que les arbres ont des fleurs à ce moment-là",
+            "Parce qu'il ne fait pas chaud au printemps",
+            "Parce que les musées sont ouverts"
           ],
-          "answer": "À cause de la floraison des cerisiers"
+          "answer": "Parce que les arbres ont des fleurs à ce moment-là"
         },
         {
-          "q": "Combien de villes veulent-ils visiter ?",
+          "q": "Combien de villes vont-elles visiter ?",
           "options": [
             "Deux",
             "Trois",
@@ -730,126 +730,126 @@
           "answer": "Trois"
         },
         {
-          "q": "Pourquoi le compagnon apprend-il quelques phrases de japonais ?",
+          "q": "Pourquoi son amie apprend-elle des mots en japonais ?",
           "options": [
-            "Pour réussir un examen",
-            "Pour trouver un travail au Japon",
-            "Par respect pour la culture locale",
-            "Parce qu'il y est obligé"
+            "Pour un examen",
+            "Pour trouver du travail au Japon",
+            "Parce que les gens aiment quand on essaie",
+            "Parce que c'est moins cher"
           ],
-          "answer": "Par respect pour la culture locale"
+          "answer": "Parce que les gens aiment quand on essaie"
         }
       ]
     },
     {
       "id": "rcp_u7_02",
       "unit": 7,
-      "level": 3,
+      "level": 2,
       "title": "Un vol retardé",
-      "text": "Une passagère est arrivée à l'aéroport pour prendre un vol pour Barcelone, mais le vol avait deux heures de retard à cause d'un problème technique sur l'avion. Elle avait une réunion de travail importante à dix-neuf heures et craignait de la manquer. La compagnie lui a offert un bon repas de quinze euros. Elle lui a aussi donné accès gratuitement au salon du niveau 3, d'où l'on pouvait téléphoner. La compagnie a promis d'envoyer un SMS trente minutes avant l'embarquement.",
+      "text": "Ana était à l'aéroport. Son vol pour Barcelone avait deux heures de retard parce que l'avion avait un problème de moteur. Ana avait une réunion de travail à sept heures du soir et elle était inquiète. Elle est allée au comptoir de la compagnie et l'employée lui a donné un ticket pour un repas gratuit. Elle lui a dit aussi qu'elle pouvait attendre dans la Salle Argent, au troisième étage, et téléphoner là-bas. La compagnie va envoyer un message à Ana une demi-heure avant l'embarquement.",
       "questions": [
         {
-          "q": "Pourquoi le vol était-il retardé ?",
+          "q": "Pourquoi le vol avait-il du retard ?",
           "options": [
-            "Le mauvais temps",
-            "Un problème technique sur l'avion",
-            "Trop de passagers",
-            "Une grève du personnel"
+            "Il faisait mauvais temps",
+            "L'avion avait un problème de moteur",
+            "Il y avait trop de passagers",
+            "Les employés étaient en grève"
           ],
-          "answer": "Un problème technique sur l'avion"
+          "answer": "L'avion avait un problème de moteur"
         },
         {
-          "q": "Qu'est-ce qui inquiétait la passagère ?",
+          "q": "Pourquoi Ana était-elle inquiète ?",
           "options": [
-            "Rater sa correspondance",
-            "Perdre ses bagages",
-            "Manquer une réunion de travail importante",
-            "Manquer d'argent"
+            "Elle allait rater sa réunion de travail",
+            "Elle avait perdu sa valise",
+            "Elle n'avait pas son passeport",
+            "Elle n'avait pas d'argent"
           ],
-          "answer": "Manquer une réunion de travail importante"
+          "answer": "Elle allait rater sa réunion de travail"
         },
         {
-          "q": "Qu'a proposé la compagnie ?",
+          "q": "Qu'est-ce que la compagnie lui a donné ?",
           "options": [
-            "Un remboursement complet",
-            "Une chambre d'hôtel gratuite",
-            "Un bon repas et l'accès au salon",
-            "Une place sur une autre compagnie"
+            "Tout son argent",
+            "Une chambre d'hôtel",
+            "Un repas gratuit et une salle pour attendre",
+            "Une place dans une autre compagnie"
           ],
-          "answer": "Un bon repas et l'accès au salon"
+          "answer": "Un repas gratuit et une salle pour attendre"
         }
       ]
     },
     {
       "id": "rcp_u7_03",
       "unit": 7,
-      "level": 3,
-      "title": "Les différences culturelles en voyage",
-      "text": "Voyager dans d'autres pays apprend que tout le monde ne fait pas les choses de la même façon. Au Japon, il est impoli de manger ou de boire en marchant. Il faut enlever ses chaussures en entrant chez quelqu'un. En Thaïlande, la tête est considérée comme sacrée : il ne faut jamais toucher la tête de quelqu'un, même d'un enfant. Les pieds sont la partie du corps la moins noble, donc les pointer vers quelqu'un est irrespectueux. Avant de partir, il est bon de se renseigner sur les coutumes locales pour éviter les situations gênantes.",
+      "level": 2,
+      "title": "Ce que les gens font dans d'autres pays",
+      "text": "Quand on voyage, on apprend que les gens font les choses de façons différentes. Au Japon, on ne doit pas manger ni boire dans la rue, et il faut enlever ses chaussures pour entrer dans une maison. En Thaïlande, on ne doit jamais toucher la tête d'une personne, même pas la tête d'un enfant. Les pieds, c'est le contraire : c'est la partie sale du corps, donc on ne doit pas montrer les gens avec les pieds. Avant un voyage, c'est une bonne idée de lire un peu sur le pays.",
       "questions": [
         {
-          "q": "Qu'est-ce qui est impoli au Japon ?",
+          "q": "Qu'est-ce qu'on ne peut pas faire dans la rue au Japon ?",
           "options": [
-            "Prendre les transports en commun",
-            "Manger ou boire en marchant",
-            "Porter des couleurs vives",
-            "Parler doucement"
+            "Manger ou boire",
+            "Porter des vêtements de couleur",
+            "Parler au téléphone",
+            "Prendre des photos"
           ],
-          "answer": "Manger ou boire en marchant"
+          "answer": "Manger ou boire"
         },
         {
-          "q": "En Thaïlande, pourquoi ne faut-il pas toucher la tête ?",
+          "q": "Pourquoi ne doit-on pas toucher la tête en Thaïlande ?",
           "options": [
-            "C'est illégal",
-            "La tête est sacrée",
-            "Cela transmet des maladies",
-            "C'est un signe d'agressivité"
+            "C'est interdit par la loi",
+            "C'est la partie la plus importante du corps là-bas",
+            "Elle est sale",
+            "Les gens tombent malades"
           ],
-          "answer": "La tête est sacrée"
+          "answer": "C'est la partie la plus importante du corps là-bas"
         },
         {
-          "q": "Que recommande le texte avant de voyager ?",
+          "q": "Que faut-il faire avant un voyage, selon le texte ?",
           "options": [
-            "Parler couramment la langue",
-            "Voyager léger",
-            "Se renseigner sur les coutumes locales",
-            "Réserver des visites guidées"
+            "Bien apprendre la langue",
+            "Prendre un petit sac",
+            "Lire un peu sur le pays",
+            "Réserver une visite guidée"
           ],
-          "answer": "Se renseigner sur les coutumes locales"
+          "answer": "Lire un peu sur le pays"
         }
       ]
     },
     {
       "id": "rcp_u8_01",
       "unit": 8,
-      "level": 3,
+      "level": 2,
       "title": "Un entretien d'embauche",
-      "text": "La candidate avait étudié la gestion et travaillait dans le marketing depuis cinq ans. Pendant l'entretien, elle a expliqué que son équipe avait augmenté l'engagement en ligne de quarante pour cent. Quand on lui a demandé son principal défaut, elle a reconnu qu'elle avait du mal à déléguer. Mais elle avait beaucoup travaillé pour faire confiance à son équipe et lui donner plus de responsabilités. Elle effectuait un préavis de quatre semaines et pouvait commencer début octobre.",
+      "text": "Marta a étudié la gestion et elle travaille dans le marketing depuis cinq ans. Pendant l'entretien, elle a dit que son équipe avait amené quarante pour cent de visiteurs en plus sur le site de l'entreprise. Le directeur lui a demandé quel était son point faible. Marta a répondu qu'avant elle voulait tout faire elle-même et que c'était difficile pour elle de donner du travail aux autres. Maintenant elle fait plus confiance à son équipe. Elle doit rester quatre semaines dans son travail actuel, donc elle peut commencer début octobre.",
       "questions": [
         {
-          "q": "Quelle était sa réussite la plus importante ?",
+          "q": "Qu'est-ce que l'équipe de Marta a fait ?",
           "options": [
-            "Un prix de l'entreprise",
-            "Une hausse de 40 % de l'engagement en ligne",
-            "La gestion d'une équipe de 20 personnes",
-            "Le lancement d'un produit"
+            "Elle a gagné un prix",
+            "Elle a amené quarante pour cent de visiteurs en plus sur le site",
+            "Elle a embauché vingt personnes",
+            "Elle a ouvert un nouveau bureau"
           ],
-          "answer": "Une hausse de 40 % de l'engagement en ligne"
+          "answer": "Elle a amené quarante pour cent de visiteurs en plus sur le site"
         },
         {
-          "q": "Quel était son principal défaut ?",
+          "q": "Quel était son point faible ?",
           "options": [
-            "Ne pas respecter les délais",
-            "Avoir du mal à déléguer",
-            "Mal communiquer",
-            "Mal travailler en équipe"
+            "Elle arrivait en retard",
+            "C'était difficile pour elle de donner du travail aux autres",
+            "Elle ne parlait pas en réunion",
+            "Elle n'aimait pas les équipes"
           ],
-          "answer": "Avoir du mal à déléguer"
+          "answer": "C'était difficile pour elle de donner du travail aux autres"
         },
         {
-          "q": "Quand pouvait-elle commencer ?",
+          "q": "Quand peut-elle commencer le nouveau travail ?",
           "options": [
-            "Tout de suite",
+            "Demain",
             "Dans deux semaines",
             "Début octobre",
             "En janvier"
@@ -861,90 +861,90 @@
     {
       "id": "rcp_u8_02",
       "unit": 8,
-      "level": 3,
-      "title": "Le télétravail",
-      "text": "Depuis la pandémie, beaucoup d'entreprises ont adopté le travail hybride : les salariés travaillent chez eux deux ou trois jours par semaine et au bureau le reste du temps. Ce système a de vrais avantages. On gagne du temps et de l'argent sur les trajets, et beaucoup se sentent plus productifs chez eux, avec moins d'interruptions. Mais il y a aussi des inconvénients. La frontière entre vie professionnelle et vie privée devient floue, et l'éloignement des collègues peut faire se sentir seul. La créativité collective et les conversations spontanées en souffrent aussi. La plupart des experts pensent qu'un vrai modèle hybride est la meilleure solution.",
+      "level": 2,
+      "title": "Travailler à la maison",
+      "text": "Dans beaucoup d'entreprises, les gens travaillent maintenant à la maison deux ou trois jours par semaine, et ils vont au bureau les autres jours. C'est bien pour le travailleur : on ne voyage pas tous les matins, donc on gagne du temps et de l'argent, et à la maison il y a moins de bruit. Mais il y a aussi des choses difficiles. C'est difficile d'arrêter de travailler quand le bureau est dans la maison, et on voit beaucoup moins ses collègues. Beaucoup de gens disent que deux ou trois jours à la maison, c'est la meilleure solution.",
       "questions": [
         {
-          "q": "Qu'est-ce que le travail hybride ?",
+          "q": "Combien de jours par semaine ces personnes travaillent-elles à la maison ?",
           "options": [
-            "Travailler seulement chez soi",
-            "Travailler seulement au bureau",
-            "Travailler en partie chez soi et en partie au bureau",
-            "Travailler quatre jours par semaine"
+            "Tous les jours",
+            "Deux ou trois jours",
+            "Un jour",
+            "Quatre jours"
           ],
-          "answer": "Travailler en partie chez soi et en partie au bureau"
+          "answer": "Deux ou trois jours"
         },
         {
-          "q": "Quel avantage du télétravail cite le texte ?",
+          "q": "Qu'est-ce qui est bien quand on travaille à la maison ?",
           "options": [
-            "Un meilleur salaire",
-            "Plus de congés",
-            "Gagner du temps et de l'argent sur les trajets",
-            "Un meilleur matériel"
+            "On gagne plus d'argent",
+            "On a plus de vacances",
+            "On gagne du temps et de l'argent de transport",
+            "On a un meilleur ordinateur"
           ],
-          "answer": "Gagner du temps et de l'argent sur les trajets"
+          "answer": "On gagne du temps et de l'argent de transport"
         },
         {
-          "q": "Quelle est la meilleure solution selon les experts ?",
+          "q": "Qu'est-ce qui est difficile ?",
           "options": [
-            "Le télétravail total",
-            "Le bureau à temps plein",
-            "Un vrai modèle hybride",
-            "Le travail indépendant"
+            "L'ordinateur est lent",
+            "C'est difficile d'arrêter de travailler",
+            "Il faut payer le bureau",
+            "On ne peut pas utiliser le téléphone"
           ],
-          "answer": "Un vrai modèle hybride"
+          "answer": "C'est difficile d'arrêter de travailler"
         }
       ]
     },
     {
       "id": "rcp_u8_03",
       "unit": 8,
-      "level": 3,
+      "level": 2,
       "title": "Changer de métier à 35 ans",
-      "text": "Pendant des années, l'auteur a été comptable dans une société financière. Le salaire était bon, mais chaque dimanche soir, il redoutait d'aller travailler. Passionné de nutrition, il a décidé de changer de métier à trente-cinq ans. Tout en travaillant à plein temps, il a suivi une formation de nutrition à temps partiel pendant deux ans. Il s'est constitué une clientèle petit à petit, et quand elle a suffi à couvrir ses dépenses, il a démissionné. La première année a été difficile financièrement, mais pour la première fois depuis longtemps, il était vraiment heureux.",
+      "text": "Pendant des années, Pablo a travaillé avec des chiffres dans une banque. Le salaire était bon, mais tous les dimanches soir il se sentait mal parce qu'il ne voulait pas aller travailler le lundi. Il s'intéressait beaucoup à l'alimentation et à la santé, donc à trente-cinq ans il a décidé de changer. Il a gardé son travail à la banque et le soir il a étudié la nutrition pendant deux ans. Petit à petit, il a eu ses premiers clients. Quand il a eu assez de clients pour payer ses factures, il a quitté la banque. La première année il a gagné moins, mais il était heureux.",
       "questions": [
         {
-          "q": "Que ressentait l'auteur chaque dimanche soir ?",
+          "q": "Comment se sentait Pablo le dimanche soir ?",
           "options": [
-            "De l'enthousiasme pour le travail",
-            "De l'angoisse à l'idée d'aller travailler",
-            "De la fierté",
-            "Du soulagement"
+            "Content",
+            "Mal, à cause du lundi",
+            "Fatigué après le week-end",
+            "Fier de son travail"
           ],
-          "answer": "De l'angoisse à l'idée d'aller travailler"
+          "answer": "Mal, à cause du lundi"
         },
         {
-          "q": "Qu'a-t-il fait tout en étant comptable ?",
+          "q": "Qu'est-ce qu'il a fait pendant qu'il travaillait encore à la banque ?",
           "options": [
-            "Il a cherché un poste de comptable à l'étranger",
-            "Il a suivi une formation de nutrition à temps partiel",
-            "Il a demandé une augmentation",
-            "Il a fait du bénévolat à l'hôpital"
+            "Il a cherché un travail dans une autre banque",
+            "Il a étudié la nutrition le soir",
+            "Il a demandé plus d'argent",
+            "Il a travaillé dans un hôpital"
           ],
-          "answer": "Il a suivi une formation de nutrition à temps partiel"
+          "answer": "Il a étudié la nutrition le soir"
         },
         {
-          "q": "Comment s'est passée sa première année ?",
+          "q": "Comment s'est passée sa première année dans le nouveau métier ?",
           "options": [
-            "Il gagnait plus qu'avant",
-            "C'était difficile financièrement, mais il était heureux",
-            "Il a vite regretté",
-            "Ses clients n'étaient pas satisfaits"
+            "Il a gagné plus qu'avant",
+            "Il a gagné moins, mais il était heureux",
+            "Il a voulu reprendre son ancien travail",
+            "Ses clients étaient fâchés"
           ],
-          "answer": "C'était difficile financièrement, mais il était heureux"
+          "answer": "Il a gagné moins, mais il était heureux"
         }
       ]
     },
     {
       "id": "rcp_u9_01",
       "unit": 9,
-      "level": 3,
+      "level": 2,
       "title": "Une visite chez le médecin",
-      "text": "Une patiente est allée voir son médecin parce qu'elle ne se sentait pas bien depuis dix jours. Elle toussait sans arrêt, était fatiguée en permanence et avait la poitrine serrée. Elle avait pris un sirop sans ordonnance, sans résultat. En l'examinant, le médecin a entendu un léger sifflement au bas des poumons. Il a diagnostiqué une infection respiratoire et lui a prescrit des antibiotiques. Il lui a aussi donné un inhalateur à utiliser trois fois par jour. Il lui a conseillé de se reposer deux ou trois jours et d'éviter les endroits enfumés.",
+      "text": "Laura est allée chez le médecin parce qu'elle se sentait mal depuis dix jours. Elle toussait tout le temps, elle était très fatiguée et elle avait un peu mal à la poitrine. Elle a acheté un sirop à la pharmacie, mais ça n'a pas marché. Le médecin a écouté sa poitrine et il a entendu un bruit bizarre dans ses poumons. Il a dit qu'elle avait une infection et il lui a donné des antibiotiques. Il lui a donné aussi un inhalateur, trois fois par jour. Il lui a dit de se reposer deux ou trois jours et d'éviter la fumée.",
       "questions": [
         {
-          "q": "Depuis combien de temps la patiente ne se sentait-elle pas bien ?",
+          "q": "Depuis combien de temps Laura se sentait-elle mal ?",
           "options": [
             "Trois jours",
             "Cinq jours",
@@ -954,21 +954,21 @@
           "answer": "Dix jours"
         },
         {
-          "q": "Qu'a trouvé le médecin ?",
+          "q": "Qu'est-ce que le médecin a entendu ?",
           "options": [
-            "Une côte cassée",
-            "Un problème cardiaque",
-            "Un léger sifflement au bas des poumons",
-            "Une otite"
+            "Un cœur rapide",
+            "Un bruit bizarre dans ses poumons",
+            "Rien du tout",
+            "Un problème à l'oreille"
           ],
-          "answer": "Un léger sifflement au bas des poumons"
+          "answer": "Un bruit bizarre dans ses poumons"
         },
         {
-          "q": "Qu'a prescrit le médecin ?",
+          "q": "Qu'est-ce que le médecin lui a donné ?",
           "options": [
-            "Seulement du repos",
+            "Seulement de l'eau et du repos",
             "Des antibiotiques et un inhalateur",
-            "Seulement des antidouleurs",
+            "Seulement des cachets contre la douleur",
             "Des vitamines"
           ],
           "answer": "Des antibiotiques et un inhalateur"
@@ -978,100 +978,100 @@
     {
       "id": "rcp_u9_02",
       "unit": 9,
-      "level": 3,
-      "title": "La santé mentale",
-      "text": "La santé mentale est aussi importante que la santé physique, mais beaucoup de gens sont encore mal à l'aise pour en parler. Être en bonne santé mentale ne veut pas dire être heureux tout le temps. C'est savoir faire face aux difficultés normales de la vie et avoir un sens et de la résilience. Le sport régulier est l'un des meilleurs moyens de la protéger, car il libère des endorphines qui améliorent l'humeur. Le sommeil est aussi essentiel : le manque de sommeil chronique est fortement lié à l'anxiété et à la dépression. Si vous allez mal, demander l'aide d'un professionnel est un signe de force, pas de faiblesse.",
+      "level": 2,
+      "title": "Parler de la santé mentale",
+      "text": "Notre tête est aussi importante que notre corps, mais beaucoup de gens n'aiment pas en parler. Aller bien dans sa tête, ce n'est pas être content tout le temps. Ça veut dire qu'on peut vivre avec les problèmes normaux de tous les jours et qu'on sait pourquoi on se lève le matin. Le sport aide beaucoup, parce que quand on bouge son corps on se sent mieux après. Le sommeil est important aussi : les gens qui dorment mal pendant longtemps sont plus souvent tristes et inquiets. Si on ne va pas bien, demander de l'aide, c'est une chose forte, pas une chose faible.",
       "questions": [
         {
-          "q": "Selon le texte, qu'est-ce qu'une bonne santé mentale ?",
+          "q": "Qu'est-ce que la bonne santé mentale veut dire, dans ce texte ?",
           "options": [
-            "Être heureux tout le temps",
-            "Ne jamais avoir d'émotions négatives",
-            "Savoir faire face aux difficultés normales de la vie",
-            "Ne jamais avoir besoin d'aide"
+            "Être content tout le temps",
+            "Ne jamais être en colère",
+            "Pouvoir vivre avec les problèmes normaux de tous les jours",
+            "Ne jamais avoir besoin des autres"
           ],
-          "answer": "Savoir faire face aux difficultés normales de la vie"
+          "answer": "Pouvoir vivre avec les problèmes normaux de tous les jours"
         },
         {
-          "q": "Quel effet a le sport sur l'humeur ?",
+          "q": "Pourquoi le sport aide-t-il ?",
           "options": [
-            "Il rend plus fort",
-            "Il libère des endorphines qui améliorent l'humeur",
-            "Il coupe l'appétit",
-            "Il baisse la température"
+            "Parce qu'on perd du poids",
+            "Parce qu'on se sent mieux après avoir bougé",
+            "Parce qu'on mange moins",
+            "Parce qu'on dort moins"
           ],
-          "answer": "Il libère des endorphines qui améliorent l'humeur"
+          "answer": "Parce qu'on se sent mieux après avoir bougé"
         },
         {
-          "q": "Que dit le texte sur l'aide d'un professionnel ?",
+          "q": "Que dit le texte sur le fait de demander de l'aide ?",
           "options": [
-            "Il faut l'éviter",
-            "C'est gênant",
-            "C'est un signe de force, pas de faiblesse",
-            "Elle aide rarement"
+            "Il ne faut pas le faire",
+            "Ça fait rire les gens",
+            "C'est une chose forte",
+            "Ça ne marche jamais"
           ],
-          "answer": "C'est un signe de force, pas de faiblesse"
+          "answer": "C'est une chose forte"
         }
       ]
     },
     {
       "id": "rcp_u9_03",
       "unit": 9,
-      "level": 3,
-      "title": "Prendre l'habitude de faire du sport",
-      "text": "Selon l'Organisation mondiale de la santé, les adultes devraient faire au moins cent cinquante minutes d'activité modérée par semaine. Pourtant, peu de gens y arrivent. Le principe clé pour prendre l'habitude, c'est de commencer petit. Beaucoup veulent trop en faire trop vite et abandonnent au bout de quelques semaines. Le sport ne veut pas forcément dire salle de sport : la danse, la natation, le vélo et la randonnée comptent aussi. Trouver une activité qu'on aime rend beaucoup plus probable qu'on continue. La régularité sur des mois et des années compte bien plus que quelques efforts intenses.",
+      "level": 2,
+      "title": "Faire du sport toutes les semaines",
+      "text": "Les médecins disent que les adultes doivent bouger au moins cent cinquante minutes par semaine. La plupart des gens le savent, mais ils ne le font pas. La meilleure façon de commencer, c'est de commencer petit. Beaucoup de gens font trop la première semaine, ils sont très fatigués et après un mois ils arrêtent. Il n'est pas nécessaire d'aller dans une salle de sport : danser, nager, faire du vélo et marcher à la montagne, c'est bien aussi. Quand on trouve quelque chose qu'on aime, c'est beaucoup plus facile de continuer. Trente minutes toutes les semaines pendant des années, c'est mieux que trois jours durs et puis plus rien.",
       "questions": [
         {
-          "q": "Combien de minutes par semaine recommande l'OMS ?",
+          "q": "Combien de minutes par semaine faut-il, selon les médecins ?",
           "options": [
-            "Au moins 60",
-            "Au moins 100",
-            "Au moins 150",
-            "Au moins 200"
+            "Au moins 60 minutes",
+            "Au moins 100 minutes",
+            "Au moins 150 minutes",
+            "Au moins 200 minutes"
           ],
-          "answer": "Au moins 150"
+          "answer": "Au moins 150 minutes"
         },
         {
-          "q": "Quel est le principe clé pour prendre l'habitude ?",
+          "q": "Quelle est la meilleure façon de commencer ?",
           "options": [
-            "S'inscrire à une salle",
-            "Avoir un coach",
+            "Aller dans une salle de sport",
+            "Payer un entraîneur",
             "Commencer petit",
             "Faire du sport tous les jours"
           ],
           "answer": "Commencer petit"
         },
         {
-          "q": "Qu'est-ce qui compte plus que quelques efforts intenses ?",
+          "q": "Qu'est-ce qui est mieux, dans ce texte ?",
           "options": [
-            "De longues séances",
-            "La régularité sur des mois et des années",
-            "Le bon matériel",
-            "Un régime strict"
+            "Trois jours durs et puis plus rien",
+            "Un peu toutes les semaines pendant des années",
+            "Aller seulement à la salle de sport",
+            "Manger moins"
           ],
-          "answer": "La régularité sur des mois et des années"
+          "answer": "Un peu toutes les semaines pendant des années"
         }
       ]
     },
     {
       "id": "rcp_u10_01",
       "unit": 10,
-      "level": 3,
+      "level": 2,
       "title": "Le changement climatique",
-      "text": "Les gaz à effet de serre comme le dioxyde de carbone forment une sorte de couverture autour de la Terre qui retient la chaleur du soleil. À l'état naturel, ces gaz sont indispensables à la vie. Mais les activités humaines, comme la combustion des énergies fossiles et la déforestation, ont fortement augmenté leur concentration dans l'atmosphère. Résultat : la température moyenne mondiale a augmenté d'environ 1,2 degré depuis l'ère préindustrielle. Les scientifiques préviennent que cela multiplie les phénomènes extrêmes, fait monter le niveau des mers et menace d'innombrables espèces. L'activité humaine est aujourd'hui reconnue comme la cause principale de ce changement.",
+      "text": "Certains gaz dans l'air, comme le dioxyde de carbone, gardent la chaleur du soleil près de la Terre, comme une couverture. Nous en avons besoin : sans eux, la planète serait trop froide pour nous. Le problème, c'est que nous brûlons beaucoup de gaz, de pétrole et de charbon, et nous coupons les forêts, donc il y a maintenant beaucoup plus de ce gaz dans l'air qu'avant. La Terre est aujourd'hui 1,2 degré plus chaude qu'il y a cent cinquante ans. Les scientifiques disent que c'est pour ça qu'il y a plus de tempêtes, plus d'inondations et plus de jours très chauds, et que la mer est plus haute.",
       "questions": [
         {
-          "q": "Que font les gaz à effet de serre à l'état naturel ?",
+          "q": "Que font les gaz comme le dioxyde de carbone ?",
           "options": [
-            "Ils causent les pluies acides",
-            "Ils détruisent la couche d'ozone",
-            "Ils retiennent une chaleur indispensable à la vie",
-            "Ils produisent de l'oxygène"
+            "Ils font de la pluie acide",
+            "Ils gardent la chaleur du soleil près de la Terre",
+            "Ils nettoient l'air",
+            "Ils fabriquent de l'oxygène"
           ],
-          "answer": "Ils retiennent une chaleur indispensable à la vie"
+          "answer": "Ils gardent la chaleur du soleil près de la Terre"
         },
         {
-          "q": "De combien la température a-t-elle augmenté ?",
+          "q": "De combien la Terre est-elle plus chaude aujourd'hui ?",
           "options": [
             "0,5 degré",
             "1,2 degré",
@@ -1081,85 +1081,85 @@
           "answer": "1,2 degré"
         },
         {
-          "q": "Quelle est la cause principale du changement climatique selon le texte ?",
+          "q": "Pourquoi y a-t-il plus de ce gaz dans l'air ?",
           "options": [
-            "Les volcans",
-            "L'orbite de la Terre",
-            "L'activité humaine",
-            "Les éruptions solaires"
+            "À cause des volcans",
+            "Parce que le soleil est plus chaud",
+            "Parce que nous brûlons du gaz, du pétrole et du charbon et nous coupons les forêts",
+            "Parce qu'il y a plus d'animaux"
           ],
-          "answer": "L'activité humaine"
+          "answer": "Parce que nous brûlons du gaz, du pétrole et du charbon et nous coupons les forêts"
         }
       ]
     },
     {
       "id": "rcp_u10_02",
       "unit": 10,
-      "level": 3,
+      "level": 2,
       "title": "La forêt amazonienne",
-      "text": "L'Amazonie est la plus grande forêt tropicale du monde. On l'appelle souvent le poumon de la planète, car ses milliards d'arbres produisent environ vingt pour cent de l'oxygène mondial. Elle abrite près de dix pour cent des espèces de la Terre, dont plus de quarante mille espèces de plantes. Beaucoup de médicaments actuels viennent à l'origine de plantes d'Amazonie. Les scientifiques craignent que, si la déforestation continue à ce rythme, la forêt atteigne un point de bascule au-delà duquel elle ne pourrait plus se maintenir. Environ dix-sept pour cent de l'Amazonie a déjà été détruite.",
+      "text": "L'Amazonie est la plus grande forêt tropicale du monde. On l'appelle le poumon de la planète, parce que ses millions d'arbres font environ vingt pour cent de l'oxygène que nous respirons. Un animal ou une plante sur dix sur la Terre vit là-bas : plus de quarante mille plantes différentes et des centaines d'animaux. Beaucoup des médicaments que nous prenons aujourd'hui viennent de plantes de l'Amazonie. Aujourd'hui, les gens coupent les arbres pour vendre le bois et pour faire des champs pour les vaches. Les scientifiques sont inquiets : environ dix-sept pour cent de la forêt a disparu, et une forêt trop petite ne peut pas vivre.",
       "questions": [
         {
           "q": "Pourquoi appelle-t-on l'Amazonie le poumon de la planète ?",
           "options": [
-            "Elle absorbe toute la pollution",
-            "Ses arbres produisent environ 20 % de l'oxygène mondial",
-            "C'est le plus grand écosystème",
-            "Les animaux y respirent mieux"
+            "Parce qu'elle prend toute la pollution du monde",
+            "Parce que ses arbres font environ vingt pour cent de notre oxygène",
+            "Parce que c'est le plus grand endroit du monde",
+            "Parce que l'air y est froid"
           ],
-          "answer": "Ses arbres produisent environ 20 % de l'oxygène mondial"
+          "answer": "Parce que ses arbres font environ vingt pour cent de notre oxygène"
         },
         {
-          "q": "Quelle part des espèces vit en Amazonie ?",
+          "q": "Combien d'animaux et de plantes de la Terre vivent là-bas ?",
           "options": [
-            "Environ 5 %",
-            "Environ 10 %",
-            "Environ 20 %",
-            "Environ 30 %"
+            "Environ un sur vingt",
+            "Environ un sur dix",
+            "Environ un sur cinq",
+            "Environ un sur trois"
           ],
-          "answer": "Environ 10 %"
+          "answer": "Environ un sur dix"
         },
         {
-          "q": "Qu'est-il arrivé à environ 17 % de l'Amazonie ?",
+          "q": "Qu'est-il arrivé à dix-sept pour cent de la forêt ?",
           "options": [
-            "Elle a été inondée",
-            "Elle est devenue un parc national",
-            "Elle a été détruite",
-            "Elle a été replantée"
+            "Elle est sous l'eau",
+            "C'est un parc national maintenant",
+            "Elle a disparu",
+            "Elle a de nouveaux arbres"
           ],
-          "answer": "Elle a été détruite"
+          "answer": "Elle a disparu"
         }
       ]
     },
     {
       "id": "rcp_u10_03",
       "unit": 10,
-      "level": 3,
+      "level": 2,
       "title": "Le plastique dans les océans",
-      "text": "Chaque année, environ huit millions de tonnes de plastique finissent dans les océans. Le plastique ne se dégrade pas : il se casse en minuscules morceaux, les microplastiques, qu'on trouve aujourd'hui dans les fosses océaniques, dans la glace arctique et même dans le sang humain. Les animaux marins en souffrent : les tortues confondent les sacs plastiques avec des méduses, et les oiseaux nourrissent leurs petits avec des morceaux de plastique. Le « continent de plastique » du Pacifique couvre aujourd'hui une surface trois fois plus grande que la France. Réduire le plastique jetable et soutenir des règles plus strictes sont des étapes clés pour régler cette crise.",
+      "text": "Chaque année, environ huit millions de tonnes de plastique arrivent dans la mer. Le plastique ne disparaît pas comme une feuille ou un morceau de pain : il se casse seulement en très petits morceaux. Aujourd'hui, on trouve ces petits morceaux au fond de l'océan, dans la glace de l'Arctique et même dans le sang des gens. Les animaux souffrent : les tortues mangent les sacs en plastique parce qu'ils ressemblent à leur nourriture, et les oiseaux de mer donnent des morceaux de plastique à leurs petits. Dans l'océan Pacifique, il y a une zone de plastique trois fois grande comme la France. Nous pouvons aider : utiliser moins de plastique et demander des lois plus fortes.",
       "questions": [
         {
-          "q": "Que devient le plastique au lieu de se dégrader ?",
+          "q": "Qu'est-ce qui arrive au plastique dans la mer ?",
           "options": [
-            "Il coule et disparaît",
-            "Il se casse en microplastiques",
-            "Il devient de l'engrais",
-            "Les poissons le mangent sans danger"
+            "Il descend au fond et disparaît",
+            "Il se casse en très petits morceaux",
+            "Il devient de la nourriture pour les plantes",
+            "Les poissons le mangent et il ne se passe rien"
           ],
-          "answer": "Il se casse en microplastiques"
+          "answer": "Il se casse en très petits morceaux"
         },
         {
-          "q": "Avec quoi les tortues confondent-elles les sacs plastiques ?",
+          "q": "Pourquoi les tortues mangent-elles les sacs en plastique ?",
           "options": [
-            "Des poissons",
-            "Des algues",
-            "Des méduses",
-            "Du corail"
+            "Parce qu'elles ont faim et il n'y a pas de nourriture",
+            "Parce que les sacs ressemblent à leur nourriture",
+            "Parce que les sacs sont chauds",
+            "Parce que d'autres animaux les mangent"
           ],
-          "answer": "Des méduses"
+          "answer": "Parce que les sacs ressemblent à leur nourriture"
         },
         {
-          "q": "Quelle est la taille du continent de plastique ?",
+          "q": "Quelle est la taille de la zone de plastique dans le Pacifique ?",
           "options": [
             "La taille de la France",
             "Deux fois la France",
@@ -1407,351 +1407,351 @@
     {
       "id": "rcp_u13_01",
       "unit": 13,
-      "level": 4,
-      "title": "La science des liens sociaux",
-      "text": "Pendant des décennies, les sociologues se sont demandé si l'amitié dépendait surtout de la personnalité ou des circonstances. Les études longitudinales penchent pour les circonstances : le meilleur prédicteur d'une amitié n'est pas d'avoir les mêmes valeurs, mais la proximité, c'est-à-dire le fait de se croiser souvent. Nous devenons amis avec ceux qui partagent nos trajets, notre bureau, notre classe. Conclusion dérangeante : une grande partie de ce que nous vivons comme des liens choisis dépend de circonstances que nous n'avons pas choisies. Cela ne veut pas dire que la personnalité ne compte pas : la proximité fixe le groupe de candidats possibles, et la compatibilité décide ensuite de la qualité de l'amitié.",
+      "level": 3,
+      "title": "Pourquoi on devient ami avec les gens qui sont près de nous",
+      "text": "Pendant des années, les chercheurs ont posé une question simple : pourquoi devient-on ami avec certaines personnes et pas avec d'autres ? Beaucoup de gens pensent que la réponse est la personnalité : on choisit des amis qui nous ressemblent. Mais les études qui suivent les mêmes personnes pendant des années donnent une autre réponse. Le meilleur moyen de deviner qui seront vos amis, c'est de regarder qui est près de vous. On devient ami avec les gens qu'on voit tous les jours : au travail, à l'école, dans le bus. Cette idée n'est pas agréable. On aime penser qu'on choisit ses amis ; en partie, c'est notre ville, notre travail et nos habitudes qui les choisissent. La personnalité compte quand même : elle décide lesquelles de ces personnes deviendront des amis proches. Mais il faut d'abord qu'elles soient là.",
       "questions": [
         {
-          "q": "Quel est le meilleur prédicteur d'une amitié ?",
+          "q": "Selon les études, quel est le meilleur moyen de deviner qui seront vos amis ?",
           "options": [
-            "Les valeurs communes",
-            "Des personnalités compatibles",
-            "La proximité physique ou répétée",
-            "Un même niveau d'études"
+            "Regarder qui a les mêmes opinions que vous",
+            "Regarder qui vous voyez tous les jours",
+            "Regarder qui a une personnalité semblable",
+            "Regarder qui a fait les mêmes études"
           ],
-          "answer": "La proximité physique ou répétée"
+          "answer": "Regarder qui vous voyez tous les jours"
         },
         {
-          "q": "Quelle conclusion dérangeante tire l'auteur ?",
+          "q": "Pourquoi l'auteur dit-il que cette idée n'est pas agréable ?",
           "options": [
-            "Nous ne choisissons jamais nos amis",
-            "Seule la personnalité compte",
-            "La technologie a tué l'amitié",
-            "Les liens qu'on croit choisis dépendent en partie de circonstances non choisies"
+            "Parce qu'elle veut dire que l'amitié n'est pas importante",
+            "Parce qu'elle veut dire qu'on ne garde pas ses amis longtemps",
+            "Parce qu'on aime penser qu'on choisit ses amis, et en partie ce sont nos habitudes qui les choisissent",
+            "Parce qu'elle veut dire que les gens occupés n'ont pas d'amis"
           ],
-          "answer": "Les liens qu'on croit choisis dépendent en partie de circonstances non choisies"
+          "answer": "Parce qu'on aime penser qu'on choisit ses amis, et en partie ce sont nos habitudes qui les choisissent"
         },
         {
-          "q": "Quel rôle joue la compatibilité ?",
+          "q": "Qu'est-ce que la personnalité décide, selon le texte ?",
           "options": [
-            "Elle décide si l'occasion se présente",
-            "Elle influence la qualité de l'amitié une fois l'occasion présente",
-            "Aucun",
-            "Elle compte plus que la proximité"
+            "Lesquelles des personnes autour de nous deviennent des amis proches",
+            "Si on rencontre de nouvelles personnes",
+            "Combien d'amis on peut avoir",
+            "Rien du tout : elle ne compte pas"
           ],
-          "answer": "Elle influence la qualité de l'amitié une fois l'occasion présente"
+          "answer": "Lesquelles des personnes autour de nous deviennent des amis proches"
         }
       ]
     },
     {
       "id": "rcp_u13_02",
       "unit": 13,
-      "level": 4,
-      "title": "Méritocratie et ascension sociale",
-      "text": "L'idéal méritocratique veut que la réussite dépende du talent et de l'effort, et non de l'origine sociale. La réalité est très différente. Les études montrent que le meilleur prédicteur du revenu d'un adulte est le revenu de ses parents, plus que ses diplômes, son intelligence ou son ardeur au travail. Les pays qui célèbrent le plus la méritocratie, comme les États-Unis, ont souvent moins de mobilité sociale que les pays à État-providence fort et à éducation plus égalitaire, comme les pays scandinaves. D'où une hypothèse troublante : l'idéologie méritocratique servirait en partie à justifier les inégalités, en attribuant la réussite au mérite plutôt qu'aux avantages de départ.",
+      "level": 3,
+      "title": "Est-ce que le travail décide de votre avenir ?",
+      "text": "Presque tout le monde est d'accord avec une idée simple : ce qu'on obtient dans la vie doit dépendre de son talent et de son travail, pas de la famille où on est né. Ça semble juste. Mais quand les chercheurs étudient de vraies familles, ils trouvent autre chose. Le meilleur moyen de deviner combien un adulte va gagner, c'est de regarder combien ses parents gagnaient. Pas ses notes à l'école. Pas ses tests d'intelligence. Pas le nombre d'heures qu'il travaille. Plus étrange encore : les pays qui parlent le plus d'effort et de talent, comme les États-Unis, sont souvent les pays où il est le plus difficile de monter. En Scandinavie, où les écoles reçoivent un financement plus égal, les enfants changent plus souvent de milieu social. L'idée d'une course juste fait donc peut-être une chose qu'elle ne promet pas : elle fait paraître mérité un résultat injuste.",
       "questions": [
         {
-          "q": "Quel est le meilleur prédicteur du revenu adulte ?",
+          "q": "Quel est le meilleur moyen de deviner combien un adulte va gagner ?",
           "options": [
-            "Les diplômes",
-            "L'intelligence",
-            "Le revenu des parents",
-            "L'effort"
+            "Ses notes à l'école",
+            "Ses tests d'intelligence",
+            "Combien ses parents gagnaient",
+            "Le nombre d'heures qu'il travaille"
           ],
-          "answer": "Le revenu des parents"
+          "answer": "Combien ses parents gagnaient"
         },
         {
-          "q": "Quels pays ont plus de mobilité sociale ?",
+          "q": "Que trouvent les chercheurs sur les pays qui parlent le plus d'effort et de talent ?",
           "options": [
-            "Ceux qui célèbrent la méritocratie",
-            "Ceux qui ont un État-providence fort et une éducation égalitaire",
-            "Ceux qui ont l'école la plus compétitive",
-            "Les plus riches"
+            "Ce sont les pays où il est le plus facile de monter",
+            "Ce sont souvent les pays où il est le plus difficile de monter",
+            "Ils ont les meilleures écoles du monde",
+            "Ils paient les salaires les plus élevés"
           ],
-          "answer": "Ceux qui ont un État-providence fort et une éducation égalitaire"
+          "answer": "Ce sont souvent les pays où il est le plus difficile de monter"
         },
         {
-          "q": "Quelle fonction troublante aurait la méritocratie ?",
+          "q": "Que fait vraiment l'idée d'une course juste, selon l'auteur ?",
           "options": [
-            "Freiner l'innovation",
-            "Créer trop de compétition",
-            "Justifier les inégalités en parlant de mérite",
-            "Faire de l'école la seule voie"
+            "Elle aide les enfants pauvres à entrer à l'université",
+            "Elle fait travailler les gens plus qu'il ne faudrait",
+            "Elle fait paraître mérité un résultat injuste",
+            "Elle empêche les gouvernements de financer les écoles"
           ],
-          "answer": "Justifier les inégalités en parlant de mérite"
+          "answer": "Elle fait paraître mérité un résultat injuste"
         }
       ]
     },
     {
       "id": "rcp_u13_03",
       "unit": 13,
-      "level": 4,
-      "title": "La solitude, un problème de santé publique",
-      "text": "Considérer la solitude comme un problème de santé publique, et non comme un malheur privé, marque un tournant. Depuis vingt ans, les études montrent que la solitude chronique est liée à un cortisol élevé, à une immunité affaiblie, à un mauvais sommeil et à plus de maladies cardiovasculaires. Son effet sur la mortalité est comparable à celui de quinze cigarettes par jour. Pourtant, la solitude reste mal vue, prise pour un échec personnel ou un trait d'introverti. L'émiettement de la vie sociale (moins d'engagement associatif, voisinage affaibli, relations remplacées par des écrans) l'a rendue banale tout en la présentant comme un problème individuel.",
+      "level": 3,
+      "title": "La solitude est un problème de santé, pas seulement un sentiment triste",
+      "text": "Pendant longtemps, on a vu la solitude comme de la malchance, ou comme quelque chose de privé. Les médecins en parlent aujourd'hui autrement : comme d'un problème de santé pour tout le pays. Les études des vingt dernières années montrent que les gens qui se sentent seuls pendant des mois ou des années tombent malades plus souvent. Ils dorment moins bien, leur corps se défend moins bien contre les maladies, et leur risque de maladie du cœur augmente. Certains chercheurs disent que l'effet sur la durée de vie ressemble à celui de quinze cigarettes par jour. Et pourtant, beaucoup de gens ont honte de dire qu'ils se sentent seuls : ils pensent que c'est un échec, ou qu'ils sont simplement des gens discrets. Mais les causes sont souvent en dehors de nous : moins de clubs et de groupes, des voisins qui ne se connaissent pas, et des écrans qui remplacent les rencontres.",
       "questions": [
         {
-          "q": "À quels risques physiques la solitude est-elle liée ?",
+          "q": "Quels effets sur la santé le texte associe-t-il à la solitude longue ?",
           "options": [
-            "Seulement à la dépression",
-            "Au cortisol élevé, à l'immunité faible, au mauvais sommeil et aux maladies cardiaques",
-            "Surtout à la digestion",
-            "Aux maladies infectieuses"
+            "Seulement de la tristesse et de l'inquiétude",
+            "Un moins bon sommeil, un corps qui se défend moins bien et plus de risque de maladie du cœur",
+            "Surtout des problèmes d'estomac",
+            "Surtout des problèmes d'yeux et de dos"
           ],
-          "answer": "Au cortisol élevé, à l'immunité faible, au mauvais sommeil et aux maladies cardiaques"
+          "answer": "Un moins bon sommeil, un corps qui se défend moins bien et plus de risque de maladie du cœur"
         },
         {
-          "q": "À quoi est comparé son effet sur la mortalité ?",
+          "q": "Quelle comparaison font certains chercheurs ?",
           "options": [
-            "À quinze cigarettes par jour",
-            "À peu de chose",
-            "À l'obésité sévère",
-            "Il ne touche que les plus de 60 ans"
+            "L'effet sur la durée de vie ressemble à celui de quinze cigarettes par jour",
+            "C'est moins grave que la plupart des maladies du corps",
+            "C'est comme être en fort surpoids",
+            "Ça ne touche que les gens de plus de soixante ans"
           ],
-          "answer": "À quinze cigarettes par jour"
+          "answer": "L'effet sur la durée de vie ressemble à celui de quinze cigarettes par jour"
         },
         {
-          "q": "Quels changements l'ont rendue banale ?",
+          "q": "Quelles causes le texte donne-t-il à la solitude d'aujourd'hui ?",
           "options": [
-            "Le travail et les inégalités",
-            "Moins d'engagement associatif, un voisinage affaibli et des écrans à la place des rencontres",
-            "La fin de la famille traditionnelle",
-            "Les médicaments"
+            "Des journées de travail plus longues et des salaires bas",
+            "Moins de clubs et de groupes, des voisins qui ne se connaissent pas et des écrans au lieu des rencontres",
+            "Les familles qui se séparent",
+            "Trop de médicaments contre l'angoisse"
           ],
-          "answer": "Moins d'engagement associatif, un voisinage affaibli et des écrans à la place des rencontres"
+          "answer": "Moins de clubs et de groupes, des voisins qui ne se connaissent pas et des écrans au lieu des rencontres"
         }
       ]
     },
     {
       "id": "rcp_u14_01",
       "unit": 14,
-      "level": 4,
-      "title": "Les décisions des algorithmes",
-      "text": "Les systèmes de décision automatisée sont de plus en plus utilisés dans des domaines sensibles : crédit, risque de récidive, diagnostic médical, droit aux aides sociales. Cela pose des questions de responsabilité auxquelles le droit est mal préparé. Quand un humain se trompe ou discrimine, il existe au moins une chaîne de responsabilité. Avec un algorithme opaque, cette chaîne devient difficile à retracer. Le problème de la « boîte noire », l'impossibilité même pour ses créateurs d'expliquer un résultat, viole une exigence de base : une décision qui touche une personne doit pouvoir être expliquée et contestée. Les réponses réglementaires (explicabilité, études d'impact, audits) restent naissantes et inégales selon les pays.",
+      "level": 3,
+      "title": "Quand un ordinateur décide de votre vie",
+      "text": "De plus en plus de décisions sur les gens sont prises par des programmes informatiques. Un programme peut décider si vous obtenez un prêt, si vous recevez une aide de l'État, ou même ce qu'un médecin doit chercher en premier. Quand une personne prend une décision injuste, on sait à qui s'adresser : cette personne, son entreprise, et si c'est grave, un juge. Quand c'est un programme, c'est beaucoup plus difficile. Souvent, personne ne peut expliquer pourquoi le programme a dit non. Même pas ceux qui l'ont construit. Les experts appellent ça le problème de la « boîte noire ». Et ça casse une règle simple de la justice : si une décision change votre vie, quelqu'un doit pouvoir vous l'expliquer, et vous devez pouvoir la contester. Les gouvernements demandent maintenant aux entreprises d'expliquer et de vérifier leurs programmes, mais ces règles sont nouvelles et très différentes d'un pays à l'autre.",
       "questions": [
         {
-          "q": "Que désigne le problème de la « boîte noire » ?",
+          "q": "Qu'est-ce que le problème de la « boîte noire » ?",
           "options": [
-            "Le coût de l'IA",
-            "L'impossibilité d'expliquer pourquoi un résultat a été produit",
-            "La préférence pour la majorité",
-            "Le secret commercial"
+            "Des programmes qui coûtent trop cher à construire",
+            "Souvent personne ne peut expliquer pourquoi le programme a dit non, même pas ceux qui l'ont construit",
+            "Des programmes qui aident toujours le même groupe",
+            "Des entreprises qui cachent leurs bénéfices"
           ],
-          "answer": "L'impossibilité d'expliquer pourquoi un résultat a été produit"
+          "answer": "Souvent personne ne peut expliquer pourquoi le programme a dit non, même pas ceux qui l'ont construit"
         },
         {
-          "q": "Quelle exigence l'opacité viole-t-elle ?",
+          "q": "Quelle règle de la justice le texte dit-il cassée ?",
           "options": [
-            "Le droit à un juge",
-            "Qu'une décision puisse être expliquée et contestée",
-            "Le droit à une indemnisation",
-            "Que le décideur soit qualifié"
+            "Tout le monde doit être jugé par un juge, pas par une entreprise",
+            "Si une décision change votre vie, quelqu'un doit l'expliquer et vous devez pouvoir la contester",
+            "Tout le monde doit être remboursé si une décision est fausse",
+            "Seuls des professionnels formés doivent prendre les décisions importantes"
           ],
-          "answer": "Qu'une décision puisse être expliquée et contestée"
+          "answer": "Si une décision change votre vie, quelqu'un doit l'expliquer et vous devez pouvoir la contester"
         },
         {
-          "q": "Comment sont les réponses réglementaires actuelles ?",
+          "q": "Comment le texte décrit-il les règles que font les gouvernements ?",
           "options": [
-            "Complètes et appliquées",
-            "Trop restrictives",
-            "Naissantes et inégales selon les pays",
-            "Limitées au racisme"
+            "Complètes et identiques dans tous les pays",
+            "Si strictes qu'elles empêchent de travailler",
+            "Nouvelles et très différentes d'un pays à l'autre",
+            "Seulement sur l'argent et les prêts"
           ],
-          "answer": "Naissantes et inégales selon les pays"
+          "answer": "Nouvelles et très différentes d'un pays à l'autre"
         }
       ]
     },
     {
       "id": "rcp_u14_02",
       "unit": 14,
-      "level": 4,
-      "title": "La fracture numérique au-delà de l'accès",
-      "text": "On a longtemps réduit la fracture numérique à l'accès : avoir un appareil et une connexion. C'est important, mais insuffisant. Les études distinguent l'accès, les compétences et l'usage utile. On peut avoir un smartphone sans savoir juger une source, protéger ses données ou se servir des outils pour travailler ou étudier. Ce manque de compétences suit les inégalités existantes : les personnes âgées, moins diplômées et aux revenus modestes sont désavantagées même quand elles ont accès à internet. Et le contenu compte : l'internet d'une personne aisée et compétente n'est pas seulement plus riche, il est d'une autre nature que celui de quelqu'un de mal connecté et peu formé.",
+      "level": 3,
+      "title": "Avoir internet n'est pas la même chose que bien s'en servir",
+      "text": "Quand on parle de l'écart entre ceux qui ont internet et ceux qui ne l'ont pas, on parle en général d'une seule chose : un téléphone et une connexion. C'est important, mais ce n'est que le début. Les chercheurs regardent aujourd'hui trois choses différentes : avoir une connexion, savoir s'en servir, et en tirer quelque chose d'utile. Une personne peut avoir un bon téléphone et ne pas savoir reconnaître une fausse nouvelle, protéger ses données ou utiliser internet pour son travail ou ses études. Et ces compétences suivent les mêmes lignes que les autres différences dans la société. Les personnes âgées, celles qui ont quitté l'école tôt et celles qui ont moins d'argent réussissent moins bien ces tests, même quand leur connexion est très bonne. L'internet de quelqu'un qui a de l'argent et des compétences n'est donc pas simplement un internet plus grand. C'est un autre internet.",
       "questions": [
         {
-          "q": "Quelles trois dimensions distinguent les études ?",
+          "q": "Quelles trois choses les chercheurs distinguent-ils aujourd'hui ?",
           "options": [
-            "Matériel, logiciel, connexion",
-            "Accès, compétences et usage utile",
-            "Vitesse, fiabilité, prix",
-            "Individu, communauté, pays"
+            "Le prix, la vitesse et la marque du téléphone",
+            "Avoir une connexion, savoir s'en servir et en tirer quelque chose d'utile",
+            "L'âge, le pays et la langue",
+            "Le travail, l'école et la maison"
           ],
-          "answer": "Accès, compétences et usage utile"
+          "answer": "Avoir une connexion, savoir s'en servir et en tirer quelque chose d'utile"
         },
         {
-          "q": "Qui est désavantagé sur les compétences ?",
+          "q": "Qui réussit moins bien ces tests de compétences ?",
           "options": [
-            "Les jeunes",
-            "Les ruraux",
-            "Les personnes âgées, moins diplômées et aux revenus modestes",
-            "Les métiers non techniques"
+            "Les gens qui vivent à la campagne",
+            "Les personnes âgées, celles qui ont quitté l'école tôt et celles qui ont moins d'argent",
+            "Les gens qui utilisent beaucoup leur téléphone",
+            "Les jeunes de moins de vingt ans"
           ],
-          "answer": "Les personnes âgées, moins diplômées et aux revenus modestes"
+          "answer": "Les personnes âgées, celles qui ont quitté l'école tôt et celles qui ont moins d'argent"
         },
         {
-          "q": "Que dit le texte de l'internet vécu par chacun ?",
+          "q": "Quelle est la conclusion du texte ?",
           "options": [
-            "C'est le même pour tous",
-            "Seule la quantité de données change",
-            "Il est d'une autre nature, pas seulement plus riche",
-            "Seule la vitesse change"
+            "Tout le monde a le même internet",
+            "L'internet de quelqu'un qui a de l'argent et des compétences est un autre internet",
+            "Il faut interdire les téléphones à l'école",
+            "La connexion est la seule chose qui compte"
           ],
-          "answer": "Il est d'une autre nature, pas seulement plus riche"
+          "answer": "L'internet de quelqu'un qui a de l'argent et des compétences est un autre internet"
         }
       ]
     },
     {
       "id": "rcp_u14_03",
       "unit": 14,
-      "level": 4,
-      "title": "CRISPR et le vide réglementaire",
-      "text": "La technique d'édition génétique CRISPR-Cas9 a progressé plus vite que les règles censées l'encadrer. Quand He Jiankui a annoncé en 2018 la naissance des premiers bébés génétiquement modifiés, des jumelles dont le gène CCR5 avait été modifié pour les protéger du VIH, la communauté scientifique l'a presque unanimement condamné : c'était prématuré, dangereux et injustifiable, car on ignorait les effets à long terme. Mais l'affaire a aussi révélé l'insuffisance des règles : ce n'était pas clairement interdit là où il travaillait, et il n'existait aucun moyen international de l'en empêcher. Ce décalage entre les progrès des biotechnologies et leur encadrement est l'un des grands défis institutionnels de notre époque.",
+      "level": 3,
+      "title": "Le scientifique qui a modifié les gènes de deux bébés",
+      "text": "De nouveaux outils permettent aux scientifiques de modifier les gènes d'un être vivant vite et pour pas cher. La loi n'a pas suivi. En 2018, un scientifique chinois, He Jiankui, a annoncé au monde qu'il avait modifié les gènes de deux petites filles avant leur naissance, pour qu'elles ne puissent pas attraper le VIH. Presque tous les scientifiques du monde ont dit la même chose : il n'aurait pas dû le faire. Personne ne sait ce que ces changements feront aux filles dans vingt ou quarante ans, ni à leurs propres enfants. Mais l'histoire a montré un deuxième problème, plus grand. Ce qu'il a fait n'était pas clairement interdit là où il travaillait. Et aucun groupe international n'avait le pouvoir de l'arrêter. La science peut aujourd'hui avancer plus vite que les règles qui la contrôlent, et personne ne sait qui devrait écrire ces règles.",
       "questions": [
         {
-          "q": "Qu'a fait He Jiankui ?",
+          "q": "Qu'est-ce que He Jiankui a annoncé en 2018 ?",
           "options": [
-            "Publier sans évaluation",
-            "Faire naître les premiers bébés génétiquement modifiés",
-            "Modifier des gènes sans consentement",
-            "Vendre la technologie"
+            "Qu'il avait trouvé un vaccin contre le VIH",
+            "Qu'il avait modifié les gènes de deux petites filles avant leur naissance",
+            "Qu'il avait cloné un animal",
+            "Qu'il arrêtait ses recherches"
           ],
-          "answer": "Faire naître les premiers bébés génétiquement modifiés"
+          "answer": "Qu'il avait modifié les gènes de deux petites filles avant leur naissance"
         },
         {
-          "q": "Qu'a révélé l'affaire sur les règles ?",
+          "q": "Qu'ont dit presque tous les scientifiques du monde ?",
           "options": [
-            "Elles étaient trop strictes",
-            "C'était interdit mais mal contrôlé",
-            "Ce n'était pas clairement interdit et rien ne permettait de l'empêcher",
-            "L'autorégulation suffit"
+            "Qu'il n'aurait pas dû le faire",
+            "Qu'il méritait un prix",
+            "Que les résultats étaient faux",
+            "Qu'il fallait répéter l'expérience"
           ],
-          "answer": "Ce n'était pas clairement interdit et rien ne permettait de l'empêcher"
+          "answer": "Qu'il n'aurait pas dû le faire"
         },
         {
-          "q": "Quel est l'un des grands défis de notre époque ?",
+          "q": "Quel est le deuxième problème, plus grand, que montre cette histoire ?",
           "options": [
-            "Le coût de la recherche",
-            "Le décalage entre les biotechnologies et leur encadrement",
-            "Les OGM dans l'alimentation",
-            "Les essais sur l'humain"
+            "La technique coûte très cher",
+            "Ce qu'il a fait n'était pas clairement interdit chez lui et aucun groupe international ne pouvait l'arrêter",
+            "Les familles n'avaient pas été payées",
+            "Les résultats n'ont jamais été publiés"
           ],
-          "answer": "Le décalage entre les biotechnologies et leur encadrement"
+          "answer": "Ce qu'il a fait n'était pas clairement interdit chez lui et aucun groupe international ne pouvait l'arrêter"
         }
       ]
     },
     {
       "id": "rcp_u15_01",
       "unit": 15,
-      "level": 4,
-      "title": "Le débat sur les musées postcoloniaux",
-      "text": "Le débat sur la restitution des objets acquis pendant la colonisation s'est intensifié ces dernières années et est passé des marges universitaires au cœur des politiques publiques. Les arguments contre la restitution (les objets seraient mieux conservés dans les grands musées, accessibles à un public plus large, et la propriété ne devrait pas dépendre de l'histoire) n'ont pas disparu, mais ils sont de plus en plus contestés. Les critiques notent que l'argument du « musée universel » suppose que les intérêts de l'institution qui détient l'objet passent avant ceux de la communauté d'origine. Le fond du problème est l'autorité : qui a le droit d'interpréter un objet, et pour qui ? La conservation technique ne suffit pas à répondre. Plusieurs grands musées européens ont commencé à rendre des objets, signe que la défense absolue des collections n'est plus tenable.",
+      "level": 3,
+      "title": "À qui appartiennent les objets des musées ?",
+      "text": "Beaucoup d'objets célèbres des musées européens viennent de pays que l'Europe a autrefois gouvernés. Pendant des années, seuls quelques spécialistes se demandaient s'il fallait les rendre. Aujourd'hui, les gouvernements en discutent ouvertement. Les musées donnent trois raisons de les garder. Les objets y sont plus en sécurité. Plus de gens de plus de pays peuvent les voir. Et qui possédait quoi il y a deux cents ans, disent-ils, ne doit pas décider de qui le possède aujourd'hui. Ces raisons n'ont pas disparu, mais de plus en plus de gens les mettent en question. Les critiques disent que cet argument cache une décision que personne n'a votée : que le musée sait mieux que les gens d'où vient l'objet. Au fond, la question n'est pas une question de vitrines et de température. C'est une question de qui raconte l'histoire d'un objet, et pour qui. Plusieurs grands musées européens ont déjà commencé à rendre certaines pièces.",
       "questions": [
         {
-          "q": "Qu'est devenu le débat ces dernières années ?",
+          "q": "Quelles raisons les musées donnent-ils pour garder les objets ?",
           "options": [
-            "Il a été réglé par le droit international",
-            "Il est passé des marges universitaires au cœur des politiques publiques",
-            "Il a été abandonné",
-            "Il est devenu moins sensible"
+            "Qu'ils les ont achetés très cher",
+            "Qu'ils y sont plus en sécurité, que plus de gens peuvent les voir et que le passé ne doit pas décider du présent",
+            "Que les pays d'origine n'en veulent pas",
+            "Que la loi internationale l'interdit"
           ],
-          "answer": "Il est passé des marges universitaires au cœur des politiques publiques"
+          "answer": "Qu'ils y sont plus en sécurité, que plus de gens peuvent les voir et que le passé ne doit pas décider du présent"
         },
         {
-          "q": "Que suppose l'argument du « musée universel » selon les critiques ?",
+          "q": "Que disent les critiques de cet argument ?",
           "options": [
-            "Que les objets appartiennent à toute l'humanité",
-            "Que les intérêts de l'institution passent avant ceux de la communauté d'origine",
-            "Que la restitution abîme les objets",
-            "Que le public international a plus de droits"
+            "Qu'il coûte trop cher aux musées",
+            "Qu'il cache une décision que personne n'a votée : que le musée sait mieux que les gens d'où vient l'objet",
+            "Qu'il est trop ancien pour être discuté",
+            "Qu'il vient des gouvernements, pas des musées"
           ],
-          "answer": "Que les intérêts de l'institution passent avant ceux de la communauté d'origine"
+          "answer": "Qu'il cache une décision que personne n'a votée : que le musée sait mieux que les gens d'où vient l'objet"
         },
         {
-          "q": "Quel est le fond du problème ?",
+          "q": "Au fond, de quoi s'agit-il, selon le texte ?",
           "options": [
-            "Qui paie la restitution",
-            "Où la conservation est la meilleure",
-            "Qui a le droit d'interpréter un objet, et pour qui",
-            "Qui contrôle le patrimoine"
+            "De vitrines et de température",
+            "De qui raconte l'histoire d'un objet, et pour qui",
+            "Du prix des billets d'entrée",
+            "Du nombre de visiteurs par an"
           ],
-          "answer": "Qui a le droit d'interpréter un objet, et pour qui"
+          "answer": "De qui raconte l'histoire d'un objet, et pour qui"
         }
       ]
     },
     {
       "id": "rcp_u15_02",
       "unit": 15,
-      "level": 4,
-      "title": "La littérature et l'empathie",
-      "text": "L'idée que lire de la fiction littéraire développe l'empathie a été à la fois saluée et contestée. Des expériences, notamment celles de Kidd et Castano publiées dans Science, ont montré que lire de la littérature, plutôt que de la fiction populaire ou des essais, améliore la « théorie de l'esprit » : la capacité à comprendre que les autres ont des croyances et des intentions différentes des nôtres. Le mécanisme proposé est l'immersion dans la vie intérieure de personnages complexes et moralement ambigus. Les critiques soulignent les difficultés de reproduction de ces résultats et se demandent s'ils se traduisent dans les comportements réels. Malgré tout, l'idée que la lecture régulière d'œuvres exigeantes change notre compréhension des autres est assez solide pour justifier la valeur sociale de la culture littéraire.",
+      "level": 3,
+      "title": "Est-ce que les romans nous apprennent à comprendre les autres ?",
+      "text": "Les gens qui aiment les livres disent souvent que lire des romans nous rend plus gentils. Pendant longtemps, c'était seulement une jolie idée. Puis des chercheurs, Kidd et Castano, l'ont testée. Ils ont demandé à un groupe de lire des romans exigeants et à un autre de lire des histoires populaires ou des textes vrais. Après, le premier groupe a mieux réussi un exercice simple : deviner ce qu'une autre personne ressentait ou pensait. Leur explication est facile à suivre. Dans un roman exigeant, on passe des heures dans la tête d'un personnage difficile, qui n'est ni simplement bon ni simplement mauvais. Les autres genres d'histoires font ça moins souvent. Tout le monde n'accepte pas ce résultat : des études plus récentes n'ont pas toujours trouvé la même chose, et bien réussir un test n'est pas la même chose que bien se conduire avec un vrai voisin. L'idée générale est quand même prise au sérieux aujourd'hui.",
       "questions": [
         {
-          "q": "Qu'ont montré Kidd et Castano ?",
+          "q": "Qu'a mieux réussi le groupe qui avait lu des romans exigeants ?",
           "options": [
-            "Une amélioration du vocabulaire",
-            "Une amélioration mesurable de la théorie de l'esprit",
-            "Moins d'anxiété",
-            "Que la littérature est moins captivante"
+            "Un exercice de mémoire",
+            "Deviner ce qu'une autre personne ressentait ou pensait",
+            "Un test de vocabulaire",
+            "Un exercice de calcul"
           ],
-          "answer": "Une amélioration mesurable de la théorie de l'esprit"
+          "answer": "Deviner ce qu'une autre personne ressentait ou pensait"
         },
         {
-          "q": "Quel mécanisme est proposé ?",
+          "q": "Quelle explication donnent les chercheurs ?",
           "options": [
-            "La diversité culturelle des situations",
-            "L'immersion dans la vie intérieure de personnages complexes et ambigus",
-            "La complexité des récits",
-            "L'identification aux héros"
+            "Les romans sont plus longs que les autres livres",
+            "Dans un roman exigeant, on passe des heures dans la tête d'un personnage difficile",
+            "Les lecteurs de romans sont plus âgés",
+            "Les romans se lisent lentement"
           ],
-          "answer": "L'immersion dans la vie intérieure de personnages complexes et ambigus"
+          "answer": "Dans un roman exigeant, on passe des heures dans la tête d'un personnage difficile"
         },
         {
-          "q": "Quelle critique est formulée ?",
+          "q": "Pourquoi tout le monde n'accepte-t-il pas ce résultat ?",
           "options": [
-            "L'échantillon était étudiant",
-            "Les lecteurs étaient déjà empathiques",
-            "Les résultats sont difficiles à reproduire et peut-être sans effet réel",
-            "La définition était trop large"
+            "Parce que l'étude n'a jamais été publiée",
+            "Parce que des études plus récentes n'ont pas toujours trouvé la même chose et qu'un test n'est pas la vraie vie",
+            "Parce que les chercheurs ont été payés par des éditeurs",
+            "Parce que les participants étaient trop nombreux"
           ],
-          "answer": "Les résultats sont difficiles à reproduire et peut-être sans effet réel"
+          "answer": "Parce que des études plus récentes n'ont pas toujours trouvé la même chose et qu'un test n'est pas la vraie vie"
         }
       ]
     },
     {
       "id": "rcp_u15_03",
       "unit": 15,
-      "level": 4,
-      "title": "Économie de l'art et valeur culturelle",
-      "text": "La valeur marchande d'une œuvre et sa valeur culturelle ne vont pas toujours ensemble. Un tableau peut atteindre des dizaines de millions aux enchères alors que son auteur est mort dans la misère ; à l'inverse, des œuvres très importantes, surtout dans les traditions populaires et non occidentales, n'ont presque aucune valeur marchande. Le marché de l'art fonctionne moins pour financer la création que pour stocker et transmettre la richesse entre les riches, le prestige culturel de l'art rendant cette fonction acceptable. Cela ne veut pas dire que le marché ne produit rien de précieux. Mais succès commercial et valeur culturelle sont deux choses distinctes, et défendre le financement de la culture uniquement par ses retombées économiques sous-estime ce qu'elle apporte vraiment.",
+      "level": 3,
+      "title": "Pourquoi l'art cher n'est pas toujours l'art important",
+      "text": "Le prix d'une œuvre d'art et sa valeur pour une culture sont deux choses différentes, et elles ne vont souvent pas ensemble. Un tableau peut se vendre quarante millions alors que la personne qui l'a peint est morte sans rien. En même temps, une musique, un tissu ou une poterie qui comptent énormément pour une communauté ne valent presque rien dans une vente aux enchères. Il faut le dire clairement : le marché de l'art n'est pas d'abord une façon de payer les gens pour faire du bon art. Il fonctionne plutôt comme une banque pour des acheteurs riches, et la beauté des objets rend cet usage respectable. Ça ne veut pas dire que le marché ne paie jamais de grandes œuvres : il le fait. Mais le prix et l'importance restent deux choses séparées. Quand un gouvernement décide combien dépenser pour la culture en regardant seulement l'argent qui revient, il mesure la mauvaise chose.",
       "questions": [
         {
-          "q": "Quel lien entre valeur marchande et valeur culturelle ?",
+          "q": "Quel exemple le texte donne-t-il de l'écart entre prix et valeur ?",
           "options": [
-            "Elles vont toujours ensemble",
-            "Elles ne vont pas toujours ensemble",
-            "La valeur marchande est toujours plus haute",
-            "La valeur culturelle suit le marché"
+            "Un tableau vendu quarante millions alors que son auteur est mort sans rien",
+            "Un musée qui ferme faute d'argent",
+            "Un artiste qui refuse de vendre",
+            "Une vente aux enchères annulée"
           ],
-          "answer": "Elles ne vont pas toujours ensemble"
+          "answer": "Un tableau vendu quarante millions alors que son auteur est mort sans rien"
         },
         {
-          "q": "Quelle est la fonction principale du marché de l'art ?",
+          "q": "À quoi ressemble le marché de l'art, selon le texte ?",
           "options": [
-            "Financer la création de valeur",
-            "Stocker et transmettre la richesse, légitimé par le prestige culturel",
-            "Donner à chaque œuvre sa vraie valeur",
-            "Soutenir les artistes vivants"
+            "À une école pour les jeunes artistes",
+            "À une banque pour des acheteurs riches",
+            "À un musée public",
+            "À un journal spécialisé"
           ],
-          "answer": "Stocker et transmettre la richesse, légitimé par le prestige culturel"
+          "answer": "À une banque pour des acheteurs riches"
         },
         {
-          "q": "Que dit le texte des arguments économiques ?",
+          "q": "Quelle erreur fait un gouvernement qui juge la culture par l'argent qu'elle rapporte ?",
           "options": [
-            "Ce sont les plus convaincants",
-            "Ils mesurent toute la valeur",
-            "Ils sous-estiment ce que la culture apporte vraiment",
-            "Ils ne valent que pour le cinéma"
+            "Il dépense trop",
+            "Il mesure la mauvaise chose",
+            "Il aide seulement les grands musées",
+            "Il oublie de payer les artistes"
           ],
-          "answer": "Ils sous-estiment ce que la culture apporte vraiment"
+          "answer": "Il mesure la mauvaise chose"
         }
       ]
     },
@@ -1838,37 +1838,37 @@
       "unit": 16,
       "level": 4,
       "title": "L'échec des start-up et le biais du survivant",
-      "text": "Le récit populaire de l'entrepreneuriat repose sur quelques succès exceptionnels : la start-up née dans un garage devenue multinationale. Ce récit déforme la réalité en rendant invisibles les très nombreuses entreprises qui ont tenté la même chose et ont échoué. C'est le biais du survivant, et il influence aussi les conseils donnés aux entrepreneurs. Si les fondateurs à succès partagent certains traits (goût du risque, concentration, capacité à pivoter), on ne peut pas conclure que ces traits expliquent leur réussite sans vérifier que ceux qui ont échoué ne les avaient pas. Souvent, ils les avaient : la différence tenait aux circonstances, au bon moment et à la chance. Cela ne veut pas dire que l'effort ne compte pas, mais qu'il compte moins que ne le laisse croire le récit des survivants.",
+      "text": "L'histoire qu'on nous raconte sur la création d'entreprise est faite presque uniquement de gagnants : l'entreprise née dans un garage qui finit par valoir des milliards, le jeune fondateur devenu riche du premier coup. Le problème de cette histoire n'est pas qu'elle soit fausse. C'est qu'on n'entend jamais l'autre. Pour chaque entreprise qui a réussi, des centaines ont fait les mêmes choses et ont fermé, et comme elles ont fermé, personne n'a écrit sur elles. On appelle ça le biais du survivant, et il fait de vrais dégâts, parce qu'il façonne les conseils donnés aux nouveaux fondateurs. Imaginons qu'on regarde ceux qui ont réussi et qu'on trouve qu'ils ont tous pris de gros risques, travaillé de longues heures et su changer de direction. On ne peut pas en conclure que ces habitudes ont causé leur succès. Pour ça, il faudrait montrer que ceux qui ont échoué ne les avaient pas — et le plus souvent, ils les avaient. Ce qui séparait les deux groupes, c'était en général le moment, l'état du marché et la chance.",
       "questions": [
         {
-          "q": "Qu'est-ce que le biais du survivant ?",
+          "q": "Pourquoi l'histoire habituelle de la création d'entreprise pose-t-elle problème ?",
           "options": [
-            "Les anciens conseillent les jeunes",
-            "La déformation causée par l'étude des seuls succès",
-            "L'avantage des entrepreneurs en série",
-            "Croire que la persévérance paie toujours"
+            "Parce qu'elle est fausse",
+            "Parce qu'on n'entend jamais l'histoire de celles qui ont fermé",
+            "Parce qu'elle est trop ancienne",
+            "Parce qu'elle vient des gouvernements"
           ],
-          "answer": "La déformation causée par l'étude des seuls succès"
+          "answer": "Parce qu'on n'entend jamais l'histoire de celles qui ont fermé"
         },
         {
-          "q": "Quel problème logique le texte relève-t-il ?",
+          "q": "Pourquoi ne peut-on pas conclure que les habitudes des gagnants ont causé leur succès ?",
           "options": [
-            "Il y a trop peu de succès",
-            "On ne peut pas dire qu'un trait explique le succès sans vérifier que les échecs ne l'avaient pas",
-            "Les traits changent trop",
-            "Ils dépendent de la culture"
+            "Parce que les gagnants mentent souvent",
+            "Parce que ceux qui ont échoué avaient le plus souvent les mêmes habitudes",
+            "Parce que personne ne les a interrogés",
+            "Parce que ces habitudes sont impossibles à mesurer"
           ],
-          "answer": "On ne peut pas dire qu'un trait explique le succès sans vérifier que les échecs ne l'avaient pas"
+          "answer": "Parce que ceux qui ont échoué avaient le plus souvent les mêmes habitudes"
         },
         {
-          "q": "Que dit le texte de la chance ?",
+          "q": "Qu'est-ce qui séparait en général les deux groupes ?",
           "options": [
-            "Elle est séparée du talent",
-            "Elle explique tout",
-            "Elle compte plus que ne le laisse croire le récit des survivants",
-            "On la provoque en se préparant"
+            "Le niveau d'études",
+            "Le moment, l'état du marché et la chance",
+            "Le pays d'origine",
+            "L'argent de départ"
           ],
-          "answer": "Elle compte plus que ne le laisse croire le récit des survivants"
+          "answer": "Le moment, l'état du marché et la chance"
         }
       ]
     },
@@ -1876,38 +1876,38 @@
       "id": "rcp_u17_01",
       "unit": 17,
       "level": 4,
-      "title": "Le recul démocratique de l'intérieur",
-      "text": "Au début du XXIe siècle, la plus grande menace pour la démocratie n'est pas venue de l'armée ou d'un coup d'État, mais de l'érosion progressive des institutions par des dirigeants élus démocratiquement. C'est le recul démocratique, et il opère à travers les mécanismes démocratiques : les élections ont lieu, les tribunaux fonctionnent, le Parlement siège, mais chaque institution est peu à peu affaiblie, remplie de fidèles ou discréditée. Le processus commence souvent par des attaques contre les obstacles : justice indépendante, presse libre, commission électorale autonome, présentées comme des corrections nécessaires. Quand les dégâts sont graves, les institutions qui auraient pu résister sont déjà compromises. Il est bien plus difficile de réparer que de prévenir : la vigilance a un coût permanent, mais son absence peut être irréversible.",
+      "title": "Quand les démocraties sont démontées de l'intérieur",
+      "text": "Le plus grand danger pour la démocratie dans ce siècle n'a pas été une armée dans la rue. Ce sont des dirigeants élus qui démontent le système lentement, de l'intérieur, en se servant des règles du système lui-même. Les politologues ont un nom pour ça : le recul démocratique. Ce qui le rend difficile à voir, c'est que tout semble continuer comme avant. On organise des élections. Les tribunaux ouvrent tous les matins. Le parlement se réunit. Mais peu à peu, les tribunaux se remplissent d'amis du gouvernement, la presse qui n'est pas d'accord est étouffée, et les organismes qui comptent les voix perdent leur indépendance. Chaque étape est défendue comme une réparation : ce juge n'était pas impartial, ce journal était corrompu, ces règles étaient dépassées. Quand la plupart des gens comprennent que quelque chose de grave est arrivé, les institutions qui auraient pu l'arrêter ne fonctionnent plus. Et voilà le plus dur : il s'est révélé bien plus facile d'empêcher ça que de le défaire.",
       "questions": [
         {
-          "q": "Qu'est-ce qui distingue le recul démocratique ?",
+          "q": "D'où vient le plus grand danger pour la démocratie, selon le texte ?",
           "options": [
-            "Il vient de l'étranger",
-            "Il opère à travers les mécanismes démocratiques",
-            "Il suspend toujours les élections",
-            "Il naît des crises économiques"
+            "D'une armée dans la rue",
+            "De dirigeants élus qui démontent le système de l'intérieur",
+            "De pays étrangers",
+            "Du manque d'argent public"
           ],
-          "answer": "Il opère à travers les mécanismes démocratiques"
+          "answer": "De dirigeants élus qui démontent le système de l'intérieur"
         },
         {
-          "q": "Quelle est sa première cible ?",
+          "q": "Pourquoi est-ce difficile à voir ?",
           "options": [
-            "Les mairies",
-            "L'armée",
-            "Les institutions qui font obstacle : justice, presse, commission électorale",
-            "Les universités"
+            "Parce que ça se passe très vite",
+            "Parce que tout semble continuer comme avant",
+            "Parce que la presse n'en parle jamais",
+            "Parce que ça n'arrive que dans les petits pays"
           ],
-          "answer": "Les institutions qui font obstacle : justice, presse, commission électorale"
+          "answer": "Parce que tout semble continuer comme avant"
         },
         {
-          "q": "Quel fardeau inégal pèse sur les citoyens ?",
+          "q": "Comment chaque étape est-elle défendue ?",
           "options": [
-            "Ils financent sans profiter",
-            "La vigilance coûte en permanence, mais son absence peut être irréversible",
-            "Ils doivent voter même sans candidat",
-            "Les élites prennent les bénéfices"
+            "Comme une mesure d'urgence militaire",
+            "Comme une réparation : ce juge n'était pas impartial, ce journal était corrompu",
+            "Comme une demande des électeurs",
+            "Comme une obligation internationale"
           ],
-          "answer": "La vigilance coûte en permanence, mais son absence peut être irréversible"
+          "answer": "Comme une réparation : ce juge n'était pas impartial, ce journal était corrompu"
         }
       ]
     },
@@ -1954,38 +1954,38 @@
       "id": "rcp_u17_03",
       "unit": 17,
       "level": 4,
-      "title": "L'éthique de l'intervention humanitaire",
-      "text": "La « responsabilité de protéger », adoptée par l'ONU en 2005, voulait créer une nouvelle norme : la souveraineté d'un État n'est pas un bouclier absolu quand un gouvernement commet ou laisse commettre des atrocités de masse contre sa population. C'était un changement profond : la souveraineté devenait conditionnelle, liée au respect de ses devoirs envers les citoyens. En pratique, l'application a été très inégale et a suivi les intérêts des membres permanents du Conseil de sécurité plutôt qu'un principe. On est intervenu quand cela arrangeait les grandes puissances, et on a bloqué l'intervention sinon. Cette incohérence est elle-même nuisible : une norme appliquée de façon sélective ne protège pas ceux qu'elle prétend protéger et discrédite les institutions qui l'invoquent.",
+      "title": "Quand un pays doit-il intervenir dans un autre ?",
+      "text": "En 2005, les Nations unies ont adopté une idée appelée la responsabilité de protéger. Jusque-là, un gouvernement pouvait faire presque tout à l'intérieur de ses frontières sans rendre de comptes à personne : c'était le sens d'être un État souverain. La nouvelle idée a changé les termes. Un État garde cette protection, disait-elle, seulement tant qu'il s'occupe de sa population. Si un gouvernement tue les siens à grande échelle, ou laisse faire, le reste du monde peut intervenir. Sur le papier, c'était un changement profond. Dans les faits, ça a très mal marché. La décision appartient aux cinq pays qui ont un siège permanent au Conseil de sécurité, et ils s'en sont servis quand ça les arrangeait et l'ont bloquée quand ça ne les arrangeait pas. C'est pire que ça en a l'air. Une règle appliquée aux uns et pas aux autres ne trahit pas seulement ceux pour qui elle a été écrite : elle apprend à tous ceux qui regardent qu'elle n'a jamais été faite pour eux.",
       "questions": [
         {
-          "q": "Qu'a établi la responsabilité de protéger ?",
+          "q": "Qu'est-ce que la responsabilité de protéger a changé ?",
           "options": [
-            "Une souveraineté absolue",
-            "Une souveraineté conditionnelle, liée aux devoirs envers les citoyens",
-            "Un droit d'intervention dans tout conflit",
-            "Des poursuites contre tout gouvernement"
+            "Un État garde sa protection seulement tant qu'il s'occupe de sa population",
+            "Les frontières ne comptent plus",
+            "Tous les pays doivent envoyer des soldats",
+            "Les Nations unies ont été supprimées"
           ],
-          "answer": "Une souveraineté conditionnelle, liée aux devoirs envers les citoyens"
+          "answer": "Un État garde sa protection seulement tant qu'il s'occupe de sa population"
         },
         {
-          "q": "Qu'est-ce qui a guidé son application ?",
+          "q": "Pourquoi ça a mal marché dans les faits ?",
           "options": [
-            "Un principe cohérent",
-            "La gravité des violations",
-            "Les intérêts des membres permanents du Conseil de sécurité",
-            "Les organisations régionales"
+            "Parce que personne n'a signé le texte",
+            "Parce que la décision appartient aux cinq pays du Conseil de sécurité, qui s'en servent quand ça les arrange",
+            "Parce que les interventions coûtent trop cher",
+            "Parce que les pays concernés ont refusé"
           ],
-          "answer": "Les intérêts des membres permanents du Conseil de sécurité"
+          "answer": "Parce que la décision appartient aux cinq pays du Conseil de sécurité, qui s'en servent quand ça les arrange"
         },
         {
-          "q": "Pourquoi l'application sélective est-elle nuisible ?",
+          "q": "Qu'apprend une règle appliquée aux uns et pas aux autres, selon le texte ?",
           "options": [
-            "Elle rend les interventions plus dangereuses",
-            "Elle empêche de futurs accords",
-            "Elle ne protège pas et discrédite les institutions qui l'invoquent",
-            "Elle donne trop de pouvoir au Conseil"
+            "Qu'il faut la rendre plus sévère",
+            "À tous ceux qui regardent qu'elle n'a jamais été faite pour eux",
+            "Que les institutions sont inutiles",
+            "Qu'il vaut mieux ne rien écrire"
           ],
-          "answer": "Elle ne protège pas et discrédite les institutions qui l'invoquent"
+          "answer": "À tous ceux qui regardent qu'elle n'a jamais été faite pour eux"
         }
       ]
     },
@@ -1993,38 +1993,38 @@
       "id": "rcp_u18_01",
       "unit": 18,
       "level": 4,
-      "title": "Les neurosciences de la créativité",
-      "text": "Au début du XXIe siècle, le modèle dominant faisait de l'attention concentrée et analytique la forme idéale du travail intellectuel. Le travail, l'école et la culture de la productivité reposaient sur l'idée que la concentration sans distraction est la condition du travail de valeur. Les neurosciences ont nuancé ce tableau. Le réseau du mode par défaut, un ensemble de régions du cerveau longtemps considéré comme l'état de repos, est en fait l'un des plus actifs quand l'esprit vagabonde. Il intervient dans la mémoire autobiographique, la compréhension des autres, la projection dans l'avenir et, surtout pour la créativité, dans la création spontanée de liens entre des domaines éloignés. Conséquence paradoxale : les conditions les plus favorables à l'intuition créative (l'ennui, la rêverie, un environnement peu exigeant) sont justement celles que la culture du travail actuelle supprime.",
+      "title": "Pourquoi les bonnes idées arrivent quand on arrête de travailler",
+      "text": "Pendant presque tout le siècle dernier, on a cru une chose sur la pensée : qu'elle fonctionne mieux quand elle est serrée, concentrée et sans interruption. Des bureaux, des écoles et toute une industrie du conseil ont été construits sur cette idée. Les recherches sur le cerveau ont rendu le tableau beaucoup plus compliqué. Il existe un groupe de zones du cerveau qui s'allument quand on ne fait rien de particulier : rêver dans un train, marcher sans but, regarder par la fenêtre. Pendant des années, les scientifiques y ont vu le cerveau au repos et n'y ont pas prêté attention. On sait aujourd'hui que c'est un de nos systèmes les plus actifs, et qu'il fait un vrai travail : il repasse notre passé, il imagine ce que les autres pensent, il prépare la suite et — c'est ce qui compte pour les idées neuves — il rapproche des choses qu'on n'avait jamais mises côte à côte. La conclusion est gênante : l'état dans lequel les bonnes idées arrivent le plus est justement celui que le travail moderne supprime en premier.",
       "questions": [
         {
-          "q": "Que pensait-on autrefois du réseau du mode par défaut ?",
+          "q": "Que croyait-on pendant presque tout le siècle dernier ?",
           "options": [
-            "Qu'il servait à la pensée analytique",
-            "Que c'était l'état de repos du cerveau, inactif pendant le vrai travail",
-            "Qu'il gérait les émotions",
-            "Qu'il n'agissait que pendant le sommeil"
+            "Que la pensée fonctionne mieux concentrée et sans interruption",
+            "Que le repos était plus utile que le travail",
+            "Que le cerveau ne change jamais",
+            "Que les idées viennent du hasard"
           ],
-          "answer": "Que c'était l'état de repos du cerveau, inactif pendant le vrai travail"
+          "answer": "Que la pensée fonctionne mieux concentrée et sans interruption"
         },
         {
-          "q": "Quelles fonctions soutient-il ?",
+          "q": "Que fait ce groupe de zones du cerveau, en réalité ?",
           "options": [
-            "Le langage et le calcul",
-            "La mémoire autobiographique, la compréhension des autres, la projection et les associations nouvelles",
-            "La motricité",
-            "La mémoire de travail"
+            "Rien : c'est le cerveau au repos",
+            "Il repasse notre passé, imagine ce que les autres pensent, prépare la suite et rapproche des choses nouvelles",
+            "Il contrôle seulement le sommeil",
+            "Il sert uniquement à la mémoire des mots"
           ],
-          "answer": "La mémoire autobiographique, la compréhension des autres, la projection et les associations nouvelles"
+          "answer": "Il repasse notre passé, imagine ce que les autres pensent, prépare la suite et rapproche des choses nouvelles"
         },
         {
-          "q": "Quelle est la conséquence paradoxale ?",
+          "q": "Pourquoi la conclusion est-elle gênante ?",
           "options": [
-            "La concentration est plus productive qu'on ne le croit",
-            "Les conditions favorables à la créativité sont celles que le travail actuel supprime",
-            "La créativité s'apprend à l'école",
-            "Les créatifs travaillent plus longtemps"
+            "Parce qu'elle coûte cher aux entreprises",
+            "Parce que l'état où les bonnes idées arrivent est celui que le travail moderne supprime en premier",
+            "Parce qu'elle contredit toutes les recherches",
+            "Parce qu'elle ne s'applique qu'aux enfants"
           ],
-          "answer": "Les conditions favorables à la créativité sont celles que le travail actuel supprime"
+          "answer": "Parce que l'état où les bonnes idées arrivent est celui que le travail moderne supprime en premier"
         }
       ]
     },
@@ -2109,46 +2109,46 @@
     {
       "id": "rcp_u19_01",
       "unit": 19,
-      "level": 5,
-      "title": "L'érosion des normes constitutionnelles",
-      "text": "Le recul démocratique, l'érosion progressive des institutions et des normes, est devenu une préoccupation majeure de la science politique. Contrairement aux coups d'État militaires du XXe siècle, il avance par petites mesures, chacune défendable, qui affaiblissent ensemble les contre-pouvoirs. Les dirigeants en place utilisent les outils de la démocratie (majorité, procédures, nominations de juges) pour s'enraciner tout en gardant une façade légitime. La justice est visée en premier : cours constitutionnelles remplies de fidèles, magistrats moins protégés, procureurs indépendants écartés. Viennent ensuite les élections : découpages manipulés, règles de vote durcies pour les opposants, médias contrôlés. Le processus est d'autant plus pernicieux qu'il reste légal : il est difficile de dire à quel moment la démocratie s'est éteinte. On parle de « hardball constitutionnel » pour ces tactiques légales mais douteuses qui repoussent les limites admises.",
+      "level": 4,
+      "title": "Pourquoi les gens arrêtent de voter",
+      "text": "Dans beaucoup de pays, moins de gens votent aujourd'hui qu'il y a quarante ans, et la baisse n'est pas la même partout. Chez les gens qui gagnent bien leur vie et qui ont fait des études longues, la participation tient. Chez les jeunes, les gens aux bas salaires et ceux qui vivent là où l'industrie a fermé, elle s'est effondrée. L'explication habituelle, c'est que ces électeurs sont paresseux ou qu'ils s'en moquent. Les études disent autre chose. Demandez-leur : ils vous expliqueront en détail ce qui ne va pas dans leur ville et dans leur hôpital. Ce qu'ils ont arrêté de croire, c'est qu'un bulletin dans une urne changera quoi que ce soit. Cette idée ne vient pas de nulle part : dans beaucoup de ces endroits, des gouvernements de toutes les couleurs sont venus, ont promis à peu près la même chose et ont laissé peu de traces. Ça crée une boucle difficile à casser. Les partis regardent qui vote vraiment et écrivent leurs programmes pour ces gens-là, ce qui donne à ceux qui sont restés chez eux une raison de plus d'y rester la fois suivante.",
       "questions": [
         {
-          "q": "En quoi le recul actuel diffère-t-il des effondrements passés ?",
+          "q": "Chez qui la participation a-t-elle le plus baissé ?",
           "options": [
-            "Il vient de l'étranger",
-            "Il avance par petites mesures défendables, sans coup d'État",
-            "Il est mené par l'armée",
-            "Il touche surtout l'économie"
+            "Chez les gens qui ont fait des études longues",
+            "Chez les jeunes, les bas salaires et ceux qui vivent là où l'industrie a fermé",
+            "Chez les habitants des grandes villes",
+            "Chez les personnes âgées"
           ],
-          "answer": "Il avance par petites mesures défendables, sans coup d'État"
+          "answer": "Chez les jeunes, les bas salaires et ceux qui vivent là où l'industrie a fermé"
         },
         {
-          "q": "Pourquoi est-il si pernicieux ?",
+          "q": "Qu'est-ce que ces électeurs ont arrêté de croire ?",
           "options": [
-            "Une grande partie du peuple le soutient",
-            "Il vise l'économie",
-            "Il reste légal, si bien qu'on ne voit pas quand la démocratie s'éteint",
-            "Il est organisé de l'étranger"
+            "Que les problèmes de leur ville sont réels",
+            "Qu'un bulletin dans une urne changera quoi que ce soit",
+            "Que les élections ont lieu",
+            "Que les partis existent"
           ],
-          "answer": "Il reste légal, si bien qu'on ne voit pas quand la démocratie s'éteint"
+          "answer": "Qu'un bulletin dans une urne changera quoi que ce soit"
         },
         {
-          "q": "Que désigne le « hardball constitutionnel » ?",
+          "q": "Comment se referme la boucle, selon le texte ?",
           "options": [
-            "Des affrontements violents",
-            "Des tactiques légales mais douteuses qui repoussent les limites admises",
-            "Les référendums",
-            "Les recours contre les élections"
+            "Les partis écrivent leurs programmes pour ceux qui votent déjà, ce qui donne aux autres une raison de plus de rester chez eux",
+            "Les gouvernements interdisent de voter",
+            "Les jeunes partent vivre ailleurs",
+            "Les journaux arrêtent d'en parler"
           ],
-          "answer": "Des tactiques légales mais douteuses qui repoussent les limites admises"
+          "answer": "Les partis écrivent leurs programmes pour ceux qui votent déjà, ce qui donne aux autres une raison de plus de rester chez eux"
         }
       ]
     },
     {
       "id": "rcp_u19_02",
       "unit": 19,
-      "level": 5,
+      "level": 4,
       "title": "Populisme et politique du ressentiment",
       "text": "Le populisme n'est pas tant une idéologie qu'une logique politique : il présente la politique comme une lutte morale entre un « peuple » vertueux et homogène et une « élite » corrompue. Cette vision manichéenne, qui réduit la complexité sociale à une opposition binaire, se retrouve dans des contextes très différents, de la gauche latino-américaine aux nationalistes européens. Sa force vient de sa capacité à exprimer des colères légitimes (insécurité économique, sentiment de déclassement, méfiance envers les institutions) tout en les dirigeant vers des boucs émissaires plutôt que vers des réformes. Les populistes se présentent comme l'incarnation de la volonté populaire face aux contraintes de l'État de droit, ce qui crée une tension avec la démocratie représentative. Les analystes distinguent un populisme « mince », l'appel anti-système, et le contenu idéologique « épais » qui s'y ajoute selon les cas.",
       "questions": [
@@ -2187,7 +2187,7 @@
     {
       "id": "rcp_u19_03",
       "unit": 19,
-      "level": 5,
+      "level": 4,
       "title": "La séparation des pouvoirs et l'État de droit",
       "text": "La séparation des pouvoirs, partage de l'autorité entre législatif, exécutif et judiciaire, a été pensée comme un rempart contre la concentration du pouvoir. Pour Montesquieu, la liberté n'est préservée que si le pouvoir de faire les lois, de les exécuter et de juger appartient à des institutions distinctes qui se contrôlent mutuellement. Aucune démocratie n'atteint une séparation pure ; on vise plutôt un système de freins et de contrepoids. L'indépendance de la justice est essentielle : les juges doivent pouvoir contrôler la légalité des actes de l'exécutif et la constitutionnalité des lois sans craindre de représailles. L'État de droit en dépend. Quand les tribunaux obéissent à l'exécutif, le règne du droit devient le règne des hommes, et les procédures démocratiques deviennent des outils de pouvoir. Le subjonctif, très présent dans la langue juridique française, traduit cette culture de l'obligation : il est essentiel que chaque institution reste dans les limites de ses compétences.",
       "questions": [
@@ -2226,7 +2226,7 @@
     {
       "id": "rcp_u20_01",
       "unit": 20,
-      "level": 5,
+      "level": 4,
       "title": "La connaissance morale et le relativisme",
       "text": "Peut-on connaître la morale comme on connaît les sciences ou les mathématiques ? Les réalistes moraux pensent qu'il existe des faits moraux objectifs, indépendants de ce que croient les individus ou les cultures : une affirmation morale peut être vraie ou fausse, et le progrès moral consiste à s'en rapprocher. Les relativistes, eux, pensent que les normes morales dépendent des cultures et qu'aucun point de vue neutre ne permet de juger une culture supérieure à une autre. Cette position semble tolérante, mais elle a une conséquence troublante : si la morale n'est qu'un consensus culturel, les réformes de Wilberforce ou de Mandela, qui ont défié le consensus de leur époque, n'étaient pas des progrès mais de simples changements de goût. Le constructivisme tente une voie médiane : fonder les normes sur la délibération rationnelle plutôt que sur des faits extérieurs ou un consensus culturel.",
       "questions": [
@@ -2265,7 +2265,7 @@
     {
       "id": "rcp_u20_02",
       "unit": 20,
-      "level": 5,
+      "level": 4,
       "title": "Libre arbitre, déterminisme et responsabilité",
       "text": "Le problème du libre arbitre (pouvons-nous vraiment agir autrement ?) touche directement nos pratiques d'éloge, de blâme et de sanction. Les déterministes stricts affirment que chaque action est le produit inévitable de causes antérieures (gènes, éducation, état du cerveau) que nous n'avons pas choisies ; la responsabilité morale serait donc une illusion, et punir un coupable serait aussi absurde que de blâmer une pierre qui tombe. Les libertariens répondent que l'être humain possède une capacité de choix réellement indéterminée. Les compatibilistes, majoritaires chez les philosophes, refusent ce dilemme : la liberté nécessaire à la responsabilité ne suppose pas d'avoir pu faire autrement au sens métaphysique, mais seulement que l'action découle de nos propres raisons, sans contrainte. Cette position préserve la responsabilité tout en acceptant la vision scientifique d'un monde causalement fermé.",
       "questions": [
@@ -2304,7 +2304,7 @@
     {
       "id": "rcp_u20_03",
       "unit": 20,
-      "level": 5,
+      "level": 4,
       "title": "L'utilitarisme et ses critiques",
       "text": "L'utilitarisme, associé à Bentham et développé par Mill, affirme que la bonne action est celle qui produit le plus grand bien-être pour le plus grand nombre. Il séduit par son esprit démocratique : le bien-être de chacun compte autant. Mais il a de sérieuses objections. La première concerne la justice : il pourrait justifier de punir un innocent ou d'exploiter une minorité si cela profitait à la majorité, ce qui heurte l'idée que les individus ont des droits non négociables. La deuxième concerne l'intégrité : il pourrait nous obliger à renoncer à nos engagements les plus profonds pour un gain collectif minime. Bernard Williams reprochait à une telle morale de pouvoir exiger d'un pacifiste un acte violent pour éviter une violence un peu plus grande. L'utilitarisme des préférences de Peter Singer, centré sur la satisfaction des préférences éclairées plutôt que sur le plaisir et la douleur, répond à certaines objections mais en soulève d'autres.",
       "questions": [
@@ -2811,7 +2811,7 @@
     {
       "id": "rcp_u25_01",
       "unit": 25,
-      "level": 6,
+      "level": 5,
       "title": "Le triangle rhétorique",
       "text": "Le cadre d'Aristote, ethos, pathos et logos, les trois modes de persuasion, reste l'outil le plus durable de la rhétorique parce qu'il reconnaît une chose que des siècles de philosophie n'ont pas pu effacer : les êtres humains ne jugent pas les arguments sur leur seule valeur logique. Le logos, l'appel à la raison par les preuves et le raisonnement, est nécessaire mais insuffisant. Un syllogisme parfait présenté par un orateur dont on se méfie peut échouer, alors qu'un argument plus faible, porté avec l'émotion juste et une intégrité évidente, peut convaincre. Ce n'est pas un défaut que l'éducation corrigerait : c'est ainsi que l'on décide face à la complexité, au manque de temps et à l'information incomplète. L'ethos, la crédibilité de l'orateur, sert de raccourci : comme on ne peut pas tout vérifier soi-même, la confiance dans la source devient un critère raisonnable. Le pathos n'est pas de la manipulation mais une orientation : la colère, la peur, la fierté ou la compassion attirent l'attention sur ce qui est en jeu et rendent possible le jugement rationnel. Le bon rhétoricien sait que ces trois dimensions ne s'opposent pas : elles forment un seul acte de persuasion, où chacune renforce ou affaiblit les autres.",
       "questions": [
@@ -2850,7 +2850,7 @@
     {
       "id": "rcp_u25_02",
       "unit": 25,
-      "level": 6,
+      "level": 5,
       "title": "L'effet de cadrage et le langage politique",
       "text": "L'effet de cadrage, le fait que la façon de présenter un choix ou un argument influence la manière dont on le juge, est l'un des résultats les plus importants des sciences du comportement pour comprendre le discours politique. L'expérience classique de Kahneman et Tversky a montré que les mêmes informations sur une mesure de santé publique produisaient des choix différents selon qu'elles étaient présentées en vies sauvées ou en vies perdues, ce qu'aucun modèle de décision purement rationnelle ne peut expliquer. En politique, le cadrage agit à chaque choix de mots. Appeler la même mesure « impôt sur la fortune », « pénalité sur la réussite » ou « contribution à l'investissement » n'est pas une simple question de vocabulaire : chaque mot active des associations différentes et oriente le jugement avant tout argument. De même, parler de l'immigration comme d'une « crise », d'un « défi », d'un « flux » ou d'une « chance » reflète et renforce des présupposés très différents. Les critiques de cette théorie notent que les publics avertis résistent au cadrage quand ils le repèrent. Mais cette capacité est inégalement répartie et dépend de ressources mentales qui manquent en situation de stress, de manque de temps ou de surcharge d'information.",
       "questions": [
@@ -2889,7 +2889,7 @@
     {
       "id": "rcp_u25_03",
       "unit": 25,
-      "level": 6,
+      "level": 5,
       "title": "Propagande et éthique de la rhétorique",
       "text": "La frontière entre persuasion légitime et propagande est difficile à tracer avec précision, mais cela ne veut pas dire qu'elle n'existe pas. D'un côté, le propagandiste cache son intention, ne choisit que les preuves qui l'arrangent, manipule les émotions pour court-circuiter le jugement et exploite des faiblesses que le public refuserait s'il les voyait. De l'autre, l'orateur transparent présente ouvertement son argument, reconnaît les objections, fait appel aux émotions en proportion de l'enjeu réel et laisse le public juger par lui-même. La plupart des discours politiques se situent entre les deux. La vraie différence n'est pas entre raison et émotion, car la persuasion comme la propagande utilisent l'émotion, mais entre ce qui respecte et ce qui détruit l'autonomie de jugement du public. La propagande se définit non par ce qu'elle dit mais par sa manière de le dire : elle cherche à faire croire sans permettre d'examiner. Le problème est que la même technique, l'image émouvante, le récit personnel, la statistique bien choisie, peut servir l'une ou l'autre. L'éducation rhétorique, qui apprend à reconnaître et à produire ces techniques, est donc autant une compétence civique que linguistique.",
       "questions": [

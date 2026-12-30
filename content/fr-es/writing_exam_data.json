@@ -3600,16 +3600,20 @@
     {
       "unit": 17,
       "type": "correction",
-      "question": "No sé donde se realizará la cumbre sin acento.",
-      "answer": "No sé dónde se realizará la cumbre.",
-      "explanation": "'Dónde' prend un accent dans une question indirecte."
+      "question": "El acuerdo está firmado desde marzo, pero todavía no es en vigor.",
+      "answer": "El acuerdo está firmado desde marzo, pero todavía no está en vigor.",
+      "explanation": "« Estar en vigor » se construit avec « estar », pas « ser » : il s'agit d'un état.",
+      "alternatives": []
     },
     {
       "unit": 17,
       "type": "correction",
-      "question": "Dime que dice el tratado.",
-      "answer": "Dime qué dice el tratado.",
-      "explanation": "Le mot interrogatif 'qué' (même indirect) prend un accent."
+      "question": "Si el tratado se habría firmado antes, la crisis se habría evitado.",
+      "answer": "Si el tratado se hubiera firmado antes, la crisis se habría evitado.",
+      "explanation": "Le conditionnel ne va jamais dans la proposition en « si » : l'espagnol y met le subjonctif passé (« hubiera firmado »).",
+      "alternatives": [
+        "Si el tratado se hubiese firmado antes, la crisis se habría evitado."
+      ]
     },
     {
       "unit": 17,

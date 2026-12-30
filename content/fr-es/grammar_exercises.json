@@ -495,7 +495,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "¿Cómo se dice 'lundi' en español?",
       "options": [
@@ -509,7 +509,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "¿Cómo se dice 'dimanche' en español?",
       "options": [
@@ -523,7 +523,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "El día después de 'lunes' es _____.",
       "options": [
@@ -537,7 +537,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "¿Cómo se dice 'janvier' en español?",
       "options": [
@@ -551,7 +551,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "¿Cómo se dice 'décembre' en español?",
       "options": [
@@ -565,7 +565,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "El mes antes de 'mayo' es _____.",
       "options": [
@@ -579,7 +579,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "¿Cuántos días tiene una semana?",
       "options": [
@@ -593,7 +593,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "¿Cómo se dice 'week-end' en español?",
       "options": [
@@ -607,7 +607,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "En el calendario hispano, el último día de la semana suele ser _____.",
       "options": [
@@ -621,7 +621,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "¿Cómo se dice 'juillet' en español?",
       "options": [
@@ -635,7 +635,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "fill",
       "question": "El día después de 'lunes' es _____.",
       "answer": "martes",
@@ -643,7 +643,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "fill",
       "question": "El mes antes de 'mayo' es _____.",
       "answer": "abril",
@@ -651,7 +651,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "fill",
       "question": "En el calendario hispano, el último día de la semana suele ser _____.",
       "answer": "domingo",
@@ -659,7 +659,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Yo _____ estudiante.",
       "options": [
@@ -673,7 +673,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Ella _____ cansada hoy.",
       "options": [
@@ -687,7 +687,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Nosotros _____ de Argentina.",
       "options": [
@@ -701,7 +701,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "El café _____ caliente ahora mismo.",
       "options": [
@@ -715,7 +715,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Tú _____ muy inteligente.",
       "options": [
@@ -729,7 +729,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "¿Dónde _____ el baño?",
       "options": [
@@ -743,7 +743,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Hoy _____ lunes.",
       "options": [
@@ -757,7 +757,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Mi hermano _____ médico.",
       "options": [
@@ -771,7 +771,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Yo _____ en la escuela ahora.",
       "options": [
@@ -785,7 +785,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "La fiesta _____ en mi casa.",
       "options": [
@@ -799,7 +799,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "fill",
       "question": "Yo _____ estudiante.",
       "answer": "soy",
@@ -807,7 +807,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "fill",
       "question": "Ella _____ cansada hoy.",
       "answer": "está",
@@ -815,7 +815,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "fill",
       "question": "Nosotros _____ de Argentina.",
       "answer": "somos",
@@ -823,7 +823,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "error",
       "question": "Yo está en la escuela ahora.",
       "answer": "Yo estoy en la escuela ahora.",
@@ -1770,7 +1770,7 @@
       "topic": "places_prepositions",
       "unit": 3,
       "type": "choose",
-      "question": "El coche está _____ la casa y el árbol. (entre)",
+      "question": "El coche está _____ la casa y el árbol.",
       "options": [
         "entre",
         "sobre",
@@ -3286,6 +3286,176 @@
         "¿Tienen ustedes tiempo?"
       ],
       "explanation": "'Ustedes' prend la forme de troisième personne du pluriel 'tienen'."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "Hoy _____ mucho frío.",
+      "options": [
+        "hace",
+        "es",
+        "está"
+      ],
+      "answer": "hace",
+      "explanation": "La météo se dit avec hacer : hace frío."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "En verano _____ calor.",
+      "options": [
+        "hace",
+        "es",
+        "tiene"
+      ],
+      "answer": "hace",
+      "explanation": "La météo se dit avec hacer : hace calor."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "Yo _____ la tarea por la noche.",
+      "options": [
+        "hago",
+        "haco",
+        "hace"
+      ],
+      "answer": "hago",
+      "explanation": "La forme de yo est irrégulière : hago."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "¿Qué _____ tú los sábados?",
+      "options": [
+        "haces",
+        "hace",
+        "hacer"
+      ],
+      "answer": "haces",
+      "explanation": "La forme de tú est haces."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "Hace _____ viento en la playa.",
+      "options": [
+        "mucho",
+        "muy",
+        "mucha"
+      ],
+      "answer": "mucho",
+      "explanation": "Viento est un nom masculin : mucho, jamais muy."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "No hace sol: _____ nublado.",
+      "options": [
+        "está",
+        "hace",
+        "es"
+      ],
+      "answer": "está",
+      "explanation": "Les nuages vont avec estar : está nublado."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "En Londres _____ mucho.",
+      "options": [
+        "llueve",
+        "hace lluvia",
+        "es lluvia"
+      ],
+      "answer": "llueve",
+      "explanation": "La pluie a son verbe : llueve, comme il pleut."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "Mi madre _____ una torta deliciosa.",
+      "options": [
+        "hace",
+        "hacen",
+        "hago"
+      ],
+      "answer": "hace",
+      "explanation": "Troisième personne : hace."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "Nosotros _____ ejercicio todos los días.",
+      "options": [
+        "hacemos",
+        "hacimos",
+        "hacen"
+      ],
+      "answer": "hacemos",
+      "explanation": "La forme de nosotros est régulière : hacemos."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "Hoy _____ buen tiempo. ¡Vamos al parque!",
+      "options": [
+        "hace",
+        "es",
+        "está"
+      ],
+      "answer": "hace",
+      "explanation": "Hace buen tiempo = il fait beau."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "fill",
+      "question": "Yo _____ (hacer) la cama cada mañana.",
+      "answer": "hago",
+      "explanation": "Forme de yo : hago."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "fill",
+      "question": "En invierno _____ (hacer) mucho frío aquí.",
+      "answer": "hace",
+      "explanation": "La météo : hace frío."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "error",
+      "question": "Hoy es frío.",
+      "answer": "Hoy hace frío.",
+      "explanation": "Pour la météo, l'espagnol dit hace, pas es."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "error",
+      "question": "Hace muy calor.",
+      "answer": "Hace mucho calor.",
+      "explanation": "Calor est un nom : mucho, pas muy."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "error",
+      "question": "Yo hace la tarea.",
+      "answer": "Yo hago la tarea.",
+      "explanation": "La forme de yo est hago."
     },
     {
       "topic": "poder",
@@ -4821,7 +4991,7 @@
       "topic": "adjective_gender",
       "unit": 6,
       "type": "choose",
-      "question": "La casa es _____. (grande)",
+      "question": "La casa es _____.",
       "options": [
         "grande",
         "grandes",
@@ -5501,7 +5671,7 @@
       "topic": "comparatives",
       "unit": 6,
       "type": "choose",
-      "question": "Mi hermano es más alto _____ yo. (que)",
+      "question": "Mi hermano es más alto _____ yo.",
       "options": [
         "que",
         "como",
@@ -5515,7 +5685,7 @@
       "topic": "comparatives",
       "unit": 6,
       "type": "choose",
-      "question": "Ella es menos alta _____ su hermana. (que)",
+      "question": "Ella es menos alta _____ su hermana.",
       "options": [
         "que",
         "como",
@@ -5641,7 +5811,7 @@
       "topic": "comparatives",
       "unit": 6,
       "type": "fill",
-      "question": "Mi hermano es más alto _____ yo. (que)",
+      "question": "Mi hermano es más alto _____ yo.",
       "answer": "que",
       "explanation": "'Más + adjectif + que' veut dire 'plus... que' — 'que' introduit la comparaison."
     },
@@ -5649,7 +5819,7 @@
       "topic": "comparatives",
       "unit": 6,
       "type": "fill",
-      "question": "Ella es menos alta _____ su hermana. (que)",
+      "question": "Ella es menos alta _____ su hermana.",
       "answer": "que",
       "explanation": "'Menos + adjectif + que' veut dire 'moins... que'."
     },
@@ -5846,6 +6016,152 @@
         "Nosotros recibimos el mapa de la ciudad. (recevoir)"
       ],
       "explanation": "Pretérito régulier en -ir : la forme 'nosotros' se termine en -imos — 'recibimos'."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Como pizza los viernes.» Ici, «como» veut dire…",
+      "options": [
+        "je mange",
+        "comme"
+      ],
+      "answer": "je mange",
+      "explanation": "Devant un aliment : je mange."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Es alto como su padre.» Ici, «como» veut dire…",
+      "options": [
+        "comme",
+        "je mange"
+      ],
+      "answer": "comme",
+      "explanation": "Entre deux choses comparées : comme."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Como estaba cansado, me fui.» Ici, «como» veut dire…",
+      "options": [
+        "comme, puisque",
+        "je mange"
+      ],
+      "answer": "comme, puisque",
+      "explanation": "En tête d'une cause : comme, puisque."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«No tengo tiempo.» Ici, «tiempo» veut dire…",
+      "options": [
+        "la durée",
+        "la météo"
+      ],
+      "answer": "la durée",
+      "explanation": "Avec tener : le temps qu'on a."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Hoy hace mal tiempo.» Ici, «tiempo» veut dire…",
+      "options": [
+        "la météo",
+        "la durée"
+      ],
+      "answer": "la météo",
+      "explanation": "Avec hacer : la météo."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Ya terminé la tarea.» Ici, «ya» veut dire…",
+      "options": [
+        "déjà",
+        "ne… plus"
+      ],
+      "answer": "déjà",
+      "explanation": "Avec un passé : déjà."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Ya no trabajo allí.» Ici, «ya no» veut dire…",
+      "options": [
+        "ne… plus",
+        "déjà"
+      ],
+      "answer": "ne… plus",
+      "explanation": "Ya + no : ne… plus."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«El gato está sobre la cama.» Ici, «sobre» veut dire…",
+      "options": [
+        "sur",
+        "enveloppe"
+      ],
+      "answer": "sur",
+      "explanation": "Devant un lieu : sur."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Camarero, la cuenta, por favor.» Ici, «cuenta» veut dire…",
+      "options": [
+        "l'addition",
+        "le compte"
+      ],
+      "answer": "l'addition",
+      "explanation": "Au restaurant : l'addition."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Me senté en un banco del parque.» Ici, «banco» veut dire…",
+      "options": [
+        "un banc",
+        "une banque"
+      ],
+      "answer": "un banc",
+      "explanation": "Dans un parc : un banc."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "No me di _____ de la hora.",
+      "options": [
+        "cuenta",
+        "tiempo",
+        "banco"
+      ],
+      "answer": "cuenta",
+      "explanation": "Darse cuenta = se rendre compte."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "_____ no vivo con mis padres.",
+      "options": [
+        "Ya",
+        "Como",
+        "Sobre"
+      ],
+      "answer": "Ya",
+      "explanation": "Ya no = ne… plus."
     },
     {
       "topic": "preterite_irregular",
@@ -9915,6 +10231,154 @@
         "Es importante que nosotros prestemos atención a las fuentes. (payer)"
       ],
       "explanation": "'Es importante que' + subjonctif de 'nosotros' : 'prestemos'."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Salgo con mis amigos.» Ici, «salgo» veut dire…",
+      "options": [
+        "je sors",
+        "je salis"
+      ],
+      "answer": "je sors",
+      "explanation": "Salir = sortir."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Estoy constipado.» Ici, «constipado» veut dire…",
+      "options": [
+        "enrhumé",
+        "constipé"
+      ],
+      "answer": "enrhumé",
+      "explanation": "Constipado = enrhumé."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Mi hermana está embarazada.» Ici, «embarazada» veut dire…",
+      "options": [
+        "enceinte",
+        "embarrassée"
+      ],
+      "answer": "enceinte",
+      "explanation": "Embarazada = enceinte."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Tira la basura, por favor.» Ici, «tira» veut dire…",
+      "options": [
+        "jette",
+        "tire"
+      ],
+      "answer": "jette",
+      "explanation": "Tirar = jeter."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«El periódico habla del suceso.» Ici, «suceso» veut dire…",
+      "options": [
+        "l'événement",
+        "le succès"
+      ],
+      "answer": "l'événement",
+      "explanation": "Suceso = événement, fait divers."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Nos vemos pronto.» Ici, «pronto» veut dire…",
+      "options": [
+        "bientôt",
+        "rapide"
+      ],
+      "answer": "bientôt",
+      "explanation": "Pronto = bientôt."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Escribe tu nombre aquí.» Ici, «nombre» veut dire…",
+      "options": [
+        "ton prénom",
+        "ton nombre"
+      ],
+      "answer": "ton prénom",
+      "explanation": "Nombre = prénom, nom. Le nombre = el número."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Si restas 3 de 10, quedan 7.» Ici, «restas» veut dire…",
+      "options": [
+        "tu soustrais",
+        "tu restes"
+      ],
+      "answer": "tu soustrais",
+      "explanation": "Restar = soustraire."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "Hoy no salgo: me _____ en casa.",
+      "options": [
+        "quedo",
+        "resto",
+        "subo"
+      ],
+      "answer": "quedo",
+      "explanation": "Rester = quedarse."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "La película fue un gran _____.",
+      "options": [
+        "éxito",
+        "suceso",
+        "nombre"
+      ],
+      "answer": "éxito",
+      "explanation": "Succès = éxito."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "Esta mesa es muy _____: caben cuatro personas a cada lado.",
+      "options": [
+        "ancha",
+        "larga",
+        "constipada"
+      ],
+      "answer": "ancha",
+      "explanation": "Large = ancho."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "Me da mucha _____ hablar en público.",
+      "options": [
+        "vergüenza",
+        "embarazada",
+        "pronto"
+      ],
+      "answer": "vergüenza",
+      "explanation": "Être embarrassé = tener vergüenza."
     },
     {
       "topic": "reported_speech_basic",
@@ -14547,7 +15011,7 @@
       "topic": "indirect_questions",
       "unit": 17,
       "type": "choose",
-      "question": "Me preguntó _____ yo apoyaba el acuerdo. (si)",
+      "question": "Me preguntó _____ yo apoyaba el acuerdo.",
       "options": [
         "si",
         "que",
@@ -14589,7 +15053,7 @@
       "topic": "indirect_questions",
       "unit": 17,
       "type": "choose",
-      "question": "Nos preguntaron _____ el tratado sería aprobado. (si)",
+      "question": "Nos preguntaron _____ el tratado sería aprobado.",
       "options": [
         "si",
         "que",
@@ -14673,7 +15137,7 @@
       "topic": "indirect_questions",
       "unit": 17,
       "type": "choose",
-      "question": "Le pregunté _____ estaba de acuerdo con la decisión. (si)",
+      "question": "Le pregunté _____ estaba de acuerdo con la decisión.",
       "options": [
         "si",
         "que",
@@ -14687,7 +15151,7 @@
       "topic": "indirect_questions",
       "unit": 17,
       "type": "fill",
-      "question": "Me preguntó _____ yo apoyaba el acuerdo. (si)",
+      "question": "Me preguntó _____ yo apoyaba el acuerdo.",
       "answer": "si",
       "explanation": "'Si' introduit une question indirecte fermée — 'me preguntó si', comme en français."
     },
@@ -21732,7 +22196,7 @@
       "topic": "parallel_structures",
       "unit": 25,
       "type": "choose",
-      "question": "_____ acepto _____ rechazo esta propuesta sin más información. (Ni... ni)",
+      "question": "_____ acepto _____ rechazo esta propuesta sin más información.",
       "options": [
         "Ni...ni",
         "Tanto...como",
@@ -21774,7 +22238,7 @@
       "topic": "parallel_structures",
       "unit": 25,
       "type": "choose",
-      "question": "_____ tiene razón _____ está completamente equivocado; hay matices. (Ni... ni)",
+      "question": "_____ tiene razón _____ está completamente equivocado; hay matices.",
       "options": [
         "Ni...ni",
         "Tanto...como",
@@ -21802,7 +22266,7 @@
       "topic": "parallel_structures",
       "unit": 25,
       "type": "choose",
-      "question": "_____ hay tiempo _____ recursos para este proyecto. (Ni... ni)",
+      "question": "_____ hay tiempo _____ recursos para este proyecto.",
       "options": [
         "Ni...ni",
         "Tanto...como",
@@ -23895,7 +24359,7 @@
       "topic": "rhetorical_questions_humor",
       "unit": 27,
       "type": "choose",
-      "question": "¿_____ lo puedes creer? Se le cayó el pastel encima. (te)",
+      "question": "¿_____ lo puedes creer? Se le cayó el pastel encima.",
       "options": [
         "Te",
         "Se",
@@ -23937,7 +24401,7 @@
       "topic": "rhetorical_questions_humor",
       "unit": 27,
       "type": "choose",
-      "question": "¿_____ imaginas la cara que puso? (te)",
+      "question": "¿_____ imaginas la cara que puso?",
       "options": [
         "Te",
         "Se",
@@ -24029,7 +24493,7 @@
       "topic": "rhetorical_questions_humor",
       "unit": 27,
       "type": "fill",
-      "question": "¿_____ lo puedes creer? Se le cayó el pastel encima. (te)",
+      "question": "¿_____ lo puedes creer? Se le cayó el pastel encima.",
       "answer": "Te",
       "explanation": "'¿Te lo puedes creer?' veut dire 'tu te rends compte ?' — joueur ou incrédule."
     },
@@ -26602,6 +27066,46 @@
       "question": "Estoy seguro que vendrá.",
       "answer": "Estoy seguro de que vendrá.",
       "explanation": "Estar seguro de algo : le de reste devant que."
+    },
+    {
+      "topic": "alphabet",
+      "unit": 1,
+      "type": "fill",
+      "question": "La letra «ñ» se llama _____.",
+      "answer": "eñe",
+      "explanation": "La lettre ñ s'appelle « eñe ». Elle n'existe qu'en espagnol."
+    },
+    {
+      "topic": "alphabet",
+      "unit": 1,
+      "type": "error",
+      "question": "Mi nombre se escribe con be larga y uve corta.",
+      "answer": "Mi nombre se escribe con be y uve.",
+      "explanation": "En Espagne on dit simplement « be » et « uve » ; « be larga » et « uve corta » sont régionaux."
+    },
+    {
+      "topic": "numbers",
+      "unit": 1,
+      "type": "error",
+      "question": "Tengo veinte y dos años.",
+      "answer": "Tengo veintidós años.",
+      "explanation": "De 16 à 29 les nombres s'écrivent en un seul mot : veintidós, pas « veinte y dos »."
+    },
+    {
+      "topic": "numbers",
+      "unit": 1,
+      "type": "fill",
+      "question": "15 se escribe _____.",
+      "answer": "quince",
+      "explanation": "15 = quince. Il ne suit pas le schéma « diez y… »."
+    },
+    {
+      "topic": "greetings",
+      "unit": 1,
+      "type": "fill",
+      "question": "Hasta _____ (à demain).",
+      "answer": "mañana",
+      "explanation": "« Hasta mañana » veut dire « à demain »."
     }
   ]
 }

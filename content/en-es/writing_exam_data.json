@@ -3600,16 +3600,20 @@
     {
       "unit": 17,
       "type": "correction",
-      "question": "No sé donde se realizará la cumbre sin acento.",
-      "answer": "No sé dónde se realizará la cumbre.",
-      "explanation": "'Dónde' in an indirect question takes an accent."
+      "question": "El acuerdo está firmado desde marzo, pero todavía no es en vigor.",
+      "answer": "El acuerdo está firmado desde marzo, pero todavía no está en vigor.",
+      "explanation": "'Estar en vigor' uses 'estar', not 'ser': it describes a state the agreement is in.",
+      "alternatives": []
     },
     {
       "unit": 17,
       "type": "correction",
-      "question": "Dime que dice el tratado.",
-      "answer": "Dime qué dice el tratado.",
-      "explanation": "Question word 'qué' (even indirect) takes an accent."
+      "question": "Si el tratado se habría firmado antes, la crisis se habría evitado.",
+      "answer": "Si el tratado se hubiera firmado antes, la crisis se habría evitado.",
+      "explanation": "'Would have' never goes in the 'si' clause: Spanish uses the past subjunctive there ('hubiera firmado') and the conditional only in the result.",
+      "alternatives": [
+        "Si el tratado se hubiese firmado antes, la crisis se habría evitado."
+      ]
     },
     {
       "unit": 17,

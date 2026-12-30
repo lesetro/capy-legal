@@ -9291,6 +9291,12 @@
           "native": "Mi pareja ya está estudiando frases básicas en japonés.",
           "en": "My partner is already studying basic Japanese phrases.",
           "es": "Mi pareja ya está estudiando frases básicas en japonés."
+        },
+        {
+          "target": "Spring is the best time to see them, isn't it?",
+          "native": "La primavera es la mejor época para verlos, ¿no?",
+          "en": "Spring is the best time to see them, isn't it?",
+          "es": "La primavera es la mejor época para verlos, ¿no?"
         }
       ],
       "vocabulary_keys": [
@@ -9371,6 +9377,12 @@
           "native": "Preferiría un asiento junto a la ventana si está disponible.",
           "en": "I would prefer a window seat if available.",
           "es": "Preferiría un asiento junto a la ventana si está disponible."
+        },
+        {
+          "target": "The next train leaves at ten, doesn't it?",
+          "native": "El próximo tren sale a las diez, ¿no?",
+          "en": "The next train leaves at ten, doesn't it?",
+          "es": "El próximo tren sale a las diez, ¿no?"
         }
       ],
       "vocabulary_keys": [
@@ -9531,6 +9543,12 @@
           "native": "Tiene acceso gratuito al Silver Lounge en el Nivel 3.",
           "en": "You have complimentary access to the Silver Lounge on Level 3.",
           "es": "Tiene acceso gratuito al Silver Lounge en el Nivel 3."
+        },
+        {
+          "target": "You booked the travel insurance, didn't you?",
+          "native": "Contrataste el seguro de viaje, ¿verdad?",
+          "en": "You booked the travel insurance, didn't you?",
+          "es": "Contrataste el seguro de viaje, ¿verdad?"
         }
       ],
       "vocabulary_keys": [
@@ -9771,6 +9789,12 @@
           "native": "Abordá cada diferencia con curiosidad en lugar de con juicio.",
           "en": "Approach every difference with curiosity rather than judgment.",
           "es": "Abordá cada diferencia con curiosidad en lugar de con juicio."
+        },
+        {
+          "target": "Customs are different in every country, aren't they?",
+          "native": "Las costumbres son distintas en cada país, ¿no?",
+          "en": "Customs are different in every country, aren't they?",
+          "es": "Las costumbres son distintas en cada país, ¿no?"
         }
       ],
       "vocabulary_keys": [
@@ -9931,6 +9955,12 @@
           "native": "El autobús pasa cada diez minutos.",
           "en": "The bus runs every ten minutes.",
           "es": "El autobús pasa cada diez minutos."
+        },
+        {
+          "target": "We can walk there from here, can't we?",
+          "native": "Podemos ir caminando desde acá, ¿no?",
+          "en": "We can walk there from here, can't we?",
+          "es": "Podemos ir caminando desde acá, ¿no?"
         }
       ],
       "vocabulary_keys": [
@@ -10011,6 +10041,12 @@
           "native": "Podrías descubrir un nuevo lado de vos mismo que nunca supiste que existía.",
           "en": "You might discover a new side of yourself that you never knew existed.",
           "es": "Podrías descubrir un nuevo lado de vos mismo que nunca supiste que existía."
+        },
+        {
+          "target": "You have traveled alone before, haven't you?",
+          "native": "Ya viajaste solo antes, ¿verdad?",
+          "en": "You have traveled alone before, haven't you?",
+          "es": "Ya viajaste solo antes, ¿verdad?"
         }
       ],
       "vocabulary_keys": [
@@ -10091,6 +10127,12 @@
           "native": "Actualmente estoy cumpliendo un período de preaviso de cuatro semanas.",
           "en": "I am currently serving a four-week notice period.",
           "es": "Actualmente estoy cumpliendo un período de preaviso de cuatro semanas."
+        },
+        {
+          "target": "The manager said that she would call me back on Monday.",
+          "native": "La gerenta dijo que me iba a llamar el lunes.",
+          "en": "The manager said that she would call me back on Monday.",
+          "es": "La gerenta dijo que me iba a llamar el lunes."
         }
       ],
       "vocabulary_keys": [
@@ -10251,6 +10293,12 @@
           "native": "Acordamos una reunión semanal para alinear expectativas.",
           "en": "We agreed on a weekly check-in to align expectations.",
           "es": "Acordamos una reunión semanal para alinear expectativas."
+        },
+        {
+          "target": "He told me that I needed to be more patient with the team.",
+          "native": "Me dijo que tenía que tener más paciencia con el equipo.",
+          "en": "He told me that I needed to be more patient with the team.",
+          "es": "Me dijo que tenía que tener más paciencia con el equipo."
         }
       ],
       "vocabulary_keys": [
@@ -10571,6 +10619,12 @@
           "native": "Una negociación confiada y profesional suele dejar una buena impresión.",
           "en": "Confident, professional negotiation often leaves a good impression.",
           "es": "Una negociación confiada y profesional suele dejar una buena impresión."
+        },
+        {
+          "target": "She explained that they could not raise the budget this year.",
+          "native": "Explicó que no podían subir el presupuesto este año.",
+          "en": "She explained that they could not raise the budget this year.",
+          "es": "Explicó que no podían subir el presupuesto este año."
         }
       ],
       "vocabulary_keys": [
@@ -10811,6 +10865,12 @@
           "native": "Una evaluación de desempeño no es solo una evaluación: es una conversación sobre tu futuro.",
           "en": "A performance review is not just an evaluation — it is a conversation about your future.",
           "es": "Una evaluación de desempeño no es solo una evaluación: es una conversación sobre tu futuro."
+        },
+        {
+          "target": "My boss told me that he was happy with my progress.",
+          "native": "Mi jefe me dijo que estaba contento con mi progreso.",
+          "en": "My boss told me that he was happy with my progress.",
+          "es": "Mi jefe me dijo que estaba contento con mi progreso."
         }
       ],
       "vocabulary_keys": [
@@ -11521,10 +11581,10 @@
           "es": "Los niños en edad escolar normalmente necesitan de nueve a once horas de sueño por noche."
         },
         {
-          "target": "Create an environment where children feel safe to express their emotions.",
-          "native": "Creá un entorno en el que los niños se sientan seguros para expresar sus emociones.",
-          "en": "Create an environment where children feel safe to express their emotions.",
-          "es": "Creá un entorno en el que los niños se sientan seguros para expresar sus emociones."
+          "target": "Make your home a place where children feel safe to talk about their feelings.",
+          "native": "Hacé de tu casa un lugar donde los niños se sientan seguros para hablar de lo que sienten.",
+          "en": "Make your home a place where children feel safe to talk about their feelings.",
+          "es": "Hacé de tu casa un lugar donde los niños se sientan seguros para hablar de lo que sienten."
         },
         {
           "target": "Children learn far more from what we do than from what we say.",
@@ -11835,10 +11895,10 @@
           "es": "La destrucción del hábitat es la principal causa de la extinción de especies."
         },
         {
-          "target": "Captive breeding programs work to rebuild populations of critically endangered species.",
-          "native": "Los programas de cría en cautividad trabajan para reconstruir las poblaciones de especies en peligro crítico.",
-          "en": "Captive breeding programs work to rebuild populations of critically endangered species.",
-          "es": "Los programas de cría en cautividad trabajan para reconstruir las poblaciones de especies en peligro crítico."
+          "target": "Some zoos help the last animals of a species to have babies.",
+          "native": "Algunos zoológicos ayudan a los últimos animales de una especie a tener crías.",
+          "en": "Some zoos help the last animals of a species to have babies.",
+          "es": "Algunos zoológicos ayudan a los últimos animales de una especie a tener crías."
         },
         {
           "target": "The humpback whale recovered from near extinction after the hunting ban.",
@@ -14091,6 +14151,12 @@
           "native": "El compromiso significa mantener el esfuerzo cuando las condiciones que originalmente lo hacían fácil ya no existen.",
           "en": "Commitment means sustaining effort when the conditions that originally made effort easy no longer exist.",
           "es": "El compromiso significa mantener el esfuerzo cuando las condiciones que originalmente lo hacían fácil ya no existen."
+        },
+        {
+          "target": "If we had talked about it sooner, we would have avoided a lot of pain.",
+          "native": "Si lo hubiéramos hablado antes, nos habríamos ahorrado mucho dolor.",
+          "en": "If we had talked about it sooner, we would have avoided a lot of pain.",
+          "es": "Si lo hubiéramos hablado antes, nos habríamos ahorrado mucho dolor."
         }
       ],
       "vocabulary_keys": [
@@ -14171,6 +14237,12 @@
           "native": "Entender las diferencias generacionales requiere distinguir entre diferencias de carácter y circunstanciales.",
           "en": "Understanding generational difference requires distinguishing between character differences and circumstantial ones.",
           "es": "Entender las diferencias generacionales requiere distinguir entre diferencias de carácter y circunstanciales."
+        },
+        {
+          "target": "If his parents had listened, he would have told them the truth.",
+          "native": "Si los padres lo hubieran escuchado, él les habría dicho la verdad.",
+          "en": "If his parents had listened, he would have told them the truth.",
+          "es": "Si los padres lo hubieran escuchado, él les habría dicho la verdad."
         }
       ],
       "vocabulary_keys": [
@@ -14331,6 +14403,12 @@
           "native": "El objetivo de la terapia de pareja no es la felicidad sino la resiliencia: la capacidad de navegar juntos las dificultades.",
           "en": "The goal of couples therapy is not happiness but resilience — the capacity to navigate difficulty together.",
           "es": "El objetivo de la terapia de pareja no es la felicidad sino la resiliencia: la capacidad de navegar juntos las dificultades."
+        },
+        {
+          "target": "If they had asked for help earlier, the marriage could have survived.",
+          "native": "Si hubieran pedido ayuda antes, el matrimonio podría haber sobrevivido.",
+          "en": "If they had asked for help earlier, the marriage could have survived.",
+          "es": "Si hubieran pedido ayuda antes, el matrimonio podría haber sobrevivido."
         }
       ],
       "vocabulary_keys": [
@@ -14491,6 +14569,12 @@
           "native": "La reconciliación —reanudar la relación— es una pregunta separada del perdón y no siempre es aconsejable.",
           "en": "Reconciliation — resuming the relationship — is a separate question from forgiveness and is not always advisable.",
           "es": "La reconciliación —reanudar la relación— es una pregunta separada del perdón y no siempre es aconsejable."
+        },
+        {
+          "target": "If she had apologized at the time, I might have forgiven her.",
+          "native": "Si se hubiera disculpado en su momento, tal vez la habría perdonado.",
+          "en": "If she had apologized at the time, I might have forgiven her.",
+          "es": "Si se hubiera disculpado en su momento, tal vez la habría perdonado."
         }
       ],
       "vocabulary_keys": [
@@ -14863,10 +14947,10 @@
       "audio_filename": "l14_01_ai_future_work.mp3",
       "sentences": [
         {
-          "target": "The current wave of AI development is qualitatively different from previous waves of automation because it encroaches on cognitive rather than purely physical tasks.",
-          "native": "La ola actual de desarrollo de IA es cualitativamente diferente de las olas anteriores de automatización porque se adentra en tareas cognitivas en lugar de puramente físicas.",
-          "en": "The current wave of AI development is qualitatively different from previous waves of automation because it encroaches on cognitive rather than purely physical tasks.",
-          "es": "La ola actual de desarrollo de IA es cualitativamente diferente de las olas anteriores de automatización porque se adentra en tareas cognitivas en lugar de puramente físicas."
+          "target": "This wave of AI is different from earlier machines: it does mental work, not just physical work.",
+          "native": "Esta ola de IA es distinta de las máquinas anteriores: hace trabajo mental, no solo físico.",
+          "en": "This wave of AI is different from earlier machines: it does mental work, not just physical work.",
+          "es": "Esta ola de IA es distinta de las máquinas anteriores: hace trabajo mental, no solo físico."
         },
         {
           "target": "Previous automation displaced specific tasks within jobs; current AI has the potential to displace entire occupational categories.",
@@ -14905,11 +14989,11 @@
           "q": "What makes current AI development different from previous automation waves?",
           "options": [
             "It is faster and cheaper to implement",
-            "It encroaches on cognitive rather than purely physical tasks",
+            "It does mental work, not just physical work",
             "It was developed by private companies rather than governments",
             "It affects only high-income countries"
           ],
-          "answer": "It encroaches on cognitive rather than purely physical tasks"
+          "answer": "It does mental work, not just physical work"
         },
         {
           "q": "Who bears the transition costs of technological displacement disproportionately?",
@@ -15047,10 +15131,10 @@
           "es": "La asimetría entre ataque y defensa es uno de los desafíos fundamentales: es mucho más fácil encontrar una vulnerabilidad que eliminar todas."
         },
         {
-          "target": "Cyber conflict is already a routine feature of geopolitical competition, even if it rarely escalates to the level of kinetic warfare.",
-          "native": "El conflicto cibernético ya es una característica rutinaria de la competencia geopolítica, aunque raramente escala al nivel de la guerra cinética.",
-          "en": "Cyber conflict is already a routine feature of geopolitical competition, even if it rarely escalates to the level of kinetic warfare.",
-          "es": "El conflicto cibernético ya es una característica rutinaria de la competencia geopolítica, aunque raramente escala al nivel de la guerra cinética."
+          "target": "Countries attack each other online all the time now, even when they are not at war.",
+          "native": "Los países se atacan por internet todo el tiempo ahora, incluso cuando no están en guerra.",
+          "en": "Countries attack each other online all the time now, even when they are not at war.",
+          "es": "Los países se atacan por internet todo el tiempo ahora, incluso cuando no están en guerra."
         }
       ],
       "vocabulary_keys": [
@@ -16568,9 +16652,9 @@
         },
         {
           "target": "The gap between stated values and actual behavior remains the central challenge for companies claiming to pursue purpose alongside profit.",
-          "native": "La brecha entre los valores declarados y el comportamiento real sigue siendo el desafío central para las empresas que afirman perseguir un propósito junto con el beneficio.",
+          "native": "La brecha entre los valores declarados y el comportamiento real sigue siendo el desafío central para las empresas que afirman perseguir un propósito junto con la ganancia.",
           "en": "The gap between stated values and actual behavior remains the central challenge for companies claiming to pursue purpose alongside profit.",
-          "es": "La brecha entre los valores declarados y el comportamiento real sigue siendo el desafío central para las empresas que afirman perseguir un propósito junto con el beneficio."
+          "es": "La brecha entre los valores declarados y el comportamiento real sigue siendo el desafío central para las empresas que afirman perseguir un propósito junto con la ganancia."
         }
       ],
       "vocabulary_keys": [

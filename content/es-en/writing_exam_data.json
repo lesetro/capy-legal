@@ -1032,9 +1032,9 @@
     {
       "unit": 5,
       "type": "correction",
-      "question": "Whose is this umbrella?",
+      "question": "Who's umbrella is this?",
       "answer": "Whose umbrella is this?",
-      "explanation": "El orden correcto es 'Whose + sustantivo + verbo'"
+      "explanation": "'Who's' es 'who is'. El posesivo es 'whose': 'Whose umbrella is this?'"
     },
     {
       "unit": 5,
@@ -1090,7 +1090,10 @@
       "type": "correction",
       "question": "Whose bag is those?",
       "answer": "Whose bag is that?",
-      "explanation": "Singular → 'that', no 'those'"
+      "explanation": "Singular → 'that', no 'those'",
+      "alternatives": [
+        "Whose bags are those?"
+      ]
     },
     {
       "unit": 5,
@@ -1268,7 +1271,10 @@
       "type": "correction",
       "question": "I love to plays the guitar.",
       "answer": "I love playing the guitar.",
-      "explanation": "Después de 'love' se usa gerundio o infinitivo, pero no 'to plays'"
+      "explanation": "Después de 'love' se usa gerundio o infinitivo, pero no 'to plays'",
+      "alternatives": [
+        "I love to play the guitar."
+      ]
     },
     {
       "unit": 6,
@@ -1296,7 +1302,10 @@
       "type": "correction",
       "question": "We love go out at weekends.",
       "answer": "We love going out at weekends.",
-      "explanation": "Después de 'love' se usa el gerundio"
+      "explanation": "Después de 'love' se usa el gerundio",
+      "alternatives": [
+        "We love to go out at weekends."
+      ]
     },
     {
       "unit": 6,
@@ -1653,14 +1662,17 @@
       "type": "correction",
       "question": "I have went to Italy twice.",
       "answer": "I have been to Italy twice.",
-      "explanation": "Para experiencias de visitar un lugar: have been to (no have went)"
+      "explanation": "Para experiencias de visitar un lugar: have been to (no have went)",
+      "alternatives": [
+        "I have gone to Italy twice."
+      ]
     },
     {
       "unit": 7,
       "type": "correction",
-      "question": "Did you ever visit Australia?",
+      "question": "Have you ever visit Australia?",
       "answer": "Have you ever visited Australia?",
-      "explanation": "'Ever' para experiencias de vida usa present perfect"
+      "explanation": "El present perfect lleva participio: 'Have you ever visited…?'"
     },
     {
       "unit": 7,
@@ -1686,9 +1698,9 @@
     {
       "unit": 7,
       "type": "correction",
-      "question": "She already packed her bags.",
+      "question": "She has already pack her bags.",
       "answer": "She has already packed her bags.",
-      "explanation": "'Already' con present perfect: has/have + already + past participle"
+      "explanation": "'Already' con present perfect: has/have + already + participio"
     },
     {
       "unit": 7,
@@ -1702,14 +1714,21 @@
       "type": "correction",
       "question": "Have you ever went abroad alone?",
       "answer": "Have you ever been abroad alone?",
-      "explanation": "Para experiencias de estar en un lugar: have been (no have went)"
+      "explanation": "Para experiencias de estar en un lugar: have been (no have went)",
+      "alternatives": [
+        "Have you ever gone abroad alone?"
+      ]
     },
     {
       "unit": 7,
       "type": "correction",
       "question": "They didn't booked the tickets yet.",
       "answer": "They haven't booked the tickets yet.",
-      "explanation": "'Yet' en negativo usa present perfect: haven't/hasn't"
+      "explanation": "'Yet' en negativo usa present perfect: haven't/hasn't",
+      "alternatives": [
+        "They haven't booked the tickets yet",
+        "They have not booked the tickets yet."
+      ]
     },
     {
       "unit": 7,
@@ -1912,7 +1931,10 @@
       "type": "correction",
       "question": "She said me she was tired.",
       "answer": "She told me she was tired.",
-      "explanation": "'Tell' lleva objeto de persona: told me. 'Say' no: she said (that)."
+      "explanation": "'Tell' lleva objeto de persona: told me. 'Say' no: she said (that).",
+      "alternatives": [
+        "She said to me she was tired."
+      ]
     },
     {
       "unit": 8,
@@ -1924,16 +1946,19 @@
     {
       "unit": 8,
       "type": "correction",
-      "question": "Did you ever work abroad?",
+      "question": "Have you ever work abroad?",
       "answer": "Have you ever worked abroad?",
-      "explanation": "'Ever' con experiencias usa present perfect"
+      "explanation": "El present perfect lleva participio: 'Have you ever worked…?'"
     },
     {
       "unit": 8,
       "type": "correction",
       "question": "If she was the boss, she will change everything.",
       "answer": "If she were the boss, she would change everything.",
-      "explanation": "2do condicional: if + were, + would (no 'will')"
+      "explanation": "2do condicional: if + were, + would (no 'will')",
+      "alternatives": [
+        "If she was the boss, she would change everything."
+      ]
     },
     {
       "unit": 8,
@@ -1947,7 +1972,11 @@
       "type": "correction",
       "question": "She told that the meeting was canceled.",
       "answer": "She said that the meeting was canceled.",
-      "explanation": "'Say' no lleva objeto de persona directamente"
+      "explanation": "'Say' no lleva objeto de persona directamente",
+      "alternatives": [
+        "She told me that the meeting was canceled.",
+        "She told us that the meeting was canceled."
+      ]
     },
     {
       "unit": 8,
@@ -2158,7 +2187,10 @@
       "type": "correction",
       "question": "If she takes the medicine, she get better.",
       "answer": "If she takes the medicine, she will get better.",
-      "explanation": "La cláusula resultado del 1er condicional necesita 'will + infinitivo'"
+      "explanation": "La cláusula resultado del 1er condicional necesita 'will + infinitivo'",
+      "alternatives": [
+        "If she takes the medicine, she gets better."
+      ]
     },
     {
       "unit": 9,
@@ -2364,7 +2396,10 @@
       "type": "correction",
       "question": "The animal which it lives in the Arctic is endangered.",
       "answer": "The animal which lives in the Arctic is endangered.",
-      "explanation": "'Which' ya es el sujeto; no se repite con 'it'"
+      "explanation": "'Which' ya es el sujeto; no se repite con 'it'",
+      "alternatives": [
+        "The animal that lives in the Arctic is endangered."
+      ]
     },
     {
       "unit": 10,
@@ -2385,7 +2420,10 @@
       "type": "correction",
       "question": "The scientist what studied climate change won a prize.",
       "answer": "The scientist who studied climate change won a prize.",
-      "explanation": "'What' no se usa en cláusulas relativas; para personas: 'who'"
+      "explanation": "'What' no se usa en cláusulas relativas; para personas: 'who'",
+      "alternatives": [
+        "The scientist that studied climate change won a prize."
+      ]
     },
     {
       "unit": 10,
@@ -2406,7 +2444,10 @@
       "type": "correction",
       "question": "The river which it has been polluted is dangerous.",
       "answer": "The river which has been polluted is dangerous.",
-      "explanation": "'Which' es el sujeto; no se añade 'it'"
+      "explanation": "'Which' es el sujeto; no se añade 'it'",
+      "alternatives": [
+        "The river that has been polluted is dangerous."
+      ]
     },
     {
       "unit": 10,
@@ -4202,10 +4243,10 @@
     {
       "unit": 18,
       "type": "correction",
-      "question": "The data clearly proves that poverty causes crime.",
-      "answer": "The data suggests a correlation between poverty and crime, though causation remains contested.",
+      "question": "By the time the paper is published, the team will have been collected data for three years.",
+      "answer": "By the time the paper is published, the team will have been collecting data for three years.",
       "alternatives": [],
-      "explanation": "Escritura académica usa lenguaje hedged: 'suggests', 'correlation', 'remains contested'."
+      "explanation": "Futuro perfecto continuo: «will have been» pide gerundio («collecting»), no participio. Con participio sale una pasiva («will have been collected») que deja al equipo recolectado a él."
     },
     {
       "unit": 18,
@@ -5733,50 +5774,60 @@
     {
       "unit": 25,
       "type": "correction",
-      "question": "A rhetorical question expects a detailed and thoughtful answer from the audience.",
-      "answer": "A rhetorical question does not expect an answer from the audience — it makes a point through the question itself.",
-      "alternatives": [],
-      "explanation": "Las preguntas retóricas no esperan respuesta; su función es enfatizar o persuadir."
+      "question": "Not only the speaker appealed to emotion, he also misrepresented the data.",
+      "answer": "Not only did the speaker appeal to emotion, he also misrepresented the data.",
+      "alternatives": [
+        "Not only did the speaker appeal to emotion, but he also misrepresented the data."
+      ],
+      "explanation": "Cuando la oración arranca con «Not only», el inglés invierte: «did the speaker appeal». Sin inversión queda agramatical, por más que se entienda."
     },
     {
       "unit": 25,
       "type": "correction",
-      "question": "An ad hominem argument is considered effective in academic debate because it exposes the speaker's bias.",
-      "answer": "An ad hominem argument is considered a logical fallacy in academic debate because it attacks the speaker personally rather than addressing their argument.",
-      "alternatives": [],
-      "explanation": "'Ad hominem' ataca a la persona, no al argumento; es una falacia lógica."
+      "question": "It is the framing, rather than the facts, what shapes public opinion.",
+      "answer": "It is the framing, rather than the facts, that shapes public opinion.",
+      "alternatives": [
+        "It is the framing, rather than the facts, which shapes public opinion."
+      ],
+      "explanation": "En una oración escindida («It is X that...») el nexo es «that», no «what». «What» arma otra estructura: «What shapes public opinion is the framing»."
     },
     {
       "unit": 25,
       "type": "correction",
-      "question": "Framing an issue as a 'public health crisis' rather than a 'personal choice' reflects a neutral, unbiased approach.",
-      "answer": "Framing an issue as a 'public health crisis' rather than a 'personal choice' is a deliberate rhetorical choice that shapes how audiences perceive responsibility.",
-      "alternatives": [],
-      "explanation": "El encuadre nunca es neutral; cada elección de palabras implica una posición."
+      "question": "The committee insisted that the candidate withdraws the loaded term from her speech.",
+      "answer": "The committee insisted that the candidate withdraw the loaded term from her speech.",
+      "alternatives": [
+        "The committee insisted that the candidate should withdraw the loaded term from her speech."
+      ],
+      "explanation": "Subjuntivo: detrás de «insist that», «demand that» o «recommend that» va la forma base del verbo («withdraw»), sin la -s de tercera persona."
     },
     {
       "unit": 25,
       "type": "correction",
-      "question": "Hedging language in an academic argument signals intellectual weakness and should be avoided.",
-      "answer": "Hedging language in an academic argument signals intellectual rigor — it accurately represents the level of certainty the evidence supports.",
+      "question": "Hedging allows writers to avoid to commit themselves to claims the evidence cannot support.",
+      "answer": "Hedging allows writers to avoid committing themselves to claims the evidence cannot support.",
       "alternatives": [],
-      "explanation": "El lenguaje de atenuación en la academia es precisión, no debilidad."
+      "explanation": "«Avoid» siempre va con gerundio: «avoid committing». Nunca con infinitivo."
     },
     {
       "unit": 25,
       "type": "correction",
-      "question": "A loaded term like 'freedom fighter' is more objective than 'guerrilla' because it avoids judgment.",
-      "answer": "A loaded term like 'freedom fighter' is less objective than a neutral descriptor because it embeds a positive evaluation in the label itself.",
-      "alternatives": [],
-      "explanation": "'Freedom fighter' está cargado de connotaciones positivas; no es objetivo."
+      "question": "So persuasive the appeal to pathos was that few listeners noticed the fallacy.",
+      "answer": "So persuasive was the appeal to pathos that few listeners noticed the fallacy.",
+      "alternatives": [
+        "The appeal to pathos was so persuasive that few listeners noticed the fallacy."
+      ],
+      "explanation": "Cuando «so + adjetivo» se adelanta al principio, el verbo pasa delante del sujeto: «was the appeal»."
     },
     {
       "unit": 25,
       "type": "correction",
-      "question": "Ethos is established primarily by using emotional anecdotes that help the audience trust the speaker's feelings.",
-      "answer": "Ethos is established primarily through the speaker's demonstrated expertise, integrity, and credibility — not through emotional anecdotes, which appeal to pathos.",
-      "alternatives": [],
-      "explanation": "'Ethos' = credibilidad del hablante; 'pathos' = apelación emocional."
+      "question": "If the speaker would have acknowledged the counterargument, the audience would have trusted him.",
+      "answer": "Had the speaker acknowledged the counterargument, the audience would have trusted him.",
+      "alternatives": [
+        "If the speaker had acknowledged the counterargument, the audience would have trusted him."
+      ],
+      "explanation": "«Would have» no entra en la condición, solo en la consecuencia. La tercera condicional formal invierte: «Had the speaker acknowledged...»."
     },
     {
       "unit": 25,
@@ -5953,26 +6004,28 @@
     {
       "unit": 26,
       "type": "correction",
-      "question": "Dramatic irony occurs when a character says one thing but means something completely different.",
-      "answer": "Verbal irony occurs when a character says one thing but means something different; dramatic irony occurs when the audience knows something the character does not.",
+      "question": "Having wrote the novel in the first person, the author leaves the reader unable to verify the account.",
+      "answer": "Having written the novel in the first person, the author leaves the reader unable to verify the account.",
       "alternatives": [],
-      "explanation": "Ironía verbal = decir lo contrario de lo que se piensa; ironía dramática = el lector sabe algo que el personaje ignora."
+      "explanation": "En la cláusula de participio perfecto va el participio: «having written». «Wrote» es pasado simple y ahi no entra."
     },
     {
       "unit": 26,
       "type": "correction",
-      "question": "In stream of consciousness, the narrative presents external events without commentary.",
-      "answer": "In stream of consciousness, the narrative presents the unfiltered flow of a character's inner thoughts and feelings as they occur in the mind.",
-      "alternatives": [],
-      "explanation": "El flujo de conciencia captura el pensamiento interior, no eventos externos narrados objetivamente."
+      "question": "The scene describing in the final chapter mirrors the opening of the novel.",
+      "answer": "The scene described in the final chapter mirrors the opening of the novel.",
+      "alternatives": [
+        "The scene that is described in the final chapter mirrors the opening of the novel."
+      ],
+      "explanation": "Relativa reducida en pasiva: la escena no describe, es descrita. Va el participio «described», no el gerundio."
     },
     {
       "unit": 26,
       "type": "correction",
-      "question": "An unreliable narrator is always identified by the use of first-person narration.",
-      "answer": "An unreliable narrator is not necessarily first-person; it is defined by the questionability of their account, which the text reveals through contradictions or gaps.",
+      "question": "By the time the narrator confessed, the reader already suspected the truth for many chapters.",
+      "answer": "By the time the narrator confessed, the reader had already suspected the truth for many chapters.",
       "alternatives": [],
-      "explanation": "La no confiabilidad es una cuestión de perspectiva cuestionable, no de gramática narrativa."
+      "explanation": "Tiempos narrativos: lo que venia pasando antes del momento del relato va en pasado perfecto, «had suspected»."
     },
     {
       "unit": 26,
@@ -5993,26 +6046,26 @@
     {
       "unit": 26,
       "type": "correction",
-      "question": "A literary motif is the main theme of a text, expressed in a single sentence.",
-      "answer": "A literary motif is a recurring element — image, symbol, idea, or phrase — that reinforces the text's themes; the 'main theme' expressed briefly is a thesis, not a motif.",
+      "question": "Never before the motif of the mirror had carried such symbolic weight.",
+      "answer": "Never before had the motif of the mirror carried such symbolic weight.",
       "alternatives": [],
-      "explanation": "El motivo es recurrente y concreto; el tema es la idea abstracta central de la obra."
+      "explanation": "Inversión literaria: con «Never before» al frente, el auxiliar se adelanta al sujeto: «had the motif... carried»."
     },
     {
       "unit": 26,
       "type": "correction",
-      "question": "Catharsis is the dramatic climax of a tragic narrative — the moment of highest tension.",
-      "answer": "Catharsis is the emotional purging — of pity and fear — that Aristotle claimed the audience experiences after witnessing tragedy; it follows the climax rather than constituting it.",
+      "question": "The narrator wondered what did the silence of the house mean.",
+      "answer": "The narrator wondered what the silence of the house meant.",
       "alternatives": [],
-      "explanation": "La catarsis es el efecto emocional en el lector/espectador, no el punto de máxima tensión narrativa."
+      "explanation": "La pregunta indirecta no se arma como pregunta: sin «did» y con el verbo conjugado, «what the silence meant»."
     },
     {
       "unit": 26,
       "type": "correction",
-      "question": "Intertextuality means that a text is entirely original and independent from all previous literary works.",
-      "answer": "Intertextuality means that every text is in dialogue with previous works — whether explicitly through allusion or implicitly through shared conventions.",
+      "question": "The allusion to Homer makes the reader to recall the opening of the Odyssey.",
+      "answer": "The allusion to Homer makes the reader recall the opening of the Odyssey.",
       "alternatives": [],
-      "explanation": "La intertextualidad sostiene que ningún texto es completamente original ni independiente de la tradición literaria."
+      "explanation": "«Make somebody do»: detrás de «make» va el infinitivo sin «to»."
     },
     {
       "unit": 26,
@@ -6157,10 +6210,12 @@
     {
       "unit": 27,
       "type": "correction",
-      "question": "Sarcasm and irony are the same: both involve saying exactly what you mean in a clear and direct way.",
-      "answer": "Sarcasm is a form of irony in which the speaker says the opposite of what they mean, typically with a mocking or hostile tone.",
-      "alternatives": [],
-      "explanation": "Ironía = decir lo contrario de lo que se piensa; sarcasmo = ironía con intención burlona."
+      "question": "The comedian's timing was so precise that the audience didn't barely breathe.",
+      "answer": "The comedian's timing was so precise that the audience barely breathed.",
+      "alternatives": [
+        "The comedian's timing was so precise that the audience hardly breathed."
+      ],
+      "explanation": "«Barely» ya es negativo: con «didn't» quedan dos negaciones y la frase dice lo contrario de lo que busca."
     },
     {
       "unit": 27,
@@ -6173,66 +6228,75 @@
     {
       "unit": 27,
       "type": "correction",
-      "question": "A Modest Proposal by Jonathan Swift is a parody of economic essays of the time.",
-      "answer": "A Modest Proposal by Jonathan Swift is a satire of British colonial policy — not a parody, which would imitate the style of a specific existing work.",
+      "question": "Swift's essay is read as a satire of colonial policy ever since it was published.",
+      "answer": "Swift's essay has been read as a satire of colonial policy ever since it was published.",
       "alternatives": [],
-      "explanation": "La sátira critica la sociedad; la parodia imita el estilo de una obra específica."
+      "explanation": "«Ever since» abre algo que empezo en el pasado y sigue: pide presente perfecto, «has been read»."
     },
     {
       "unit": 27,
       "type": "correction",
-      "question": "Bathos occurs when a narrative builds relentlessly toward a powerful and grand climax.",
-      "answer": "Bathos occurs when a narrative suddenly drops from something grand or serious to something trivial — the opposite of building to a climax.",
+      "question": "No sooner the speech had reached its grand climax than it collapsed into bathos.",
+      "answer": "No sooner had the speech reached its grand climax than it collapsed into bathos.",
       "alternatives": [],
-      "explanation": "El bathos es lo opuesto al clímax: un descenso abrupto de lo elevado a lo ridículo."
+      "explanation": "«No sooner» exige inversión y se cierra con «than»: «No sooner had... than...»."
     },
     {
       "unit": 27,
       "type": "correction",
-      "question": "Black humor is humorous because it avoids any engagement with dark or disturbing subject matter.",
-      "answer": "Black humor is humorous precisely because it engages directly with dark or taboo subjects, using comedy as a way of processing them.",
-      "alternatives": [],
-      "explanation": "El humor negro trata temas oscuros de forma cómica, no los evita."
+      "question": "Black humor lets audiences to laugh at what frightens them most.",
+      "answer": "Black humor lets audiences laugh at what frightens them most.",
+      "alternatives": [
+        "Black humor allows audiences to laugh at what frightens them most."
+      ],
+      "explanation": "«Let somebody do»: detrás de «let» va el infinitivo sin «to», igual que con «make»."
     },
     {
       "unit": 27,
       "type": "correction",
-      "question": "Dramatic irony occurs when a character says one thing while meaning another.",
-      "answer": "Verbal irony occurs when a character says one thing while meaning another; dramatic irony occurs when the audience knows something the character does not.",
-      "alternatives": [],
-      "explanation": "Ironía verbal = lo contrario de lo que se dice; ironía dramática = el lector sabe algo que el personaje ignora."
+      "question": "The joke depends on the audience knowing something that the character doesn't knows it.",
+      "answer": "The joke depends on the audience knowing something that the character does not know.",
+      "alternatives": [
+        "The joke depends on the audience knowing something the character does not know."
+      ],
+      "explanation": "Dos cosas en el mismo lugar: detrás de «doesn't» va la forma base («know») y la relativa no repite el objeto con «it»."
     },
     {
       "unit": 27,
       "type": "correction",
-      "question": "The incongruity theory of humor holds that laughter arises from the satisfaction of confirmed expectations.",
-      "answer": "The incongruity theory of humor holds that laughter arises from violated expectations — the gap between what we expect and what actually occurs.",
+      "question": "What makes us laugh are the gap between what we expect and what actually happens.",
+      "answer": "What makes us laugh is the gap between what we expect and what actually happens.",
       "alternatives": [],
-      "explanation": "La incongruencia viola, no confirma, las expectativas."
+      "explanation": "La oración escindida con «What...» lleva verbo en singular: «is the gap»."
     },
     {
       "unit": 27,
       "type": "correction",
-      "question": "Parody requires no understanding of the original work — only the ability to imitate superficial features.",
-      "answer": "Effective parody requires deep familiarity with the original work — only by understanding its conventions can a parodist successfully subvert them.",
-      "alternatives": [],
-      "explanation": "La parodia efectiva surge del conocimiento profundo, no de la imitación superficial."
+      "question": "A parodist must be familiar with the conventions which he intends to subvert them.",
+      "answer": "A parodist must be familiar with the conventions that he intends to subvert.",
+      "alternatives": [
+        "A parodist must be familiar with the conventions which he intends to subvert.",
+        "A parodist must be familiar with the conventions he intends to subvert."
+      ],
+      "explanation": "La relativa ya trae el objeto adentro: con «them» al final queda repetido."
     },
     {
       "unit": 27,
       "type": "correction",
-      "question": "Situational irony occurs when a character deliberately says the opposite of what they mean.",
-      "answer": "Verbal irony occurs when a character deliberately says the opposite of what they mean; situational irony occurs when events turn out contrary to what was expected.",
+      "question": "Situational irony is when events turn out contrary to what the characters had been expected.",
+      "answer": "Situational irony is when events turn out contrary to what the characters had expected.",
       "alternatives": [],
-      "explanation": "Ironía situacional = circunstancias inesperadas; ironía verbal = decir lo contrario de lo que se piensa."
+      "explanation": "Son los personajes los que esperaban, así que el verbo va en activa: «had expected», no «had been expected»."
     },
     {
       "unit": 27,
       "type": "correction",
-      "question": "Gallows humor is a form of humor that celebrates death and disaster as positive events.",
-      "answer": "Gallows humor acknowledges death and disaster but uses comedy as a coping mechanism — it finds laughter in adversity without celebrating it.",
-      "alternatives": [],
-      "explanation": "El humor de horca afronta las tragedias cómicamente sin glorificarlas."
+      "question": "Gallows humor helps people coping with situations they cannot change.",
+      "answer": "Gallows humor helps people cope with situations they cannot change.",
+      "alternatives": [
+        "Gallows humor helps people to cope with situations they cannot change."
+      ],
+      "explanation": "«Help somebody do» va con infinitivo, con «to» o sin el; con gerundio no."
     },
     {
       "unit": 27,
@@ -6379,58 +6443,63 @@
     {
       "unit": 28,
       "type": "correction",
-      "question": "Nominalization should always be avoided because it is a sign of poor writing.",
-      "answer": "Nominalization is appropriate in formal and academic writing, where it adds precision and creates the required impersonal tone; it becomes problematic only when used to the point of obscuring meaning.",
+      "question": "The implementation of the new reporting standards were delayed by the committee.",
+      "answer": "The implementation of the new reporting standards was delayed by the committee.",
       "alternatives": [],
-      "explanation": "La nominalización es una herramienta válida en el registro formal; el exceso es el problema."
+      "explanation": "El sujeto es «the implementation», singular; «of the new reporting standards» solo lo modifica. Es el error típico de la nominalización: el verbo se va detrás del sustantivo más cercano."
     },
     {
       "unit": 28,
       "type": "correction",
-      "question": "Using 'at this point in time' instead of 'now' makes a sentence more formal and precise.",
-      "answer": "Using 'at this point in time' instead of 'now' is an example of circumlocution — it adds no precision and should be replaced with 'now' even in formal writing.",
-      "alternatives": [],
-      "explanation": "'At this point in time' es un circunloquio que no añade información."
+      "question": "It is recommended that the report is submitted before the end of the quarter.",
+      "answer": "It is recommended that the report be submitted before the end of the quarter.",
+      "alternatives": [
+        "It is recommended that the report should be submitted before the end of the quarter."
+      ],
+      "explanation": "Subjuntivo en registro formal: detrás de «it is recommended that» va la forma base, «be submitted»."
     },
     {
       "unit": 28,
       "type": "correction",
-      "question": "Claiming 'this proves conclusively that X causes Y' is appropriate in academic writing when the findings are strong.",
-      "answer": "In academic writing, 'this suggests a possible relationship between X and Y' is more appropriate even for strong findings — certainty claims must match the evidence.",
+      "question": "The findings suggest that there might to be a relationship between the two variables.",
+      "answer": "The findings suggest that there might be a relationship between the two variables.",
       "alternatives": [],
-      "explanation": "El hedging académico exige que la fuerza de las afirmaciones refleje la fuerza de la evidencia."
+      "explanation": "Los modales («might», «may», «could») van con el infinitivo sin «to»."
     },
     {
       "unit": 28,
       "type": "correction",
-      "question": "Jargon should never appear in professional writing because it alienates readers.",
-      "answer": "Jargon is appropriate in professional writing intended for specialist audiences; it should be explained or avoided only when writing for general audiences.",
+      "question": "The terminology used throughout the abstract are too specialized for a general readership.",
+      "answer": "The terminology used throughout the abstract is too specialized for a general readership.",
       "alternatives": [],
-      "explanation": "La jerga es una herramienta de precisión dentro de comunidades de especialistas."
+      "explanation": "«Terminology» es incontable y va en singular: «is too specialized»."
     },
     {
       "unit": 28,
       "type": "correction",
-      "question": "An executive summary should reproduce the most important sections of a report verbatim for accuracy.",
-      "answer": "An executive summary should distill the key findings and recommendations in the writer's own words — verbatim reproduction defeats the purpose.",
-      "alternatives": [],
-      "explanation": "El resumen ejecutivo condensa y sintetiza; no copia."
+      "question": "Having summarized the key findings, the recommendations were presented to the board.",
+      "answer": "Having summarized the key findings, the author presented the recommendations to the board.",
+      "alternatives": [
+        "After the key findings had been summarized, the recommendations were presented to the board.",
+        "Having summarized the key findings, the author then presented the recommendations to the board."
+      ],
+      "explanation": "Participio colgante: quien resumió tiene que ser el sujeto de la oración. Como esta, las recomendaciones se resumen solas."
     },
     {
       "unit": 28,
       "type": "correction",
-      "question": "Diplomatic language is maximally direct to avoid misunderstanding in high-stakes negotiations.",
-      "answer": "Diplomatic language is deliberately indirect and hedged to preserve deniability, avoid offense, and maintain space for negotiation.",
+      "question": "In diplomatic correspondence the negotiator avoided to state his position directly.",
+      "answer": "In diplomatic correspondence the negotiator avoided stating his position directly.",
       "alternatives": [],
-      "explanation": "La diplomacia requiere atenuación para proteger las relaciones y preservar salidas negociadas."
+      "explanation": "«Avoid» pide gerundio: «avoided stating»."
     },
     {
       "unit": 28,
       "type": "correction",
-      "question": "The passive voice is inappropriate in all formal writing because it introduces personal agency.",
-      "answer": "The passive voice is widely used in formal writing precisely because it removes personal agency, creating an objective, impersonal tone.",
+      "question": "The proposal is believed to have review by three independent assessors.",
+      "answer": "The proposal is believed to have been reviewed by three independent assessors.",
       "alternatives": [],
-      "explanation": "La voz pasiva crea distancia objetiva; es muy valorada en textos académicos y legales."
+      "explanation": "La propuesta no revisa, es revisada: la pasiva en infinitivo perfecto es «to have been reviewed»."
     },
     {
       "unit": 28,
@@ -6443,18 +6512,20 @@
     {
       "unit": 28,
       "type": "correction",
-      "question": "A précis is longer than the original text because it includes the writer's own analysis and commentary.",
-      "answer": "A précis is shorter than the original — typically one-third of its length — and contains only the original ideas, not the writer's commentary.",
-      "alternatives": [],
-      "explanation": "El précis condensa; nunca amplía ni añade perspectiva propia."
+      "question": "A precis should be no longer than a third of the original, nor it should include commentary.",
+      "answer": "A precis should be no longer than a third of the original, nor should it include commentary.",
+      "alternatives": [
+        "A precis should be no longer than a third of the original, and it should not include commentary."
+      ],
+      "explanation": "Detras de «nor» el inglés invierte: «nor should it include»."
     },
     {
       "unit": 28,
       "type": "correction",
-      "question": "Plain language movements advocate replacing all technical terminology with everyday words in all documents.",
-      "answer": "Plain language movements advocate replacing unnecessarily complex or bureaucratic language with clearer alternatives; they do not eliminate necessary technical terminology in specialist contexts.",
+      "question": "Plain language guidelines recommend replacing bureaucratic jargon by clearer alternatives.",
+      "answer": "Plain language guidelines recommend replacing bureaucratic jargon with clearer alternatives.",
       "alternatives": [],
-      "explanation": "El lenguaje llano elimina la complejidad innecesaria, no la precisión técnica necesaria."
+      "explanation": "La colocación es «replace X with Y». «Replace by» aparece solo en la pasiva («was replaced by»)."
     },
     {
       "unit": 28,
@@ -6603,10 +6674,10 @@
     {
       "unit": 29,
       "type": "correction",
-      "question": "She burned her bridges by maintaining excellent relationships with everyone she had previously worked with.",
-      "answer": "She burned her bridges by damaging her relationships with everyone she had previously worked with — she can no longer count on their support.",
+      "question": "She burned her bridges with the whole team and now she cannot count with their support.",
+      "answer": "She burned her bridges with the whole team and now she cannot count on their support.",
       "alternatives": [],
-      "explanation": "'Burn bridges' = destruir relaciones, no mantenerlas."
+      "explanation": "«Count on somebody» es confiar en alguien. «Count with» no existe; es calco del castellano «contar con»."
     },
     {
       "unit": 29,
@@ -6635,42 +6706,48 @@
     {
       "unit": 29,
       "type": "correction",
-      "question": "'Tenacious', 'stubborn', and 'obstinate' are perfect synonyms with no meaningful difference in connotation.",
-      "answer": "'Tenacious' carries a positive connotation of admirable persistence; 'stubborn' is neutral to negative; 'obstinate' implies unreasonable inflexibility and is more negative still.",
+      "question": "He bited the bullet and told the client that the deadline was impossible.",
+      "answer": "He bit the bullet and told the client that the deadline was impossible.",
       "alternatives": [],
-      "explanation": "Los sinónimos parciales difieren en connotación; este es un punto clave del nivel C2."
+      "explanation": "«Bite» es irregular: bite / bit / bitten. Dentro de un modismo el verbo se conjuga igual que siempre."
     },
     {
       "unit": 29,
       "type": "correction",
-      "question": "The phrase 'cut corners' has a positive connotation, suggesting efficiency and finding smarter ways of working.",
-      "answer": "The phrase 'cut corners' has a negative connotation, implying that standards were compromised or proper procedures were skipped to save time or money.",
+      "question": "They cut the corners on the safety checks in order to meet the deadline.",
+      "answer": "They cut corners on the safety checks in order to meet the deadline.",
       "alternatives": [],
-      "explanation": "'Cut corners' = hacer las cosas a medias / saltarse procedimientos; connotación negativa."
+      "explanation": "El modismo es «cut corners», sin artículo. Con «the» pasa a ser literal: cortar las esquinas."
     },
     {
       "unit": 29,
       "type": "correction",
-      "question": "In English, you can 'do' a decision just as naturally as 'make' a decision — both are equally acceptable.",
-      "answer": "In English, the natural collocation is 'make a decision', not 'do a decision' — learners must acquire the conventional pairings that native speakers use automatically.",
-      "alternatives": [],
-      "explanation": "Las colocaciones no siguen reglas lógicas; deben aprenderse como unidades fijas."
+      "question": "The board did a decision about the merger without consulting the technical team.",
+      "answer": "The board made a decision about the merger without consulting the technical team.",
+      "alternatives": [
+        "The board decided about the merger without consulting the technical team."
+      ],
+      "explanation": "La colocación es «make a decision». «Do a decision» no se dice, aunque la gramática cierre."
     },
     {
       "unit": 29,
       "type": "correction",
-      "question": "Idiomatic expressions are fully appropriate in all registers, including formal academic writing.",
-      "answer": "Idiomatic expressions should be avoided in formal academic writing, where precision and register consistency are required; they are appropriate in journalistic, informal, and conversational registers.",
-      "alternatives": [],
-      "explanation": "Las expresiones idiomáticas son informales; en textos académicos se prefiere el lenguaje preciso."
+      "question": "Idiomatic expressions are frowned about in formal academic prose.",
+      "answer": "Idiomatic expressions are frowned upon in formal academic prose.",
+      "alternatives": [
+        "Idiomatic expressions are frowned on in formal academic prose."
+      ],
+      "explanation": "El phrasal verb es «frown upon» (o «frown on»). La preposición es parte del verbo y no se cambia."
     },
     {
       "unit": 29,
       "type": "correction",
-      "question": "'Bite the bullet' means to delay an unpleasant decision until the very last possible moment.",
-      "answer": "'Bite the bullet' means to accept and endure an unpleasant but necessary situation — acting decisively despite discomfort, not delaying.",
-      "alternatives": [],
-      "explanation": "Morder la bala = afrontar algo difícil con estoicismo, no posponerlo."
+      "question": "She let the cat out of the bag before the launch, which it ruined the whole surprise.",
+      "answer": "She let the cat out of the bag before the launch, which ruined the whole surprise.",
+      "alternatives": [
+        "She let the cat out of the bag before the launch, and that ruined the whole surprise."
+      ],
+      "explanation": "«Which» ya es el sujeto de la relativa: con «it» queda el sujeto dos veces."
     },
     {
       "unit": 29,
@@ -6826,82 +6903,86 @@
     {
       "unit": 30,
       "type": "correction",
-      "question": "A précis reproduces the key sentences of the original text verbatim to preserve the author's exact meaning.",
-      "answer": "A précis restates the key ideas in the writer's own words — direct quotation undermines the purpose of demonstrating comprehension and synthesis.",
+      "question": "The mediator explained the client what the disputed clause actually implied.",
+      "answer": "The mediator explained to the client what the disputed clause actually implied.",
       "alternatives": [],
-      "explanation": "El précis demuestra comprensión activa; copiar frases del original no cumple esa función."
+      "explanation": "«Explain» pide «to» antes de la persona: «explain something to somebody». No admite dos objetos seguidos."
     },
     {
       "unit": 30,
       "type": "correction",
-      "question": "Linguistic mediation is simply a synonym for translation from one language to another.",
-      "answer": "Linguistic mediation encompasses a broader range of tasks than translation — including summarizing, paraphrasing, adapting register, and explaining cultural references, often within a single language.",
+      "question": "Mediation involves not only translating a text but also to adapt its register.",
+      "answer": "Mediation involves not only translating a text but also adapting its register.",
       "alternatives": [],
-      "explanation": "La mediación lingüística es más amplia que la traducción interlingüística."
+      "explanation": "«Not only... but also...» une dos cosas de la misma forma: si la primera es gerundio, la segunda también."
     },
     {
       "unit": 30,
       "type": "correction",
-      "question": "Register conversion requires changing only the vocabulary of a text, not its structure or tone.",
-      "answer": "Register conversion requires changing vocabulary, sentence structure, degree of formality, tone, and sometimes the degree of directness — it is a holistic transformation.",
+      "question": "The source text was so dense that few readers managed getting through it.",
+      "answer": "The source text was so dense that few readers managed to get through it.",
       "alternatives": [],
-      "explanation": "La conversión de registro es holística; no se limita al vocabulario."
+      "explanation": "«Manage» va con infinitivo: «managed to get»."
     },
     {
       "unit": 30,
       "type": "correction",
-      "question": "Synthesis is equivalent to summary: both involve condensing multiple sources into fewer words.",
-      "answer": "Synthesis goes beyond summary by integrating ideas from multiple sources to build a coherent argument that shows how the sources relate to, contradict, or build on each other.",
+      "question": "Synthesis requires the writer weighing the sources against one another, not merely listing them.",
+      "answer": "Synthesis requires the writer to weigh the sources against one another, not merely listing them.",
       "alternatives": [],
-      "explanation": "La síntesis construye; el resumen solo condensa."
+      "explanation": "«Require somebody to do»: cuando «require» lleva una persona detrás, sigue el infinitivo."
     },
     {
       "unit": 30,
       "type": "correction",
-      "question": "A C2 learner's goal is to achieve a native-like accent and eliminate all traces of their first language.",
-      "answer": "A C2 learner's goal is to communicate with precision, stylistic range, and cultural sensitivity — not necessarily to eliminate an accent, which is neither required nor always achievable or desirable.",
+      "question": "What distinguishes a C2 speaker are the range of registers they can command.",
+      "answer": "What distinguishes a C2 speaker is the range of registers they can command.",
       "alternatives": [],
-      "explanation": "El nivel C2 es de dominio comunicativo, no de eliminación de acento."
+      "explanation": "La escindida con «What...» concuerda en singular: «is the range». El plural viene de «registers», que no es el sujeto."
     },
     {
       "unit": 30,
       "type": "correction",
-      "question": "When paraphrasing, you should change as few words as possible to stay close to the original.",
-      "answer": "When paraphrasing, you should substantially change both vocabulary and structure while preserving meaning — merely replacing individual words is not genuine paraphrase.",
+      "question": "The abstract makes reference of three competing theoretical frameworks.",
+      "answer": "The abstract makes reference to three competing theoretical frameworks.",
       "alternatives": [],
-      "explanation": "La paráfrasis requiere transformación real, no sustitución superficial de palabras."
+      "explanation": "La colocación es «make reference to». Con «of» se mezcla con «mention of»."
     },
     {
       "unit": 30,
       "type": "correction",
-      "question": "Discourse coherence is achieved through correct grammar alone.",
-      "answer": "Discourse coherence is achieved through cohesive devices, appropriate pronoun reference, logical idea ordering, and maintained topic focus — grammar is necessary but not sufficient.",
-      "alternatives": [],
-      "explanation": "La coherencia discursiva va mucho más allá de la corrección gramatical."
+      "question": "Cohesion depends on discourse markers, clear pronoun reference and to order the ideas logically.",
+      "answer": "Cohesion depends on discourse markers, clear pronoun reference and logical idea ordering.",
+      "alternatives": [
+        "Cohesion depends on discourse markers, clear pronoun reference and logical ordering of the ideas."
+      ],
+      "explanation": "Los tres elementos de la enumeración tienen que tener la misma forma: dos sustantivos y un infinitivo no cierran."
     },
     {
       "unit": 30,
       "type": "correction",
-      "question": "A critical evaluation should conclude with a clear statement of whether the source is 'good' or 'bad'.",
-      "answer": "A critical evaluation should assess the source's strengths and limitations with respect to specific criteria — purpose, methodology, evidence, and assumptions — rather than reduce it to a binary judgment.",
+      "question": "The reviewer criticized the author for not to address the methodological limitations.",
+      "answer": "The reviewer criticized the author for not addressing the methodological limitations.",
       "alternatives": [],
-      "explanation": "La evaluación crítica es matizada; no reduce los textos a categorías binarias."
+      "explanation": "Detras de una preposición («for») va gerundio: «for not addressing»."
     },
     {
       "unit": 30,
       "type": "correction",
-      "question": "Pragmatic precision means using grammatically correct sentences in all communicative contexts.",
-      "answer": "Pragmatic precision means choosing the communicative strategy, degree of directness, and linguistic form appropriate to the specific context, relationship, and purpose — grammatical correctness is only one component.",
+      "question": "Pragmatic competence is what allows speakers knowing when directness is appropriate.",
+      "answer": "Pragmatic competence is what allows speakers to know when directness is appropriate.",
       "alternatives": [],
-      "explanation": "La precisión pragmática es más que gramática; incluye estrategia comunicativa y adecuación contextual."
+      "explanation": "«Allow somebody to do» va con infinitivo; «let somebody do», sin «to». No se mezclan."
     },
     {
       "unit": 30,
       "type": "correction",
-      "question": "Automaticity in language production means never making any errors.",
-      "answer": "Automaticity means producing language with minimal conscious effort — even C2 speakers make occasional performance errors, but these arise from processing load, not systemic gaps in competence.",
-      "alternatives": [],
-      "explanation": "La automaticidad es eficiencia de procesamiento; los errores de actuación son normales incluso en hablantes nativos."
+      "question": "Even advanced speakers make occasional slips, which they do not reflect gaps in competence.",
+      "answer": "Even advanced speakers make occasional slips, which do not reflect gaps in competence.",
+      "alternatives": [
+        "Even advanced speakers make occasional slips, but these do not reflect gaps in competence."
+      ],
+      "explanation": "«Which» ya es el sujeto de la relativa: «they» lo repite."
     },
     {
       "unit": 30,

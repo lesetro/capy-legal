@@ -4501,6 +4501,46 @@
       "es": "Si estableces metas claras y alcanzables, te resultará mucho más fácil mantenerte motivado y concentrado."
     },
     {
+      "id": "reading_u12_s031",
+      "target": "Ma grand-mère va me donner les dix-sept cuillères en bois qu'elle garde dans une vieille boîte à biscuits.",
+      "native": "Mi abuela me va a regalar las diecisiete cucharas de madera que guarda en una vieja lata de galletas.",
+      "unit": 12,
+      "level": 3,
+      "topic": "plans_going_to_will",
+      "en": "Ma grand-mère va me donner les dix-sept cuillères en bois qu'elle garde dans une vieille boîte à biscuits.",
+      "es": "Mi abuela me va a regalar las diecisiete cucharas de madera que guarda en una vieja lata de galletas."
+    },
+    {
+      "id": "reading_u12_s032",
+      "target": "Le bus de nuit pour la côte arrivera sûrement en retard parce qu'une chèvre perdue dort sur la route.",
+      "native": "El autobús nocturno a la costa probablemente llegará tarde porque una cabra perdida está durmiendo en la carretera.",
+      "unit": 12,
+      "level": 3,
+      "topic": "plans_going_to_will",
+      "en": "Le bus de nuit pour la côte arrivera sûrement en retard parce qu'une chèvre perdue dort sur la route.",
+      "es": "El autobús nocturno a la costa probablemente llegará tarde porque una cabra perdida está durmiendo en la carretera."
+    },
+    {
+      "id": "reading_u12_s033",
+      "target": "S'il pleut jeudi, le club d'échecs se réunira dans la boulangerie derrière la gare.",
+      "native": "Si llueve el jueves, el club de ajedrez se reunirá en la panadería detrás de la estación de tren.",
+      "unit": 12,
+      "level": 3,
+      "topic": "plans_first_conditional",
+      "en": "S'il pleut jeudi, le club d'échecs se réunira dans la boulangerie derrière la gare.",
+      "es": "Si llueve el jueves, el club de ajedrez se reunirá en la panadería detrás de la estación de tren."
+    },
+    {
+      "id": "reading_u12_s034",
+      "target": "Elle adore collectionner des boutons bleus de chaque ville qu'elle visite, et elle prévoit d'ouvrir un tout petit musée.",
+      "native": "A ella le encanta coleccionar botones azules de cada ciudad que visita, y planea abrir un museo diminuto.",
+      "unit": 12,
+      "level": 3,
+      "topic": "plans_gerunds_infinitives",
+      "en": "Elle adore collectionner des boutons bleus de chaque ville qu'elle visite, et elle prévoit d'ouvrir un tout petit musée.",
+      "es": "A ella le encanta coleccionar botones azules de cada ciudad que visita, y planea abrir un museo diminuto."
+    },
+    {
       "id": "reading_u13_s001",
       "target": "Si elle avait communiqué plus ouvertement, ils auraient peut-être évité le malentendu.",
       "native": "Si ella hubiera comunicado más abiertamente, podrían haber evitado el malentendido.",
@@ -5403,12 +5443,12 @@
     {
       "id": "reading_u16_s001",
       "target": "Malgré la crise, l'entreprise a réussi à garder ses marges grâce à une restructuration prudente.",
-      "native": "A pesar de la recesión económica, la empresa logró mantener sus márgenes de beneficio mediante una reestructuración cuidadosa.",
+      "native": "A pesar de la recesión económica, la empresa logró mantener sus márgenes de ganancia mediante una reestructuración cuidadosa.",
       "unit": 16,
       "level": 4,
       "topic": "business_concession",
       "en": "Malgré la crise, l'entreprise a réussi à garder ses marges grâce à une restructuration prudente.",
-      "es": "A pesar de la recesión económica, la empresa logró mantener sus márgenes de beneficio mediante una reestructuración cuidadosa."
+      "es": "A pesar de la recesión económica, la empresa logró mantener sus márgenes de ganancia mediante una reestructuración cuidadosa."
     },
     {
       "id": "reading_u16_s002",

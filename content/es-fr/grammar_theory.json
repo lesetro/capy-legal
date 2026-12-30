@@ -31,7 +31,29 @@
         }
       ],
       "watch_out": "No leas el francés como castellano, letra por letra: es el error que más delata a un hispanohablante. Antes de decir una palabra nueva, escuchala con el parlante.",
-      "stage": "Etapa 1 · Las vocales que el castellano no tiene"
+      "stage": "Etapa 1 · Las vocales que el castellano no tiene",
+      "check": [
+        {
+          "question": "En «ils parlent», la terminación -ent…",
+          "options": [
+            "no suena",
+            "suena «ent»"
+          ],
+          "answer": "no suena",
+          "explanation": "La -ent de los verbos con ils/elles no suena: «il parl».",
+          "audio": "Ils parlent."
+        },
+        {
+          "question": "En «petit», la t del final…",
+          "options": [
+            "no suena",
+            "suena"
+          ],
+          "answer": "no suena",
+          "explanation": "La consonante final casi nunca suena: «petí».",
+          "audio": "petit"
+        }
+      ]
     },
     {
       "topic": "phonetics_fr_u_ou",
@@ -62,7 +84,37 @@
         }
       ],
       "watch_out": "Si decís la u francesa como nuestra \"u\", decís otra palabra: \"Je suis dessous\" (estoy abajo) en vez de \"dessus\" (arriba). Practicá los pares en voz alta.",
-      "stage": "Etapa 1 · Las vocales que el castellano no tiene"
+      "stage": "Etapa 1 · Las vocales que el castellano no tiene",
+      "check": [
+        {
+          "question": "¿Qué palabra dice?",
+          "options": [
+            "rue",
+            "roue"
+          ],
+          "answer": "rue",
+          "explanation": "rue (calle) tiene la u francesa, labios redondos diciendo i; roue (rueda) es nuestra u.",
+          "audio": "rue",
+          "audio_opciones": [
+            "rue",
+            "roue"
+          ]
+        },
+        {
+          "question": "¿Qué palabra dice?",
+          "options": [
+            "dessous",
+            "dessus"
+          ],
+          "answer": "dessous",
+          "explanation": "dessous (debajo) tiene ou, nuestra u; dessus (encima), la u francesa.",
+          "audio": "dessous",
+          "audio_opciones": [
+            "dessous",
+            "dessus"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_fr_e_sounds",
@@ -93,7 +145,29 @@
         }
       ],
       "watch_out": "La tilde en \"é\" no quiere decir que esa sílaba se acentúe: en francés el acento va siempre al final. \"Téléphone\" es \"te-le-FON\", no \"TE-le-fon\".",
-      "stage": "Etapa 1 · Las vocales que el castellano no tiene"
+      "stage": "Etapa 1 · Las vocales que el castellano no tiene",
+      "check": [
+        {
+          "question": "La é de «café» es…",
+          "options": [
+            "cerrada, como nuestra e",
+            "abierta, como en père"
+          ],
+          "answer": "cerrada, como nuestra e",
+          "explanation": "La é con acento agudo es cerrada.",
+          "audio": "café"
+        },
+        {
+          "question": "La è de «père» es…",
+          "options": [
+            "abierta",
+            "cerrada, como nuestra e"
+          ],
+          "answer": "abierta",
+          "explanation": "La è con acento grave es abierta, con la boca más abierta.",
+          "audio": "père"
+        }
+      ]
     },
     {
       "topic": "phonetics_fr_eu",
@@ -124,7 +198,29 @@
         }
       ],
       "watch_out": "\"Deux\" no es \"deus\" ni \"dos\": es una sola vocal, sin la u. Y \"neuf\" (nueve, nuevo) es \"NÖF\", nunca \"neuf\" a la castellana.",
-      "stage": "Etapa 1 · Las vocales que el castellano no tiene"
+      "stage": "Etapa 1 · Las vocales que el castellano no tiene",
+      "check": [
+        {
+          "question": "«Deux» suena…",
+          "options": [
+            "«dö»: una e con los labios redondos",
+            "«deus», como se lee"
+          ],
+          "answer": "«dö»: una e con los labios redondos",
+          "explanation": "eu es una e dicha con los labios redondos; la x final no suena.",
+          "audio": "deux"
+        },
+        {
+          "question": "«Peu» suena…",
+          "options": [
+            "«pö»",
+            "«peu», como se lee"
+          ],
+          "answer": "«pö»",
+          "explanation": "eu suena «ö».",
+          "audio": "peu"
+        }
+      ]
     },
     {
       "topic": "phonetics_fr_vowel_combinations",
@@ -155,7 +251,29 @@
         }
       ],
       "watch_out": "\"Eau\" es una sola o: \"beaucoup\" es \"bo-KU\". Y \"oi\" nunca es \"o-i\": \"trois\" es \"TRUA\".",
-      "stage": "Etapa 1 · Las vocales que el castellano no tiene"
+      "stage": "Etapa 1 · Las vocales que el castellano no tiene",
+      "check": [
+        {
+          "question": "«Beau» suena…",
+          "options": [
+            "«bo»",
+            "«beau», como se lee"
+          ],
+          "answer": "«bo»",
+          "explanation": "eau suena o.",
+          "audio": "beau"
+        },
+        {
+          "question": "«Bois» suena…",
+          "options": [
+            "«bua»",
+            "«bois», como se lee"
+          ],
+          "answer": "«bua»",
+          "explanation": "oi suena ua, y la s final no suena.",
+          "audio": "bois"
+        }
+      ]
     },
     {
       "topic": "phonetics_fr_nasal_vowels",
@@ -186,7 +304,33 @@
         }
       ],
       "watch_out": "El error típico es decir \"bon\" como en castellano, con n. La n no suena: la vocal sale por la nariz. Y cuidado con el femenino: \"bonne\", \"une\", \"américaine\" sí tienen n.",
-      "stage": "Etapa 2 · Las nasales"
+      "stage": "Etapa 2 · Las nasales",
+      "check": [
+        {
+          "question": "En «bon», la n…",
+          "options": [
+            "no se pronuncia: la vocal sale por la nariz",
+            "se pronuncia como en castellano"
+          ],
+          "answer": "no se pronuncia: la vocal sale por la nariz",
+          "explanation": "Vocal + n al final: la n no suena, la vocal se hace nasal.",
+          "audio": "bon"
+        },
+        {
+          "question": "¿Qué palabra dice?",
+          "options": [
+            "bonne",
+            "bon"
+          ],
+          "answer": "bonne",
+          "explanation": "bonne lleva otra vocal después de la n: la n suena y la o no es nasal.",
+          "audio": "bonne",
+          "audio_opciones": [
+            "bonne",
+            "bon"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_fr_nasal_pairs",
@@ -217,7 +361,33 @@
         }
       ],
       "watch_out": "\"Vingt\" (20) y \"vent\" (viento) no suenan igual: ẽ contra ã. Y \"cent\" (100) es \"SÃ\", con la a nasal, no \"sent\".",
-      "stage": "Etapa 2 · Las nasales"
+      "stage": "Etapa 2 · Las nasales",
+      "check": [
+        {
+          "question": "¿Qué palabra dice?",
+          "options": [
+            "italienne",
+            "italien"
+          ],
+          "answer": "italienne",
+          "explanation": "italienne: la n suena (va seguida de e). italien termina en nasal.",
+          "audio": "italienne",
+          "audio_opciones": [
+            "italienne",
+            "italien"
+          ]
+        },
+        {
+          "question": "«Vingt» y «vin» suenan…",
+          "options": [
+            "igual",
+            "distinto"
+          ],
+          "answer": "igual",
+          "explanation": "Las dos son la misma vocal nasal: la g y la t de vingt no suenan.",
+          "audio": "vingt, vin"
+        }
+      ]
     },
     {
       "topic": "phonetics_fr_r",
@@ -248,7 +418,29 @@
         }
       ],
       "watch_out": "Si hacés la r con la punta de la lengua te van a entender igual, pero suena muy extranjero. Lo que no puede pasar es comerse la r final de \"bonjour\", \"pour\" o \"sur\": esa sí suena.",
-      "stage": "Etapa 3 · Consonantes y letras mudas"
+      "stage": "Etapa 3 · Consonantes y letras mudas",
+      "check": [
+        {
+          "question": "La r de «Paris» se hace…",
+          "options": [
+            "en la garganta",
+            "con la punta de la lengua"
+          ],
+          "answer": "en la garganta",
+          "explanation": "La r francesa sale de atrás, de la garganta.",
+          "audio": "Paris"
+        },
+        {
+          "question": "La r francesa se parece más a…",
+          "options": [
+            "una j suave",
+            "nuestra rr"
+          ],
+          "answer": "una j suave",
+          "explanation": "Se parece a una j suave, sin vibrar la lengua.",
+          "audio": "rare"
+        }
+      ]
     },
     {
       "topic": "phonetics_fr_ch_j",
@@ -279,7 +471,29 @@
         }
       ],
       "watch_out": "\"Chat\" no es \"chat\" de internet: es \"SHA\". Y la j no es la jota de \"jamón\": \"Jean\" es \"ZHÃ\".",
-      "stage": "Etapa 3 · Consonantes y letras mudas"
+      "stage": "Etapa 3 · Consonantes y letras mudas",
+      "check": [
+        {
+          "question": "En «chat», ch suena…",
+          "options": [
+            "sh, como pidiendo silencio",
+            "ch, como en chico"
+          ],
+          "answer": "sh, como pidiendo silencio",
+          "explanation": "ch francesa es sh.",
+          "audio": "chat"
+        },
+        {
+          "question": "La j de «jour» suena…",
+          "options": [
+            "zh: una sh con voz",
+            "como nuestra j"
+          ],
+          "answer": "zh: una sh con voz",
+          "explanation": "j es la sh con la voz encendida, zh.",
+          "audio": "jour"
+        }
+      ]
     },
     {
       "topic": "phonetics_fr_silent_letters",
@@ -310,7 +524,29 @@
         }
       ],
       "watch_out": "Agregar la consonante final es lo que más se nota en un hispanohablante: \"petit\" con t, \"beaucoup\" con p. Si dudás, no la digas. Excepción a recordar: los números \"six\", \"huit\", \"dix\" suenan con la final cuando van solos.",
-      "stage": "Etapa 3 · Consonantes y letras mudas"
+      "stage": "Etapa 3 · Consonantes y letras mudas",
+      "check": [
+        {
+          "question": "En «avec», la c del final…",
+          "options": [
+            "suena",
+            "no suena"
+          ],
+          "answer": "suena",
+          "explanation": "c, r, f, l finales suelen sonar: pensá en CaReFuL.",
+          "audio": "avec"
+        },
+        {
+          "question": "En «trop», la p del final…",
+          "options": [
+            "no suena",
+            "suena"
+          ],
+          "answer": "no suena",
+          "explanation": "La p final no suena: «tro».",
+          "audio": "trop"
+        }
+      ]
     },
     {
       "topic": "phonetics_fr_s_z",
@@ -341,7 +577,33 @@
         }
       ],
       "watch_out": "El zumbido importa: \"le désert\" (el desierto) y \"le dessert\" (el postre) se distinguen solo por la s. Y \"deux\" + \"heures\" se une con z: \"dö-ZÖR\".",
-      "stage": "Etapa 3 · Consonantes y letras mudas"
+      "stage": "Etapa 3 · Consonantes y letras mudas",
+      "check": [
+        {
+          "question": "¿Qué palabra dice?",
+          "options": [
+            "poison",
+            "poisson"
+          ],
+          "answer": "poison",
+          "explanation": "poison (veneno) tiene una sola s entre vocales: suena z. poisson (pescado), ss: suena s.",
+          "audio": "poison",
+          "audio_opciones": [
+            "poison",
+            "poisson"
+          ]
+        },
+        {
+          "question": "En «montagne», gn suena…",
+          "options": [
+            "ñ",
+            "gn, como se lee"
+          ],
+          "answer": "ñ",
+          "explanation": "gn es nuestra ñ: «montaña».",
+          "audio": "montagne"
+        }
+      ]
     },
     {
       "topic": "phonetics_fr_liaison",
@@ -372,7 +634,29 @@
         }
       ],
       "watch_out": "Sin liaison, \"ils ont\" (tienen, *il-SÕ*) suena como \"ils sont\" (son, *il SÕ*). La z del medio es la diferencia: no te la saltees.",
-      "stage": "Etapa 4 · Cómo suena la frase"
+      "stage": "Etapa 4 · Cómo suena la frase",
+      "check": [
+        {
+          "question": "«Les amis» suena…",
+          "options": [
+            "«le-za-mí»",
+            "«le-a-mí»"
+          ],
+          "answer": "«le-za-mí»",
+          "explanation": "La s muda vuelve a sonar, como z, porque la palabra siguiente empieza con vocal.",
+          "audio": "les amis"
+        },
+        {
+          "question": "«Nous avons» suena…",
+          "options": [
+            "«nu-za-võ»",
+            "«nu-a-võ»"
+          ],
+          "answer": "«nu-za-võ»",
+          "explanation": "Liaison: la s de nous suena z delante de avons.",
+          "audio": "nous avons"
+        }
+      ]
     },
     {
       "topic": "phonetics_fr_elision",
@@ -403,7 +687,29 @@
         }
       ],
       "watch_out": "\"Je ai\" o \"le homme\" son errores de escritura, no solo de pronunciación. Y \"si il\" se escribe siempre \"s'il\".",
-      "stage": "Etapa 4 · Cómo suena la frase"
+      "stage": "Etapa 4 · Cómo suena la frase",
+      "check": [
+        {
+          "question": "Lo que escuchás se escribe…",
+          "options": [
+            "l'ami",
+            "le ami"
+          ],
+          "answer": "l'ami",
+          "explanation": "Delante de vocal, le pierde la e: l'ami.",
+          "audio": "l'ami"
+        },
+        {
+          "question": "Lo que escuchás se escribe…",
+          "options": [
+            "j'aime",
+            "je aime"
+          ],
+          "answer": "j'aime",
+          "explanation": "Delante de vocal, je pierde la e: j'aime.",
+          "audio": "j'aime"
+        }
+      ]
     },
     {
       "topic": "phonetics_fr_stress_rhythm",
@@ -434,7 +740,29 @@
         }
       ],
       "watch_out": "Si acentuás como en castellano (\"PA-ris\", \"ca-NA-da\") te van a entender, pero suena a acento hispano. Dejá las sílabas parejas y alargá un poquito la última.",
-      "stage": "Etapa 4 · Cómo suena la frase"
+      "stage": "Etapa 4 · Cómo suena la frase",
+      "check": [
+        {
+          "question": "¿Dónde va la fuerza?",
+          "options": [
+            "im-por-TANT",
+            "IM-por-tant"
+          ],
+          "answer": "im-por-TANT",
+          "explanation": "En francés la fuerza va siempre al final del grupo.",
+          "audio": "important"
+        },
+        {
+          "question": "¿Dónde va la fuerza?",
+          "options": [
+            "u-ni-ver-si-TÉ",
+            "u-ni-VER-si-té"
+          ],
+          "answer": "u-ni-ver-si-TÉ",
+          "explanation": "Al final: u-ni-ver-si-TÉ, con las otras sílabas parejas.",
+          "audio": "université"
+        }
+      ]
     },
     {
       "topic": "greetings_tu_vous",
@@ -586,7 +914,7 @@
     },
     {
       "topic": "numbers_0_69",
-      "unit": 1,
+      "unit": 4,
       "kind": "grammar",
       "title": "Los números del 0 al 69",
       "title_target": "Les nombres de 0 à 69",
@@ -648,7 +976,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "kind": "grammar",
       "title": "Días, meses y la fecha",
       "title_target": "Les jours, les mois et la date",
@@ -710,7 +1038,7 @@
     },
     {
       "topic": "etre_present",
-      "unit": 1,
+      "unit": 2,
       "kind": "grammar",
       "title": "Être: ser y estar en un solo verbo",
       "title_target": "Le verbe être",
@@ -2773,6 +3101,101 @@
       ]
     },
     {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "kind": "grammar",
+      "title": "Una palabra, dos trabajos",
+      "title_target": "Un mot, deux métiers",
+      "summary": "Muchas palabras del francés hacen dos trabajos: **personne** es «persona» y también «nadie»; **encore** es «todavía» y también «otra vez». Lo que decide es lo que la rodea.",
+      "body": "El diccionario te da la palabra; **la oración te dice cuál de sus trabajos está haciendo**.\n\n• **personne** — con *une* o *la*: «persona» ([[une personne gentille]]). Con *ne*: «nadie» ([[Je ne vois personne]]).\n• **encore** — con *pas* o con algo que sigue: «todavía» ([[Il dort encore]]). Con una acción que se repite: «otra vez» ([[Encore une fois!]]). Con una cantidad: «más» ([[encore un café]]).\n• **si** — antes de una condición: «si» ([[Si tu veux]]). Como respuesta a una pregunta negativa: «sí» ([[Tu ne viens pas? — Si!]]). Delante de un adjetivo: «tan» ([[C'est si beau]]).\n• **temps** — con *avoir*: «tiempo» que tenés ([[Je n'ai pas le temps]]). Con *faire*: el clima ([[Quel temps fait-il?]]).\n• **plus** — sin *ne*: «más» ([[plus grand]]). Con *ne*: «ya no» ([[Je ne fume plus]]).\n• **pas** — con *ne*: «no» ([[Je ne sais pas]]). Con *un* o *le*: «paso» ([[un pas en avant]]).\n\nLa pista casi siempre es el **ne**: si está, la palabra pasa a ser una negación.",
+      "watch_out": "*Je n'ai vu personne* no es «no vi a la persona»: es «no vi a nadie». Y en el habla el *ne* se cae (*j'ai vu personne*), así que la pista que queda es que falta *une* o *la*.",
+      "examples": [
+        {
+          "target": "Il n'y a personne à la maison.",
+          "native": "No hay nadie en casa.",
+          "en": "Il n'y a personne à la maison.",
+          "es": "No hay nadie en casa."
+        },
+        {
+          "target": "Tu es encore là ?",
+          "native": "¿Todavía estás ahí?",
+          "en": "Tu es encore là ?",
+          "es": "¿Todavía estás ahí?"
+        },
+        {
+          "target": "Je ne travaille plus ici.",
+          "native": "Ya no trabajo acá.",
+          "en": "Je ne travaille plus ici.",
+          "es": "Ya no trabajo acá."
+        },
+        {
+          "target": "Tu n'as pas faim ? — Si !",
+          "native": "¿No tenés hambre? —¡Sí!",
+          "en": "Tu n'as pas faim ? — Si !",
+          "es": "¿No tenés hambre? —¡Sí!"
+        }
+      ],
+      "pattern": {
+        "cols": [
+          "",
+          "Trabajo 1",
+          "Trabajo 2"
+        ],
+        "rows": [
+          [
+            "personne",
+            "une **personne** (persona)",
+            "Je ne vois **personne**. (nadie)"
+          ],
+          [
+            "encore",
+            "Il dort **encore**. (todavía)",
+            "**Encore** une fois! (otra vez)"
+          ],
+          [
+            "si",
+            "**Si** tu veux… (si)",
+            "Tu ne viens pas ? — **Si** ! (sí)"
+          ],
+          [
+            "temps",
+            "Je n'ai pas le **temps**. (tiempo)",
+            "Quel **temps** fait-il ? (clima)"
+          ],
+          [
+            "plus",
+            "**plus** grand (más)",
+            "Je ne fume **plus**. (ya no)"
+          ],
+          [
+            "pas",
+            "Je ne sais **pas**. (no)",
+            "un **pas** (paso)"
+          ]
+        ]
+      },
+      "check": [
+        {
+          "question": "«Je n'ai vu personne.» Acá «personne» quiere decir…",
+          "options": [
+            "nadie",
+            "una persona"
+          ],
+          "answer": "nadie",
+          "explanation": "Con ne, personne es nadie."
+        },
+        {
+          "question": "«Je ne fume plus.» Acá «plus» quiere decir…",
+          "options": [
+            "ya no",
+            "más"
+          ],
+          "answer": "ya no",
+          "explanation": "Ne… plus = ya no."
+        }
+      ]
+    },
+    {
       "topic": "irregular_participles",
       "unit": 7,
       "kind": "grammar",
@@ -4149,6 +4572,104 @@
           ],
           "answer": "viendras",
           "explanation": "Espérer + indicativo."
+        }
+      ]
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "kind": "grammar",
+      "title": "Falsos amigos",
+      "title_target": "Les faux amis",
+      "summary": "Palabras que se parecen al castellano y quieren decir otra cosa: **rester** no es «restar», **salir** no es «salir», **subir** no es «subir».",
+      "body": "Se parecen, por eso confiás en ellas; y por eso engañan. Las más comunes:\n\n• [[rester]] = quedarse (restar = *soustraire*)\n• [[salir]] = ensuciar (salir = *sortir*)\n• [[subir]] = sufrir, padecer (subir = *monter*)\n• [[large]] = ancho (largo = *long*)\n• [[embrasser]] = besar (abrazar = *serrer dans ses bras*)\n• [[attendre]] = esperar (atender = *s'occuper de*)\n• [[le nombre]] = el número (el nombre = *le nom, le prénom*)\n• [[constipé]] = estreñido (constipado = *enrhumé*)\n• [[tirer]] = tirar de, disparar (tirar a la basura = *jeter*)\n• [[le succès]] = el éxito (un suceso = *un événement*)\n\nSi una palabra parecida no encaja en la oración, sospechá: probablemente sea un falso amigo.",
+      "watch_out": "*Je suis constipé* no es «estoy resfriado»: es «estoy estreñido». Para el resfrío: *je suis enrhumé*. Y *je reste à la maison* es «me quedo en casa».",
+      "examples": [
+        {
+          "target": "Je reste à la maison ce soir.",
+          "native": "Esta noche me quedo en casa.",
+          "en": "Je reste à la maison ce soir.",
+          "es": "Esta noche me quedo en casa."
+        },
+        {
+          "target": "J'attends le bus.",
+          "native": "Estoy esperando el colectivo.",
+          "en": "J'attends le bus.",
+          "es": "Estoy esperando el colectivo."
+        },
+        {
+          "target": "Le film a eu beaucoup de succès.",
+          "native": "La película tuvo mucho éxito.",
+          "en": "Le film a eu beaucoup de succès.",
+          "es": "La película tuvo mucho éxito."
+        },
+        {
+          "target": "Je suis enrhumé.",
+          "native": "Estoy resfriado.",
+          "en": "Je suis enrhumé.",
+          "es": "Estoy resfriado."
+        }
+      ],
+      "pattern": {
+        "cols": [
+          "Francés",
+          "Quiere decir",
+          "No es"
+        ],
+        "rows": [
+          [
+            "**rester**",
+            "quedarse",
+            "(restar: soustraire)"
+          ],
+          [
+            "**salir**",
+            "ensuciar",
+            "(salir: sortir)"
+          ],
+          [
+            "**subir**",
+            "sufrir",
+            "(subir: monter)"
+          ],
+          [
+            "**large**",
+            "ancho",
+            "(largo: long)"
+          ],
+          [
+            "**attendre**",
+            "esperar",
+            "(atender: s'occuper de)"
+          ],
+          [
+            "**constipé**",
+            "estreñido",
+            "(constipado: enrhumé)"
+          ]
+        ],
+        "mudas": [
+          1
+        ]
+      },
+      "check": [
+        {
+          "question": "«Je reste ici.» Acá «reste» quiere decir…",
+          "options": [
+            "me quedo",
+            "resto"
+          ],
+          "answer": "me quedo",
+          "explanation": "Rester = quedarse."
+        },
+        {
+          "question": "«J'attends mon frère.» Acá «attends» quiere decir…",
+          "options": [
+            "espero",
+            "atiendo"
+          ],
+          "answer": "espero",
+          "explanation": "Attendre = esperar."
         }
       ]
     },
@@ -9251,7 +9772,8 @@
             "antónimos"
           ],
           "answer": "homófonos",
-          "explanation": "Suenan igual."
+          "explanation": "Suenan igual.",
+          "audio": "mer, mère, maire"
         },
         {
           "question": "«Avoir un poil dans la main» =",
@@ -9271,7 +9793,8 @@
             "parecido pero no igual"
           ],
           "answer": "igual",
-          "explanation": "Homófonos."
+          "explanation": "Homófonos.",
+          "audio": "sans, cent, sang"
         }
       ]
     },

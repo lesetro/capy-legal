@@ -495,7 +495,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "¿Cómo se dice 'Monday' en español?",
       "options": [
@@ -509,7 +509,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "¿Cómo se dice 'Sunday' en español?",
       "options": [
@@ -523,7 +523,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "El día después de 'lunes' es _____.",
       "options": [
@@ -537,7 +537,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "¿Cómo se dice 'January' en español?",
       "options": [
@@ -551,7 +551,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "¿Cómo se dice 'December' en español?",
       "options": [
@@ -565,7 +565,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "El mes antes de 'mayo' es _____.",
       "options": [
@@ -579,7 +579,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "¿Cuántos días tiene una semana?",
       "options": [
@@ -593,7 +593,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "¿Cómo se dice 'weekend' en español?",
       "options": [
@@ -607,7 +607,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "En el calendario hispano, el último día de la semana suele ser _____.",
       "options": [
@@ -621,7 +621,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "¿Cómo se dice 'July' en español?",
       "options": [
@@ -635,7 +635,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "fill",
       "question": "El día después de 'lunes' es _____.",
       "answer": "martes",
@@ -643,7 +643,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "fill",
       "question": "El mes antes de 'mayo' es _____.",
       "answer": "abril",
@@ -651,7 +651,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "fill",
       "question": "En el calendario hispano, el último día de la semana suele ser _____.",
       "answer": "domingo",
@@ -659,7 +659,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Yo _____ estudiante.",
       "options": [
@@ -673,7 +673,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Ella _____ cansada hoy.",
       "options": [
@@ -687,7 +687,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Nosotros _____ de Argentina.",
       "options": [
@@ -701,7 +701,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "El café _____ caliente ahora mismo.",
       "options": [
@@ -715,7 +715,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Tú _____ muy inteligente.",
       "options": [
@@ -729,7 +729,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "¿Dónde _____ el baño?",
       "options": [
@@ -743,7 +743,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Hoy _____ lunes.",
       "options": [
@@ -757,7 +757,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Mi hermano _____ médico.",
       "options": [
@@ -771,7 +771,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Yo _____ en la escuela ahora.",
       "options": [
@@ -785,7 +785,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "La fiesta _____ en mi casa.",
       "options": [
@@ -799,7 +799,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "fill",
       "question": "Yo _____ estudiante.",
       "answer": "soy",
@@ -807,7 +807,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "fill",
       "question": "Ella _____ cansada hoy.",
       "answer": "está",
@@ -815,7 +815,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "fill",
       "question": "Nosotros _____ de Argentina.",
       "answer": "somos",
@@ -823,7 +823,7 @@
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "type": "error",
       "question": "Yo está en la escuela ahora.",
       "answer": "Yo estoy en la escuela ahora.",
@@ -3292,6 +3292,176 @@
         "¿Tienen ustedes tiempo?"
       ],
       "explanation": "'Ustedes' takes the third-person plural form 'tienen'."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "Hoy _____ mucho frío.",
+      "options": [
+        "hace",
+        "es",
+        "está"
+      ],
+      "answer": "hace",
+      "explanation": "Weather takes hacer: hace frío."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "En verano _____ calor.",
+      "options": [
+        "hace",
+        "es",
+        "tiene"
+      ],
+      "answer": "hace",
+      "explanation": "Weather takes hacer: hace calor."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "Yo _____ la tarea por la noche.",
+      "options": [
+        "hago",
+        "haco",
+        "hace"
+      ],
+      "answer": "hago",
+      "explanation": "Hacer is irregular in the yo form: hago."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "¿Qué _____ tú los sábados?",
+      "options": [
+        "haces",
+        "hace",
+        "hacer"
+      ],
+      "answer": "haces",
+      "explanation": "The tú form is haces."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "Hace _____ viento en la playa.",
+      "options": [
+        "mucho",
+        "muy",
+        "mucha"
+      ],
+      "answer": "mucho",
+      "explanation": "Viento is a masculine noun: mucho, never muy."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "No hace sol: _____ nublado.",
+      "options": [
+        "está",
+        "hace",
+        "es"
+      ],
+      "answer": "está",
+      "explanation": "Clouds use estar: está nublado."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "En Londres _____ mucho.",
+      "options": [
+        "llueve",
+        "hace lluvia",
+        "es lluvia"
+      ],
+      "answer": "llueve",
+      "explanation": "Rain has its own verb: llueve."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "Mi madre _____ una torta deliciosa.",
+      "options": [
+        "hace",
+        "hacen",
+        "hago"
+      ],
+      "answer": "hace",
+      "explanation": "Third person: hace. Make and do are the same verb."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "Nosotros _____ ejercicio todos los días.",
+      "options": [
+        "hacemos",
+        "hacimos",
+        "hacen"
+      ],
+      "answer": "hacemos",
+      "explanation": "The nosotros form is regular: hacemos."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "choose",
+      "question": "Hoy _____ buen tiempo. ¡Vamos al parque!",
+      "options": [
+        "hace",
+        "es",
+        "está"
+      ],
+      "answer": "hace",
+      "explanation": "Hace buen tiempo = the weather is nice."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "fill",
+      "question": "Yo _____ (hacer) la cama cada mañana.",
+      "answer": "hago",
+      "explanation": "Yo form of hacer: hago."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "fill",
+      "question": "En invierno _____ (hacer) mucho frío aquí.",
+      "answer": "hace",
+      "explanation": "Weather: hace frío."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "error",
+      "question": "Hoy es frío.",
+      "answer": "Hoy hace frío.",
+      "explanation": "For the weather, Spanish uses hace, not es."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "error",
+      "question": "Hace muy calor.",
+      "answer": "Hace mucho calor.",
+      "explanation": "Calor is a noun here: mucho, not muy."
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "type": "error",
+      "question": "Yo hace la tarea.",
+      "answer": "Yo hago la tarea.",
+      "explanation": "The yo form is hago."
     },
     {
       "topic": "poder",
@@ -5852,6 +6022,164 @@
         "Nosotros recibimos el mapa de la ciudad. (receive)"
       ],
       "explanation": "Regular -ir preterite: the nosotros-form ends in -imos — 'recibimos'."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Como pizza los viernes.» Here «como» means…",
+      "options": [
+        "I eat",
+        "like"
+      ],
+      "answer": "I eat",
+      "explanation": "After a subject (or none) and before food: I eat."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Es alto como su padre.» Here «como» means…",
+      "options": [
+        "like, as",
+        "I eat"
+      ],
+      "answer": "like, as",
+      "explanation": "Between two things being compared: like."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Como estaba cansado, me fui.» Here «como» means…",
+      "options": [
+        "since",
+        "I eat"
+      ],
+      "answer": "since",
+      "explanation": "At the start of a reason: since."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«No tengo tiempo.» Here «tiempo» means…",
+      "options": [
+        "time",
+        "weather"
+      ],
+      "answer": "time",
+      "explanation": "With tener: time."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Hoy hace mal tiempo.» Here «tiempo» means…",
+      "options": [
+        "weather",
+        "time"
+      ],
+      "answer": "weather",
+      "explanation": "With hacer: weather."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Ya terminé la tarea.» Here «ya» means…",
+      "options": [
+        "already",
+        "not anymore"
+      ],
+      "answer": "already",
+      "explanation": "With a past verb: already."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Ya no trabajo allí.» Here «ya no» means…",
+      "options": [
+        "not anymore",
+        "already"
+      ],
+      "answer": "not anymore",
+      "explanation": "Ya + no: not anymore."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«El gato está sobre la cama.» Here «sobre» means…",
+      "options": [
+        "on",
+        "about"
+      ],
+      "answer": "on",
+      "explanation": "Before a place: on."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Leí un artículo sobre Chile.» Here «sobre» means…",
+      "options": [
+        "about",
+        "envelope"
+      ],
+      "answer": "about",
+      "explanation": "Before a topic: about."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Camarero, la cuenta, por favor.» Here «cuenta» means…",
+      "options": [
+        "the bill",
+        "account"
+      ],
+      "answer": "the bill",
+      "explanation": "In a restaurant: the bill."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Me senté en un banco del parque.» Here «banco» means…",
+      "options": [
+        "bench",
+        "bank"
+      ],
+      "answer": "bench",
+      "explanation": "In a park: a bench."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "No me di _____ de la hora.",
+      "options": [
+        "cuenta",
+        "tiempo",
+        "banco"
+      ],
+      "answer": "cuenta",
+      "explanation": "Darse cuenta = to realize."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "_____ no vivo con mis padres.",
+      "options": [
+        "Ya",
+        "Como",
+        "Sobre"
+      ],
+      "answer": "Ya",
+      "explanation": "Ya no = not anymore."
     },
     {
       "topic": "preterite_irregular",
@@ -9921,6 +10249,154 @@
         "Es importante que nosotros prestemos atención a las fuentes. (pay)"
       ],
       "explanation": "'Es importante que' + the nosotros-form subjunctive: 'prestemos'."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Mi hermana está embarazada.» Here «embarazada» means…",
+      "options": [
+        "pregnant",
+        "embarrassed"
+      ],
+      "answer": "pregnant",
+      "explanation": "Embarazada = pregnant."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Actualmente trabajo en un banco.» Here «actualmente» means…",
+      "options": [
+        "currently",
+        "actually"
+      ],
+      "answer": "currently",
+      "explanation": "Actualmente = currently."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Pon los papeles en la carpeta.» Here «carpeta» means…",
+      "options": [
+        "folder",
+        "carpet"
+      ],
+      "answer": "folder",
+      "explanation": "Carpeta = folder."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Es una persona muy sensible.» Here «sensible» means…",
+      "options": [
+        "sensitive",
+        "sensible"
+      ],
+      "answer": "sensitive",
+      "explanation": "Spanish sensible = sensitive."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Asistí a la reunión.» Here «asistí» means…",
+      "options": [
+        "I attended",
+        "I assisted"
+      ],
+      "answer": "I attended",
+      "explanation": "Asistir a = to attend."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Realizamos un estudio.» Here «realizamos» means…",
+      "options": [
+        "we carried out",
+        "we realized"
+      ],
+      "answer": "we carried out",
+      "explanation": "Realizar = to carry out."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Estoy constipado.» Here «constipado» means…",
+      "options": [
+        "I have a cold",
+        "constipated"
+      ],
+      "answer": "I have a cold",
+      "explanation": "Constipado = having a cold."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«¿Te molesta el ruido?» Here «molesta» means…",
+      "options": [
+        "bothers",
+        "molests"
+      ],
+      "answer": "bothers",
+      "explanation": "Molestar = to bother."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "Me da mucha _____: me equivoqué de nombre.",
+      "options": [
+        "vergüenza",
+        "embarazada",
+        "éxito"
+      ],
+      "answer": "vergüenza",
+      "explanation": "Embarrassed = me da vergüenza."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "Estudio en la _____ de la universidad.",
+      "options": [
+        "biblioteca",
+        "librería",
+        "carpeta"
+      ],
+      "answer": "biblioteca",
+      "explanation": "Library = biblioteca."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "La _____ está a la derecha.",
+      "options": [
+        "salida",
+        "éxito",
+        "carpeta"
+      ],
+      "answer": "salida",
+      "explanation": "Exit = salida."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "Hay una _____ roja en el salón.",
+      "options": [
+        "alfombra",
+        "carpeta",
+        "librería"
+      ],
+      "answer": "alfombra",
+      "explanation": "Carpet = alfombra."
     },
     {
       "topic": "reported_speech_basic",
@@ -26608,6 +27084,46 @@
       "question": "Estoy seguro que vendrá.",
       "answer": "Estoy seguro de que vendrá.",
       "explanation": "Estar seguro de algo: the de stays before que."
+    },
+    {
+      "topic": "alphabet",
+      "unit": 1,
+      "type": "fill",
+      "question": "La letra «ñ» se llama _____.",
+      "answer": "eñe",
+      "explanation": "The letter ñ is called 'eñe'. It only exists in Spanish."
+    },
+    {
+      "topic": "alphabet",
+      "unit": 1,
+      "type": "error",
+      "question": "Mi nombre se escribe con be larga y uve corta.",
+      "answer": "Mi nombre se escribe con be y uve.",
+      "explanation": "In Spain the letters are simply 'be' and 'uve'; 'be larga' and 'uve corta' are regional names."
+    },
+    {
+      "topic": "numbers",
+      "unit": 1,
+      "type": "error",
+      "question": "Tengo veinte y dos años.",
+      "answer": "Tengo veintidós años.",
+      "explanation": "From 16 to 29 the numbers are written as one word: veintidós, not 'veinte y dos'."
+    },
+    {
+      "topic": "numbers",
+      "unit": 1,
+      "type": "fill",
+      "question": "15 se escribe _____.",
+      "answer": "quince",
+      "explanation": "15 = quince. It does not follow the 'diez y…' pattern."
+    },
+    {
+      "topic": "greetings",
+      "unit": 1,
+      "type": "fill",
+      "question": "Hasta _____ (see you tomorrow).",
+      "answer": "mañana",
+      "explanation": "'Hasta mañana' means 'see you tomorrow'."
     }
   ]
 }

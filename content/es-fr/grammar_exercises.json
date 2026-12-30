@@ -262,18 +262,30 @@
     {
       "topic": "alphabet_accents",
       "unit": 1,
-      "type": "error",
-      "question": "Je vais a Paris.",
-      "answer": "Je vais à Paris.",
-      "explanation": "La preposición lleva tilde: à Paris. «a» sin tilde es el verbo avoir."
+      "type": "choose",
+      "question": "Je vais _____ Paris la semaine prochaine.",
+      "answer": "à",
+      "explanation": "La preposicion lleva tilde: à Paris. «a» sin tilde es el verbo avoir.",
+      "options": [
+        "à",
+        "a",
+        "as",
+        "ah"
+      ]
     },
     {
       "topic": "alphabet_accents",
       "unit": 1,
-      "type": "error",
-      "question": "Ou habites-tu ?",
-      "answer": "Où habites-tu ?",
-      "explanation": "Para preguntar dónde: où, con tilde."
+      "type": "choose",
+      "question": "_____ habites-tu ?",
+      "answer": "Où",
+      "explanation": "Para preguntar donde: où, con tilde. «ou» sin tilde significa «o».",
+      "options": [
+        "Où",
+        "Ou",
+        "Oû",
+        "Ouh"
+      ]
     },
     {
       "topic": "alphabet_accents",
@@ -290,7 +302,7 @@
     },
     {
       "topic": "numbers_0_69",
-      "unit": 1,
+      "unit": 4,
       "type": "choose",
       "question": "J'ai _____ ans. (21)",
       "options": [
@@ -304,7 +316,7 @@
     },
     {
       "topic": "numbers_0_69",
-      "unit": 1,
+      "unit": 4,
       "type": "choose",
       "question": "Il y a _____ jours en février. (28)",
       "options": [
@@ -318,7 +330,7 @@
     },
     {
       "topic": "numbers_0_69",
-      "unit": 1,
+      "unit": 4,
       "type": "choose",
       "question": "Mon numéro, c'est le _____. (15)",
       "options": [
@@ -332,7 +344,7 @@
     },
     {
       "topic": "numbers_0_69",
-      "unit": 1,
+      "unit": 4,
       "type": "choose",
       "question": "Elle a _____ ans. (17)",
       "options": [
@@ -346,7 +358,7 @@
     },
     {
       "topic": "numbers_0_69",
-      "unit": 1,
+      "unit": 4,
       "type": "choose",
       "question": "Nous sommes _____ dans la classe. (40)",
       "options": [
@@ -360,7 +372,7 @@
     },
     {
       "topic": "numbers_0_69",
-      "unit": 1,
+      "unit": 4,
       "type": "choose",
       "question": "Il y a _____ filles. (21, femenino)",
       "options": [
@@ -374,7 +386,7 @@
     },
     {
       "topic": "numbers_0_69",
-      "unit": 1,
+      "unit": 4,
       "type": "fill",
       "question": "trente, quarante, _____, soixante (50)",
       "answer": "cinquante",
@@ -382,7 +394,7 @@
     },
     {
       "topic": "numbers_0_69",
-      "unit": 1,
+      "unit": 4,
       "type": "fill",
       "question": "J'habite au numéro _____. (12)",
       "answer": "douze",
@@ -390,7 +402,7 @@
     },
     {
       "topic": "numbers_0_69",
-      "unit": 1,
+      "unit": 4,
       "type": "fill",
       "question": "Une heure a _____ minutes. (60)",
       "answer": "soixante",
@@ -398,7 +410,7 @@
     },
     {
       "topic": "numbers_0_69",
-      "unit": 1,
+      "unit": 4,
       "type": "error",
       "question": "J'ai trente-et-un ans.",
       "answer": "J'ai trente et un ans.",
@@ -406,7 +418,7 @@
     },
     {
       "topic": "numbers_0_69",
-      "unit": 1,
+      "unit": 4,
       "type": "error",
       "question": "Il a dix-six ans.",
       "answer": "Il a seize ans.",
@@ -414,7 +426,7 @@
     },
     {
       "topic": "numbers_0_69",
-      "unit": 1,
+      "unit": 4,
       "type": "translate",
       "question": "Elle a quarante-cinq ans.",
       "answer": "Tiene cuarenta y cinco años.",
@@ -426,7 +438,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "Aujourd'hui, c'est le _____ janvier. (1)",
       "options": [
@@ -440,7 +452,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "Mon anniversaire est _____ mars.",
       "options": [
@@ -454,7 +466,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "_____ samedi, je joue au foot. (todos los sábados)",
       "options": [
@@ -468,7 +480,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "On se voit _____ ? (este jueves)",
       "options": [
@@ -482,7 +494,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "Après mardi, c'est _____.",
       "options": [
@@ -496,7 +508,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "choose",
       "question": "Le mois après juillet, c'est _____.",
       "options": [
@@ -510,7 +522,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "fill",
       "question": "Nous sommes le 25 _____. (diciembre)",
       "answer": "décembre",
@@ -518,7 +530,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "fill",
       "question": "Le week-end, c'est samedi et _____. (domingo)",
       "answer": "dimanche",
@@ -526,7 +538,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "fill",
       "question": "Il fait chaud en _____. (junio)",
       "answer": "juin",
@@ -534,7 +546,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "error",
       "question": "Je suis né le 5 de mai.",
       "answer": "Je suis né le 5 mai.",
@@ -542,7 +554,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "error",
       "question": "On part en Lundi.",
       "answer": "On part lundi.",
@@ -550,7 +562,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "type": "write",
       "question": "Los lunes trabajo.",
       "answer": "Le lundi, je travaille.",
@@ -562,7 +574,7 @@
     },
     {
       "topic": "etre_present",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Je _____ argentin.",
       "options": [
@@ -576,7 +588,7 @@
     },
     {
       "topic": "etre_present",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Nous _____ à la maison.",
       "options": [
@@ -590,7 +602,7 @@
     },
     {
       "topic": "etre_present",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Vous _____ fatigués ?",
       "options": [
@@ -604,7 +616,7 @@
     },
     {
       "topic": "etre_present",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Ils _____ français.",
       "options": [
@@ -618,7 +630,7 @@
     },
     {
       "topic": "etre_present",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "Elle est _____.",
       "options": [
@@ -632,7 +644,7 @@
     },
     {
       "topic": "etre_present",
-      "unit": 1,
+      "unit": 2,
       "type": "choose",
       "question": "_____ mon frère, Lucas.",
       "options": [
@@ -646,7 +658,7 @@
     },
     {
       "topic": "etre_present",
-      "unit": 1,
+      "unit": 2,
       "type": "fill",
       "question": "Tu _____ où ? (estás)",
       "answer": "es",
@@ -654,7 +666,7 @@
     },
     {
       "topic": "etre_present",
-      "unit": 1,
+      "unit": 2,
       "type": "fill",
       "question": "Paul _____ malade aujourd'hui. (está)",
       "answer": "est",
@@ -662,7 +674,7 @@
     },
     {
       "topic": "etre_present",
-      "unit": 1,
+      "unit": 2,
       "type": "fill",
       "question": "Mes parents _____ en vacances. (están)",
       "answer": "sont",
@@ -670,7 +682,7 @@
     },
     {
       "topic": "etre_present",
-      "unit": 1,
+      "unit": 2,
       "type": "error",
       "question": "Je suis un professeur.",
       "answer": "Je suis professeur.",
@@ -678,7 +690,7 @@
     },
     {
       "topic": "etre_present",
-      "unit": 1,
+      "unit": 2,
       "type": "error",
       "question": "Je suis vingt ans.",
       "answer": "J'ai vingt ans.",
@@ -686,7 +698,7 @@
     },
     {
       "topic": "etre_present",
-      "unit": 1,
+      "unit": 2,
       "type": "write",
       "question": "Somos argentinos y estamos en Lyon.",
       "answer": "Nous sommes argentins et nous sommes à Lyon.",
@@ -1217,10 +1229,16 @@
     {
       "topic": "nationalities_feminine",
       "unit": 2,
-      "type": "error",
-      "question": "Elle est Française.",
-      "answer": "Elle est française.",
-      "explanation": "Como adjetivo, la nacionalidad va en minúscula."
+      "type": "choose",
+      "question": "Elle est _____ et son mari est belge.",
+      "answer": "française",
+      "explanation": "Como adjetivo, la nacionalidad va en minuscula y con cedilla.",
+      "options": [
+        "française",
+        "Française",
+        "francaise",
+        "Francaise"
+      ]
     },
     {
       "topic": "nationalities_feminine",
@@ -4361,6 +4379,152 @@
       "explanation": "Être + participio que concuerda."
     },
     {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«C'est une personne très calme.» Acá «personne» quiere decir: _____",
+      "options": [
+        "persona",
+        "nadie"
+      ],
+      "answer": "persona",
+      "explanation": "Con une: es una persona."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Personne ne m'appelle.» Acá «personne» quiere decir: _____",
+      "options": [
+        "nadie",
+        "persona"
+      ],
+      "answer": "nadie",
+      "explanation": "Con ne: nadie."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Il pleut encore.» Acá «encore» quiere decir: _____",
+      "options": [
+        "todavía",
+        "otra vez"
+      ],
+      "answer": "todavía",
+      "explanation": "Algo que sigue: todavía."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Tu as encore oublié tes clés!» Acá «encore» quiere decir: _____",
+      "options": [
+        "otra vez",
+        "todavía"
+      ],
+      "answer": "otra vez",
+      "explanation": "Una acción que se repite: otra vez."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Tu n'aimes pas le chocolat? — Si!» Acá «si» quiere decir: _____",
+      "options": [
+        "sí",
+        "si (condición)"
+      ],
+      "answer": "sí",
+      "explanation": "Respuesta a una pregunta negativa: sí."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Si tu as faim, mange.» Acá «si» quiere decir: _____",
+      "options": [
+        "si (condición)",
+        "sí"
+      ],
+      "answer": "si (condición)",
+      "explanation": "Antes de una condición: si."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Il fait un temps magnifique.» Acá «temps» quiere decir: _____",
+      "options": [
+        "clima",
+        "tiempo que tenés"
+      ],
+      "answer": "clima",
+      "explanation": "Con faire: el clima."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Je n'ai pas le temps.» Acá «temps» quiere decir: _____",
+      "options": [
+        "tiempo que tenés",
+        "clima"
+      ],
+      "answer": "tiempo que tenés",
+      "explanation": "Con avoir: el tiempo que tenés."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Elle ne travaille plus.» Acá «plus» quiere decir: _____",
+      "options": [
+        "ya no",
+        "más"
+      ],
+      "answer": "ya no",
+      "explanation": "Con ne: ya no."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "«Il est plus grand que moi.» Acá «plus» quiere decir: _____",
+      "options": [
+        "más",
+        "ya no"
+      ],
+      "answer": "más",
+      "explanation": "Sin ne, en una comparación: más."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "Il n'y a _____ dans la rue.",
+      "options": [
+        "personne",
+        "encore",
+        "plus"
+      ],
+      "answer": "personne",
+      "explanation": "No hay nadie = il n'y a personne."
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "type": "choose",
+      "question": "Je voudrais _____ un peu de pain, s'il vous plaît.",
+      "options": [
+        "encore",
+        "personne",
+        "pas"
+      ],
+      "answer": "encore",
+      "explanation": "Un poco más = encore un peu."
+    },
+    {
       "topic": "irregular_participles",
       "unit": 7,
       "type": "choose",
@@ -7207,6 +7371,154 @@
         "Il faut que tu parles avec lui."
       ],
       "explanation": "Il faut que + subjuntivo."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Ne salis pas ta chemise!» Acá «salis» quiere decir: _____",
+      "options": [
+        "ensucies",
+        "salgas"
+      ],
+      "answer": "ensucies",
+      "explanation": "Salir = ensuciar."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Il a subi une opération.» Acá «subi» quiere decir: _____",
+      "options": [
+        "tuvo que pasar por (sufrió)",
+        "subió"
+      ],
+      "answer": "tuvo que pasar por (sufrió)",
+      "explanation": "Subir = sufrir, padecer."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Cette rue est très large.» Acá «large» quiere decir: _____",
+      "options": [
+        "ancha",
+        "larga"
+      ],
+      "answer": "ancha",
+      "explanation": "Large = ancho."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Elle embrasse son fils.» Acá «embrasse» quiere decir: _____",
+      "options": [
+        "besa",
+        "abraza"
+      ],
+      "answer": "besa",
+      "explanation": "Embrasser = besar."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Le nombre d'élèves augmente.» Acá «nombre» quiere decir: _____",
+      "options": [
+        "número",
+        "nombre"
+      ],
+      "answer": "número",
+      "explanation": "Le nombre = el número."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Il faut tirer la porte.» Acá «tirer» quiere decir: _____",
+      "options": [
+        "tirar de",
+        "tirar a la basura"
+      ],
+      "answer": "tirar de",
+      "explanation": "Tirer = tirar de, jalar."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Le livre a beaucoup de succès.» Acá «succès» quiere decir: _____",
+      "options": [
+        "éxito",
+        "suceso"
+      ],
+      "answer": "éxito",
+      "explanation": "Le succès = el éxito."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "«Je suis constipé.» Acá «constipé» quiere decir: _____",
+      "options": [
+        "estreñido",
+        "resfriado"
+      ],
+      "answer": "estreñido",
+      "explanation": "Constipé = estreñido. Resfriado = enrhumé."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "Nous _____ le train depuis une heure.",
+      "options": [
+        "attendons",
+        "atendons",
+        "restons"
+      ],
+      "answer": "attendons",
+      "explanation": "Esperar = attendre: nous attendons."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "Ce soir, je _____ à la maison.",
+      "options": [
+        "reste",
+        "sors",
+        "salis"
+      ],
+      "answer": "reste",
+      "explanation": "Quedarse = rester."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "Quel est ton _____ ?",
+      "options": [
+        "nom",
+        "nombre",
+        "succès"
+      ],
+      "answer": "nom",
+      "explanation": "Tu nombre = ton nom (o ton prénom)."
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "type": "choose",
+      "question": "J'ai froid et je tousse: je suis _____.",
+      "options": [
+        "enrhumé",
+        "constipé",
+        "large"
+      ],
+      "answer": "enrhumé",
+      "explanation": "Resfriado = enrhumé."
     },
     {
       "topic": "venir_de_en_train_de",
@@ -15121,10 +15433,16 @@
     {
       "topic": "possessive_pronouns",
       "unit": 23,
-      "type": "error",
-      "question": "Leur maison est plus grande que la notre.",
-      "answer": "Leur maison est plus grande que la nôtre.",
-      "explanation": "El pronombre lleva circunflejo: la nôtre."
+      "type": "choose",
+      "question": "Leur maison est plus grande que la _____.",
+      "answer": "nôtre",
+      "explanation": "El pronombre posesivo lleva circunflejo: la nôtre. «notre» sin tilde es el adjetivo.",
+      "options": [
+        "nôtre",
+        "notre",
+        "nôtres",
+        "notres"
+      ]
     },
     {
       "topic": "possessive_pronouns",
@@ -17162,10 +17480,16 @@
     {
       "topic": "passe_simple_literary",
       "unit": 26,
-      "type": "error",
-      "question": "Nous fumes heureux.",
-      "answer": "Nous fûmes heureux.",
-      "explanation": "Nous fûmes lleva circunflejo (fumes es de fumer)."
+      "type": "choose",
+      "question": "Nous _____ heureux de vous revoir. (passé simple de être)",
+      "answer": "fûmes",
+      "explanation": "Nous fûmes lleva circunflejo; «fumes» es del verbo fumer.",
+      "options": [
+        "fûmes",
+        "fumes",
+        "fumâmes",
+        "fûtes"
+      ]
     },
     {
       "topic": "passe_simple_literary",
@@ -18514,9 +18838,9 @@
       "topic": "administrative_register",
       "unit": 28,
       "type": "error",
-      "question": "Cordialement, et bisous.",
-      "answer": "Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
-      "explanation": "En una carta administrativa: fórmula formal completa."
+      "question": "Je vous prie d'agréer, Madame, Monsieur, mes salutations distingué.",
+      "answer": "Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.",
+      "explanation": "El adjetivo concuerda con «salutations», femenino plural: distinguées."
     },
     {
       "topic": "administrative_register",
@@ -20468,6 +20792,174 @@
         "Aussi difficile que ce soit, je ne vais pas jeter l'éponge."
       ],
       "explanation": "Concesión + expresión idiomática."
+    },
+    {
+      "topic": "greetings_tu_vous",
+      "unit": 1,
+      "type": "choose",
+      "question": "Tu rencontres le directeur. Tu dis : « _____ ».",
+      "options": [
+        "Enchanté, monsieur",
+        "Salut, mec",
+        "Coucou",
+        "Ciao"
+      ],
+      "answer": "Enchanté, monsieur",
+      "explanation": "Con alguien de jerarquia: «Enchanté, monsieur», y despues vous."
+    },
+    {
+      "topic": "greetings_tu_vous",
+      "unit": 1,
+      "type": "choose",
+      "question": "_____ vous appelez-vous ?",
+      "options": [
+        "Comment",
+        "Quel",
+        "Qui",
+        "Quoi"
+      ],
+      "answer": "Comment",
+      "explanation": "Para el nombre se pregunta «Comment vous appelez-vous ?»."
+    },
+    {
+      "topic": "greetings_tu_vous",
+      "unit": 1,
+      "type": "choose",
+      "question": "Excusez-_____, je cherche la gare.",
+      "options": [
+        "moi",
+        "me",
+        "je",
+        "mon"
+      ],
+      "answer": "moi",
+      "explanation": "En el imperativo el pronombre va detras y tonico: excusez-moi."
+    },
+    {
+      "topic": "greetings_tu_vous",
+      "unit": 1,
+      "type": "choose",
+      "question": "Tu parles a ton frere : « _____ vas-tu ? »",
+      "options": [
+        "Comment",
+        "Comment est-ce que",
+        "Qui",
+        "Quel"
+      ],
+      "answer": "Comment",
+      "explanation": "Con tu: «Comment vas-tu ?». Con vous seria «Comment allez-vous ?»."
+    },
+    {
+      "topic": "greetings_tu_vous",
+      "unit": 1,
+      "type": "choose",
+      "question": "A minuit, avant d'aller dormir : « _____ ! »",
+      "options": [
+        "Bonne nuit",
+        "Bonsoir",
+        "Bonjour",
+        "Bonne journée"
+      ],
+      "answer": "Bonne nuit",
+      "explanation": "«Bonne nuit» solo cuando alguien se va a dormir."
+    },
+    {
+      "topic": "greetings_tu_vous",
+      "unit": 1,
+      "type": "fill",
+      "question": "Je _____ Marie. (presentarse)",
+      "answer": "m'appelle",
+      "explanation": "Para decir el nombre: je m'appelle, verbo pronominal."
+    },
+    {
+      "topic": "greetings_tu_vous",
+      "unit": 1,
+      "type": "fill",
+      "question": "S'il vous _____, où sont les toilettes ?",
+      "answer": "plaît",
+      "explanation": "Formula de cortesia con vous: s'il vous plaît."
+    },
+    {
+      "topic": "greetings_tu_vous",
+      "unit": 1,
+      "type": "error",
+      "question": "Bonjour, comment tu allez ?",
+      "answer": "Bonjour, comment allez-vous ?",
+      "explanation": "No se mezcla tu con vous: o «comment vas-tu ?» o «comment allez-vous ?»."
+    },
+    {
+      "topic": "greetings_tu_vous",
+      "unit": 1,
+      "type": "error",
+      "question": "Je m'appelle est Paul.",
+      "answer": "Je m'appelle Paul.",
+      "explanation": "«Je m'appelle» ya lleva el verbo: no se agrega «est»."
+    },
+    {
+      "topic": "greetings_tu_vous",
+      "unit": 1,
+      "type": "write",
+      "question": "Buenas tardes, señora. ¿Como esta usted?",
+      "answer": "Bonsoir, madame. Comment allez-vous ?",
+      "explanation": "Con una señora que no se conoce: vous."
+    },
+    {
+      "topic": "alphabet_accents",
+      "unit": 1,
+      "type": "choose",
+      "question": "Le mot _____ s'écrit avec un accent grave.",
+      "options": [
+        "très",
+        "tres",
+        "trés",
+        "três"
+      ],
+      "answer": "très",
+      "explanation": "«Très» lleva acento grave sobre la e."
+    },
+    {
+      "topic": "alphabet_accents",
+      "unit": 1,
+      "type": "choose",
+      "question": "Le mot _____ porte une cédille.",
+      "options": [
+        "garçon",
+        "garcon",
+        "garçön",
+        "garcón"
+      ],
+      "answer": "garçon",
+      "explanation": "La cedilla hace que la c suene como s delante de a, o, u."
+    },
+    {
+      "topic": "alphabet_accents",
+      "unit": 1,
+      "type": "choose",
+      "question": "L'accent dans « hôtel » s'appelle _____.",
+      "options": [
+        "circonflexe",
+        "aigu",
+        "grave",
+        "tréma"
+      ],
+      "answer": "circonflexe",
+      "explanation": "El sombrerito es el acento circunflejo."
+    },
+    {
+      "topic": "alphabet_accents",
+      "unit": 1,
+      "type": "fill",
+      "question": "Le prénom « Noël » porte un _____ sur le e.",
+      "answer": "tréma",
+      "explanation": "Los dos puntitos se llaman tréma y separan la pronunciacion."
+    },
+    {
+      "topic": "alphabet_accents",
+      "unit": 1,
+      "type": "error",
+      "question": "Je m'appele Sophie et j'habite à Nantes.",
+      "answer": "Je m'appelle Sophie et j'habite à Nantes.",
+      "explanation": "El verbo s'appeler dobla la ele: je m'appelle."
     }
   ]
 }

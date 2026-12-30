@@ -8,8 +8,14 @@
       "title": "El alfabeto y deletrear",
       "title_target": "The alphabet and spelling",
       "summary": "Saber deletrear es lo que te permite dar tu nombre o tu correo por teléfono sin que te lo escriban mal.",
-      "body": "El alfabeto inglés tiene 26 letras. Las que más cuestan a un hispanohablante son las que suenan distinto de como uno espera: **E** se dice /i/, **I** se dice /ai/, **G** se dice /yi/, **J** se dice /yei/, **H** se dice /eich/ y **Y** se dice /uai/.\n\nPara pedir que te deletreen algo: **How do you spell that?** Para deletrear vos: **It's spelled A-N-A.**\n\nCuando una letra se repite, en el habla real se dice **double**: *Anna* se deletrea A - double N - A.",
+      "body": "El alfabeto inglés tiene 26 letras. Las que más cuestan son las que suenan distinto de como uno espera. Tocá cada letra para escucharla:\n\n[[E]] se dice «i» · [[I]] se dice «ai» · [[A]] se dice «ei» · [[G]] se dice «yi» · [[J]] se dice «yei» · [[H]] se dice «eich» · [[Y]] se dice «uai».\n\nLo que va entre comillas es cómo suena, escrito a la castellana: se lee como en castellano.\n\nPara pedir que te deletreen algo: **How do you spell that?** Para deletrear vos: **It's spelled A-N-A.**\n\nCuando una letra se repite, se dice **double**: *Anna* se deletrea [[A, double N, A]].",
       "examples": [
+        {
+          "target": "A, E, I, O, U.",
+          "native": "Las cinco vocales: «ei, i, ai, ou, iu».",
+          "en": "A, E, I, O, U.",
+          "es": "Las cinco vocales: «ei, i, ai, ou, iu»."
+        },
         {
           "target": "How do you spell your name?",
           "native": "¿Cómo se escribe tu nombre?",
@@ -29,66 +35,88 @@
           "es": "Es Anna, con doble N."
         }
       ],
-      "watch_out": "E e I son la trampa clásica: E suena /i/ e I suena /ai/, justo al revés de lo que parece.",
+      "watch_out": "E e I son la trampa clásica: la E suena «i» y la I suena «ai», justo al revés de lo que parece. Tocá las dos y escuchá la diferencia.",
       "pattern": {
         "cols": [
           "",
-          "Sounds like",
-          "Spell it"
+          "Suena",
+          "Deletreo"
         ],
         "rows": [
           [
             "A",
-            "like **hey**",
+            "(«ei»)",
             "**A**-N-A"
           ],
           [
             "E",
-            "like **me**",
+            "(«i»)",
             "P-**E**-N"
           ],
           [
             "I",
-            "like **eye**",
+            "(«ai»)",
             "**I**-T"
           ],
           [
             "G",
-            "like **gee**",
+            "(«yi»)",
             "**G**-O"
           ],
           [
             "J",
-            "like **jay**",
+            "(«yei»)",
             "**J**-O-B"
           ],
           [
             "H",
-            "like **aitch**",
+            "(«eich»)",
             "**H**-I"
           ],
           [
             "Y",
-            "like **why**",
+            "(«uai»)",
             "**Y**-E-S"
           ],
           [
             "NN",
-            "**double** N",
+            "(«dabl en»)",
             "A-**double N**-A"
           ]
         ]
       },
       "check": [
         {
-          "question": "¿Cómo suena la letra E?",
+          "question": "La letra E se dice…",
           "options": [
-            "like \"me\"",
-            "like \"eye\"",
-            "like \"hey\""
+            "«i»",
+            "«ai»",
+            "«ei»"
           ],
-          "answer": "like \"me\"",
-          "explanation": "La E se dice /i/, como en me. La I es la que suena /ai/."
+          "answer": "«i»",
+          "audio": "E",
+          "audio_opciones": [
+            "E",
+            "I",
+            "A"
+          ],
+          "explanation": "La E suena «i». La que suena «ai» es la I, y la que suena «ei» es la A."
+        },
+        {
+          "question": "La letra I se dice…",
+          "options": [
+            "«ai»",
+            "«i»",
+            "«ei»"
+          ],
+          "answer": "«ai»",
+          "audio": "I",
+          "audio_opciones": [
+            "I",
+            "E",
+            "A"
+          ],
+          "explanation": "La I suena «ai», como la palabra eye (ojo). Es justo al revés de lo que parece."
         },
         {
           "question": "Anna se deletrea: A - ___ - A",
@@ -98,13 +126,18 @@
             "N N"
           ],
           "answer": "double N",
+          "audio_opciones": [
+            "A, double N, A",
+            "A, two N, A",
+            "A, N, N, A"
+          ],
           "explanation": "Cuando una letra se repite se dice double."
         }
       ]
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "kind": "lexis",
       "title": "Días y meses",
       "title_target": "Days and months",
@@ -285,7 +318,7 @@
     },
     {
       "topic": "numbers",
-      "unit": 1,
+      "unit": 2,
       "kind": "lexis",
       "title": "Los números",
       "title_target": "Numbers",
@@ -365,7 +398,12 @@
             "fivety"
           ],
           "answer": "fifty",
-          "explanation": "Las decenas llevan -ty: fifty."
+          "explanation": "Las decenas llevan -ty: fifty.",
+          "audio_opciones": [
+            "fifty",
+            "fifteen",
+            ""
+          ]
         },
         {
           "question": "40 = ___",
@@ -375,7 +413,23 @@
             "fourteen"
           ],
           "answer": "forty",
-          "explanation": "Ojo: forty se escribe sin u."
+          "explanation": "Ojo: forty se escribe sin u.",
+          "audio_opciones": [
+            "forty",
+            "",
+            "fourteen"
+          ]
+        },
+        {
+          "question": "¿Qué número dice?",
+          "options": [
+            "15",
+            "50",
+            "5"
+          ],
+          "answer": "15",
+          "audio": "fifteen",
+          "explanation": "fif-TEEN: la fuerza va al final y la t se oye. FIF-ty (50) tiene la fuerza al principio."
         },
         {
           "question": "I ___ 30 years old.",
@@ -391,7 +445,7 @@
     },
     {
       "topic": "to_be_basic",
-      "unit": 1,
+      "unit": 4,
       "kind": "grammar",
       "title": "El verbo to be (ser y estar)",
       "title_target": "The verb to be",
@@ -497,7 +551,7 @@
     },
     {
       "topic": "family",
-      "unit": 2,
+      "unit": 5,
       "kind": "lexis",
       "title": "La familia",
       "title_target": "Family",
@@ -593,7 +647,7 @@
     },
     {
       "topic": "nationalities",
-      "unit": 2,
+      "unit": 4,
       "kind": "lexis",
       "title": "Países y nacionalidades",
       "title_target": "Countries and nationalities",
@@ -689,7 +743,7 @@
     },
     {
       "topic": "possessive_adjectives",
-      "unit": 2,
+      "unit": 5,
       "kind": "grammar",
       "title": "Los posesivos (my, your, his, her)",
       "title_target": "Possessives (my, your, his, her)",
@@ -785,7 +839,7 @@
     },
     {
       "topic": "professions",
-      "unit": 2,
+      "unit": 4,
       "kind": "lexis",
       "title": "Las profesiones",
       "title_target": "Jobs",
@@ -876,7 +930,7 @@
     },
     {
       "topic": "to_be_questions",
-      "unit": 2,
+      "unit": 4,
       "kind": "grammar",
       "title": "Preguntas y negaciones con to be",
       "title_target": "To be: questions and negatives",
@@ -956,8 +1010,113 @@
       ]
     },
     {
+      "topic": "be_tener",
+      "unit": 4,
+      "kind": "grammar",
+      "title": "Be donde decimos «tener» o «hacer»",
+      "title_target": "Be for age, feelings and weather",
+      "summary": "Para la edad, el hambre, el frío y el clima, el inglés usa **be**, no *have*: *I'm 20*, *I'm hungry*, *It's cold*.",
+      "body": "En castellano *tenemos* años, hambre y frío, y *hace* calor. En inglés todo eso se **es**: son estados, y los estados van con **to be**.\n\n**La edad:** [[I'm twenty]] (tengo veinte). Completo: *I'm twenty years old*. Nunca *I have twenty years*.\n\n**Lo que sentís:** [[I'm hungry]] (tengo hambre) · [[I'm thirsty]] (sed) · [[I'm cold]] (frío) · [[I'm hot]] (calor) · [[I'm sleepy]] (sueño) · [[I'm afraid]] (miedo) · [[I'm right]] (tengo razón) · [[I'm in a hurry]] (tengo prisa).\n\n**El clima:** el sujeto es **it**: [[It's cold]] (hace frío) · [[It's hot]] (hace calor) · [[It's sunny]] (hay sol) · [[It's windy]] (hay viento).\n\nComo es **be**, se pregunta dándolo vuelta, sin *do*: [[Are you hungry?]] · [[How old are you?]] · [[Is it cold?]]",
+      "watch_out": "Traducir palabra por palabra da *I have hungry* o *I have twenty years*, y en inglés no se entiende. Ojo con *I have a cold*: existe, pero quiere decir «estoy resfriado».",
+      "examples": [
+        {
+          "target": "I'm twenty-five years old.",
+          "native": "Tengo veinticinco años.",
+          "en": "I'm twenty-five years old.",
+          "es": "Tengo veinticinco años."
+        },
+        {
+          "target": "Are you hungry?",
+          "native": "¿Tenés hambre?",
+          "en": "Are you hungry?",
+          "es": "¿Tenés hambre?"
+        },
+        {
+          "target": "It's very cold today.",
+          "native": "Hoy hace mucho frío.",
+          "en": "It's very cold today.",
+          "es": "Hoy hace mucho frío."
+        },
+        {
+          "target": "You're right.",
+          "native": "Tenés razón.",
+          "en": "You're right.",
+          "es": "Tenés razón."
+        }
+      ],
+      "pattern": {
+        "cols": [
+          "",
+          "Castellano",
+          "Inglés"
+        ],
+        "rows": [
+          [
+            "edad",
+            "(tengo 20 años)",
+            "**I'm** twenty."
+          ],
+          [
+            "sed",
+            "(tengo sed)",
+            "**I'm** thirsty."
+          ],
+          [
+            "frío",
+            "(tengo frío)",
+            "**I'm** cold."
+          ],
+          [
+            "miedo",
+            "(tengo miedo)",
+            "**I'm** afraid."
+          ],
+          [
+            "razón",
+            "(tenés razón)",
+            "You**'re** right."
+          ],
+          [
+            "clima",
+            "(hace frío)",
+            "**It's** cold."
+          ],
+          [
+            "?",
+            "(¿cuántos años tenés?)",
+            "How old **are** you?"
+          ]
+        ],
+        "mudas": [
+          1
+        ]
+      },
+      "check": [
+        {
+          "question": "Tengo hambre = I ___ hungry.",
+          "options": [
+            "am",
+            "have",
+            "do"
+          ],
+          "answer": "am",
+          "explanation": "Hambre, sed, frío, sueño y miedo van con be: I'm hungry."
+        },
+        {
+          "question": "Hace frío = ___ cold.",
+          "options": [
+            "It's",
+            "It has",
+            "It makes"
+          ],
+          "answer": "It's",
+          "explanation": "El clima va con it + be: It's cold."
+        }
+      ]
+    },
+    {
       "topic": "daily_routines_verbs",
-      "unit": 3,
+      "unit": 5,
       "kind": "lexis",
       "title": "Verbos de la rutina diaria",
       "title_target": "Daily routine verbs",
@@ -1048,7 +1207,7 @@
     },
     {
       "topic": "places_prepositions",
-      "unit": 3,
+      "unit": 7,
       "kind": "grammar",
       "title": "Preposiciones de lugar",
       "title_target": "Prepositions of place",
@@ -1146,7 +1305,7 @@
     },
     {
       "topic": "present_simple_basic",
-      "unit": 3,
+      "unit": 5,
       "kind": "grammar",
       "title": "Presente simple",
       "title_target": "Present simple",
@@ -1236,8 +1395,95 @@
       ]
     },
     {
+      "topic": "do_helper_verb",
+      "unit": 5,
+      "kind": "grammar",
+      "title": "Do: ayudante y verbo",
+      "title_target": "Do: helper and main verb",
+      "summary": "**Do** tiene dos trabajos: ayudante de las preguntas y las negaciones (*Do you work?*) y verbo común, «hacer» (*I do my homework*). Por eso a veces aparece dos veces: *What do you do?*",
+      "body": "**1. Do ayudante.** Los verbos comunes no se dan vuelta para preguntar: llaman a **do / does / did**. *You work* → [[Do you work?]] · *She works* → [[Does she work?]] · *You worked* → [[Did you work?]] Para negar: *I don't work*, *she doesn't work*, *I didn't work*. Este *do* no se traduce: solo marca que es pregunta o negación.\n\n**2. Do verbo.** También es un verbo como cualquier otro, y quiere decir **hacer**: [[I do my homework]] · [[She does yoga]].\n\nComo es un verbo común, para preguntar también necesita al ayudante. Por eso sale dos veces: [[What do you do?]] (¿a qué te dedicás?, ¿qué hacés?). El primer *do* es el ayudante; el segundo, el verbo. Lo mismo en *Did you do it?* y en *I don't do sports*.\n\n**Do o make.** Los dos son «hacer», pero no se mezclan:\n• **do**, para tareas y actividades: *do homework, do the dishes, do exercise, do a favor, do your best*.\n• **make**, para lo que se fabrica o se crea: *make a cake, make dinner, make a mistake, make a decision, make noise, make friends, make the bed*.\nLa pista: si al final queda algo que antes no existía (una torta, ruido, un error), casi siempre es **make**.",
+      "watch_out": "Con *does* y *did* el verbo vuelve a la base, también cuando el verbo es *do*: *Does she do yoga?* (no *does she does*) y *Did you do it?* (no *did you did*). Y se dice *make a mistake*, nunca *do a mistake*.",
+      "examples": [
+        {
+          "target": "What do you do?",
+          "native": "¿A qué te dedicás?",
+          "en": "What do you do?",
+          "es": "¿A qué te dedicás?"
+        },
+        {
+          "target": "I don't do my homework on Sundays.",
+          "native": "Los domingos no hago la tarea.",
+          "en": "I don't do my homework on Sundays.",
+          "es": "Los domingos no hago la tarea."
+        },
+        {
+          "target": "Did you make a cake?",
+          "native": "¿Hiciste una torta?",
+          "en": "Did you make a cake?",
+          "es": "¿Hiciste una torta?"
+        },
+        {
+          "target": "She makes a lot of mistakes.",
+          "native": "Ella comete muchos errores.",
+          "en": "She makes a lot of mistakes.",
+          "es": "Ella comete muchos errores."
+        }
+      ],
+      "pattern": {
+        "cols": [
+          "",
+          "Ayudante",
+          "Verbo «hacer»"
+        ],
+        "rows": [
+          [
+            "?",
+            "**Do** you work?",
+            "What do you **do**?"
+          ],
+          [
+            "−",
+            "I **don't** work.",
+            "I don't **do** sports."
+          ],
+          [
+            "he",
+            "**Does** she work?",
+            "She **does** yoga."
+          ],
+          [
+            "ayer",
+            "**Did** you work?",
+            "I **did** my homework."
+          ]
+        ]
+      },
+      "check": [
+        {
+          "question": "What do you ___? (¿a qué te dedicás?)",
+          "options": [
+            "do",
+            "make",
+            "does"
+          ],
+          "answer": "do",
+          "explanation": "El primer do es el ayudante; el segundo, el verbo hacer."
+        },
+        {
+          "question": "I always ___ mistakes in English.",
+          "options": [
+            "make",
+            "do",
+            "does"
+          ],
+          "answer": "make",
+          "explanation": "Un error se comete con make: make a mistake."
+        }
+      ]
+    },
+    {
       "topic": "short",
-      "unit": 3,
+      "unit": 4,
       "kind": "grammar",
       "title": "Respuestas cortas",
       "title_target": "Short answers",
@@ -1323,7 +1569,7 @@
     },
     {
       "topic": "there_is_there_are",
-      "unit": 3,
+      "unit": 7,
       "kind": "grammar",
       "title": "There is / There are (hay)",
       "title_target": "There is / There are",
@@ -1504,7 +1750,7 @@
     },
     {
       "topic": "can",
-      "unit": 4,
+      "unit": 6,
       "kind": "grammar",
       "title": "Can (poder, saber hacer)",
       "title_target": "Can",
@@ -1590,7 +1836,7 @@
     },
     {
       "topic": "directions",
-      "unit": 4,
+      "unit": 7,
       "kind": "grammar",
       "title": "Pedir y dar direcciones",
       "title_target": "Asking for and giving directions",
@@ -1678,12 +1924,12 @@
     },
     {
       "topic": "have",
-      "unit": 4,
+      "unit": 6,
       "kind": "grammar",
       "title": "Have y have got (tener)",
       "title_target": "Have and have got",
       "summary": "Dos formas de decir lo mismo que se conjugan y se preguntan distinto.",
-      "body": "Para posesión hay dos construcciones equivalentes:\n\n- **have** (más común en inglés americano): *I have a car.*\n- **have got** (más común en británico): *I've got a car.*\n\nEn tercera persona cambian a **has** y **has got**: *She has a car* / *She's got a car*.\n\nLa diferencia práctica está en cómo se preguntan y se niegan:\n\n- Con **have** hace falta el auxiliar: *Do you have a car?* / *I don't have a car.*\n- Con **have got** no: *Have you got a car?* / *I haven't got a car.*\n\n**Have** también aparece en expresiones donde no significa tener: *have breakfast*, *have a good time*.",
+      "body": "Para posesión hay dos construcciones equivalentes:\n\n- **have** (más común en inglés americano): *I have a car.*\n- **have got** (más común en británico): *I've got a car.*\n\nEn tercera persona cambian a **has** y **has got**: *She has a car* / *She's got a car*.\n\nLa diferencia práctica está en cómo se preguntan y se niegan:\n\n- Con **have** hace falta el auxiliar: *Do you have a car?* / *I don't have a car.*\n- Con **have got** no: *Have you got a car?* / *I haven't got a car.*\n\n**Have** también aparece en expresiones donde no significa tener: *have breakfast*, *have a good time*.\n\n**Have tiene otro trabajo**, que aparece en la unidad 7: ayudante del present perfect (*I have finished*). Ahí no quiere decir «tener» y **no pide do**: *Have you finished?*, no *Do you have finished?* La pista está en lo que viene después: si es una cosa (*a car, a dog*), *have* es «tener» y pregunta con *do*; si es un participio (*finished, seen, been*), es ayudante y se da vuelta solo.",
       "examples": [
         {
           "target": "I have two brothers.",
@@ -1774,7 +2020,7 @@
     },
     {
       "topic": "prepositions",
-      "unit": 4,
+      "unit": 7,
       "kind": "grammar",
       "title": "Preposiciones de tiempo y lugar",
       "title_target": "Prepositions of time and place",
@@ -1860,7 +2106,7 @@
     },
     {
       "topic": "prices",
-      "unit": 4,
+      "unit": 7,
       "kind": "grammar",
       "title": "Preguntar precios",
       "title_target": "Asking about prices",
@@ -1940,7 +2186,7 @@
     },
     {
       "topic": "this",
-      "unit": 4,
+      "unit": 5,
       "kind": "grammar",
       "title": "This, that, these, those",
       "title_target": "This, that, these, those",
@@ -2016,12 +2262,12 @@
     },
     {
       "topic": "like",
-      "unit": 5,
+      "unit": 6,
       "kind": "grammar",
       "title": "Like y los gustos",
       "title_target": "Like: likes and dislikes",
       "summary": "Lo que te gusta va después del verbo, no antes: el inglés invierte la estructura del español.",
-      "body": "En español decimos \"me gusta el café\", donde el café es el sujeto. El inglés lo da vuelta: **el que gusta es el sujeto**. *I like coffee* — literalmente \"yo gusto café\".\n\nEsa inversión es la clave del tema, y es la que produce el error de decir *me like*.\n\nLo que sigue a **like** puede ser un sustantivo (*I like coffee*) o un verbo en **-ing** (*I like swimming*).\n\nLa escala de intensidad, de menos a más: **hate** < **don't like** < **like** < **love**.\n\nPara preguntar hace falta el auxiliar: **Do you like coffee?**",
+      "body": "En español decimos \"me gusta el café\", donde el café es el sujeto. El inglés lo da vuelta: **el que gusta es el sujeto**. *I like coffee* — literalmente \"yo gusto café\".\n\nEsa inversión es la clave del tema, y es la que produce el error de decir *me like*.\n\nLo que sigue a **like** puede ser un sustantivo (*I like coffee*) o un verbo en **-ing** (*I like swimming*).\n\nLa escala de intensidad, de menos a más: **hate** < **don't like** < **like** < **love**.\n\nPara preguntar hace falta el auxiliar: **Do you like coffee?**\n\n**Like tiene un segundo trabajo: «como».** Cuando no hay nadie a quien le guste algo, *like* compara: [[like me]] (como yo) · [[like this]] (así, como esto) · [[She sings like a bird]] (canta como un pájaro) · [[He looks like his dad]] (se parece a su papá). La pista: si delante de *like* hay alguien que siente (*I, you, she…*), es «gustar»; si delante hay un verbo como *look, sing, be* o nada, es «como».",
       "examples": [
         {
           "target": "I like coffee.",
@@ -2097,6 +2343,15 @@
           ],
           "answer": "likes",
           "explanation": "Con she, like lleva -s."
+        },
+        {
+          "question": "«You're like my sister.» Acá «like» quiere decir…",
+          "options": [
+            "como",
+            "gustar"
+          ],
+          "answer": "como",
+          "explanation": "Nadie siente un gusto: like compara. Sos como mi hermana."
         }
       ]
     },
@@ -2793,6 +3048,110 @@
       ]
     },
     {
+      "topic": "three_helpers",
+      "unit": 8,
+      "kind": "grammar",
+      "title": "Los tres ayudantes: be, do, have",
+      "title_target": "The three helpers: be, do, have",
+      "summary": "Para preguntar y negar, el inglés necesita un **ayudante** adelante. Hay tres —**be, do, have**— y cada uno también puede ser un verbo común.",
+      "body": "**La regla de oro:** para preguntar, el ayudante pasa adelante del sujeto; para negar, se le pega **not**. Si la oración no tiene ayudante, aparece **do**.\n\n• *She **is** tired* → [[Is she tired?]] → *She isn't tired.*\n• *She **has** finished* → [[Has she finished?]] → *She hasn't finished.*\n• *She **can** swim* → [[Can she swim?]] (los modales también se dan vuelta solos)\n• *She works* → no hay ayudante → [[Does she work?]] → *She doesn't work.*\n\n**Cada uno con sus dos trabajos:**\n• **be**: verbo «ser / estar» (*I am tired*) y ayudante del continuo y de la pasiva (*I am working*, *It was made in Italy*). En los dos casos se da vuelta solo.\n• **have**: verbo «tener» (*I have a car*) y ayudante del present perfect (*I have finished*). Como verbo pide **do**: *Do you have a car?* Como ayudante, no: *Have you finished?*\n• **do**: ayudante de los verbos comunes (*Do you work?*) y verbo «hacer» (*I do my homework*). Por eso *What do you do?* lleva dos.\n\n**Cómo saber cuál toca:** mirá el verbo de la oración afirmativa. Si es *am / is / are / was / were*, o *have / has* seguido de un participio, ese mismo pasa adelante. Si es cualquier otro verbo —incluidos *have* «tener» y *do* «hacer»—, entra *do / does / did*.",
+      "watch_out": "Un solo ayudante por pregunta: *Do you are…?*, *Do you have finished?* y *Does she can…?* están mal. Y la respuesta corta repite el ayudante: *Are you tired? — Yes, I am.* · *Do you work? — Yes, I do.* · *Have you eaten? — Yes, I have.*",
+      "examples": [
+        {
+          "target": "Is she at home?",
+          "native": "¿Está en casa?",
+          "en": "Is she at home?",
+          "es": "¿Está en casa?"
+        },
+        {
+          "target": "Does she have a car?",
+          "native": "¿Tiene auto?",
+          "en": "Does she have a car?",
+          "es": "¿Tiene auto?"
+        },
+        {
+          "target": "Has she arrived?",
+          "native": "¿Ya llegó?",
+          "en": "Has she arrived?",
+          "es": "¿Ya llegó?"
+        },
+        {
+          "target": "What do you do? I'm a nurse.",
+          "native": "¿A qué te dedicás? Soy enfermera.",
+          "en": "What do you do? I'm a nurse.",
+          "es": "¿A qué te dedicás? Soy enfermera."
+        }
+      ],
+      "pattern": {
+        "cols": [
+          "",
+          "Afirmación",
+          "Pregunta",
+          "Negación"
+        ],
+        "rows": [
+          [
+            "be",
+            "She **is** tired.",
+            "**Is** she tired?",
+            "She **isn't** tired."
+          ],
+          [
+            "be",
+            "She **is** working.",
+            "**Is** she working?",
+            "She **isn't** working."
+          ],
+          [
+            "have",
+            "She **has** finished.",
+            "**Has** she finished?",
+            "She **hasn't** finished."
+          ],
+          [
+            "do",
+            "She works.",
+            "**Does** she work?",
+            "She **doesn't** work."
+          ],
+          [
+            "do",
+            "She has a car.",
+            "**Does** she have a car?",
+            "She **doesn't** have a car."
+          ],
+          [
+            "do",
+            "She does yoga.",
+            "**Does** she do yoga?",
+            "She **doesn't** do yoga."
+          ]
+        ]
+      },
+      "check": [
+        {
+          "question": "___ you have a car?",
+          "options": [
+            "Do",
+            "Have",
+            "Are"
+          ],
+          "answer": "Do",
+          "explanation": "Acá have es «tener», un verbo común: pregunta con do."
+        },
+        {
+          "question": "___ you finished?",
+          "options": [
+            "Have",
+            "Do",
+            "Are"
+          ],
+          "answer": "Have",
+          "explanation": "Have + participio es ayudante: se da vuelta solo."
+        }
+      ]
+    },
+    {
       "topic": "passive voice",
       "unit": 8,
       "kind": "grammar",
@@ -3380,6 +3739,101 @@
       ]
     },
     {
+      "topic": "two_jobs_words_2",
+      "unit": 9,
+      "kind": "grammar",
+      "title": "Una palabra, dos trabajos (2)",
+      "title_target": "One word, two jobs (2)",
+      "summary": "Seis palabras chicas que cambian de sentido según el lugar: **mean, still, since, as, just** y **get**. Son de las que más aparecen en las charlas.",
+      "body": "• **mean** — verbo: «querer decir» ([[What does it mean?]]). Adjetivo con *be*: «malo, cruel» ([[Don't be mean]]).\n• **still** — antes del verbo: «todavía» ([[I still live here]]). Con *stay, keep, sit*: «quieto» ([[Keep still]]).\n• **since** — con una fecha o un momento: «desde» ([[since 2020]]). Al principio de una razón: «ya que» ([[Since it's late, let's go]]).\n• **as** — con un trabajo o un papel: «como» ([[I work as a nurse]]). Con dos acciones a la vez: «mientras» ([[As I was walking…]]). *As … as*: «tan … como».\n• **just** — con present perfect: «recién, acabo de» ([[I've just arrived]]). Con una cantidad: «solo» ([[just a minute]]).\n• **get** — con una cosa: «conseguir, recibir» ([[I got a message]]). Con un lugar: «llegar» ([[get home]]). Con un adjetivo: «ponerse» ([[get angry]], [[get tired]]).\n\nFijate siempre **qué viene después**: un nombre, un lugar, un adjetivo o un verbo cambian el trabajo de la palabra.",
+      "watch_out": "*Like* y *as* se traducen los dos «como», pero no son lo mismo: *as a teacher* es siendo profesor (lo sos); *like a teacher* es parecido a un profesor (no lo sos).",
+      "examples": [
+        {
+          "target": "What does this word mean?",
+          "native": "¿Qué quiere decir esta palabra?",
+          "en": "What does this word mean?",
+          "es": "¿Qué quiere decir esta palabra?"
+        },
+        {
+          "target": "I've just got home.",
+          "native": "Acabo de llegar a casa.",
+          "en": "I've just got home.",
+          "es": "Acabo de llegar a casa."
+        },
+        {
+          "target": "She still works as a waitress.",
+          "native": "Ella todavía trabaja de moza.",
+          "en": "She still works as a waitress.",
+          "es": "Ella todavía trabaja de moza."
+        },
+        {
+          "target": "Since you're here, can you help me?",
+          "native": "Ya que estás acá, ¿me ayudás?",
+          "en": "Since you're here, can you help me?",
+          "es": "Ya que estás acá, ¿me ayudás?"
+        }
+      ],
+      "pattern": {
+        "cols": [
+          "",
+          "Trabajo 1",
+          "Trabajo 2"
+        ],
+        "rows": [
+          [
+            "mean",
+            "What does it **mean**? (querer decir)",
+            "Don't be **mean**. (malo)"
+          ],
+          [
+            "still",
+            "I **still** live here. (todavía)",
+            "Keep **still**. (quieto)"
+          ],
+          [
+            "since",
+            "**since** Monday (desde)",
+            "**Since** it's late… (ya que)"
+          ],
+          [
+            "as",
+            "I work **as** a cook. (de, como)",
+            "**As** I left… (mientras)"
+          ],
+          [
+            "just",
+            "I've **just** eaten. (acabo de)",
+            "**just** one (solo)"
+          ],
+          [
+            "get",
+            "**get** a gift (recibir)",
+            "**get** home / **get** tired (llegar / ponerse)"
+          ]
+        ]
+      },
+      "check": [
+        {
+          "question": "«Since you're tired, go to bed.» Acá «since» quiere decir…",
+          "options": [
+            "ya que",
+            "desde"
+          ],
+          "answer": "ya que",
+          "explanation": "Al principio de una razón, since es ya que."
+        },
+        {
+          "question": "«I get tired at night.» Acá «get» quiere decir…",
+          "options": [
+            "me pongo (me canso)",
+            "consigo"
+          ],
+          "answer": "me pongo (me canso)",
+          "explanation": "Get + adjetivo = ponerse."
+        }
+      ]
+    },
+    {
       "topic": "modal obligation env",
       "unit": 10,
       "kind": "grammar",
@@ -3803,7 +4257,7 @@
       "topic": "present perfect continuous",
       "unit": 11,
       "kind": "grammar",
-      "title": "Present perfect continuous",
+      "title": "Presente perfecto continuo",
       "title_target": "Present perfect continuous",
       "summary": "Para lo que viene pasando y todavía no terminó: pone el foco en la duración, no en el resultado.",
       "body": "Se arma con **have / has been + -ing**: *I **have been working** all day*.\n\nLa diferencia con el present perfect simple es dónde cae el acento. *I have read three books* mira el **resultado** (tres, terminados). *I have been reading all afternoon* mira la **actividad** y su duración, sin decir si terminó.\n\nVa muy seguido con **for** y **since**: *She has been studying English **for** two years*.\n\nY sirve para explicar un estado presente por algo reciente: *I'm tired — I've been running*.",
@@ -3877,6 +4331,109 @@
           ],
           "answer": "for",
           "explanation": "Duración: for."
+        }
+      ]
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "kind": "grammar",
+      "title": "Falsos amigos",
+      "title_target": "False friends",
+      "summary": "Palabras que se parecen al castellano y quieren decir otra cosa: **actually** no es «actualmente», **embarrassed** no es «embarazada», **library** no es «librería».",
+      "body": "Se parecen, por eso confían en ellas; y por eso engañan. Las más comunes:\n\n• [[actually]] = en realidad (actualmente = *currently, nowadays*)\n• [[embarrassed]] = avergonzado (embarazada = *pregnant*)\n• [[realize]] = darse cuenta (realizar = *carry out, do*)\n• [[library]] = biblioteca (librería = *bookstore*)\n• [[carpet]] = alfombra (carpeta = *folder*)\n• [[sensible]] = sensato (sensible = *sensitive*)\n• [[assist]] = ayudar (asistir a una clase = *attend*)\n• [[exit]] = salida (éxito = *success*)\n• [[pretend]] = fingir (pretender = *try, expect*)\n• [[large]] = grande (largo = *long*)\n\nSi una palabra parecida no encaja en la oración, sospechá: probablemente sea un falso amigo.",
+      "watch_out": "*I'm embarrassed* es «me da vergüenza», nunca «estoy embarazada». Y *Actually, I'm from Chile* quiere decir «en realidad soy de Chile», no «actualmente».",
+      "examples": [
+        {
+          "target": "Actually, I don't like coffee.",
+          "native": "En realidad, no me gusta el café.",
+          "en": "Actually, I don't like coffee.",
+          "es": "En realidad, no me gusta el café."
+        },
+        {
+          "target": "I didn't realize it was so late.",
+          "native": "No me di cuenta de que era tan tarde.",
+          "en": "I didn't realize it was so late.",
+          "es": "No me di cuenta de que era tan tarde."
+        },
+        {
+          "target": "The library closes at eight.",
+          "native": "La biblioteca cierra a las ocho.",
+          "en": "The library closes at eight.",
+          "es": "La biblioteca cierra a las ocho."
+        },
+        {
+          "target": "I was so embarrassed!",
+          "native": "¡Me dio tanta vergüenza!",
+          "en": "I was so embarrassed!",
+          "es": "¡Me dio tanta vergüenza!"
+        }
+      ],
+      "pattern": {
+        "cols": [
+          "Inglés",
+          "Quiere decir",
+          "No es"
+        ],
+        "rows": [
+          [
+            "**actually**",
+            "en realidad",
+            "(actualmente: currently)"
+          ],
+          [
+            "**embarrassed**",
+            "avergonzado",
+            "(embarazada: pregnant)"
+          ],
+          [
+            "**realize**",
+            "darse cuenta",
+            "(realizar: carry out)"
+          ],
+          [
+            "**library**",
+            "biblioteca",
+            "(librería: bookstore)"
+          ],
+          [
+            "**carpet**",
+            "alfombra",
+            "(carpeta: folder)"
+          ],
+          [
+            "**sensible**",
+            "sensato",
+            "(sensible: sensitive)"
+          ],
+          [
+            "**exit**",
+            "salida",
+            "(éxito: success)"
+          ]
+        ],
+        "mudas": [
+          1
+        ]
+      },
+      "check": [
+        {
+          "question": "«Actually, I'm a teacher.» Acá «actually» quiere decir…",
+          "options": [
+            "en realidad",
+            "actualmente"
+          ],
+          "answer": "en realidad",
+          "explanation": "Actually = en realidad. Actualmente = currently."
+        },
+        {
+          "question": "«Where is the exit?» Acá «exit» quiere decir…",
+          "options": [
+            "salida",
+            "éxito"
+          ],
+          "answer": "salida",
+          "explanation": "Exit = salida. Éxito = success."
         }
       ]
     },
@@ -4707,7 +5264,7 @@
       "title": "Inversión con negativos",
       "title_target": "Inversion after negatives",
       "summary": "Cuando la oración empieza con un adverbio negativo, el sujeto y el auxiliar se dan vuelta.",
-      "body": "Con **never, rarely, seldom, hardly, no sooner, not only** al principio, la oración se arma como una pregunta: ***Never have I*** seen such a mess*.\n\nSin inversión sería *I have never seen...*, que es lo normal. Poner el negativo adelante e invertir es un recurso de énfasis, propio de la escritura formal y la oratoria.\n\nSi no hay auxiliar, aparece **do**: *Rarely **does he** complain*.\n\nDos fórmulas fijas que conviene reconocer: **No sooner had... than...** y **Not only... but also...**",
+      "body": "Con **never, rarely, seldom, hardly, no sooner, not only** al principio, la oración se arma como una pregunta: ***Never have I** seen such a mess*.\n\nSin inversión sería *I have never seen...*, que es lo normal. Poner el negativo adelante e invertir es un recurso de énfasis, propio de la escritura formal y la oratoria.\n\nSi no hay auxiliar, aparece **do**: *Rarely **does he** complain*.\n\nDos fórmulas fijas que conviene reconocer: **No sooner had... than...** y **Not only... but also...**",
       "watch_out": "Es puro registro: en conversación suena afectado. Vale para escribir bien y para entender discursos y literatura, no para pedir un café.",
       "examples": [
         {
@@ -10153,6 +10710,223 @@
       ]
     },
     {
+      "topic": "irregular_verbs",
+      "unit": 7,
+      "kind": "grammar",
+      "title": "Los irregulares vienen en familias",
+      "title_target": "Irregular verbs: the families",
+      "summary": "Cada verbo tiene **tres formas**: hoy, ayer y he… Los irregulares parecen cien sueltos, pero casi todos caen en **nueve familias** que cambian igual: si sabés uno, sabés la familia.",
+      "body": "Cada verbo tiene **tres formas**, y conviene aprenderlas juntas, como tres columnas:\n\n**HOY** (la base): *I drink coffee.*\n**AYER** (el pasado simple): *I drank coffee yesterday.*\n**HE…** (el participio): *I have drunk coffee today.*\n\nEn los regulares, ayer y he… son iguales y terminan en **-ed**: *work · worked · worked*. Los irregulares son un centenar, pero no hace falta memorizarlos sueltos: casi todos siguen un puñado de **familias** que cambian igual. Tocá cada grupo para escuchar cómo suena el cambio.\n\n**1. i → a → u**: [[sing, sang, sung]] · [[drink, drank, drunk]] · swim, swam, swum · ring, rang, rung · begin, began, begun.\n\n**2. -ought / -aught** (ayer y he… iguales): [[buy, bought, bought]] · bring, brought · think, thought · fight, fought · catch, caught · teach, taught. Suena «ot»: la *gh* no se pronuncia.\n\n**3. ew → own**: [[know, knew, known]] · [[fly, flew, flown]] · grow, grew, grown · throw, threw, thrown · draw, drew, drawn.\n\n**4. o → o…en**: [[speak, spoke, spoken]] · [[break, broke, broken]] · choose, chose, chosen · steal, stole, stolen · forget, forgot, forgotten.\n\n**5. Las tres iguales**: [[cut, cut, cut]] · put · let · hit · cost · hurt · quit. Ojo con *read*: se escribe igual en las tres, pero ayer y he… suenan «red».\n\n**6. -t al final** (ayer y he… iguales): [[sleep, slept, slept]] · keep, kept · feel, felt · leave, left · lose, lost · send, sent · spend, spent · build, built.\n\n**7. -en en la tercera**: [[take, took, taken]] · [[eat, ate, eaten]] · give, gave, given · see, saw, seen · fall, fell, fallen · write, wrote, written · drive, drove, driven.\n\n**8. -d al final** (ayer y he… iguales): [[say, said, said]] · make, made · have, had · hear, heard · tell, told · sell, sold · find, found · understand, understood.\n\n**9. Los rebeldes**, que no se parecen a nadie y hay que saberlos de memoria: [[go, went, gone]] · [[be, was, been]] · do, did, done · come, came, come · run, ran, run.\n\n**¿Cuándo va cada columna?**\n• **AYER** va **sola**, para algo terminado: *I **drank** it yesterday*.\n• **HE…** **nunca va sola**: necesita un ayudante adelante. Con **have / has** es lo que sigue vigente (*I **have drunk** three coffees today*); con **was / were** es la pasiva (*The window **was broken***); con **had**, lo que pasó antes de otro pasado (*I **had** already **eaten***).\n• El truco para no dudar: **mirá lo que hay adelante del verbo**. Si hay *have, has, had* o una forma de *be*, va la tercera columna. Si no hay nada, la segunda. Y si hay *did*, ninguna de las dos: vuelve la base (*Did you **drink**?*).\n\nLas tarjetas de vocabulario de estos verbos traen sus tres formas y su número de familia al darlas vuelta.",
+      "watch_out": "En castellano «tomé» y «he tomado» se usan casi para lo mismo, así que es fácil cruzar las columnas: *I have drank* o *Yesterday I drunk*. La segunda columna va sola; la tercera, siempre con ayudante: *I drank* / *I have drunk*. Y con *did* no va ninguna de las dos: *Did you drink?*",
+      "examples": [
+        {
+          "target": "I drank a lot of water yesterday.",
+          "native": "Ayer tomé mucha agua.",
+          "en": "I drank a lot of water yesterday.",
+          "es": "Ayer tomé mucha agua."
+        },
+        {
+          "target": "I have drunk three coffees today.",
+          "native": "Hoy ya tomé tres cafés (y el día sigue).",
+          "en": "I have drunk three coffees today.",
+          "es": "Hoy ya tomé tres cafés (y el día sigue)."
+        },
+        {
+          "target": "Have you ever flown in a helicopter?",
+          "native": "¿Alguna vez volaste en helicóptero?",
+          "en": "Have you ever flown in a helicopter?",
+          "es": "¿Alguna vez volaste en helicóptero?"
+        },
+        {
+          "target": "The window was broken.",
+          "native": "La ventana estaba rota.",
+          "en": "The window was broken.",
+          "es": "La ventana estaba rota."
+        }
+      ],
+      "pattern": {
+        "cols": [
+          "",
+          "HOY",
+          "AYER",
+          "HE…"
+        ],
+        "rows": [
+          [
+            "1",
+            "s**i**ng",
+            "s**a**ng",
+            "s**u**ng"
+          ],
+          [
+            "2",
+            "buy",
+            "b**ought**",
+            "b**ought**"
+          ],
+          [
+            "3",
+            "kn**ow**",
+            "kn**ew**",
+            "kn**own**"
+          ],
+          [
+            "4",
+            "sp**ea**k",
+            "sp**o**ke",
+            "sp**o**k**en**"
+          ],
+          [
+            "5",
+            "cut",
+            "cut",
+            "cut"
+          ],
+          [
+            "6",
+            "sl**ee**p",
+            "sl**ept**",
+            "sl**ept**"
+          ],
+          [
+            "7",
+            "take",
+            "t**oo**k",
+            "take**n**"
+          ],
+          [
+            "8",
+            "s**ay**",
+            "s**aid**",
+            "s**aid**"
+          ],
+          [
+            "9",
+            "go",
+            "**went**",
+            "**gone**"
+          ]
+        ]
+      },
+      "check": [
+        {
+          "question": "I have ___ this song many times.",
+          "options": [
+            "sung",
+            "sang",
+            "sing"
+          ],
+          "answer": "sung",
+          "explanation": "Hay *have* adelante: tercera columna. Familia 1: sing · sang · sung."
+        },
+        {
+          "question": "They ___ in the lake yesterday.",
+          "options": [
+            "swam",
+            "swum",
+            "swim"
+          ],
+          "answer": "swam",
+          "explanation": "Nada adelante y un momento terminado: segunda columna. swim · swam · swum."
+        }
+      ]
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "kind": "grammar",
+      "title": "Una palabra, dos trabajos",
+      "title_target": "One word, two jobs",
+      "summary": "Muchas palabras del inglés hacen dos trabajos: **can** es «poder» y también «lata»; **book** es «libro» y también «reservar». Lo que decide es el lugar que ocupan en la oración.",
+      "body": "El diccionario te da la palabra; **la oración te dice cuál de sus trabajos está haciendo**. Mirá qué la rodea:\n\n• **like** — después de *I, you, she…*: «gustar» ([[I like it]]). Después de *look, be, sing*: «como» ([[You look like your mom]]).\n• **can** — antes de un verbo: «poder» ([[I can swim]]). Después de *a* o *the*: «lata» ([[a can of soda]]).\n• **right** — con *turn* o *on the*: «derecha» ([[Turn right]]). Con *be*: «tener razón» o «correcto» ([[You're right]]). *Right now*: «ahora mismo».\n• **kind** — con *be* o delante de una persona: «amable» ([[She's very kind]]). Con *of* o *what*: «tipo» ([[What kind of music?]]).\n• **book** — después de *a* o *the*: «libro» ([[a good book]]). Después de *I, we* o *to*: «reservar» ([[I want to book a table]]).\n• **miss** — con una persona o un lugar: «extrañar» ([[I miss you]]). Con un tren, un vuelo o una clase: «perder» ([[I missed the bus]]).\n\nLa regla general: **si viene detrás de a / the / my, es una cosa; si viene detrás de un sujeto o de to, es una acción.**",
+      "watch_out": "No traduzcas la primera acepción que conocés: *I missed the bus* no es «extrañé el colectivo», es «perdí el colectivo». Y *What kind of…?* no pregunta si algo es amable, pregunta de qué tipo es.",
+      "examples": [
+        {
+          "target": "Can I have a can of soda?",
+          "native": "¿Me das una lata de gaseosa?",
+          "en": "Can I have a can of soda?",
+          "es": "¿Me das una lata de gaseosa?"
+        },
+        {
+          "target": "I want to book a room.",
+          "native": "Quiero reservar una habitación.",
+          "en": "I want to book a room.",
+          "es": "Quiero reservar una habitación."
+        },
+        {
+          "target": "I missed the train, and I miss my family.",
+          "native": "Perdí el tren y extraño a mi familia.",
+          "en": "I missed the train, and I miss my family.",
+          "es": "Perdí el tren y extraño a mi familia."
+        },
+        {
+          "target": "Turn right. Yes, that's right.",
+          "native": "Doblá a la derecha. Sí, así es.",
+          "en": "Turn right. Yes, that's right.",
+          "es": "Doblá a la derecha. Sí, así es."
+        }
+      ],
+      "pattern": {
+        "cols": [
+          "",
+          "Trabajo 1",
+          "Trabajo 2"
+        ],
+        "rows": [
+          [
+            "like",
+            "I **like** it. (gustar)",
+            "You look **like** her. (como)"
+          ],
+          [
+            "can",
+            "I **can** swim. (poder)",
+            "a **can** of soda (lata)"
+          ],
+          [
+            "right",
+            "Turn **right**. (derecha)",
+            "You're **right**. (razón)"
+          ],
+          [
+            "kind",
+            "She's **kind**. (amable)",
+            "What **kind** of…? (tipo)"
+          ],
+          [
+            "book",
+            "a good **book** (libro)",
+            "**book** a table (reservar)"
+          ],
+          [
+            "miss",
+            "I **miss** you. (extrañar)",
+            "I **missed** the bus. (perder)"
+          ]
+        ]
+      },
+      "check": [
+        {
+          "question": "«I missed the bus.» Acá «missed» quiere decir…",
+          "options": [
+            "perdí",
+            "extrañé"
+          ],
+          "answer": "perdí",
+          "explanation": "Con un colectivo, un tren o una clase, miss es perder."
+        },
+        {
+          "question": "«I want to book a table.» Acá «book» quiere decir…",
+          "options": [
+            "reservar",
+            "libro"
+          ],
+          "answer": "reservar",
+          "explanation": "Después de to, book es una acción: reservar."
+        }
+      ]
+    },
+    {
       "topic": "past_continuous",
       "unit": 11,
       "kind": "grammar",
@@ -10268,7 +11042,40 @@
         }
       ],
       "watch_out": "Al deletrear tu nombre o un mail es donde más se nota: si decís 'a' por la A, el otro escribe una E; si decís 'i' por la I, escribe una E. Practicá deletrear tu nombre en voz alta con los nombres ingleses.",
-      "stage": "Etapa 1 · Las vocales: la base de todo"
+      "stage": "Etapa 1 · Las vocales: la base de todo",
+      "check": [
+        {
+          "question": "La letra A se dice…",
+          "options": [
+            "«ei»",
+            "«a»",
+            "«ai»"
+          ],
+          "answer": "«ei»",
+          "explanation": "En inglés la A se llama «ei». La que se llama «ai» es la I.",
+          "audio": "A",
+          "audio_opciones": [
+            "A",
+            "",
+            "I"
+          ]
+        },
+        {
+          "question": "¿Qué vocal se llama «iu»?",
+          "options": [
+            "U",
+            "O",
+            "E"
+          ],
+          "answer": "U",
+          "explanation": "La U se llama «iu», como en cute.",
+          "audio_opciones": [
+            "U",
+            "O",
+            "E"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_short_vowels",
@@ -10311,7 +11118,37 @@
         }
       ],
       "watch_out": "El hispanohablante tiende a decir todas las 'i' como la 'i' española, que en inglés es la i LARGA. Por eso 'ship' sale como 'sheep' y 'live' como 'leave'. Si la palabra es corta y termina en consonante, aflojá la i.",
-      "stage": "Etapa 1 · Las vocales: la base de todo"
+      "stage": "Etapa 1 · Las vocales: la base de todo",
+      "check": [
+        {
+          "question": "¿Qué palabra dice?",
+          "options": [
+            "ship",
+            "sheep"
+          ],
+          "answer": "ship",
+          "explanation": "ship (barco) tiene la i corta; sheep (oveja), la i larga.",
+          "audio": "ship",
+          "audio_opciones": [
+            "ship",
+            "sheep"
+          ]
+        },
+        {
+          "question": "¿Qué palabra dice?",
+          "options": [
+            "cup",
+            "cap"
+          ],
+          "answer": "cup",
+          "explanation": "cup (taza) suena con una a apagada; cap (gorra), con una a abierta.",
+          "audio": "cup",
+          "audio_opciones": [
+            "cup",
+            "cap"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_final_e_silent",
@@ -10354,7 +11191,29 @@
         }
       ],
       "watch_out": "La trampa típica es agregar la e española al final: 'hav-e', 'lov-e', 'hous-e'. En inglés esas palabras terminan en la consonante: /hæv/, /lʌv/, /haus/. Cortá el sonido donde termina la consonante.",
-      "stage": "Etapa 1 · Las vocales: la base de todo"
+      "stage": "Etapa 1 · Las vocales: la base de todo",
+      "check": [
+        {
+          "question": "En «have», la e del final…",
+          "options": [
+            "no suena",
+            "suena «e»"
+          ],
+          "answer": "no suena",
+          "explanation": "La e final casi nunca suena: «have» termina en v.",
+          "audio": "have"
+        },
+        {
+          "question": "¿Cuántas sílabas tiene «love»?",
+          "options": [
+            "una",
+            "dos"
+          ],
+          "answer": "una",
+          "explanation": "Una sola: la e del final no se dice.",
+          "audio": "love"
+        }
+      ]
     },
     {
       "topic": "phonetics_magic_e",
@@ -10409,7 +11268,37 @@
         }
       ],
       "watch_out": "La 'e' final no suena como la 'e' española en ningún momento: en 'cute' la palabra termina en el sonido /t/, no en /e/. La 'e' solo cambió cómo suena la 'u' de antes.",
-      "stage": "Etapa 1 · Las vocales: la base de todo"
+      "stage": "Etapa 1 · Las vocales: la base de todo",
+      "check": [
+        {
+          "question": "¿Qué palabra dice?",
+          "options": [
+            "hope",
+            "hop"
+          ],
+          "answer": "hope",
+          "explanation": "Con e al final, la o dice su nombre: hope. Sin e, es corta: hop.",
+          "audio": "hope",
+          "audio_opciones": [
+            "hope",
+            "hop"
+          ]
+        },
+        {
+          "question": "¿Qué palabra dice?",
+          "options": [
+            "cut",
+            "cute"
+          ],
+          "answer": "cute",
+          "explanation": "cute: la u dice su nombre, «iu», por la e del final. cut es corta.",
+          "audio": "cute",
+          "audio_opciones": [
+            "cut",
+            "cute"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_open_closed_syllables",
@@ -10452,7 +11341,29 @@
         }
       ],
       "watch_out": "No es una regla sin excepciones -- el inglés tiene muchas -- pero sirve para adivinar cómo suena la mayoría de las palabras nuevas: contá las sílabas y fijate en qué letra termina cada una.",
-      "stage": "Etapa 1 · Las vocales: la base de todo"
+      "stage": "Etapa 1 · Las vocales: la base de todo",
+      "check": [
+        {
+          "question": "En «paper», la primera a suena…",
+          "options": [
+            "«ei», larga",
+            "corta, como en cat"
+          ],
+          "answer": "«ei», larga",
+          "explanation": "pa-per: la sílaba termina en vocal, así que la a dice su nombre.",
+          "audio": "paper"
+        },
+        {
+          "question": "En «finger», la i suena…",
+          "options": [
+            "corta, como en sit",
+            "«ai», larga"
+          ],
+          "answer": "corta, como en sit",
+          "explanation": "fin-ger: la sílaba termina en consonante, así que la i es corta.",
+          "audio": "finger"
+        }
+      ]
     },
     {
       "topic": "phonetics_double_consonant",
@@ -10489,7 +11400,37 @@
         }
       ],
       "watch_out": "La doble consonante NO se dice doble: 'running' no es 'run-ning' con dos n marcadas como en italiano. Se escribe doble solo para avisarte que la vocal es corta.",
-      "stage": "Etapa 1 · Las vocales: la base de todo"
+      "stage": "Etapa 1 · Las vocales: la base de todo",
+      "check": [
+        {
+          "question": "¿Qué palabra dice?",
+          "options": [
+            "hopping",
+            "hoping"
+          ],
+          "answer": "hopping",
+          "explanation": "hopping (saltando) tiene dos p y la o corta; hoping (esperando), una p y la o larga.",
+          "audio": "hopping",
+          "audio_opciones": [
+            "hopping",
+            "hoping"
+          ]
+        },
+        {
+          "question": "¿Qué palabra dice?",
+          "options": [
+            "dinner",
+            "diner"
+          ],
+          "answer": "diner",
+          "explanation": "diner (comensal) tiene una n y la i larga, «ai»; dinner (cena), dos n y la i corta.",
+          "audio": "diner",
+          "audio_opciones": [
+            "dinner",
+            "diner"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_vowel_combinations",
@@ -10544,7 +11485,32 @@
         }
       ],
       "watch_out": "'oo' es la trampa más común: a veces suena larga (food, moon, too) y a veces corta (book, good, foot) -- no hay forma segura de adivinar cuál es sin haber escuchado la palabra antes, hay que aprenderlas de a una.",
-      "stage": "Etapa 1 · Las vocales: la base de todo"
+      "stage": "Etapa 1 · Las vocales: la base de todo",
+      "check": [
+        {
+          "question": "En «rain», «ai» suena…",
+          "options": [
+            "«ei»",
+            "«ai»"
+          ],
+          "answer": "«ei»",
+          "explanation": "Dos vocales juntas suenan como una larga: rain se dice «rein».",
+          "audio": "rain"
+        },
+        {
+          "question": "¿Cuál tiene la «u» larga?",
+          "options": [
+            "food",
+            "book"
+          ],
+          "answer": "food",
+          "explanation": "food tiene «u» larga; book, una u corta.",
+          "audio_opciones": [
+            "food",
+            "book"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_r_controlled_vowels",
@@ -10593,7 +11559,39 @@
         }
       ],
       "watch_out": "Es la misma trampa de 'her' y 'here' que aparece en la regla de la 'e' muda: 'her' es vocal+r (un sonido cerrado, sin 'e' muda al final) y 'here' tiene la 'e' muda que alarga la 'e' de adelante -- se escriben parecido pero suenan completamente distinto.",
-      "stage": "Etapa 1 · Las vocales: la base de todo"
+      "stage": "Etapa 1 · Las vocales: la base de todo",
+      "check": [
+        {
+          "question": "¿Cuál suena igual que «her»?",
+          "options": [
+            "bird",
+            "car",
+            "for"
+          ],
+          "answer": "bird",
+          "explanation": "her, bird y turn comparten el mismo sonido: la vocal se funde con la r.",
+          "audio": "her",
+          "audio_opciones": [
+            "bird",
+            "car",
+            "for"
+          ]
+        },
+        {
+          "question": "¿Qué palabra dice?",
+          "options": [
+            "shirt",
+            "short"
+          ],
+          "answer": "short",
+          "explanation": "short (corto) tiene «or»; shirt (camisa), el sonido de her.",
+          "audio": "short",
+          "audio_opciones": [
+            "shirt",
+            "short"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_letter_y",
@@ -10630,7 +11628,30 @@
         }
       ],
       "watch_out": "La 'y' inicial NO es la 'y' rioplatense (la de 'sh'): 'yes' no es 'shes' ni 'jes'. Es una 'i' rápida pegada a la vocal que sigue: /ies/. Y cuidado con 'year' vs 'ear' (año / oreja): la diferencia es justo esa 'i' inicial.",
-      "stage": "Etapa 1 · Las vocales: la base de todo"
+      "stage": "Etapa 1 · Las vocales: la base de todo",
+      "check": [
+        {
+          "question": "En «my», la y suena…",
+          "options": [
+            "«ai»",
+            "«i»",
+            "como la y de yo"
+          ],
+          "answer": "«ai»",
+          "explanation": "Al final de una palabra corta, la y suena «ai»: my, fly, why.",
+          "audio": "my"
+        },
+        {
+          "question": "En «happy», la y del final suena…",
+          "options": [
+            "«i»",
+            "«ai»"
+          ],
+          "answer": "«i»",
+          "explanation": "Al final de una palabra larga, la y suena «i»: happy, baby, city.",
+          "audio": "happy"
+        }
+      ]
     },
     {
       "topic": "phonetics_c_g_sounds",
@@ -10673,7 +11694,32 @@
         }
       ],
       "watch_out": "Hay excepciones que rompen la regla: 'get' y 'give' tienen 'e'/'i' después de la G pero igual suenan duras (/g/), no suaves. La regla sirve para adivinar la mayoría de las palabras nuevas, no es absoluta.",
-      "stage": "Etapa 2 · Consonantes que engañan"
+      "stage": "Etapa 2 · Consonantes que engañan",
+      "check": [
+        {
+          "question": "En «city», la c suena…",
+          "options": [
+            "como s",
+            "como k"
+          ],
+          "answer": "como s",
+          "explanation": "Antes de e, i o y, la c es suave: suena como s.",
+          "audio": "city"
+        },
+        {
+          "question": "¿En cuál la g suena dura, como en «gato»?",
+          "options": [
+            "go",
+            "giant"
+          ],
+          "answer": "go",
+          "explanation": "Antes de a, o, u la g es dura: go, game. Antes de e, i, y suele ser suave: giant.",
+          "audio_opciones": [
+            "go",
+            "giant"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_th_sounds",
@@ -10716,7 +11762,36 @@
         }
       ],
       "watch_out": "No es ni /s/ ni /z/ ni /f/: la lengua TIENE que tocar los dientes. Decir 'zis' en vez de 'this', o 'fri' en vez de 'three', son los dos reemplazos más comunes -- y los dos cambian cómo se escucha la palabra entera.",
-      "stage": "Etapa 2 · Consonantes que engañan"
+      "stage": "Etapa 2 · Consonantes que engañan",
+      "check": [
+        {
+          "question": "¿Cuál tiene el TH con voz?",
+          "options": [
+            "this",
+            "think"
+          ],
+          "answer": "this",
+          "explanation": "this tiene la voz encendida, vibra; think es solo aire.",
+          "audio_opciones": [
+            "this",
+            "think"
+          ]
+        },
+        {
+          "question": "¿Qué palabra dice?",
+          "options": [
+            "three",
+            "tree"
+          ],
+          "answer": "three",
+          "explanation": "three (tres) empieza con la lengua entre los dientes; tree (árbol), con t.",
+          "audio": "three",
+          "audio_opciones": [
+            "three",
+            "tree"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_silent_letters",
@@ -10771,7 +11846,29 @@
         }
       ],
       "watch_out": "'Hour' lleva 'an' adelante (an hour), no 'a hour' -- la regla de 'a/an' mira cómo SUENA la palabra, no cómo empieza escrita, y 'hour' suena como si empezara con vocal porque la H es muda.",
-      "stage": "Etapa 2 · Consonantes que engañan"
+      "stage": "Etapa 2 · Consonantes que engañan",
+      "check": [
+        {
+          "question": "En «know», la k…",
+          "options": [
+            "no suena",
+            "suena"
+          ],
+          "answer": "no suena",
+          "explanation": "Delante de n, la k es muda: know, knife, knee.",
+          "audio": "know"
+        },
+        {
+          "question": "En «hour», la h…",
+          "options": [
+            "no suena",
+            "suena como j"
+          ],
+          "answer": "no suena",
+          "explanation": "hour empieza con la vocal: la h es muda, igual que en honest.",
+          "audio": "hour"
+        }
+      ]
     },
     {
       "topic": "phonetics_spanish_traps",
@@ -10814,7 +11911,33 @@
         }
       ],
       "watch_out": "La 'e' antes de s es la trampa más difícil de ver porque no la escuchamos nosotros mismos. Grabate diciendo 'I study in Spain' y fijate si aparece un 'es-' al principio de study y Spain.",
-      "stage": "Etapa 2 · Consonantes que engañan"
+      "stage": "Etapa 2 · Consonantes que engañan",
+      "check": [
+        {
+          "question": "¿Cómo empieza «school»?",
+          "options": [
+            "con la s directa",
+            "con «es»"
+          ],
+          "answer": "con la s directa",
+          "explanation": "school empieza con s, sin la e que agregamos en castellano: no es «eschool».",
+          "audio": "school"
+        },
+        {
+          "question": "¿Qué palabra dice?",
+          "options": [
+            "very",
+            "berry"
+          ],
+          "answer": "very",
+          "explanation": "very (muy) se dice con los dientes sobre el labio; berry (baya), con los labios juntos.",
+          "audio": "very",
+          "audio_opciones": [
+            "very",
+            "berry"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_s_ending",
@@ -10863,7 +11986,30 @@
         }
       ],
       "watch_out": "Mismo aviso que con '-ed': 'buses' no suena como una sílaba más pegada, son DOS sílabas separadas -- /bá-siz/. Si alguien no te entiende un plural en -es, probablemente te falta justo esa sílaba extra.",
-      "stage": "Etapa 3 · Terminaciones que cambian de sonido"
+      "stage": "Etapa 3 · Terminaciones que cambian de sonido",
+      "check": [
+        {
+          "question": "En «dogs», la s del final suena…",
+          "options": [
+            "/z/",
+            "/s/",
+            "/iz/"
+          ],
+          "answer": "/z/",
+          "explanation": "Después de un sonido con voz, como la g, la s suena /z/.",
+          "audio": "dogs"
+        },
+        {
+          "question": "¿Cuántas sílabas tiene «buses»?",
+          "options": [
+            "dos",
+            "una"
+          ],
+          "answer": "dos",
+          "explanation": "Después de s, sh, ch o x, la -es agrega una sílaba: bu-ses.",
+          "audio": "buses"
+        }
+      ]
     },
     {
       "topic": "phonetics_ed_ending",
@@ -10912,7 +12058,30 @@
         }
       ],
       "watch_out": "La trampa más común es 'wanted'/'needed'/'started': parece que terminan simple, pero agregan una sílaba entera -- 'wanted' se dice /uán-tid/, dos sílabas, no una pegada al final como en español.",
-      "stage": "Etapa 3 · Terminaciones que cambian de sonido"
+      "stage": "Etapa 3 · Terminaciones que cambian de sonido",
+      "check": [
+        {
+          "question": "En «walked», la -ed suena…",
+          "options": [
+            "/t/",
+            "/d/",
+            "/id/"
+          ],
+          "answer": "/t/",
+          "explanation": "Después de k, p, s, sh o ch, -ed suena /t/: «walkt».",
+          "audio": "walked"
+        },
+        {
+          "question": "¿Cuántas sílabas tiene «wanted»?",
+          "options": [
+            "dos",
+            "una"
+          ],
+          "answer": "dos",
+          "explanation": "Después de t o d, -ed agrega una sílaba: wan-ted.",
+          "audio": "wanted"
+        }
+      ]
     },
     {
       "topic": "phonetics_schwa",
@@ -10949,7 +12118,29 @@
         }
       ],
       "watch_out": "No pronuncies 'to' como 'tu' ni 'of' como 'of' en medio de una frase: se dicen /tə/ y /əv/. Si los decís con fuerza, la frase suena robótica y a veces el otro cree que estás remarcando esa palabra.",
-      "stage": "Etapa 4 · Cómo suena el inglés hablado"
+      "stage": "Etapa 4 · Cómo suena el inglés hablado",
+      "check": [
+        {
+          "question": "En «about», la a del principio suena…",
+          "options": [
+            "apagada, como una e floja",
+            "como la a del castellano"
+          ],
+          "answer": "apagada, como una e floja",
+          "explanation": "Sin acento, la vocal se apaga en la schwa: «ebáut».",
+          "audio": "about"
+        },
+        {
+          "question": "En «a cup of tea», «of» suena…",
+          "options": [
+            "corto y apagado",
+            "como «of», claro"
+          ],
+          "answer": "corto y apagado",
+          "explanation": "Las palabras chicas sin acento se apagan: «a cup ef tea».",
+          "audio": "a cup of tea"
+        }
+      ]
     },
     {
       "topic": "phonetics_word_stress",
@@ -10992,7 +12183,29 @@
         }
       ],
       "watch_out": "No alcanza con decir bien cada letra: si decís 'presENT' queriendo decir el regalo, probablemente te entiendan 'presentar' en vez de 'regalo'. El acento cambia el significado tanto como una palabra distinta.",
-      "stage": "Etapa 4 · Cómo suena el inglés hablado"
+      "stage": "Etapa 4 · Cómo suena el inglés hablado",
+      "check": [
+        {
+          "question": "¿Dónde va la fuerza? ¿Qué es?",
+          "options": [
+            "PRE-sent: un regalo",
+            "pre-SENT: presentar"
+          ],
+          "answer": "PRE-sent: un regalo",
+          "explanation": "Sustantivo con la fuerza adelante: a PRE-sent. Verbo, atrás: to pre-SENT.",
+          "audio": "a present"
+        },
+        {
+          "question": "¿Dónde va la fuerza? ¿Qué es?",
+          "options": [
+            "re-CORD: grabar",
+            "RE-cord: un récord"
+          ],
+          "answer": "re-CORD: grabar",
+          "explanation": "Verbo, fuerza atrás: to re-CORD. Sustantivo, adelante: a RE-cord.",
+          "audio": "to record"
+        }
+      ]
     },
     {
       "topic": "phonetics_linking",
@@ -11029,7 +12242,29 @@
         }
       ],
       "watch_out": "'Wanna' y 'gonna' están bien para hablar, pero no para escribir un mail formal o un examen: ahí va 'want to' y 'going to'. Y al revés: no hace falta que vos los digas así; lo importante es reconocerlos cuando te hablan.",
-      "stage": "Etapa 4 · Cómo suena el inglés hablado"
+      "stage": "Etapa 4 · Cómo suena el inglés hablado",
+      "check": [
+        {
+          "question": "«Turn off», dicho rápido, suena…",
+          "options": [
+            "pegado: «tur-noff»",
+            "separado: «turn» y «off»"
+          ],
+          "answer": "pegado: «tur-noff»",
+          "explanation": "La consonante del final se pega a la vocal de la palabra siguiente.",
+          "audio": "turn off"
+        },
+        {
+          "question": "«I wanna go» quiere decir…",
+          "options": [
+            "I want to go",
+            "I want a go"
+          ],
+          "answer": "I want to go",
+          "explanation": "wanna es want to dicho rápido. Se oye mucho, pero se escribe want to.",
+          "audio": "I wanna go"
+        }
+      ]
     }
   ]
 }

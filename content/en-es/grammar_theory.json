@@ -84,7 +84,8 @@
             "like j"
           ],
           "answer": "it is silent",
-          "explanation": "The h is never pronounced in Spanish: hola sounds like \"ola\"."
+          "explanation": "The h is never pronounced in Spanish: hola sounds like \"ola\".",
+          "audio": "hola"
         },
         {
           "question": "Which letter does Spanish have that English does not?",
@@ -100,7 +101,7 @@
     },
     {
       "topic": "days_months",
-      "unit": 1,
+      "unit": 3,
       "kind": "lexis",
       "title": "Days, months and dates",
       "title_target": "Los días, los meses y las fechas",
@@ -159,6 +160,9 @@
             "Monday, March",
             "**l**unes, **m**arzo"
           ]
+        ],
+        "mudas": [
+          1
         ]
       },
       "check": [
@@ -336,7 +340,12 @@
             "veinte tres"
           ],
           "answer": "veintitrés",
-          "explanation": "From 16 to 29 the number is one word."
+          "explanation": "From 16 to 29 the number is one word.",
+          "audio_opciones": [
+            "veintitrés",
+            "",
+            ""
+          ]
         },
         {
           "question": "45 = ___",
@@ -346,13 +355,29 @@
             "cuarenta cinco"
           ],
           "answer": "cuarenta y cinco",
-          "explanation": "From 31 on: the ten, then y, then the unit, as separate words."
+          "explanation": "From 31 on: the ten, then y, then the unit, as separate words.",
+          "audio_opciones": [
+            "cuarenta y cinco",
+            "",
+            ""
+          ]
+        },
+        {
+          "question": "Which number do you hear?",
+          "options": [
+            "50",
+            "15",
+            "5"
+          ],
+          "answer": "50",
+          "audio": "cincuenta",
+          "explanation": "cin-CUEN-ta is 50, QUIN-ce is 15 and CIN-co is 5."
         }
       ]
     },
     {
       "topic": "ser_estar_basic",
-      "unit": 1,
+      "unit": 2,
       "kind": "grammar",
       "title": "Ser and estar: two verbs for 'to be'",
       "title_target": "Ser y estar",
@@ -1715,6 +1740,9 @@
             "You are right",
             "**Tienes** razón."
           ]
+        ],
+        "mudas": [
+          1
         ]
       },
       "check": [
@@ -1737,6 +1765,111 @@
           ],
           "answer": "mucha",
           "explanation": "Hambre is a feminine noun: mucha, never muy."
+        }
+      ]
+    },
+    {
+      "topic": "hacer",
+      "unit": 4,
+      "kind": "grammar",
+      "title": "Hacer: do, make and the weather",
+      "title_target": "Hacer: hacer y el tiempo",
+      "summary": "One Spanish verb covers both *do* and *make*, and it also carries the weather: **hace frío** = it's cold.",
+      "body": "**Hacer** is irregular only in the *yo* form: **hago**, haces, hace, hacemos, hacéis, hacen.\n\n**Do and make are the same verb.** English forces you to choose; Spanish does not: [[Hago la tarea]] (I do my homework) · [[Hago una torta]] (I make a cake). *¿Qué haces?* covers both *What are you doing?* and *What do you do?* (for a job, Spanish prefers *¿A qué te dedicas?*).\n\n**The weather.** Where English says *it is*, Spanish says **hace** + a noun: [[Hace frío]] (it's cold) · [[Hace calor]] (it's hot) · [[Hace sol]] (it's sunny) · [[Hace viento]] (it's windy) · [[Hace buen tiempo]] (the weather is nice). Because *frío* and *calor* are nouns here, they are intensified with **mucho**, not *muy*: [[Hace mucho frío]].\n\nRain and snow have their own verbs, without *hace*: [[Llueve]] (it's raining) · [[Nieva]] (it's snowing). And clouds use *estar*: [[Está nublado]].",
+      "watch_out": "*Es frío* does not describe the weather; it says something is cold by nature. For the day, it is always *hace frío*. And *hace muy frío* is a common slip: it's *hace mucho frío*.",
+      "examples": [
+        {
+          "target": "Hoy hace mucho calor.",
+          "native": "It's very hot today.",
+          "en": "Hoy hace mucho calor.",
+          "es": "It's very hot today."
+        },
+        {
+          "target": "¿Qué haces el sábado?",
+          "native": "What are you doing on Saturday?",
+          "en": "¿Qué haces el sábado?",
+          "es": "What are you doing on Saturday?"
+        },
+        {
+          "target": "Mi abuela hace pan los domingos.",
+          "native": "My grandmother makes bread on Sundays.",
+          "en": "Mi abuela hace pan los domingos.",
+          "es": "My grandmother makes bread on Sundays."
+        },
+        {
+          "target": "En Londres llueve mucho.",
+          "native": "It rains a lot in London.",
+          "en": "En Londres llueve mucho.",
+          "es": "It rains a lot in London."
+        }
+      ],
+      "pattern": {
+        "cols": [
+          "",
+          "English",
+          "Español"
+        ],
+        "rows": [
+          [
+            "🥶",
+            "It's cold.",
+            "**Hace** frío."
+          ],
+          [
+            "🥵",
+            "It's hot.",
+            "**Hace** calor."
+          ],
+          [
+            "☀️",
+            "It's sunny.",
+            "**Hace** sol."
+          ],
+          [
+            "🌧️",
+            "It's raining.",
+            "**Llueve**."
+          ],
+          [
+            "☁️",
+            "It's cloudy.",
+            "**Está** nublado."
+          ],
+          [
+            "📚",
+            "I do my homework.",
+            "**Hago** la tarea."
+          ],
+          [
+            "🎂",
+            "I make a cake.",
+            "**Hago** una torta."
+          ]
+        ],
+        "mudas": [
+          1
+        ]
+      },
+      "check": [
+        {
+          "question": "\"It's cold\" = ___ frío.",
+          "options": [
+            "Hace",
+            "Es",
+            "Está"
+          ],
+          "answer": "Hace",
+          "explanation": "Weather takes hacer: hace frío."
+        },
+        {
+          "question": "\"I make dinner\" = ___ la cena.",
+          "options": [
+            "Hago",
+            "Hace",
+            "Haco"
+          ],
+          "answer": "Hago",
+          "explanation": "The yo form of hacer is hago, for do and make alike."
         }
       ]
     },
@@ -1882,6 +2015,9 @@
             "I like reading.",
             "Me gusta **leer**."
           ]
+        ],
+        "mudas": [
+          1
         ]
       },
       "check": [
@@ -2640,6 +2776,9 @@
             "I don't see him.",
             "No **lo** veo."
           ]
+        ],
+        "mudas": [
+          1
         ]
       },
       "check": [
@@ -2721,6 +2860,9 @@
             "I've lived here for two years.",
             "Vivo aquí **desde hace** dos años."
           ]
+        ],
+        "mudas": [
+          1
         ]
       },
       "check": [
@@ -3006,6 +3148,101 @@
           ],
           "answer": "comieron",
           "explanation": "-er/-ir: -ieron."
+        }
+      ]
+    },
+    {
+      "topic": "two_jobs_words",
+      "unit": 7,
+      "kind": "grammar",
+      "title": "One word, two jobs",
+      "title_target": "Una palabra, dos trabajos",
+      "summary": "Some everyday Spanish words do two jobs: **como** is *I eat* and also *like*; **tiempo** is *time* and also *weather*. The words around them tell you which.",
+      "body": "A dictionary gives you the word; **the sentence tells you which job it is doing**.\n\n• **como** — after *yo* or before food: *I eat* ([[Como pizza]]). Between two things: *like, as* ([[Es como su padre]]). At the start of a reason: *since* ([[Como llovía, me quedé]]).\n• **tiempo** — with *tener* or *mucho/poco*: *time* ([[No tengo tiempo]]). With *hacer*: *weather* ([[¿Qué tiempo hace?]]).\n• **ya** — with a past verb: *already* ([[Ya comí]]). With *voy / viene*: *right now, coming* ([[¡Ya voy!]]). With *no*: *anymore* ([[Ya no fumo]]).\n• **sobre** — before a place: *on* ([[sobre la mesa]]). Before a topic: *about* ([[un libro sobre historia]]). With *un*: *envelope* ([[un sobre]]).\n• **cuenta** — in a restaurant: *the bill* ([[La cuenta, por favor]]). In a bank: *account*. In *darse cuenta*: *to realize* ([[Me di cuenta]]).\n• **banco** — for money: *bank*. In a park: *bench* ([[un banco del parque]]).\n\nRule of thumb: **look at what comes right before and right after**.",
+      "watch_out": "*Ya no* is not *already not*: *ya no vivo aquí* = I don't live here anymore. And *darse cuenta* has nothing to do with counting: it means *to realize*.",
+      "examples": [
+        {
+          "target": "Como como come mi hermano.",
+          "native": "I eat the way my brother eats.",
+          "en": "Como como come mi hermano.",
+          "es": "I eat the way my brother eats."
+        },
+        {
+          "target": "No tengo tiempo, y hace mal tiempo.",
+          "native": "I don't have time, and the weather is bad.",
+          "en": "No tengo tiempo, y hace mal tiempo.",
+          "es": "I don't have time, and the weather is bad."
+        },
+        {
+          "target": "Ya terminé. Ya no trabajo aquí.",
+          "native": "I've already finished. I don't work here anymore.",
+          "en": "Ya terminé. Ya no trabajo aquí.",
+          "es": "I've already finished. I don't work here anymore."
+        },
+        {
+          "target": "Dejé el sobre sobre la mesa.",
+          "native": "I left the envelope on the table.",
+          "en": "Dejé el sobre sobre la mesa.",
+          "es": "I left the envelope on the table."
+        }
+      ],
+      "pattern": {
+        "cols": [
+          "",
+          "Job 1",
+          "Job 2"
+        ],
+        "rows": [
+          [
+            "como",
+            "**Como** pan. (I eat)",
+            "**como** tú (like you)"
+          ],
+          [
+            "tiempo",
+            "No tengo **tiempo**. (time)",
+            "Hace buen **tiempo**. (weather)"
+          ],
+          [
+            "ya",
+            "**Ya** comí. (already)",
+            "**Ya no** fumo. (anymore)"
+          ],
+          [
+            "sobre",
+            "**sobre** la mesa (on)",
+            "**sobre** historia (about)"
+          ],
+          [
+            "cuenta",
+            "**La cuenta**, por favor. (bill)",
+            "Me di **cuenta**. (I realized)"
+          ],
+          [
+            "banco",
+            "el **banco** (bank)",
+            "un **banco** del parque (bench)"
+          ]
+        ]
+      },
+      "check": [
+        {
+          "question": "«Ya no vivo aquí.» Here «ya no» means…",
+          "options": [
+            "not anymore",
+            "already"
+          ],
+          "answer": "not anymore",
+          "explanation": "Ya + no = not anymore."
+        },
+        {
+          "question": "«¿Qué tiempo hace?» Here «tiempo» means…",
+          "options": [
+            "weather",
+            "time"
+          ],
+          "answer": "weather",
+          "explanation": "With hacer, tiempo is the weather."
         }
       ]
     },
@@ -3329,6 +3566,9 @@
             "I gave it to him.",
             "**Se lo** di."
           ]
+        ],
+        "mudas": [
+          1
         ]
       },
       "check": [
@@ -3826,6 +4066,9 @@
             "Houses for sale.",
             "**Se venden** casas."
           ]
+        ],
+        "mudas": [
+          1
         ]
       },
       "check": [
@@ -4175,6 +4418,9 @@
             "the town where I was born",
             "el pueblo **donde** nací"
           ]
+        ],
+        "mudas": [
+          1
         ]
       },
       "check": [
@@ -4703,6 +4949,104 @@
           ],
           "answer": "vive",
           "explanation": "Knowing reports a fact: indicative."
+        }
+      ]
+    },
+    {
+      "topic": "false_friends",
+      "unit": 11,
+      "kind": "grammar",
+      "title": "False friends",
+      "title_target": "Falsos amigos",
+      "summary": "Words that look like English and mean something else: **embarazada** is *pregnant*, **actualmente** is *currently*, **librería** is *bookstore*.",
+      "body": "They look familiar, which is exactly why they fool you. The ones that cause the most trouble:\n\n• [[embarazada]] = pregnant (embarrassed = *avergonzado*)\n• [[actualmente]] = currently (actually = *en realidad*)\n• [[librería]] = bookstore (library = *biblioteca*)\n• [[carpeta]] = folder (carpet = *alfombra*)\n• [[éxito]] = success (exit = *salida*)\n• [[sensible]] = sensitive (sensible = *sensato*)\n• [[asistir]] = to attend (assist = *ayudar*)\n• [[realizar]] = to carry out (realize = *darse cuenta*)\n• [[constipado]] = having a cold (constipated = *estreñido*)\n• [[molestar]] = to bother (molest = *abusar de*)\n\nIf a familiar-looking word doesn't fit the sentence, suspect a false friend.",
+      "watch_out": "*Estoy muy embarazada* is the classic mistake: it announces a pregnancy. To say you're embarrassed: *me da vergüenza* or *estoy avergonzado/a*.",
+      "examples": [
+        {
+          "target": "Actualmente vivo en Lima.",
+          "native": "I currently live in Lima.",
+          "en": "Actualmente vivo en Lima.",
+          "es": "I currently live in Lima."
+        },
+        {
+          "target": "La película fue un éxito.",
+          "native": "The movie was a success.",
+          "en": "La película fue un éxito.",
+          "es": "The movie was a success."
+        },
+        {
+          "target": "Estoy constipado, no voy a salir.",
+          "native": "I have a cold, I'm not going out.",
+          "en": "Estoy constipado, no voy a salir.",
+          "es": "I have a cold, I'm not going out."
+        },
+        {
+          "target": "¿Te molesta la música?",
+          "native": "Does the music bother you?",
+          "en": "¿Te molesta la música?",
+          "es": "Does the music bother you?"
+        }
+      ],
+      "pattern": {
+        "cols": [
+          "Español",
+          "Means",
+          "Not"
+        ],
+        "rows": [
+          [
+            "**embarazada**",
+            "pregnant",
+            "(embarrassed: avergonzado)"
+          ],
+          [
+            "**actualmente**",
+            "currently",
+            "(actually: en realidad)"
+          ],
+          [
+            "**librería**",
+            "bookstore",
+            "(library: biblioteca)"
+          ],
+          [
+            "**carpeta**",
+            "folder",
+            "(carpet: alfombra)"
+          ],
+          [
+            "**éxito**",
+            "success",
+            "(exit: salida)"
+          ],
+          [
+            "**constipado**",
+            "having a cold",
+            "(constipated: estreñido)"
+          ]
+        ],
+        "mudas": [
+          1
+        ]
+      },
+      "check": [
+        {
+          "question": "«La obra fue un gran éxito.» Here «éxito» means…",
+          "options": [
+            "success",
+            "exit"
+          ],
+          "answer": "success",
+          "explanation": "Éxito = success. Exit = salida."
+        },
+        {
+          "question": "«Compré el libro en una librería.» Here «librería» means…",
+          "options": [
+            "bookstore",
+            "library"
+          ],
+          "answer": "bookstore",
+          "explanation": "Librería = bookstore. Library = biblioteca."
         }
       ]
     },
@@ -5822,6 +6166,9 @@
             "the friend I traveled with",
             "el amigo **con quien** viajé"
           ]
+        ],
+        "mudas": [
+          1
         ]
       },
       "check": [
@@ -9376,6 +9723,9 @@
             "cueste lo que **cueste**",
             "whatever it costs"
           ]
+        ],
+        "mudas": [
+          2
         ]
       },
       "check": [
@@ -11142,7 +11492,35 @@
         }
       ],
       "watch_out": "'No' is not the English 'no' (noh-oo). Stop the sound before your lips round: a short, flat 'o'.",
-      "stage": "Stage 1 · The vowels: the foundation"
+      "stage": "Stage 1 · The vowels: the foundation",
+      "check": [
+        {
+          "question": "Which word do you hear?",
+          "options": [
+            "mesa",
+            "misa",
+            "masa"
+          ],
+          "answer": "mesa",
+          "explanation": "mesa (table): the e is always the same short, pure e.",
+          "audio": "mesa",
+          "audio_opciones": [
+            "mesa",
+            "misa",
+            "masa"
+          ]
+        },
+        {
+          "question": "Spanish «no» sounds…",
+          "options": [
+            "short and pure: «no»",
+            "with a glide: «noh-oo»"
+          ],
+          "answer": "short and pure: «no»",
+          "explanation": "Spanish vowels never glide: «no» is one clean vowel.",
+          "audio": "no"
+        }
+      ]
     },
     {
       "topic": "phonetics_no_reduction",
@@ -11173,7 +11551,29 @@
         }
       ],
       "watch_out": "Watch the final -e: 'chocolate', 'importante', 'grande'. It is never silent and never 'uh'.",
-      "stage": "Stage 1 · The vowels: the foundation"
+      "stage": "Stage 1 · The vowels: the foundation",
+      "check": [
+        {
+          "question": "In «banana», the three a's…",
+          "options": [
+            "all sound the same, a full a",
+            "fade to «uh» except one"
+          ],
+          "answer": "all sound the same, a full a",
+          "explanation": "Spanish never shrinks a vowel: ba-na-na, three full a's.",
+          "audio": "banana"
+        },
+        {
+          "question": "The final e in «chocolate»…",
+          "options": [
+            "is said in full",
+            "is silent"
+          ],
+          "answer": "is said in full",
+          "explanation": "Every vowel is pronounced: cho-co-la-te.",
+          "audio": "chocolate"
+        }
+      ]
     },
     {
       "topic": "phonetics_diphthongs",
@@ -11204,7 +11604,29 @@
         }
       ],
       "watch_out": "'Bueno' starts like the English 'bw', not 'boo-eh-no': the u glides straight into the e.",
-      "stage": "Stage 1 · The vowels: the foundation"
+      "stage": "Stage 1 · The vowels: the foundation",
+      "check": [
+        {
+          "question": "How many syllables in «bueno»?",
+          "options": [
+            "two",
+            "three"
+          ],
+          "answer": "two",
+          "explanation": "ue glides into one syllable: bue-no.",
+          "audio": "bueno"
+        },
+        {
+          "question": "How many syllables in «día»?",
+          "options": [
+            "two",
+            "one"
+          ],
+          "answer": "two",
+          "explanation": "The accent on í breaks the glide: dí-a.",
+          "audio": "día"
+        }
+      ]
     },
     {
       "topic": "phonetics_r_rr",
@@ -11235,7 +11657,37 @@
         }
       ],
       "watch_out": "If you can't trill yet, a strong tap is better than an English r. Practice 'butter' fast: that tap is the Spanish r.",
-      "stage": "Stage 2 · Consonants that trick English speakers"
+      "stage": "Stage 2 · Consonants that trick English speakers",
+      "check": [
+        {
+          "question": "Which word do you hear?",
+          "options": [
+            "perro",
+            "pero"
+          ],
+          "answer": "perro",
+          "explanation": "perro (dog) has the rolled rr; pero (but), a single tap.",
+          "audio": "perro",
+          "audio_opciones": [
+            "perro",
+            "pero"
+          ]
+        },
+        {
+          "question": "Which word do you hear?",
+          "options": [
+            "caro",
+            "carro"
+          ],
+          "answer": "caro",
+          "explanation": "caro (expensive) has one tap; carro (car), the trill.",
+          "audio": "caro",
+          "audio_opciones": [
+            "caro",
+            "carro"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_j_g",
@@ -11266,7 +11718,29 @@
         }
       ],
       "watch_out": "'José' is not 'Joe-say': it starts with that rough throat sound.",
-      "stage": "Stage 2 · Consonants that trick English speakers"
+      "stage": "Stage 2 · Consonants that trick English speakers",
+      "check": [
+        {
+          "question": "The j in «jota» sounds…",
+          "options": [
+            "like a rough h from the throat",
+            "like the English j"
+          ],
+          "answer": "like a rough h from the throat",
+          "explanation": "Spanish j is always a rough h.",
+          "audio": "jota"
+        },
+        {
+          "question": "The g in «gente» sounds…",
+          "options": [
+            "the same as j",
+            "like the g in «go»"
+          ],
+          "answer": "the same as j",
+          "explanation": "Before e and i, g sounds like j: gente, girar.",
+          "audio": "gente"
+        }
+      ]
     },
     {
       "topic": "phonetics_silent_h",
@@ -11297,7 +11771,32 @@
         }
       ],
       "watch_out": "Don't breathe out before 'hola': an English h makes it sound like 'jola'.",
-      "stage": "Stage 2 · Consonants that trick English speakers"
+      "stage": "Stage 2 · Consonants that trick English speakers",
+      "check": [
+        {
+          "question": "In «hora», the h…",
+          "options": [
+            "is silent",
+            "sounds like English h"
+          ],
+          "answer": "is silent",
+          "explanation": "Spanish h is never pronounced.",
+          "audio": "hora"
+        },
+        {
+          "question": "Which pair sounds the same?",
+          "options": [
+            "ola / hola",
+            "pero / perro"
+          ],
+          "answer": "ola / hola",
+          "explanation": "ola and hola sound identical: the h is silent.",
+          "audio_opciones": [
+            "ola, hola",
+            "pero, perro"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_ll_y",
@@ -11328,7 +11827,32 @@
         }
       ],
       "watch_out": "LL is never an English l: 'calle' is not 'cal-eh'. Say it like 'ca-ye'.",
-      "stage": "Stage 2 · Consonants that trick English speakers"
+      "stage": "Stage 2 · Consonants that trick English speakers",
+      "check": [
+        {
+          "question": "In «calle», the ll sounds…",
+          "options": [
+            "like the y in «yes»",
+            "like an l"
+          ],
+          "answer": "like the y in «yes»",
+          "explanation": "ll and y sound the same in most countries.",
+          "audio": "calle"
+        },
+        {
+          "question": "Which pair sounds the same in most countries?",
+          "options": [
+            "haya / halla",
+            "pero / perro"
+          ],
+          "answer": "haya / halla",
+          "explanation": "haya and halla: same sound, different spelling.",
+          "audio_opciones": [
+            "haya, halla",
+            "pero, perro"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_b_v",
@@ -11359,7 +11883,33 @@
         }
       ],
       "watch_out": "Don't bite your lip for the v: 'vino' starts like 'bino'.",
-      "stage": "Stage 2 · Consonants that trick English speakers"
+      "stage": "Stage 2 · Consonants that trick English speakers",
+      "check": [
+        {
+          "question": "Which word starts with the same sound as «vaca»?",
+          "options": [
+            "boca",
+            "foca"
+          ],
+          "answer": "boca",
+          "explanation": "b and v are the same sound in Spanish.",
+          "audio": "vaca",
+          "audio_opciones": [
+            "boca",
+            "foca"
+          ]
+        },
+        {
+          "question": "«Bello» and «vello» sound…",
+          "options": [
+            "the same",
+            "different"
+          ],
+          "answer": "the same",
+          "explanation": "Only the spelling tells them apart.",
+          "audio": "bello, vello"
+        }
+      ]
     },
     {
       "topic": "phonetics_d_soft",
@@ -11390,7 +11940,29 @@
         }
       ],
       "watch_out": "A hard English d in 'nada' or 'todo' is one of the clearest signs of an accent.",
-      "stage": "Stage 2 · Consonants that trick English speakers"
+      "stage": "Stage 2 · Consonants that trick English speakers",
+      "check": [
+        {
+          "question": "The d in «nada» sounds…",
+          "options": [
+            "soft, like th in «this»",
+            "hard, like English d"
+          ],
+          "answer": "soft, like th in «this»",
+          "explanation": "Between vowels the d softens.",
+          "audio": "nada"
+        },
+        {
+          "question": "The d at the start of «dos»…",
+          "options": [
+            "is firm",
+            "is soft, like th"
+          ],
+          "answer": "is firm",
+          "explanation": "At the start of a word the d is firm.",
+          "audio": "dos"
+        }
+      ]
     },
     {
       "topic": "phonetics_c_z_s",
@@ -11421,7 +11993,29 @@
         }
       ],
       "watch_out": "'Queso' is 'keh-so': the u after q is never pronounced.",
-      "stage": "Stage 2 · Consonants that trick English speakers"
+      "stage": "Stage 2 · Consonants that trick English speakers",
+      "check": [
+        {
+          "question": "In Latin America, the c in «cine» sounds…",
+          "options": [
+            "like s",
+            "like k"
+          ],
+          "answer": "like s",
+          "explanation": "Before e and i, c is an s in Latin America (a th in most of Spain).",
+          "audio": "cine"
+        },
+        {
+          "question": "The c in «casa» sounds…",
+          "options": [
+            "like k",
+            "like s"
+          ],
+          "answer": "like k",
+          "explanation": "Before a, o, u, c is a k.",
+          "audio": "casa"
+        }
+      ]
     },
     {
       "topic": "phonetics_p_t_k",
@@ -11452,7 +12046,29 @@
         }
       ],
       "watch_out": "To kill the puff, start the word as if it were 'b' or 'd', then make it voiceless.",
-      "stage": "Stage 2 · Consonants that trick English speakers"
+      "stage": "Stage 2 · Consonants that trick English speakers",
+      "check": [
+        {
+          "question": "The t in «taco»…",
+          "options": [
+            "has no puff of air",
+            "has a puff of air, like English"
+          ],
+          "answer": "has no puff of air",
+          "explanation": "Spanish p, t, k come out without a puff of air.",
+          "audio": "taco"
+        },
+        {
+          "question": "The p in «pan»…",
+          "options": [
+            "has no puff of air",
+            "has a puff of air, like English"
+          ],
+          "answer": "has no puff of air",
+          "explanation": "No puff: hold a hand in front of your mouth and it should not move.",
+          "audio": "pan"
+        }
+      ]
     },
     {
       "topic": "phonetics_n_tilde",
@@ -11483,7 +12099,29 @@
         }
       ],
       "watch_out": "On a keyboard without ñ, Spanish speakers write 'ny' or 'nh' rather than a plain n.",
-      "stage": "Stage 2 · Consonants that trick English speakers"
+      "stage": "Stage 2 · Consonants that trick English speakers",
+      "check": [
+        {
+          "question": "The ñ in «mañana» sounds like…",
+          "options": [
+            "the ny in «canyon»",
+            "an n"
+          ],
+          "answer": "the ny in «canyon»",
+          "explanation": "ñ is the ny of canyon.",
+          "audio": "mañana"
+        },
+        {
+          "question": "How is the word you hear written?",
+          "options": [
+            "España",
+            "Espana"
+          ],
+          "answer": "España",
+          "explanation": "With ñ: Es-pa-ña.",
+          "audio": "España"
+        }
+      ]
     },
     {
       "topic": "phonetics_stress_rules",
@@ -11514,7 +12152,29 @@
         }
       ],
       "watch_out": "English stresses by habit; Spanish by rule. 'Hotel' is ho-TEL, 'animal' is a-ni-MAL, 'doctor' is doc-TOR.",
-      "stage": "Stage 3 · Stress and written accents"
+      "stage": "Stage 3 · Stress and written accents",
+      "check": [
+        {
+          "question": "Where is the stress?",
+          "options": [
+            "ha-BLAR",
+            "HA-blar"
+          ],
+          "answer": "ha-BLAR",
+          "explanation": "Words ending in a consonant other than n or s stress the last syllable.",
+          "audio": "hablar"
+        },
+        {
+          "question": "Where is the stress?",
+          "options": [
+            "ÁR-bol",
+            "ar-BOL"
+          ],
+          "answer": "ÁR-bol",
+          "explanation": "The written accent marks the exception: ÁR-bol.",
+          "audio": "árbol"
+        }
+      ]
     },
     {
       "topic": "phonetics_accent_meaning",
@@ -11545,7 +12205,37 @@
         }
       ],
       "watch_out": "Saying 'hablo' when you mean 'habló' changes 'he spoke' into 'I speak': the stress carries the tense.",
-      "stage": "Stage 3 · Stress and written accents"
+      "stage": "Stage 3 · Stress and written accents",
+      "check": [
+        {
+          "question": "Which word do you hear?",
+          "options": [
+            "papá (dad)",
+            "papa (potato)"
+          ],
+          "answer": "papá (dad)",
+          "explanation": "The accent moves the stress and changes the word: pa-PÁ is dad.",
+          "audio": "papá",
+          "audio_opciones": [
+            "papá",
+            "papa"
+          ]
+        },
+        {
+          "question": "Which word do you hear?",
+          "options": [
+            "habló (he spoke)",
+            "hablo (I speak)"
+          ],
+          "answer": "habló (he spoke)",
+          "explanation": "ha-BLÓ, stress at the end: past tense.",
+          "audio": "habló",
+          "audio_opciones": [
+            "habló",
+            "hablo"
+          ]
+        }
+      ]
     },
     {
       "topic": "phonetics_linking",
@@ -11576,7 +12266,29 @@
         }
       ],
       "watch_out": "Don't put tiny pauses between words: 'Es un amigo' should sound like one long word, 'e-su-na-mi-go'.",
-      "stage": "Stage 4 · How spoken Spanish sounds"
+      "stage": "Stage 4 · How spoken Spanish sounds",
+      "check": [
+        {
+          "question": "«La amiga», said naturally, sounds…",
+          "options": [
+            "joined: «lamiga»",
+            "with a pause in between"
+          ],
+          "answer": "joined: «lamiga»",
+          "explanation": "The two a's melt into one.",
+          "audio": "la amiga"
+        },
+        {
+          "question": "«Los otros», said naturally, sounds…",
+          "options": [
+            "joined: «losotros»",
+            "separate"
+          ],
+          "answer": "joined: «losotros»",
+          "explanation": "The s hooks onto the next vowel.",
+          "audio": "los otros"
+        }
+      ]
     },
     {
       "topic": "phonetics_intonation",
@@ -11607,7 +12319,29 @@
         }
       ],
       "watch_out": "Because Spanish has no 'do' for questions, the rising melody is often the only signal: don't flatten it.",
-      "stage": "Stage 4 · How spoken Spanish sounds"
+      "stage": "Stage 4 · How spoken Spanish sounds",
+      "check": [
+        {
+          "question": "Is it a question or a statement?",
+          "options": [
+            "a question",
+            "a statement"
+          ],
+          "answer": "a question",
+          "explanation": "The melody rises at the end: it is a question.",
+          "audio": "¿Vienes?"
+        },
+        {
+          "question": "Is it a question or a statement?",
+          "options": [
+            "a statement",
+            "a question"
+          ],
+          "answer": "a statement",
+          "explanation": "The melody falls at the end: it is a statement.",
+          "audio": "Vienes mañana."
+        }
+      ]
     },
     {
       "topic": "phonetics_english_traps",
@@ -11638,7 +12372,29 @@
         }
       ],
       "watch_out": "Fixing traps 1 and 2 alone makes you sound noticeably more natural than any amount of new vocabulary.",
-      "stage": "Stage 4 · How spoken Spanish sounds"
+      "stage": "Stage 4 · How spoken Spanish sounds",
+      "check": [
+        {
+          "question": "How is «no» said in Spanish?",
+          "options": [
+            "short and pure",
+            "«noh-oo», like English"
+          ],
+          "answer": "short and pure",
+          "explanation": "No glide: a short, pure o.",
+          "audio": "No sé nada."
+        },
+        {
+          "question": "The ll in «pollo» sounds…",
+          "options": [
+            "like y",
+            "like l"
+          ],
+          "answer": "like y",
+          "explanation": "pollo is «poyo», never «polo».",
+          "audio": "pollo"
+        }
+      ]
     }
   ]
 }

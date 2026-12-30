@@ -14004,21 +14004,21 @@
         },
         {
           "kind": "SHOW",
-          "item": "margen de beneficio",
+          "item": "margen de ganancia",
           "phonetic": "MAR-hen deh beh-neh-FEE-syoh",
-          "target": "Margen de beneficio.",
+          "target": "Margen de ganancia.",
           "native": "Profit margin — what's left after costs, as a share.",
-          "en": "Margen de beneficio.",
+          "en": "Margen de ganancia.",
           "es": "Profit margin — what's left after costs, as a share."
         },
         {
           "kind": "MODEL",
-          "item": "margen de beneficio",
+          "item": "margen de ganancia",
           "phonetic": "MAR-hen deh beh-neh-FEE-syoh"
         },
         {
           "kind": "REPEAT",
-          "item": "margen de beneficio",
+          "item": "margen de ganancia",
           "phonetic": "MAR-hen deh beh-neh-FEE-syoh",
           "target": "Ahora vos.",
           "native": "Now you.",
